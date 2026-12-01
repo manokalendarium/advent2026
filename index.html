@@ -356,6 +356,15 @@ body.intromode #snow { display: none; }
 
 /* Dialogue player: Hades-style, like the game. Background, two portraits, speaker frame and nameplate. */
 .vn { z-index: 45; background: #000; overflow: hidden; cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+/* Narration (Mr. Barkley): a full-screen picture that slowly zooms or pans, with a subtitle; it comes and goes through black. */
+.vn-narr { position: absolute; inset: 0; z-index: 4; background: #000; overflow: hidden; display: none; }
+.vn.narr .vn-narr { display: block; }
+.vn.narr .vn-box, .vn.narr .vn-por { visibility: hidden; }
+.vn-narr .nimg { position: absolute; inset: 0; background: #000 center / cover no-repeat; image-rendering: pixelated; transform-origin: 50% 50%; will-change: transform; }
+.vn-narr .nsub { position: absolute; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: min(86vw, 900px); max-width: calc(100% - 32px); padding: .5em 1em .55em; border-radius: 6px; background: var(--wood); color: var(--cream); font-family: var(--f-sub); font-size: clamp(15px, 2.3vw, 22px); line-height: 1.35; text-align: center; }
+.vn-narr .nsub[hidden] { display: none; }
+.vn-narr .nsub .who { color: var(--speaker); }
+.vn-narr .nsub .rest { visibility: hidden; }
 .vn-bg { position: absolute; inset: 0; background: #000 center / cover no-repeat; image-rendering: pixelated; transition: opacity .6s ease; }
 .vn-por { position: absolute; bottom: 0; transform-origin: 50% 100%; transition: filter .25s ease, opacity .35s ease; will-change: transform; }
 .vn-por .face, .pface { width: 100%; height: 100%; background-repeat: no-repeat; image-rendering: pixelated; pointer-events: none; }
@@ -467,8 +476,13 @@ body.intromode #snow { display: none; }
 .ed-cardform > label { font-size: 12px; font-weight: 700; color: var(--muted); }
 .ed-cardform > input { border: 1px solid #cdb994; border-radius: 8px; padding: 9px 10px; background: #fffaf1; font-size: 16px; }
 .ed-cardform > select, .ed-cardform > textarea { border: 1px solid #cdb994; border-radius: 8px; padding: 9px 10px; background: #fffaf1; font: inherit; font-size: 16px; }
-.ed-comp.cardmode .ed-cardform:not(.ed-walkform) { display: grid; }
-.ed-comp.cardmode .ed-comp-in > :not(.ed-cardform), .ed-comp.cardmode .ed-walkform { display: none !important; }
+.ed-comp.cardmode .ed-cardform:not(.ed-walkform):not(.ed-narrform) { display: grid; }
+.ed-comp.cardmode .ed-comp-in > :not(.ed-cardform), .ed-comp.cardmode .ed-walkform, .ed-comp.cardmode .ed-narrform { display: none !important; }
+.ed-comp.narrmode .ed-narrform { display: grid; }
+.ed-comp.narrmode .ed-comp-in > :not(.ed-narrform) { display: none !important; }
+.ed-narrprev { position: relative; aspect-ratio: 16 / 9; border: 1px solid #cdb994; border-radius: 10px; background: #000 center / cover no-repeat; image-rendering: pixelated; cursor: pointer; overflow: hidden; }
+.ed-narrprev span { position: absolute; left: 8px; bottom: 8px; padding: 4px 10px; border-radius: 999px; background: rgba(27, 39, 66, .8); color: #fffaf1; font-size: 13px; font-weight: 700; }
+.ed-card .th .narrmark { position: absolute; inset: auto 0 0 0; background: rgba(27, 39, 66, .75); color: #fffaf1; font-size: 10px; font-weight: 700; text-align: center; }
 .ed-comp.walkmode .ed-walkform { display: grid; }
 .ed-comp.walkmode .ed-comp-in > :not(.ed-walkform) { display: none !important; }
 .ed-card .th .walkmark { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 12px; }
@@ -680,6 +694,7 @@ body.intromode #snow { display: none; }
     <p class="vn-text"><span id="vnTyped"></span><span class="rest" id="vnRest"></span></p>
     <img class="vn-arrow" id="vnArrow" src="ui/dlg_arrow.png" alt="">
   </div>
+  <div class="vn-narr" id="vnNarr"><div class="nimg" id="vnNarrImg"></div><div class="nsub" id="vnNarrSub"><span class="who">Mr. Barkley:</span> <span id="vnNarrTyped"></span><span class="rest" id="vnNarrRest"></span></div></div>
   <div class="card vn-card" id="vnCard"><span></span><b></b></div>
   <button type="button" class="skip" id="vnSkip">Átugrás</button>
 </div>
@@ -776,6 +791,15 @@ body.intromode #snow { display: none; }
         <div class="ed-hint">A párbeszéd itt megáll, és a csapat valós időben elindul a térképen. A megadott időpontra érnek a megállóhoz, ott koppintással folytatódik a beszélgetés. Ha az időpont már elmúlt, vagy a napot újranézik, gyorsan átugrálnak. Megállót az Útvonal gombbal tehetsz le az útra.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edWalkSave">Mentés</button><button type="button" class="ed-btn" id="edWalkCancel">Kész / Mégse</button></div>
       </div>
+      <div class="ed-cardform ed-narrform" id="edNarrForm">
+        <b>Narráció · Mr. Barkley</b>
+        <button type="button" class="ed-narrprev" id="edNarrPrev"><span>Kép választása</span></button>
+        <label for="edNarrMove">Mozgás</label><select id="edNarrMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kép</option></select>
+        <label for="edNarrText">Mr. Barkley szövege (soronként egy felirat, koppintásra jön a következő)</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
+        <div class="ed-row"><label for="edNarrMusic">Zene</label><select id="edNarrMusic"></select></div>
+        <div class="ed-hint">Előtte elsötétül a kép, és a narráció feketéből úszik be; utána is feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
+        <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
+      </div>
       <div class="ed-stage" id="edStage">
         <button type="button" class="slot l" id="edSlotL"></button>
         <button type="button" class="slot r" id="edSlotR"></button>
@@ -792,7 +816,7 @@ body.intromode #snow { display: none; }
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (Mr. Barkley, képpel)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -2459,8 +2483,15 @@ const vn = (() => {
   const bgs = [document.getElementById('vnBg1'), document.getElementById('vnBg2')];
   const box = document.getElementById('vnBox');
   const plate = document.getElementById('vnPlate');
-  const typedEl = document.getElementById('vnTyped');
-  const restEl = document.getElementById('vnRest');
+  const dlgTyped = document.getElementById('vnTyped');
+  const dlgRest = document.getElementById('vnRest');
+  // Where the typewriter writes: the dialogue box, or the narration subtitle.
+  let typedEl = dlgTyped, restEl = dlgRest;
+  const narrImg = document.getElementById('vnNarrImg');
+  const narrSub = document.getElementById('vnNarrSub');
+  const narrTyped = document.getElementById('vnNarrTyped');
+  const narrRest = document.getElementById('vnNarrRest');
+  let fading = false, narrLine = 0;   // taps wait while the screen fades through black
   const arrow = document.getElementById('vnArrow');
   const CPS = 42;
   // The game's PortraitMotion moods: [offsetX, offsetY, tilt, scale, shake, shakeTime, bobHeight, bobs, bobTime]
@@ -2591,21 +2622,69 @@ const vn = (() => {
   const vnCard = document.getElementById('vnCard');
   let cardTimer = 0, cardFade = 0;
   // A title card ("Lisztföldi advent / Mák és dió nyomában") placed anywhere in a day by the editor.
+  // Every card comes out of black: the scene (or the previous card's text) fades out first, then the text fades in.
   function showCard(st) {
-    vnCard.querySelector('span').textContent = st.sub == null ? 'Lisztföldi advent' : st.sub;
-    vnCard.querySelector('b').textContent = (st.text || '').split('{name}').join(PLAYER_NAME);
-    typing = false; text = '';
+    typing = false; text = ''; fading = true;
     clearTimeout(cardFade);
+    const hadText = vnCard.classList.contains('text');
+    vnCard.classList.remove('text');
+    vnCard.classList.add('black');
+    cardFade = setTimeout(() => {
+      vnCard.querySelector('span').textContent = st.sub == null ? 'Lisztföldi advent' : st.sub;
+      vnCard.querySelector('b').textContent = (st.text || '').split('{name}').join(PLAYER_NAME);
+      box.style.visibility = 'hidden';
+      root.classList.remove('narr');
+      vnCard.classList.add('text');
+      fading = false;
+      cardTimer = setTimeout(() => advance(true), (st.secs || 5) * 1000);
+    }, hadText ? 1100 : 950);
+  }
+  // Narration: always Mr. Barkley. Fades out to black, the picture fades in from black and starts its slow move,
+  // then the subtitle types (one line per tap; the step's text may hold several lines).
+  const NARR_MOVES = {
+    in: ['scale(1)', 'scale(1.12)'], out: ['scale(1.12)', 'scale(1)'],
+    left: ['scale(1.12) translateX(4%)', 'scale(1.12) translateX(-4%)'], right: ['scale(1.12) translateX(-4%)', 'scale(1.12) translateX(4%)'],
+    none: ['scale(1)', 'scale(1)']
+  };
+  function narrLines(st) { const l = String((st && st.text) || '').split('\n').map(s => s.trim()).filter(Boolean); return l.length ? l : ['']; }
+  function startNarrLine(n) {
+    narrLine = n;
+    text = (narrLines(steps[i])[n] || '').split('{name}').join(PLAYER_NAME);
+    typedEl = narrTyped; restEl = narrRest;
+    narrSub.hidden = !text;
+    voiceKey = 'barkley';
+    kit.voice('barkley');
+    typed = 0; blipCount = 0; pitch = 1; typing = !!text;
+    lineAt = performance.now() / 1000 + (n === 0 ? .3 : 0);
+    narrTyped.textContent = ''; narrRest.textContent = text;
+  }
+  function showNarr(st) {
+    clearTimeout(cardFade);
+    typing = false; fading = true;
+    const hadText = vnCard.classList.contains('text'), wasBlack = vnCard.classList.contains('black');
+    vnCard.classList.remove('text');
     vnCard.classList.add('black');
     cardFade = setTimeout(() => {
       box.style.visibility = 'hidden';
-      vnCard.classList.add('text');
-      cardTimer = setTimeout(() => advance(true), (st.secs || 5) * 1000);
-    }, vnCard.classList.contains('text') ? 0 : 950);
+      root.classList.add('narr');
+      if (st.music) kit.playMusic(st.music);
+      const m = NARR_MOVES[st.move] || NARR_MOVES.in;
+      narrImg.style.transition = 'none';
+      narrImg.style.backgroundImage = st.img ? 'url("' + st.img + '.png")' : 'none';
+      narrImg.style.transform = m[0];
+      void narrImg.offsetWidth;
+      narrImg.style.transition = 'transform ' + (st.secs || 20) + 's linear';
+      narrImg.style.transform = m[1];
+      narrSub.hidden = true;
+      narrTyped.textContent = ''; narrRest.textContent = '';
+      vnCard.classList.remove('black');
+      cardFade = setTimeout(() => { fading = false; startNarrLine(0); }, 900);
+    }, hadText ? 1100 : wasBlack ? 60 : 950);
   }
   function show(idx) {
     const st = steps[idx];
     clearTimeout(cardTimer);
+    if (st.type === 'narr') { setRing(false); showNarr(st); return; }
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
     // A walk: on today's first watch the story pauses and the party walks on the map; elsewhere a short card.
     if (st.type === 'walk') {
@@ -2614,6 +2693,16 @@ const vn = (() => {
       showCard({ sub: 'Séta a térképen', text: '→ ' + (st.label || 'megálló') + (st.arrive ? ' · ' + st.arrive : ''), secs: 2.5 });
       return;
     }
+    // Leaving a narration: fade to black first, then the scene comes back as after a title card.
+    if (root.classList.contains('narr') && !vnCard.classList.contains('black')) {
+      typing = false; fading = true;
+      clearTimeout(cardFade);
+      vnCard.classList.add('black');
+      cardFade = setTimeout(() => { root.classList.remove('narr'); fading = false; show(idx); }, 950);
+      return;
+    }
+    root.classList.remove('narr');
+    typedEl = dlgTyped; restEl = dlgRest;
     // Leaving a title card: its text fades first, then the black lifts off the next scene (typing waits for it).
     clearTimeout(cardFade);
     if (vnCard.classList.contains('black')) {
@@ -2695,6 +2784,7 @@ const vn = (() => {
 
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
+    if (auto !== true && fading) return;
     if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk')) return;
     if (typing) {
       typed = text.length; typing = false;
@@ -2702,16 +2792,24 @@ const vn = (() => {
       arrow.classList.add('on');
       return;
     }
+    // A narration with several lines: the next line comes on the same picture.
+    if (i >= 0 && steps[i] && steps[i].type === 'narr' && narrLine < narrLines(steps[i]).length - 1) { startNarrLine(narrLine + 1); return; }
     i++;
     if (i >= steps.length) { finish(); return; }
     show(i);
   }
 
   // Out of the story for a walk: like finish(), but the day isn't over, so the end callback doesn't run.
+  function resetNarr() {
+    fading = false;
+    root.classList.remove('narr');
+    typedEl = dlgTyped; restEl = dlgRest;
+  }
   function leave() {
     cancelAnimationFrame(raf);
     clearTimeout(cardTimer);
     clearTimeout(cardFade);
+    resetNarr();
     setRing(false);
     vnCard.classList.remove('black', 'text');
     box.style.visibility = '';
@@ -2723,6 +2821,7 @@ const vn = (() => {
     cancelAnimationFrame(raf);
     clearTimeout(cardTimer);
     clearTimeout(cardFade);
+    resetNarr();
     setRing(false);
     vnCard.classList.remove('black', 'text');
     box.style.visibility = '';
@@ -2745,6 +2844,9 @@ const vn = (() => {
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     steps = list; onEnd = done || null; i = (from || 0) - 1;
+    clearTimeout(cardFade); clearTimeout(cardTimer);
+    resetNarr();
+    vnCard.classList.remove('black', 'text');
     root.hidden = false;
     if (!keepScene) {
       curBg = null;
@@ -2752,7 +2854,7 @@ const vn = (() => {
       for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
     }
     plate.textContent = ''; typedEl.textContent = ''; restEl.textContent = '';
-    list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = 'por/' + p.c + '.png'; }); if (s.bg) new Image().src = s.bg + '.png'; });
+    list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = 'por/' + p.c + '.png'; }); if (s.bg) new Image().src = s.bg + '.png'; if (s.img) new Image().src = s.img + '.png'; });
     ASSETS.then(a => {
       chars = Object.fromEntries(a.chars.map(c => [c.id, c]));
       measure();
@@ -2770,7 +2872,7 @@ const vn = (() => {
     // Skipping the talk doesn't skip the journey: it jumps to the next walk step, if the story has one.
     if (!callMode && document.getElementById('ed').hidden) {
       const j = steps.findIndex((s, k) => k > i && s && s.type === 'walk');
-      if (j >= 0) { clearTimeout(cardTimer); clearTimeout(cardFade); typing = false; i = j - 1; advance(true); return; }
+      if (j >= 0) { clearTimeout(cardTimer); clearTimeout(cardFade); typing = false; fading = false; i = j - 1; advance(true); return; }
     }
     finish();
   });
@@ -2958,6 +3060,7 @@ const editor = (() => {
   function speakerLabel(st) {
     if (st.type === 'card') return 'Címkártya';
     if (st.type === 'walk') return 'Séta a térképen';
+    if (st.type === 'narr') return 'Narráció · Mr. Barkley';
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
     const p = st[st.sp];
@@ -3027,12 +3130,14 @@ const editor = (() => {
       if (st.bg && !st.type) th.style.backgroundImage = 'url("' + st.bg + '.png")';
       if (st.type === 'card') { th.style.background = '#000'; th.innerHTML = '<span class="cardmark">Cím</span>'; }
       if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
+      if (st.type === 'narr') { th.style.background = st.img ? '#000 center / cover url("' + st.img + '.png")' : '#000'; th.innerHTML = '<span class="narrmark">Narráció</span>'; }
       const p = !st.type && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
       const mid = document.createElement('div');
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
+        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ')
         : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
@@ -3042,7 +3147,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : editStep(idx));
+      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -3070,7 +3175,9 @@ const editor = (() => {
     $('edText').value = comp.text || '';
     $('edComp').classList.toggle('cardmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'card');
     $('edComp').classList.toggle('walkmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'walk');
+    $('edComp').classList.toggle('narrmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'narr');
     $('edWalk').hidden = !!curCall();
+    $('edNarr').hidden = !!curCall();
     $('edNewActs').hidden = sel >= 0;
     $('edEditActs').hidden = sel < 0;
     syncMotion();
@@ -3229,6 +3336,46 @@ const editor = (() => {
     st.bubbles = $('edWalkBubbles').value.split('\n').map(s => s.trim()).filter(Boolean);
     persist();
     cancelEdit();
+  }
+  // Narration (always Mr. Barkley): a picture with a slow move, subtitle lines and optional music.
+  let narrPickImg = '';
+  function addNarr() {
+    const st = { type: 'narr', img: '', move: 'in', text: '', music: '' };
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, st);
+    persist();
+    editNarr(at);
+  }
+  function paintNarrPrev() {
+    const b = $('edNarrPrev');
+    b.style.backgroundImage = narrPickImg ? 'url("' + narrPickImg + '.png")' : 'none';
+    b.querySelector('span').textContent = narrPickImg ? 'Kép cseréje' : 'Kép választása (most: fekete)';
+  }
+  function editNarr(idx) {
+    const st = S()[idx];
+    sel = idx;
+    narrPickImg = st.img || '';
+    $('edNarrMove').value = st.move || 'in';
+    $('edNarrText').value = st.text || '';
+    $('edNarrMusic').value = st.music || '';
+    paintNarrPrev();
+    render();
+    $('edNarrText').focus();
+  }
+  function saveNarr() {
+    const st = S()[sel];
+    if (!st || st.type !== 'narr') return cancelEdit();
+    st.img = narrPickImg;
+    st.move = $('edNarrMove').value;
+    st.text = $('edNarrText').value.split('\n').map(s => s.trim()).filter(Boolean).join('\n');
+    st.music = $('edNarrMusic').value;
+    persist();
+    cancelEdit();
+  }
+  function openNarrPicker() {
+    const tiles = [{ label: 'fekete (csak szöveg)', img: '', on: !narrPickImg, go: () => { narrPickImg = ''; closePick(); paintNarrPrev(); } }];
+    (assets.cuts || []).concat(assets.backgrounds).forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: narrPickImg === b.id, go: () => { narrPickImg = b.id; closePick(); paintNarrPrev(); } }));
+    openPick('Narráció képe', true, tiles);
   }
   // Title cards: inserted after the selected line (or at the end), moved with the arrows, edited here.
   function addCard() {
@@ -3674,6 +3821,11 @@ const editor = (() => {
     $('edWalkSave').addEventListener('click', saveWalk);
     $('edWalkCancel').addEventListener('click', cancelEdit);
     $('edCardMusic').innerHTML = $('edMusic').innerHTML;
+    $('edNarr').addEventListener('click', addNarr);
+    $('edNarrSave').addEventListener('click', saveNarr);
+    $('edNarrCancel').addEventListener('click', cancelEdit);
+    $('edNarrPrev').addEventListener('click', openNarrPicker);
+    $('edNarrMusic').innerHTML = $('edMusic').innerHTML;
     $('edSave').addEventListener('click', saveEdit);
     $('edCancel').addEventListener('click', cancelEdit);
     $('edPickClose').addEventListener('click', closePick);

@@ -1123,5 +1123,163 @@
   "spike",
   "taffy",
   "teddy"
+ ],
+ "cuts": [
+  {
+   "id": "cut/c0_versus",
+   "label": "versus"
+  },
+  {
+   "id": "cut/c4_cornelia_kneading",
+   "label": "cornelia kneading"
+  },
+  {
+   "id": "cut/j04_lisztfolde_felulrol",
+   "label": "lisztfolde felulrol"
+  },
+  {
+   "id": "cut/j05_barkley_kemence",
+   "label": "barkley kemence"
+  },
+  {
+   "id": "cut/j07_dori_tron",
+   "label": "dori tron"
+  },
+  {
+   "id": "cut/j08_dori_szekerek",
+   "label": "dori szekerek"
+  },
+  {
+   "id": "cut/j09_pekseg_tele",
+   "label": "pekseg tele"
+  },
+  {
+   "id": "cut/j10_agnes_oleli_mamit",
+   "label": "agnes oleli mamit"
+  },
+  {
+   "id": "cut/j11_pletykaparti",
+   "label": "pletykaparti"
+  },
+  {
+   "id": "cut/j13_casimir_foto",
+   "label": "casimir foto"
+  },
+  {
+   "id": "cut/j14_szelfi_asztalon",
+   "label": "szelfi asztalon"
+  },
+  {
+   "id": "cut/j15_terasz_csok",
+   "label": "terasz csok"
+  },
+  {
+   "id": "cut/j16_teddy_caroline",
+   "label": "teddy caroline"
+  },
+  {
+   "id": "cut/j17_szorakozohelyek",
+   "label": "szorakozohelyek"
+  },
+  {
+   "id": "cut/j18_tejszin_trefa",
+   "label": "tejszin trefa"
+  },
+  {
+   "id": "cut/j19_nyakaba_ugrik",
+   "label": "nyakaba ugrik"
+  },
+  {
+   "id": "cut/j20_csok_oldalrol",
+   "label": "csok oldalrol"
+  },
+  {
+   "id": "cut/j22_tesztatelefon",
+   "label": "tesztatelefon"
+  },
+  {
+   "id": "cut/k14_repul",
+   "label": "repul"
+  },
+  {
+   "id": "cut/k16_hidak_kesz",
+   "label": "hidak kesz"
+  },
+  {
+   "id": "cut/k17_kemence",
+   "label": "kemence"
+  },
+  {
+   "id": "cut/k18_casimir_ir",
+   "label": "casimir ir"
+  },
+  {
+   "id": "cut/k18_csiga",
+   "label": "csiga"
+  },
+  {
+   "id": "cut/k18_erkely",
+   "label": "erkely"
+  },
+  {
+   "id": "cut/k18_kezek",
+   "label": "kezek"
+  },
+  {
+   "id": "cut/k18_meghajol",
+   "label": "meghajol"
+  },
+  {
+   "id": "cut/k18_pekseg",
+   "label": "pekseg"
+  },
+  {
+   "id": "cut/k18_randi",
+   "label": "randi"
+  },
+  {
+   "id": "cut/k18_tabla",
+   "label": "tabla"
+  },
+  {
+   "id": "cut/k18_terkep",
+   "label": "terkep"
+  },
+  {
+   "id": "cut/k7_fujtatok",
+   "label": "fujtatok"
+  },
+  {
+   "id": "cut/k8_tokfej_kesz",
+   "label": "tokfej kesz"
+  },
+  {
+   "id": "cut/k_derekig",
+   "label": "derekig"
+  },
+  {
+   "id": "cut/k_repules",
+   "label": "repules"
+  },
+  {
+   "id": "cut/s10_bakery",
+   "label": "bakery"
+  },
+  {
+   "id": "cut/s12_barkley_counter",
+   "label": "barkley counter"
+  },
+  {
+   "id": "cut/s16_oven_open",
+   "label": "oven open"
+  },
+  {
+   "id": "cut/s17_tepsi",
+   "label": "tepsi"
+  },
+  {
+   "id": "cut/zsakba",
+   "label": "zsakba"
+  }
  ]
 }
