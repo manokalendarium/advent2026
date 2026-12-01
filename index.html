@@ -632,6 +632,7 @@ body.intromode #snow { display: none; }
     <button type="button" class="ed-btn" id="edCallsJump">📞 Hívások</button>
     <button type="button" class="ed-btn" id="edInJump">📲 Bejövő</button>
     <button type="button" class="ed-btn" id="edExport" hidden>napok.json ⤓</button>
+    <button type="button" class="ed-btn main" id="edPublish" hidden>🚀 Közzététel</button>
     <button type="button" class="ed-btn" id="edPlay">▶ Lejátszás</button>
     <button type="button" class="ed-btn" id="edClose">Bezárás</button>
   </div>
@@ -655,6 +656,11 @@ body.intromode #snow { display: none; }
           <div class="ed-calls" id="edIncoming"></div>
           <div class="ed-row"><button type="button" class="ed-btn" id="edInAdd">+ Új bejövő hívás</button></div>
           <div class="ed-hint">A szereplő a megadott időben felhívja Dórit. Ha nem veszi fel, vissza kell hívnia: ilyenkor a „Visszahíváskor előtte” sorok jönnek, utána a beszélgetés.</div>
+        </details>
+        <details class="ed-seen" id="edGhBox"><summary>🚀 Közzététel beállítása (GitHub-kulcs)</summary>
+          <div class="ed-row"><input id="edGhToken" class="ed-btntext" type="password" autocomplete="off" placeholder="GitHub-kulcs (github_pat_…)" aria-label="GitHub-kulcs"></div>
+          <div class="ed-hint">Egyszer kell megadni, csak ebben a böngészőben tárolódik. Létrehozása: GitHub → Settings → Developer settings → Fine-grained tokens → Generate new token. Repository access: csak az <b>advent2026</b>; Permissions → Contents: <b>Read and write</b>.</div>
+          <div class="ed-hint" id="edGhMsg"></div>
         </details>
         <details class="ed-seen" id="edPushBox"><summary>🔔 Értesítések: eszközök és próba</summary>
           <div class="ed-row"><input id="edPushToken" class="ed-btntext" placeholder="Admin kulcs (egyszer kell beírni)" aria-label="Admin kulcs"><button type="button" class="ed-btn" id="edPushLoad">Frissítés</button></div>
@@ -1904,6 +1910,35 @@ const emoLabel = e => EMO_HU[e] || e.replace(/_/g, ' ');
 const musicLabel = m => m.replace(/^zene_/, '').replace(/_/g, ' ');
 
 // ---------- Day data: the shared store the editor writes, or a baked napok.json when hosted elsewhere ----------
+// ---- Publishing to GitHub from the editor (GitHub Pages copy). The key stays in this browser only. ----
+const GH_API = 'https://api.github.com/repos/manokalendarium/advent2026/contents/napok.json';
+const ghToken = () => { try { return localStorage.getItem('advent_gh_token') || ''; } catch (e) { return ''; } };
+const ghHeaders = () => ({ Authorization: 'Bearer ' + ghToken(), Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' });
+function utf8b64(text) {
+  const bytes = new TextEncoder().encode(text);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+// The freshest published days, straight from the repo (no Pages cache). Editor only, needs the key.
+async function ghLoad() {
+  const r = await fetch(GH_API, { headers: Object.assign(ghHeaders(), { Accept: 'application/vnd.github.raw+json' }), cache: 'no-store' });
+  if (!r.ok) throw new Error('GitHub ' + r.status);
+  return r.json();
+}
+async function ghPublish(obj) {
+  const cur = await fetch(GH_API, { headers: ghHeaders(), cache: 'no-store' });
+  if (cur.status === 401 || cur.status === 403) throw new Error('a GitHub-kulcs nem jó, vagy nincs írási joga');
+  if (!cur.ok) throw new Error('GitHub ' + cur.status);
+  const meta = await cur.json();
+  const res = await fetch(GH_API, {
+    method: 'PUT',
+    headers: Object.assign(ghHeaders(), { 'Content-Type': 'application/json' }),
+    body: JSON.stringify({ message: 'Napok frissítve a szerkesztőből', content: utf8b64(JSON.stringify(obj, null, 1) + '\n'), sha: meta.sha }),
+  });
+  if (!res.ok) throw new Error('GitHub ' + res.status + ' ' + ((await res.json().catch(() => ({}))).message || ''));
+}
+
 const dayStore = (() => {
   const days = {};
   const listeners = new Set();
@@ -1924,6 +1959,9 @@ const dayStore = (() => {
     } catch (e) {}
     try { db = typeof claude !== 'undefined' && claude.use ? await claude.use('db') : null; } catch (e) { db = null; }
     if (!db) {
+      if (ghToken() && /(^|[#&])szerk/.test(location.hash)) {
+        try { const fresh = await ghLoad(); Object.keys(days).forEach(k => delete days[k]); Object.assign(days, fresh); } catch (e) { status('Nem sikerült a GitHubról betölteni (' + e.message + '), a weboldal másolatát használom.'); }
+      }
       try { Object.assign(days, JSON.parse(localStorage.getItem('advent_napok') || '{}')); } catch (e) {}
       emit();
       markReady();
@@ -1968,11 +2006,11 @@ const dayStore = (() => {
     emit();
     if (db) { status('Mentés…'); pending[k] = data; flush(k); }
     else {
-      try { localStorage.setItem('advent_napok', JSON.stringify(days)); status('Mentve ebben a böngészőben (megosztott tárhely itt nem érhető el)'); }
+      try { localStorage.setItem('advent_napok', JSON.stringify(days)); status('Mentve ebben a böngészőben · még nincs közzétéve (🚀 Közzététel)'); }
       catch (e) { status('Nem sikerült menteni.'); }
     }
   }
-  return { init, day, steps, musicOf, save, saveKey, doc: k => days[k] || null, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, ready: () => ready };
+  return { init, day, steps, musicOf, save, saveKey, doc: k => days[k] || null, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, unpublished: () => { try { return !!localStorage.getItem('advent_napok'); } catch (e) { return false; } }, ready: () => ready };
 })();
 window.dayStore = dayStore;
 
@@ -2962,6 +3000,12 @@ const editor = (() => {
       }
     }, kind === 'in' ? 'Ki hívja Dórit?' : 'Kit lehessen hívni?');
   }
+  // Everything that goes into napok.json: the days with content, the drawn roads and the settings.
+  function exportDays() {
+    const all = dayStore.all(), out = {};
+    Object.keys(all).sort().forEach(k => { if ((k === 'utvonal' || k === 'beallitasok') && all[k]) { out[k] = all[k]; return; } if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text || (all[k].calls || []).length || (all[k].incoming || []).length)) out[k] = all[k]; });
+    return out;
+  }
   // ----- push devices (owner) -----
   const pushToken = () => { try { return localStorage.getItem('advent_admin') || ''; } catch (e) { return ''; } };
   async function pushApi(path, method, body) {
@@ -3103,9 +3147,25 @@ const editor = (() => {
       if (!vn.startMusic(S(), from, data.music)) intro.kit.stopMusic(.3);
       vn.play(S(), () => { setMusicBtn(); syncMotion(); }, from, data.music);
     });
+    $('edPublish').addEventListener('click', async () => {
+      const b = $('edPublish');
+      if (!ghToken()) { $('edGhBox').open = true; $('edGhBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); $('edGhMsg').textContent = 'Előbb add meg a GitHub-kulcsot.'; return; }
+      b.disabled = true; b.textContent = 'Közzététel…';
+      try {
+        await ghPublish(exportDays());
+        try { localStorage.removeItem('advent_napok'); } catch (e) {}
+        $('edStatus').textContent = 'Közzétéve ✓ Dóri kb. 1–2 perc múlva látja.';
+      } catch (e) { $('edStatus').textContent = 'Nem sikerült közzétenni: ' + e.message; }
+      b.disabled = false; b.textContent = '🚀 Közzététel';
+    });
+    $('edGhToken').value = ghToken() ? '••••••••' : '';
+    $('edGhToken').addEventListener('change', e => {
+      const v = e.target.value.trim();
+      if (v && !/^•+$/.test(v)) { try { localStorage.setItem('advent_gh_token', v); } catch (x) {} e.target.value = '••••••••'; $('edGhMsg').textContent = 'Elmentve ebben a böngészőben. Töltsd újra az oldalt, hogy a legfrissebb napokat a GitHubról töltse be.'; }
+      if (!v) { try { localStorage.removeItem('advent_gh_token'); } catch (x) {} $('edGhMsg').textContent = 'Kulcs törölve.'; }
+    });
     $('edExport').addEventListener('click', () => {
-      const all = dayStore.all(), out = {};
-      Object.keys(all).sort().forEach(k => { if ((k === 'utvonal' || k === 'beallitasok') && all[k]) { out[k] = all[k]; return; } if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
+      const out = exportDays();
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
       a.download = 'napok.json';
@@ -3129,8 +3189,12 @@ const editor = (() => {
     await Promise.race([dayStore.ready(), new Promise(r => setTimeout(r, 12000))]);
     loadDay(+$('edDay').value);
     setMusicBtn();
-    $('edExport').hidden = dayStore.shared();
-    $('edStatus').textContent = dayStore.shared() ? 'A változások automatikusan mentődnek, Dóri is ezt látja majd.' : 'Itt csak ebben a böngészőben mentődik. Ha kész, a napok.json ⤓ gombbal mentsd le, és tedd fel a GitHubra.';
+    $('edExport').hidden = true;
+    $('edPublish').hidden = dayStore.shared();
+    $('edStatus').textContent = dayStore.shared()
+      ? 'Figyelem: Dóri a GitHubos változatot látja. Itt a claude.ai-on nem lehet közzétenni, szerkeszteni a GitHubos oldalon érdemes: manokalendarium.github.io/advent2026/#szerk'
+      : (!ghToken() ? 'Itt a böngésződben mentődik. A közzétételhez add meg egyszer a GitHub-kulcsot (lent: 🚀 Közzététel beállítása).'
+        : dayStore.unpublished() ? 'Van még közzé nem tett változás. Ha kész, nyomd meg: 🚀 Közzététel.' : 'A GitHubról betöltve, minden közzétéve.');
   }
   return { open };
 })();
