@@ -132,6 +132,15 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .avatar { position: absolute; z-index: 6; width: 56px; height: 56px; margin: -110px 0 0 -28px; border-radius: 50%; border: 3px solid var(--icing); background: #e9dcc4 url(img/cornelia_neutral.png) no-repeat; background-size: 100px 137px; background-position: -22px -8px; image-rendering: pixelated; box-shadow: 0 4px 10px rgba(27, 39, 66, .35); pointer-events: none; transition: left .5s ease, top .5s ease; }
 .avatar::after { content: ""; position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); border: 7px solid transparent; border-top-color: var(--icing); }
 
+/* No top bar for now: the map runs edge to edge, from the top of the screen to the bottom. */
+.top[hidden] { display: none; }
+body::before { display: none; }
+.map { max-width: 480px; padding-left: 0; padding-right: 0; }
+.band { padding-bottom: 0; background: var(--night); }
+body.has-demo .band { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+#edOpen.edit-open { position: fixed; z-index: 16; top: calc(10px + env(safe-area-inset-top, 0px)); right: calc(10px + env(safe-area-inset-right, 0px)); background: rgba(27, 39, 66, .85); box-shadow: 0 3px 10px rgba(27, 39, 66, .35); }
+body.cinema .edit-open { display: none; }
+.edit-open[hidden] { display: none; }
 .caption { margin: 8px auto 0; max-width: 40ch; text-align: center; font-size: 13px; line-height: 1.5; color: var(--muted); }
 
 #snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 8; }
@@ -326,24 +335,24 @@ body.intromode #snow { display: none; }
 <body>
 
 
-<header class="top">
+<header class="top" hidden>
   <div class="top-in">
     <div class="top-text">
       <span class="eyebrow">Lisztföldi advent</span>
       <h1>Mák és dió nyomában</h1>
       <span class="sub" id="sub"></span>
     </div>
-    <button type="button" class="edit-open" id="edOpen" hidden>Szerkesztő</button>
     <button type="button" class="replay" id="replay" aria-label="Intró újranézése">Intró</button>
     <div class="count" aria-label="Hányadik nap"><span><span id="countNum">9</span>/24<small>nap</small></span></div>
   </div>
   <div class="cane"></div>
 </header>
 
+<button type="button" class="edit-open" id="edOpen" hidden>Szerkesztő</button>
+
 <main class="band">
   <div class="map">
     <div id="world"></div>
-    <p class="caption">Próbaváltozat. A térkép képeit a Gemini rajzolta, a napok címei munkacímek.</p>
   </div>
 </main>
 
@@ -1901,6 +1910,7 @@ const editor = (() => {
   } catch (e) {}
   btn.hidden = !can;
   demoAllowed = can;
+  document.body.classList.toggle('has-demo', can);
   if (!sheet.classList.contains('open')) document.getElementById('demo').hidden = !can;
 })();
 
