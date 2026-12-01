@@ -2196,16 +2196,11 @@
    {
     "type": "walk",
     "to": "smx4w77bb",
-    "arrive": "19:00",
-    "bubbles": [],
+    "arrive": "19:05",
+    "bubbles": [
+     ":D"
+    ],
     "label": "Palota"
-   },
-   {
-    "type": "walk",
-    "to": "next",
-    "arrive": "23:59",
-    "bubbles": [],
-    "label": "2. nap"
    }
   ],
   "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",
