@@ -2221,32 +2221,116 @@
   "title": "Egy új ötlet"
  },
  "nap02": {
-  "title": "",
+  "title": "Úton útfélen",
   "text": "",
   "steps": [
    {
-    "bg": "",
+    "type": "narr",
+    "img": "cut/n2_1_ebredes",
+    "move": "in",
+    "text": "Eljött hát a reggel. A nap felébredt, a hold elbújt, Dóri pedig hatalmas ásítással indította a napot.",
     "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "neutral"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "ok"
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_2b_digitalis_ora",
+    "move": "in",
+    "text": "Ránézett az órára, és látta, hogy egy kicsit elaludt.\n08:30 volt, Agnesék pedig 09:00-ra értek a hídhoz.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_3_oltozkodes",
+    "move": "out",
+    "text": "Villámsebességgel felöltözött...",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_4_rohanas",
+    "move": "right",
+    "text": "Majd átrohant Mamihoz, hogy még el tudjon köszönni tőle.",
+    "music": "",
+    "wait": 4
    },
    {
     "type": "walk",
-    "to": "next",
+    "to": "smx55oo0k",
     "arrive": "",
     "bubbles": [],
-    "label": ""
+    "label": "Mami"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_5_mami_integet",
+    "move": "in",
+    "text": "Mami már várt rá, integetett neki tálvolról, mosolygott, mint minden reggel, amikor találkoztak.",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "card",
+    "sub": "December 2",
+    "text": "Úton útfélen",
+    "music": ""
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "breathless"
+    },
+    "right": {
+     "c": "mami",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pfhú, éppen ideértem."
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "mami",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Mami!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "mami",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia kisunokám! Hát mi ez a nagy rohanás?"
    }
   ],
   "calls": [],
-  "incoming": []
+  "incoming": [],
+  "pic": {
+   "c": "cornelia-teli",
+   "e": "phone"
+  },
+  "button": "Indulás!"
  },
  "utvonal": {
   "routes": {
@@ -2258,8 +2342,16 @@
    ],
    "2": [
     [
-     0.3575,
-     10.1733
+     0.7515,
+     10.8208
+    ],
+    [
+     0.6057,
+     10.5585
+    ],
+    [
+     0.5265,
+     10.4585
     ]
    ]
   },
@@ -2268,20 +2360,40 @@
     {
      "id": "smx4w77bb",
      "name": "Palota",
-     "t": 0.5508
+     "p": [
+      0.7559,
+      10.6043
+     ],
+     "t": 0.5508,
+     "from": "12:00",
+     "to": "23:34"
     },
     {
      "id": "smx4w7s93",
      "name": "Indulás",
+     "p": [
+      0.4711,
+      10.5489
+     ],
      "t": 0.9102
     }
    ],
    "2": [
     {
-     "id": "smx4yudw8",
-     "name": "Félút",
-     "t": 0.6762
+     "id": "smx55oo0k",
+     "name": "Mami",
+     "p": [
+      0.7515,
+      10.8208
+     ],
+     "t": 0.218
     }
+   ]
+  },
+  "nodes": {
+   "2": [
+    0.7432,
+    10.5723
    ]
   }
  }
