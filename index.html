@@ -299,7 +299,7 @@ body.intromode #snow { display: none; }
 .ed-status { font-size: 12px; color: var(--muted); min-height: 1.2em; }
 .ed-list { display: grid; gap: 6px; }
 .ed-empty { padding: 14px; border: 1px dashed #cdb994; border-radius: 10px; color: var(--muted); text-align: center; }
-.ed-card { display: grid; grid-template-columns: 54px 1fr auto; gap: 8px; align-items: center; padding: 6px; border-radius: 10px; background: #fffaf1; border: 1px solid #e3d5b8; cursor: pointer; }
+.ed-card { display: grid; grid-template-columns: 54px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 6px; border-radius: 10px; background: #fffaf1; border: 1px solid #e3d5b8; cursor: pointer; }
 .ed-card.sel { outline: 3px solid var(--gold); }
 .ed-card .th { width: 54px; height: 40px; border-radius: 6px; background: #222 center / cover; position: relative; overflow: hidden; image-rendering: pixelated; }
 .ed-card .th .pface { position: absolute; bottom: 0; height: 100%; width: auto; aspect-ratio: 128 / 176; }
@@ -1957,7 +1957,7 @@ const editor = (() => {
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
-      [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['✕', 'Törlés', () => remove(idx)]].forEach(([t, l, f]) => {
+      [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['⧉', 'Duplikálás', () => duplicate(idx)], ['✕', 'Törlés', () => remove(idx)]].forEach(([t, l, f]) => {
         const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-label', l);
         b.addEventListener('click', e => { e.stopPropagation(); f(); });
         ops.appendChild(b);
@@ -2166,6 +2166,14 @@ const editor = (() => {
     [data.steps[idx], data.steps[j]] = [data.steps[j], data.steps[idx]];
     if (sel === idx) sel = j; else if (sel === j) sel = idx;
     persist(); renderList();
+  }
+  // A copy goes right after the original.
+  function duplicate(idx) {
+    data.steps.splice(idx + 1, 0, clone(data.steps[idx]));
+    if (sel > idx) sel++;
+    persist(); renderList();
+    const card = list.querySelectorAll('.ed-card')[idx + 1];
+    if (card) { card.scrollIntoView({ block: 'nearest' }); card.animate([{ background: '#f6d98c' }, { background: '#fffaf1' }], { duration: 900 }); }
   }
   function remove(idx) {
     if (!confirm('Törlöd a ' + (idx + 1) + '. sort?')) return;
