@@ -123,6 +123,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .node.big.today { width: 78px; height: 78px; margin: -39px 0 0 -39px; }
 .badge { position: absolute; right: -5px; bottom: -5px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--icing); }
 .done .badge { background: var(--berry); }
+.node.watched { background: radial-gradient(circle at 35% 30%, #a8e6a1, #4caf6a 55%, #2f7d4a); color: var(--icing); text-shadow: 0 1px 0 rgba(0, 0, 0, .25); }
+.node.today.watched { animation: none; box-shadow: 0 3px 0 rgba(43, 29, 22, .35), 0 0 0 5px rgba(76, 175, 106, .35); }
+.watched .badge { background: #2f7d4a; }
+.today.watched .badge { display: grid; }
 .locked .badge { background: #fff; border-color: var(--frost); }
 .today .badge { display: none; }
 .badge svg { width: 12px; height: 12px; }
@@ -151,6 +155,19 @@ body.cinema .edit-open { display: none; }
 .demo[hidden] { display: none; }
 /* Skipping is for the editor only: Dóri watches everything. */
 body:not(.can-edit) .skip { display: none !important; }
+.map-fade { position: fixed; inset: 0; z-index: 39; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
+.map-fade.on { opacity: 1; transition: none; }
+.tip { position: fixed; inset: 0; z-index: 48; display: grid; place-items: center; padding: 20px; background: rgba(27, 39, 66, .55); animation: tipIn .5s ease; }
+.tip[hidden] { display: none; }
+.tip-card { width: min(380px, 100%); padding: 22px 20px 18px; border-radius: 18px; background: #fffaf1; color: var(--ink); box-shadow: 0 10px 30px rgba(27, 39, 66, .45); text-align: center; display: grid; gap: 10px; animation: tipPop .45s cubic-bezier(.3, 1.4, .5, 1); }
+.tip-card h3 { margin: 0; font-family: var(--f-display); font-size: 22px; color: var(--ginger-deep); }
+.tip-card p { margin: 0; font-size: 16px; line-height: 1.45; white-space: pre-line; }
+.tip-btn { justify-self: center; margin-top: 4px; border: 0; border-radius: 999px; padding: 11px 22px; background: var(--berry); color: var(--icing); font: 700 15px/1 var(--f-body); box-shadow: 0 2px 0 #8e1f27; cursor: pointer; }
+.tip-dots { display: flex; justify-content: center; gap: 6px; }
+.tip-dots i { width: 7px; height: 7px; border-radius: 50%; background: #e3d5b8; }
+.tip-dots i.on { background: var(--berry); }
+@keyframes tipIn { from { opacity: 0; } }
+@keyframes tipPop { from { transform: scale(.85); opacity: 0; } }
 .route-bar { position: fixed; left: 8px; right: 8px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 18; max-width: 520px; margin: 0 auto; padding: 10px; border-radius: 16px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); display: grid; gap: 8px; }
 .route-bar[hidden] { display: none; }
 .route-row { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; }
@@ -251,7 +268,10 @@ body.intromode #snow { display: none; }
 .skip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .card { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .card.show { opacity: 1; }
-.vn-card { z-index: 5; background: #000; pointer-events: none; }
+.vn-card { z-index: 5; pointer-events: none; opacity: 1; background: rgba(0, 0, 0, 0); transition: background-color .9s ease; }
+.vn-card.black { background: #000; }
+.vn-card > * { opacity: 0; transition: opacity 1s ease; }
+.vn-card.text > * { opacity: 1; }
 .vn-card span:empty { display: none; }
 .card span { font-family: var(--f-sc); font-size: 15px; letter-spacing: .14em; color: var(--gold); }
 .card b { font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 8vw, 52px); line-height: 1.05; color: var(--icing); text-wrap: balance; }
@@ -358,6 +378,12 @@ body.intromode #snow { display: none; }
 .ed-seen { display: grid; gap: 6px; }
 .ed-seen summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ginger-deep); padding: 4px 0; }
 .ed-seen[open] { padding-bottom: 4px; }
+.ed-tips { display: grid; gap: 8px; }
+.ed-tip { display: grid; gap: 4px; padding: 8px; border: 1px solid #e3d5b8; border-radius: 10px; background: #fffaf1; }
+.ed-tip-top { display: flex; gap: 4px; align-items: center; }
+.ed-tip-top b { flex: 1; font-size: 12px; color: var(--muted); }
+.ed-tip-top button { width: 30px; height: 30px; border: 0; border-radius: 8px; background: #efe3cb; cursor: pointer; font-weight: 700; }
+.ed-tip-top button.arm { width: auto; padding: 0 8px; background: var(--berry); color: var(--icing); }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -405,6 +431,15 @@ body.intromode #snow { display: none; }
 </main>
 
 <canvas id="snow" aria-hidden="true"></canvas>
+<div class="map-fade on" id="mapFade" aria-hidden="true"></div>
+<div class="tip" id="tip" hidden role="dialog" aria-modal="true" aria-labelledby="tipTitle">
+  <div class="tip-card">
+    <div class="tip-dots" id="tipDots"></div>
+    <h3 id="tipTitle"></h3>
+    <p id="tipText"></p>
+    <button type="button" class="tip-btn" id="tipNext">Tovább</button>
+  </div>
+</div>
 
 <div class="demo" id="demo" hidden>
   <label for="dayOut">Próba (csak te látod) · ma van:</label>
@@ -487,6 +522,11 @@ body.intromode #snow { display: none; }
           <input id="edSeenTitle" placeholder="Cím, ha már látta (üresen: ugyanaz)" aria-label="Cím, ha már látta">
           <textarea id="edSeenDesc" rows="2" placeholder="Leírás, ha már látta (üresen: ugyanaz)" aria-label="Leírás, ha már látta"></textarea>
           <input id="edSeenBtn" placeholder="Gomb szövege, ha már látta (üresen: Újranézem)" aria-label="Gomb szövege, ha már látta">
+        </details>
+        <details class="ed-seen" id="edTipsBox"><summary>Magyarázó ablakok a nap végén (<span id="edTipsCount">0</span>)</summary>
+          <div class="ed-tips" id="edTips"></div>
+          <div class="ed-row"><button type="button" class="ed-btn" id="edTipAdd">+ Új ablak</button><button type="button" class="ed-btn ghost" id="edTipPreview">▶ Előnézet</button></div>
+          <div class="ed-hint">Ezek akkor jönnek fel, amikor a nap története után először visszaér a térképre. A {name} helyére Dóri neve kerül.</div>
         </details>
         <div class="ed-row"><label for="edDayMusic">A nap zenéje</label><select id="edDayMusic"></select><button type="button" class="ed-mini" id="edDayMusicPlay" aria-label="A nap zenéjének meghallgatása">▶</button></div>
         <div class="ed-status" id="edStatus"></div>
@@ -600,6 +640,53 @@ const PARTY = [{ img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: 
 let partyEls = [];
 const clouds = {};
 
+// Small explanation pop-ups at the end of a day (shown once, the first time she gets back to the map).
+// Written in the editor per day (day doc field `tips`); day 1 has these defaults until edited.
+const DEFAULT_TIPS = {
+  1: [
+    { title: 'Üdv Lisztföldén!', text: 'Ez a térkép a te adventi utad, {name}. Minden nap egy új állomás bukkan elő a felhők alól, egészen szentestéig.' },
+    { title: 'A mai nap', text: 'Koppints a nap számára, és indul a nap története. A már látott napokat bármikor újranézheted.' },
+    { title: 'Holnap folytatjuk', text: 'Holnap szétnyílnak a következő felhők, és továbbindulsz. Gyere vissza minden nap!' }
+  ]
+};
+function tipsOf(d) {
+  const x = window.dayStore && dayStore.day(d);
+  if (x && Array.isArray(x.tips)) return x.tips.filter(t => t && (t.title || t.text));
+  return DEFAULT_TIPS[d] || [];
+}
+let pendingTips = 0;
+function showPendingTips() {
+  const d = pendingTips;
+  pendingTips = 0;
+  if (d) showTips(d);
+}
+function showTips(d, preview) {
+  const list = tipsOf(d);
+  if (!list.length) return;
+  if (!preview) { if (viewer.tipsSeen.includes(d)) return; viewer.tipsSeen.push(d); saveViewer(); }
+  const el = document.getElementById('tip');
+  let i = 0;
+  const put = () => {
+    const t = list[i];
+    document.getElementById('tipTitle').textContent = (t.title || '').split('{name}').join(PLAYER_NAME);
+    document.getElementById('tipText').textContent = (t.text || '').split('{name}').join(PLAYER_NAME);
+    document.getElementById('tipDots').innerHTML = list.length > 1 ? list.map((_, k) => '<i' + (k === i ? ' class="on"' : '') + '></i>').join('') : '';
+    document.getElementById('tipNext').textContent = i < list.length - 1 ? 'Tovább' : 'Értem!';
+    const card = el.querySelector('.tip-card');
+    card.style.animation = 'none'; void card.offsetWidth; card.style.animation = '';
+  };
+  document.getElementById('tipNext').onclick = () => { if (++i < list.length) put(); else el.hidden = true; };
+  put();
+  el.hidden = false;
+}
+// Fade the map in from black: on load, after the intro, after every day's story.
+function mapFadeIn(then) {
+  const f = document.getElementById('mapFade');
+  if (!f) { if (then) then(); return; }
+  f.classList.add('on');
+  void f.offsetWidth;
+  requestAnimationFrame(() => { f.classList.remove('on'); setTimeout(() => { if (then) then(); }, 1300); });
+}
 function weekday(d) { return WEEKDAYS[new Date(2026, 11, d).getDay()]; }
 function placeOf(d) { return PLACE[d] || 'Bejglibérc'; }
 function sleeps(n) { return n === 0 ? 'ma van szenteste' : 'még ' + n + ' alvás szentestéig'; }
@@ -882,17 +969,24 @@ function setupRouteTool() {
   routeTool = { draw };
 }
 
-function setToday(t, smooth) {
-  today = Math.max(1, Math.min(24, t));
+// Node look: past days gold, today large, later days locked; a day she has watched turns green with a check.
+function paintNodes() {
   for (let d = 1; d <= 24; d++) {
     const st = d < today ? 'done' : d === today ? 'today' : 'locked';
+    let seen = false;
+    try { seen = st !== 'locked' && isWatched(d); } catch (e) {}   // viewer state may not be loaded yet
     const b = nodes[d];
-    b.classList.remove('done', 'today', 'locked');
+    b.classList.remove('done', 'today', 'locked', 'watched');
     b.classList.add(st);
-    b.querySelector('.badge').innerHTML = st === 'done' ? CHECK : st === 'locked' ? LOCK : '';
-    const word = st === 'done' ? 'kész' : st === 'today' ? 'mai nap' : 'zárva';
+    b.classList.toggle('watched', seen);
+    b.querySelector('.badge').innerHTML = seen ? CHECK : st === 'locked' ? LOCK : '';
+    const word = seen ? 'megnézve' : st === 'done' ? 'még nem nézted meg' : st === 'today' ? 'mai nap' : 'zárva';
     b.setAttribute('aria-label', d + '. nap, ' + (d < 11 || today >= 11 ? placeOf(d) : 'rejtett tartomány') + ', ' + word);
   }
+}
+function setToday(t, smooth) {
+  today = Math.max(1, Math.min(24, t));
+  paintNodes();
   const hidden = today < 11;
   if (!smooth) {
     world.classList.add('still');
@@ -1045,15 +1139,15 @@ async function seenDoc() {
   return id ? db.doc('data/users/' + id + '/allapot') : null;
 }
 const STATE_KEY = 'advent_allapot';
-const viewer = { introSeen: false, latott: [], lastDay: 0 };
-try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; } catch (e) {}
+const viewer = { introSeen: false, latott: [], lastDay: 0, tipsSeen: [] };
+try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; if (Array.isArray(v.tipsSeen)) viewer.tipsSeen = v.tipsSeen; } catch (e) {}
 function saveViewer() {
   try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {}
-  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay })).catch(() => {});
+  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay, tipsSeen: viewer.tipsSeen })).catch(() => {});
 }
 // Days she has watched to the end: the map card then shows the "already seen" title, text and button.
 function isWatched(d) { return viewer.latott.includes(d); }
-function markWatched(d) { if (!isWatched(d)) { viewer.latott.push(d); viewer.latott.sort((a, b) => a - b); saveViewer(); } }
+function markWatched(d) { if (!viewer.tipsSeen.includes(d)) pendingTips = d; if (!isWatched(d)) { viewer.latott.push(d); viewer.latott.sort((a, b) => a - b); saveViewer(); paintNodes(); } }
 async function seenInDb() {
   try {
     const ref = await Promise.race([seenDoc(), new Promise(r => setTimeout(() => r(null), 6000))]);
@@ -1063,8 +1157,9 @@ async function seenInDb() {
     let changed = false;
     if (v.introSeen && !viewer.introSeen) { viewer.introSeen = true; changed = true; }
     if (v.lastDay && +v.lastDay > viewer.lastDay) { viewer.lastDay = +v.lastDay; changed = true; }
+    (Array.isArray(v.tipsSeen) ? v.tipsSeen : []).forEach(d => { if (!viewer.tipsSeen.includes(d)) { viewer.tipsSeen.push(d); changed = true; } });
     (Array.isArray(v.latott) ? v.latott : []).forEach(d => { if (!isWatched(d)) { viewer.latott.push(d); changed = true; } });
-    if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} }
+    if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} paintNodes(); }
     return viewer.introSeen;
   } catch (e) { return false; }
 }
@@ -1483,6 +1578,7 @@ const intro = (() => {
     window.dispatchEvent(new Event('resize'));
     scrollToToday(false);
     revealToday(700);
+    mapFadeIn(showPendingTips);
   }
 
   function start() {
@@ -1674,7 +1770,7 @@ const vn = (() => {
   const sides = { left: mk('vnL'), right: mk('vnR') };
   let chars = {}, steps = [], i = -1, onEnd = null, raf = 0, lastT = 0, bgIndex = 0, curBg = null;
   let typing = false, text = '', typed = 0, lineAt = 0, blipCount = 0, pitch = 1, voiceKey = '';
-  let k = 1;
+  let k = 1, lineDelay = 0;
 
   function measure() {
     const W = root.clientWidth, H = root.clientHeight;
@@ -1766,21 +1862,31 @@ const vn = (() => {
     try { g.gain.setTargetAtTime(0, a.currentTime, .04); s.stop(a.currentTime + .25); } catch (e) {}
   }
   const vnCard = document.getElementById('vnCard');
-  let cardTimer = 0;
+  let cardTimer = 0, cardFade = 0;
   // A title card ("Lisztföldi advent / Mák és dió nyomában") placed anywhere in a day by the editor.
   function showCard(st) {
     vnCard.querySelector('span').textContent = st.sub == null ? 'Lisztföldi advent' : st.sub;
     vnCard.querySelector('b').textContent = (st.text || '').split('{name}').join(PLAYER_NAME);
-    vnCard.classList.add('show');
-    box.style.visibility = 'hidden';
     typing = false; text = '';
-    cardTimer = setTimeout(advance, (st.secs || 5) * 1000);
+    clearTimeout(cardFade);
+    vnCard.classList.add('black');
+    cardFade = setTimeout(() => {
+      box.style.visibility = 'hidden';
+      vnCard.classList.add('text');
+      cardTimer = setTimeout(advance, (st.secs || 5) * 1000);
+    }, vnCard.classList.contains('text') ? 0 : 950);
   }
   function show(idx) {
     const st = steps[idx];
     clearTimeout(cardTimer);
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
-    vnCard.classList.remove('show');
+    // Leaving a title card: its text fades first, then the black lifts off the next scene (typing waits for it).
+    clearTimeout(cardFade);
+    if (vnCard.classList.contains('black')) {
+      vnCard.classList.remove('text');
+      cardFade = setTimeout(() => vnCard.classList.remove('black'), 700);
+      lineDelay = 1.5;
+    }
     box.style.visibility = '';
     setBg(st.bg || '');
     if (st.music) kit.playMusic(st.music);
@@ -1803,7 +1909,8 @@ const vn = (() => {
     kit.voice(voiceKey);
     text = (st.text || '').split('{name}').join(PLAYER_NAME);
     typed = 0; blipCount = 0; pitch = 1; typing = true;
-    lineAt = performance.now() / 1000;
+    lineAt = performance.now() / 1000 + lineDelay;
+    lineDelay = 0;
     typedEl.textContent = '';
     restEl.textContent = text;
     arrow.classList.remove('on');
@@ -1867,14 +1974,16 @@ const vn = (() => {
   function finish() {
     cancelAnimationFrame(raf);
     clearTimeout(cardTimer);
+    clearTimeout(cardFade);
     setRing(false);
-    vnCard.classList.remove('show');
+    vnCard.classList.remove('black', 'text');
     box.style.visibility = '';
     root.hidden = true;
     kit.stopMusic(1.2);
     const cb = onEnd;
     onEnd = null;
     if (cb) cb();
+    if (!document.body.classList.contains('cinema') && document.getElementById('ed').hidden) mapFadeIn(showPendingTips);
   }
 
   // Must be called from a tap (iOS audio unlock happens synchronously here).
@@ -1944,6 +2053,7 @@ const editor = (() => {
     $('edComp') && document.querySelector('.ed-seen') && (document.querySelector('.ed-seen').open = !!(data.seenTitle || data.seenText || data.seenButton));
     $('edDayMusic').value = data.music || '';
     renderPicBtn();
+    renderTips();
     $('edDesc').value = data.text || '';
     render();
   }
@@ -2249,6 +2359,39 @@ const editor = (() => {
     openPick(c.label + ': melyik érzelem?', false, tiles, () => openCharPicker(side));
   }
   // The day's picture on the map card: any character and emotion, or the default.
+  // ----- tutorial pop-ups for this day -----
+  function tipsData() { if (!Array.isArray(data.tips)) data.tips = (DEFAULT_TIPS[day] || []).map(t => ({ ...t })); return data.tips; }
+  let tipTimer = 0;
+  function renderTips() {
+    const box = $('edTips');
+    const list = Array.isArray(data.tips) ? data.tips : (DEFAULT_TIPS[day] || []);
+    $('edTipsCount').textContent = list.length;
+    box.textContent = '';
+    list.forEach((t, i) => {
+      const row = document.createElement('div');
+      row.className = 'ed-tip';
+      const top = document.createElement('div');
+      top.className = 'ed-tip-top';
+      const lab = document.createElement('b'); lab.textContent = (i + 1) + '. ablak';
+      top.appendChild(lab);
+      [['↑', 'Feljebb', () => moveTip(i, -1)], ['↓', 'Lejjebb', () => moveTip(i, 1)], ['✕', 'Törlés', b => {
+        if (!b.dataset.arm) { b.dataset.arm = '1'; b.textContent = 'Biztos?'; b.classList.add('arm'); setTimeout(() => { if (b.isConnected) { delete b.dataset.arm; b.textContent = '✕'; b.classList.remove('arm'); } }, 3000); return; }
+        tipsData().splice(i, 1); persist(); renderTips();
+      }]].forEach(([t2, l, f]) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t2; b.setAttribute('aria-label', l); b.addEventListener('click', () => f(b)); top.appendChild(b); });
+      const ti = document.createElement('input'); ti.value = t.title || ''; ti.placeholder = 'Cím'; ti.setAttribute('aria-label', (i + 1) + '. ablak címe');
+      const tx = document.createElement('textarea'); tx.rows = 2; tx.value = t.text || ''; tx.placeholder = 'Szöveg'; tx.setAttribute('aria-label', (i + 1) + '. ablak szövege');
+      const upd = () => { const arr = tipsData(); arr[i] = { title: ti.value, text: tx.value }; clearTimeout(tipTimer); tipTimer = setTimeout(persist, 700); };
+      ti.addEventListener('input', upd); tx.addEventListener('input', upd);
+      row.append(top, ti, tx);
+      box.appendChild(row);
+    });
+  }
+  function moveTip(i, dir) {
+    const arr = tipsData(), j = i + dir;
+    if (j < 0 || j >= arr.length) return;
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+    persist(); renderTips();
+  }
   function renderPicBtn() {
     const b = $('edPicBtn');
     b.textContent = '';
@@ -2291,6 +2434,8 @@ const editor = (() => {
     dm.addEventListener('change', () => { if (dm.value) data.music = dm.value; else delete data.music; persist(); playTrack(dm.value); });
     $('edDayMusicPlay').addEventListener('click', () => { if (intro.kit.current()) { intro.kit.stopMusic(.4); setMusicBtn(); } else playTrack(dm.value); });
     $('edPicBtn').addEventListener('click', openPicPicker);
+    $('edTipAdd').addEventListener('click', () => { tipsData().push({ title: '', text: '' }); persist(); renderTips(); $('edTipsBox').open = true; const ins = $('edTips').querySelectorAll('input'); if (ins.length) ins[ins.length - 1].focus(); });
+    $('edTipPreview').addEventListener('click', () => { const keep = dayStore.day(day); showTips(day, true); });
     const vo = $('edOffVoice');
     [['', 'hang nélkül']].concat(assets.voices.map(v => [v, v + ' hangja'])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; vo.appendChild(o); });
     vo.addEventListener('change', () => { comp.voice = vo.value; });
@@ -2389,6 +2534,10 @@ const editor = (() => {
   setTimeout(() => advanceDays(REAL_DAY), 900);
 })();
 
+// The map fades in on load too (unless the door calendar is up; it fades in after the intro instead).
+paintNodes();
+if (!document.body.classList.contains('cinema')) mapFadeIn();
+
 (function calendar() {
   const grid = document.getElementById('calGrid');
   const hint = document.getElementById('calHint');
@@ -2417,7 +2566,7 @@ const editor = (() => {
   });
   document.getElementById('again').addEventListener('click', () => {
     try { localStorage.removeItem(SEEN_KEY); } catch (e) {}
-    viewer.introSeen = false; viewer.latott = []; saveViewer();
+    viewer.introSeen = false; viewer.latott = []; viewer.tipsSeen = []; saveViewer();
     grid.querySelectorAll('.door').forEach(b => b.classList.remove('open', 'nope'));
     hint.textContent = 'Ma az 1-es ablakot nyithatod ki.';
     intro.showCalendar();
