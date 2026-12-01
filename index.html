@@ -1931,7 +1931,7 @@ const intro = (() => {
 
 // ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
 const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
-const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)' };
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel' };
 let CHARS = {};
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); });
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
@@ -2419,7 +2419,7 @@ const vn = (() => {
     ASSETS.then(a => {
       chars = Object.fromEntries(a.chars.map(c => [c.id, c]));
       measure();
-      setSide('left', { c: 'cornelia-teli', e: 'phone' }, true, false);
+      setSide('left', { c: 'cornelia-teli', e: inc ? 'phone' : 'phonewait' }, true, false);
       setSide('right', null, false, true);
       lastT = performance.now() / 1000;
       cancelAnimationFrame(raf);
@@ -2453,6 +2453,7 @@ const vn = (() => {
         ring.pause();
         cs.busy = playBusy();
         hang.hidden = true;
+        setSide('left', { c: 'cornelia-teli', e: 'phonebored' }, true, false);
         typedEl.textContent = who + ' nem veszi fel.';
         cs.end = setTimeout(() => { if (cs === mine) endCall(false); }, 2000);
       }, 8000);

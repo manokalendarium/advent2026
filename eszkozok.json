@@ -21,7 +21,9 @@
     "deadpan",
     "shocked",
     "phone",
-    "speaker"
+    "speaker",
+    "phonewait",
+    "phonebored"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
