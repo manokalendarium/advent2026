@@ -2247,9 +2247,15 @@ const intro = (() => {
       if (p && p.then) p.then(() => { if (currentTrack !== n) { t.el.pause(); t.el.currentTime = 0; } }).catch(() => {});
     });
     if (window.dayStore) prime(dayStore.musicOf(1));
-    if (a && !blipBuf) {
-      fetch('audio/barkley.wav').then(r => r.arrayBuffer()).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).then(b => { blipBuf = b; }).catch(() => {});
-    }
+    loadBlip();
+  }
+  // Mr. Barkley's narration voice: needed by the day 1 intro and by every narration made in the editor.
+  let blipLoad = null;
+  function loadBlip() {
+    const a = audioContext();
+    if (!a || blipBuf || blipLoad) return blipLoad || Promise.resolve();
+    blipLoad = fetch('audio/barkley.wav').then(r => r.arrayBuffer()).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).then(b => { blipBuf = b; }).catch(() => { blipLoad = null; });
+    return blipLoad;
   }
   function ramp(t, to, seconds, then) {
     if (t.gain && ac) {
@@ -2471,7 +2477,9 @@ const intro = (() => {
       last = performance.now();
       requestAnimationFrame(frame);
     };
-    Promise.race([Promise.all(list.map(s => load(s.image))), new Promise(r => setTimeout(r, 3000))]).then(go);
+    const a = audioContext();
+    if (a && a.state === 'suspended') a.resume();
+    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, 3000))]).then(go);
   }
   function endSeq() {
     running = false;
@@ -2535,7 +2543,7 @@ const intro = (() => {
   }
   preload();
   function replay() { unlockAudio(); preload(); start(); }
-  const kit = { audioContext, track, prime, voice, voiceBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
+  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
   return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
 })();
 
@@ -3078,6 +3086,7 @@ const vn = (() => {
     kit.prime([...new Set(list.map(s => s.music).concat(start))].filter(m => m && m !== 'csend'));
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
+    if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     clearTimeout(cardFade); clearTimeout(cardTimer);
     resetNarr();
