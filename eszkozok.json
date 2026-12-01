@@ -113,7 +113,10 @@
     "polaroid",
     "shout",
     "teapot",
-    "wipe"
+    "wipe",
+    "phone",
+    "phonelaugh",
+    "phoneworried"
    ],
    "voice": "agnes",
    "frame": "agnes"
@@ -167,7 +170,10 @@
     "shocked",
     "letter",
     "letterread",
-    "shout"
+    "shout",
+    "phone",
+    "phonelaugh",
+    "phoneworried"
    ],
    "voice": "casimir",
    "frame": "casimir"
@@ -224,7 +230,10 @@
     "letterread",
     "pointdown",
     "pointleft",
-    "shout"
+    "shout",
+    "phone",
+    "phonelaugh",
+    "phoneworried"
    ],
    "voice": "caroline",
    "frame": "caroline"
@@ -281,7 +290,10 @@
     "shocked",
     "highfive",
     "letterread",
-    "shout"
+    "shout",
+    "phone",
+    "phonelaugh",
+    "phoneworried"
    ],
    "voice": "teddy",
    "frame": "teddy"
@@ -330,7 +342,10 @@
     "sad",
     "offended",
     "angry",
-    "shocked"
+    "shocked",
+    "phone",
+    "phonelaugh",
+    "phoneworried"
    ],
    "voice": "cinnabelle",
    "frame": "cinnabelle"
