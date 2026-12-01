@@ -1873,7 +1873,7 @@ const vn = (() => {
     cardFade = setTimeout(() => {
       box.style.visibility = 'hidden';
       vnCard.classList.add('text');
-      cardTimer = setTimeout(advance, (st.secs || 5) * 1000);
+      cardTimer = setTimeout(() => advance(true), (st.secs || 5) * 1000);
     }, vnCard.classList.contains('text') ? 0 : 950);
   }
   function show(idx) {
@@ -1959,7 +1959,9 @@ const vn = (() => {
     raf = requestAnimationFrame(tick);
   }
 
-  function advance() {
+  function advance(auto) {
+    // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
+    if (auto !== true && i >= 0 && steps[i] && steps[i].type === 'card') return;
     if (typing) {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
@@ -2009,7 +2011,7 @@ const vn = (() => {
       lastT = performance.now() / 1000;
       cancelAnimationFrame(raf);
       raf = requestAnimationFrame(tick);
-      advance();
+      advance(true);
     });
   }
 

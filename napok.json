@@ -3,7 +3,7 @@
   "button": "Segítsünk!",
   "music": "zene_narr_latte",
   "pic": {
-   "c": "barkley-telefon",
+   "c": "mobil",
    "e": "neutral"
   },
   "seenText": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.\n\nA cél Mákvölgy, majd Diódomb, a tökéletes bejgli elkészítéséhez viszont békére van szükség.",
@@ -1723,6 +1723,20 @@
    }
   ],
   "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",
+  "tips": [
+   {
+    "text": "Üdvözöllek a hófedte Lisztföldén! Az út egyelőre még ködös Dóri előtt, de a történet előrehaladtával ki fog tisztulni minden.",
+    "title": "Üdv újra!"
+   },
+   {
+    "text": "Koppints a nap számára, és indul a nap története. A már látott napokat bármikor újranézheted.",
+    "title": "Hogyan működik?"
+   },
+   {
+    "text": "Dóri egyelőre a palotájában pihen, Almásvölgybe holnap reggel indulnak. Ne felejts el odaérni reggel!",
+    "title": "Holnap folytatjuk"
+   }
+  ],
   "title": "Egy új ötlet"
  }
 }
