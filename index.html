@@ -363,6 +363,8 @@ body.intromode #snow { display: none; }
 .vn-narr .nimg { position: absolute; inset: 0; background: #000 center / cover no-repeat; image-rendering: pixelated; transform-origin: 50% 50%; will-change: transform; }
 .vn-narr .nsub { position: absolute; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: min(86vw, 900px); max-width: calc(100% - 32px); padding: .5em 1em .55em; border-radius: 6px; background: var(--wood); color: var(--cream); font-family: var(--f-sub); font-size: clamp(15px, 2.3vw, 22px); line-height: 1.35; text-align: center; }
 .vn-narr .nsub[hidden] { display: none; }
+.vn-narr .nsub { opacity: 0; transition: opacity .6s ease; }
+.vn-narr .nsub.on { opacity: 1; }
 .vn-narr .nsub .who { color: var(--speaker); }
 .vn-narr .nsub .rest { visibility: hidden; }
 .vn-bg { position: absolute; inset: 0; background: #000 center / cover no-repeat; image-rendering: pixelated; transition: opacity .6s ease; }
@@ -786,9 +788,10 @@ body.intromode #snow { display: none; }
       <div class="ed-cardform ed-walkform" id="edWalkForm">
         <b>Séta a térképen</b>
         <label for="edWalkTo">Hova mennek?</label><select id="edWalkTo"></select>
-        <label for="edWalkAt">Mikorra érjenek oda? (üresen: azonnal átugrálnak)</label><input id="edWalkAt" type="time">
+        <label for="edWalkMode">Mikor érjenek oda?</label><select id="edWalkMode"><option value="now">Rögtön: az előző sor után átszaladnak, és magától folytatódik</option><option value="time">Megadott időpontra (valós időben sétálnak)</option></select>
+        <label for="edWalkAt" id="edWalkAtLbl">Érkezés időpontja</label><input id="edWalkAt" type="time">
         <label for="edWalkBubbles">Szövegbuborékok útközben (soronként egy, pl. „Mák: Messze van még?”)</label><textarea id="edWalkBubbles" rows="5" placeholder="Mák: Messze van még?&#10;Dió: Nézd, egy mókus!&#10;Jó itt sétálni."></textarea>
-        <div class="ed-hint">A párbeszéd itt megáll, és a csapat valós időben elindul a térképen. A megadott időpontra érnek a megállóhoz, ott koppintással folytatódik a beszélgetés. Ha az időpont már elmúlt, vagy a napot újranézik, gyorsan átugrálnak. Megállót az Útvonal gombbal tehetsz le az útra.</div>
+        <div class="ed-hint">Rögtön: az előző sor (narráció, párbeszéd, kártya) után előjön a térkép, a csapat átszalad a megállóhoz, és a beszélgetés magától folytatódik. Időpontra: a csapat valós időben sétál, és a megadott időre ér oda; ott koppintással folytatódik. Ha az időpont már elmúlt, rögtön átszaladnak. Megállót az Útvonal gombbal tehetsz le az útra.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edWalkSave">Mentés</button><button type="button" class="ed-btn" id="edWalkCancel">Kész / Mégse</button></div>
       </div>
       <div class="ed-cardform ed-narrform" id="edNarrForm">
@@ -2661,10 +2664,12 @@ const vn = (() => {
     text = (narrLines(steps[i])[n] || '').split('{name}').join(PLAYER_NAME);
     typedEl = narrTyped; restEl = narrRest;
     narrSub.hidden = !text;
+    // The subtitle box fades in on the picture's first line (later lines just change its text).
+    if (text && !narrSub.classList.contains('on')) { void narrSub.offsetWidth; narrSub.classList.add('on'); }
     voiceKey = 'barkley';
     kit.voice('barkley');
     typed = 0; blipCount = 0; pitch = 1; typing = !!text;
-    lineAt = performance.now() / 1000 + (n === 0 ? .3 : 0);
+    lineAt = performance.now() / 1000 + (n === 0 ? .55 : 0);
     narrTyped.textContent = ''; narrRest.textContent = text;
     if (!text) narrDone();   // a picture without words
   }
@@ -2689,6 +2694,7 @@ const vn = (() => {
       narrImg.style.transition = 'transform ' + dur.toFixed(1) + 's linear';
       narrImg.style.transform = m[1];
       narrSub.hidden = true;
+      narrSub.classList.remove('on');
       narrTyped.textContent = ''; narrRest.textContent = '';
       vnCard.classList.remove('black');
       cardFade = setTimeout(() => { fading = false; startNarrLine(0); }, 900);
@@ -2861,6 +2867,8 @@ const vn = (() => {
     clearTimeout(cardFade); clearTimeout(cardTimer);
     resetNarr();
     vnCard.classList.remove('black', 'text');
+    // The dialogue box shows up with the first spoken line, never empty under a starting card or narration.
+    box.style.visibility = list[from || 0] && list[from || 0].type ? 'hidden' : '';
     root.hidden = false;
     if (!keepScene) {
       curBg = null;
@@ -3338,15 +3346,23 @@ const editor = (() => {
     if (st.to && st.to !== 'next' && !stopsOf(day).some(s => s.id === st.to)) box.add(new Option('(törölt megálló)', st.to));
     box.value = st.to || 'next';
     $('edWalkAt').value = st.arrive || '';
+    $('edWalkMode').value = st.arrive ? 'time' : 'now';
+    syncWalkMode();
     $('edWalkBubbles').value = (st.bubbles || []).join('\n');
     render();
+  }
+  function syncWalkMode() {
+    const t = $('edWalkMode').value === 'time';
+    $('edWalkAt').hidden = !t;
+    $('edWalkAtLbl').hidden = !t;
+    if (t && !$('edWalkAt').value) $('edWalkAt').value = '16:00';
   }
   function saveWalk() {
     const st = S()[sel];
     if (!st || st.type !== 'walk') return cancelEdit();
     st.to = $('edWalkTo').value || 'next';
     st.label = stopName(day, st.to);
-    st.arrive = $('edWalkAt').value || '';
+    st.arrive = $('edWalkMode').value === 'time' ? ($('edWalkAt').value || '') : '';
     st.bubbles = $('edWalkBubbles').value.split('\n').map(s => s.trim()).filter(Boolean);
     persist();
     cancelEdit();
@@ -3836,6 +3852,7 @@ const editor = (() => {
     $('edCardCancel').addEventListener('click', cancelEdit);
     $('edWalk').addEventListener('click', addWalk);
     $('edWalkSave').addEventListener('click', saveWalk);
+    $('edWalkMode').addEventListener('change', syncWalkMode);
     $('edWalkCancel').addEventListener('click', cancelEdit);
     $('edCardMusic').innerHTML = $('edMusic').innerHTML;
     $('edNarr').addEventListener('click', addNarr);

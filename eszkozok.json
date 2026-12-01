@@ -1126,6 +1126,26 @@
  ],
  "cuts": [
   {
+   "id": "cut/n2_1_ebredes",
+   "label": "2. nap · ébredés"
+  },
+  {
+   "id": "cut/n2_2_ora",
+   "label": "2. nap · az óra"
+  },
+  {
+   "id": "cut/n2_3_oltozkodes",
+   "label": "2. nap · öltözködés"
+  },
+  {
+   "id": "cut/n2_4_rohanas",
+   "label": "2. nap · rohanás Mamihoz"
+  },
+  {
+   "id": "cut/n2_5_mami_integet",
+   "label": "2. nap · Mami integet"
+  },
+  {
    "id": "cut/c0_versus",
    "label": "versus"
   },
