@@ -1343,7 +1343,8 @@ function setToday(t, smooth) {
 // so the road ahead and the next place show (the next node stays locked until its day).
 function cloudsOpenTo() {
   let w = false;
-  try { w = isWatched(today); } catch (e) {}   // viewer state may not be loaded yet
+  // Watched, or the party has set off on today's road (a walk step): the road ahead is uncovered.
+  try { w = isWatched(today) || !!(viewer.walk && viewer.walk.day === today) || !!(viewer.at && viewer.at.day === today && viewer.at.t > 0); } catch (e) {}   // viewer state may not be loaded yet
   return Math.min(24, today + (w ? 1 : 0));
 }
 function paintClouds() {
@@ -1353,10 +1354,21 @@ function paintClouds() {
     clouds[d].classList.toggle('edge', d === to + 1);
   }
 }
+// Parts the road ahead's clouds now if they're still closed (a walk is setting off); true if it did.
+function partNextNow() {
+  const n = today + 1;
+  if (n > 24 || !clouds[n] || clouds[n].classList.contains('open')) return false;
+  world.classList.add('slowclouds');
+  clouds[n].classList.add('open');
+  clouds[n].classList.remove('edge');
+  if (clouds[n + 1]) clouds[n + 1].classList.add('edge');
+  setTimeout(() => world.classList.remove('slowclouds'), CLOUD_MS + 250);
+  return true;
+}
 // After today's story ends for the first time: the next day's clouds part slowly while she watches.
 function revealNext() {
   const n = today + 1;
-  if (n > 24 || !clouds[n]) return;
+  if (n > 24 || !clouds[n] || clouds[n].classList.contains('open')) return;
   setTimeout(() => {
     const y = world.getBoundingClientRect().top + window.scrollY + (pos[today].y + pos[n].y) / 2 - window.innerHeight * .5;
     window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
@@ -1669,11 +1681,12 @@ function startWalk(st, idx, steps) {
   if (isWatched(d)) {
     const bubblesR = (st.bubbles || []).filter(Boolean);
     mapFadeIn();
+    const waitR = partNextNow() ? CLOUD_MS : 0;
     setTimeout(() => {
       scrollToParty();
       if (bubblesR.length) sayBubble(bubblesR);
       hopAlong(k => partialPath(d, fromT, toT, k), () => setTimeout(() => resumeStory(d, idx, steps, true), 700));
-    }, 1400);
+    }, 1400 + waitR);
     return true;
   }
   let arrive = 0;
@@ -1685,10 +1698,12 @@ function startWalk(st, idx, steps) {
   const name = stopName(d, st.to);
   const bubbles = (st.bubbles || []).filter(Boolean);
   mapFadeIn();
-  if (arrive > now + 5000) {
-    viewer.walk = { day: d, idx, stop: st.to, name, fromT, toT, start: now, arrive, bubbles };
+  // The road ahead lies under the next day's clouds: they part first, then the party sets off.
+  const wait = partNextNow() ? CLOUD_MS : 0;
+  if (arrive > now + wait + 5000) {
+    viewer.walk = { day: d, idx, stop: st.to, name, fromT, toT, start: now + wait, arrive, bubbles };
     saveViewer();
-    nextBubble = now + 2500;
+    nextBubble = now + wait + 2500;
     placeAvatar();
     walkTick();
     setTimeout(scrollToParty, 300);
@@ -1702,7 +1717,7 @@ function startWalk(st, idx, steps) {
     scrollToParty();
     if (bubbles.length) sayBubble(bubbles);
     hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); });
-  }, 1400);
+  }, 1400 + wait);
   return true;
 }
 function resumeStory(d, idx, steps, replay) {
@@ -2196,9 +2211,10 @@ const intro = (() => {
 
   // A walk step in day 1's story: the intro's cover lifts so the map (and the walking party) shows.
   function leaveForWalk() {
-    if (root.hidden && !document.body.classList.contains('cinema')) return;
+    if (root.hidden && titleEl.hidden && !document.body.classList.contains('cinema')) return;
     running = false;
     root.hidden = true;
+    titleEl.hidden = true;
     card.classList.remove('show');
     setPanel(0);
     document.body.classList.remove('cinema', 'intromode', 'titlemode');
