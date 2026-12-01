@@ -474,6 +474,36 @@ body.intromode #snow { display: none; }
 .ed-callbar.in .only-in { display: flex !important; }
 .ed-callbar.in .only-out { display: none !important; }
 .ed-callbar.in { background: #eaf0fb; border-color: #8fa9d9; }
+/* ---- tabs and cards ---- */
+.ed-top { flex-wrap: wrap; row-gap: 8px; }
+.ed-top h2 { flex: 0 0 auto; }
+.ed-top .ed-spacer { flex: 1; }
+.ed-tabs { order: 10; flex: 1 0 100%; display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.ed-tabs button { flex: none; border: 0; border-radius: 999px; padding: 8px 14px; background: transparent; color: #c9d3e6; font: 700 14px/1 var(--f-body); cursor: pointer; white-space: nowrap; }
+.ed-tabs button[aria-selected="true"] { background: var(--icing); color: var(--night); }
+.ed-statusbar { flex: none; padding: 6px 14px; background: #e9dfcc; font-size: 12px; color: var(--muted); }
+.ed-statusbar:empty { display: none; }
+@media (max-width: 600px) { .ed-top h2 { display: none; } .ed-tabs button { padding: 8px 11px; font-size: 13px; } }
+@media (min-width: 900px) {
+  .ed { grid-template-rows: auto auto minmax(0, 1fr); }
+  .ed-statusbar { grid-column: 1 / -1; }
+  .ed-body { grid-column: 1; grid-row: 3; }
+  .ed-comp { grid-column: 2; grid-row: 3; }
+}
+.ed-card2 > input, .ed-card2 > textarea, .ed-card2 > .ed-row > input.ed-btntext { display: block; width: 100%; box-sizing: border-box; border: 1px solid #cdb994; border-radius: 8px; padding: 8px 10px; background: #fff; font-size: 15px; }
+.ed-card2 > input, .ed-card2 > textarea { margin-top: 2px; }
+.ed-card2 > .ed-row > input.ed-btntext { flex: 1; width: auto; min-width: 150px; }
+.ed-panel { display: grid; gap: 12px; }
+.ed-panel[hidden] { display: none !important; }
+.ed-card2 { display: grid; gap: 8px; padding: 12px; border-radius: 14px; background: #fffaf1; border: 1px solid #e3d5b8; box-shadow: 0 1px 0 rgba(43, 29, 22, .06); }
+.ed-card2 > h3, .ed-card2 > summary { margin: 0; font-family: var(--f-display); font-size: 17px; color: var(--ginger-deep); list-style: none; }
+.ed-card2 > summary::-webkit-details-marker { display: none; }
+.ed-panel details.ed-card2 > summary { pointer-events: none; }
+.ed-adv { border: 1px dashed #cdb994; border-radius: 10px; padding: 6px 10px; display: grid; gap: 8px; }
+.ed-adv > summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--muted); }
+.ed-adv #edAdvNote { color: var(--berry); }
+.ed.tab-other .ed-comp { display: none; }
+@media (min-width: 900px) { .ed.tab-other { grid-template-columns: minmax(0, 1fr); } .ed.tab-other .ed-wrap { max-width: 860px; } }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -627,14 +657,20 @@ body.intromode #snow { display: none; }
 
 <div class="overlay ed" id="ed" hidden>
   <div class="ed-top">
-    <h2>Napszerkesztő</h2>
+    <h2>Szerkesztő</h2>
     <select id="edDay" aria-label="Melyik nap"></select>
-    <button type="button" class="ed-btn" id="edCallsJump">📞 Hívások</button>
-    <button type="button" class="ed-btn" id="edInJump">📲 Bejövő</button>
+    <nav class="ed-tabs" id="edTabs" role="tablist">
+      <button type="button" role="tab" data-tab="lines" aria-selected="true">📝 Párbeszéd</button>
+      <button type="button" role="tab" data-tab="day" aria-selected="false">🗓️ A nap</button>
+      <button type="button" role="tab" data-tab="calls" aria-selected="false">📞 Hívások</button>
+      <button type="button" role="tab" data-tab="settings" aria-selected="false">⚙️ Beállítások</button>
+    </nav>
+    <button type="button" class="ed-btn" id="edCallsJump" hidden></button>
+    <button type="button" class="ed-btn" id="edInJump" hidden></button>
     <button type="button" class="ed-btn" id="edExport" hidden>napok.json ⤓</button>
     <button type="button" class="ed-btn main" id="edPublish" hidden>🚀 Közzététel</button>
     <button type="button" class="ed-btn" id="edPlay">▶ Lejátszás</button>
-    <button type="button" class="ed-btn" id="edClose">Bezárás</button>
+    <button type="button" class="ed-btn" id="edClose" aria-label="Szerkesztő bezárása">✕</button>
   </div>
   <div class="ed-body">
     <div class="ed-wrap">
@@ -680,7 +716,7 @@ body.intromode #snow { display: none; }
         <div class="ed-status" id="edStatus"></div>
       </div>
       <div class="ed-callbar" id="edCallBar" hidden>
-        <div class="ed-row"><button type="button" class="ed-btn" id="edCallBack">← vissza a naphoz</button><b id="edCallTitle">Hívás</b></div>
+        <div class="ed-row"><button type="button" class="ed-btn" id="edCallBack">← vissza a hívásokhoz</button><b id="edCallTitle">Hívás</b></div>
         <div class="ed-row"><label>Ki?</label><button type="button" class="ed-picbtn" id="edCallWho" aria-label="Kit lehet hívni"></button>
           <label for="edCallFrom" class="only-out">Felveszi</label><input type="time" id="edCallFrom" class="only-out" aria-label="ettől"><span class="only-out">–</span><input type="time" id="edCallTo" class="only-out" aria-label="eddig"><span class="ed-hint only-out">(üresen: egész nap)</span></div>
         <div class="ed-row only-in"><label for="edInAt">Hív ekkor</label><input type="time" id="edInAt"><label for="edInWindow">Csörög</label><select id="edInWindow"></select></div>
@@ -712,9 +748,11 @@ body.intromode #snow { display: none; }
         <div class="ed-seg" id="edSp"><button type="button" data-v="left">Bal</button><button type="button" data-v="right">Jobb</button><button type="button" data-v="narr">Narrátor</button><button type="button" data-v="off">Más</button></div>
       </div>
       <div class="ed-row" id="edOffRow" hidden><input id="edOffName" placeholder="Név, pl. Mr. Barkley (telefonon)" aria-label="A beszélő neve"><select id="edOffVoice" aria-label="Hang"></select></div>
+      <details class="ed-adv" id="edAdv"><summary>További beállítások <span id="edAdvNote"></span></summary>
       <div class="ed-row"><label for="edMusic">Zene</label><select id="edMusic"></select><button type="button" class="ed-mini" id="edMusicPlay" aria-label="Zene meghallgatása">▶</button></div>
       <div class="ed-row"><label for="edAnim">Belépő mozdulat</label><select id="edAnim"><option value="auto">az érzelemből</option><option value="hop">ugrás</option><option value="shake">rázás</option><option value="none">nincs</option></select><button type="button" class="ed-mini" id="edAnimPlay" aria-label="Mozdulat lejátszása">▶</button></div>
       <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
+      </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
       <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button></div>
@@ -2593,6 +2631,8 @@ const editor = (() => {
     $('edMusic').value = comp.music || '';
     $('edAnim').value = comp.anim || 'auto';
     $('edLoop').value = comp.loop || 'auto';
+    const adv = [comp.music && 'zene', comp.anim && comp.anim !== 'auto' && 'belépő', comp.loop && comp.loop !== 'auto' && 'mozgás'].filter(Boolean);
+    $('edAdvNote').textContent = adv.length ? '· ' + adv.join(', ') : '';
     $('edText').value = comp.text || '';
     $('edComp').classList.toggle('cardmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'card');
     $('edNewActs').hidden = sel >= 0;
@@ -2932,6 +2972,7 @@ const editor = (() => {
     comp = callComp(curCall());
     root.classList.add('calling');
     $('edCallBar').hidden = false;
+    setTab('lines');
     renderCallBar();
     render();
     $('edCallBar').scrollIntoView({ block: 'nearest' });
@@ -3043,7 +3084,55 @@ const editor = (() => {
     openPick('Háttér', true, tiles);
   }
 
+  // ----- layout: four tabs; the existing fields are moved into panels and cards -----
+  let tab = 'lines';
+  function card(title, nodes) {
+    const c = document.createElement('section');
+    c.className = 'ed-card2';
+    const h = document.createElement('h3'); h.textContent = title; c.appendChild(h);
+    nodes.forEach(n => n && c.appendChild(n));
+    return c;
+  }
+  function asCard(details) { if (!details) return null; details.classList.remove('ed-seen'); details.classList.add('ed-card2'); details.open = true; return details; }
+  function layoutEditor() {
+    const wrap = root.querySelector('.ed-wrap'), meta = root.querySelector('.ed-meta');
+    const panel = name => { const d = document.createElement('div'); d.className = 'ed-panel'; d.dataset.panel = name; wrap.appendChild(d); return d; };
+    const pLines = panel('lines'), pDay = panel('day'), pCalls = panel('calls'), pSet = panel('settings');
+    // status line under the top bar, for every tab
+    const st = document.createElement('div'); st.className = 'ed-statusbar'; st.appendChild($('edStatus')); root.insertBefore(st, root.querySelector('.ed-body'));
+    $('edStatus').classList.remove('ed-status');
+    // Párbeszéd
+    pLines.append($('edCallBar'), $('edList'));
+    // A nap
+    const picRow = $('edPicBtn').closest('.ed-row');
+    const seen = meta.querySelector('details.ed-seen:not([id])');
+    seen.querySelector('summary').textContent = 'Ha már látta a napot';
+    pDay.append(
+      card('Megjelenés a térképen', [$('edTitle'), $('edDesc'), picRow]),
+      asCard(seen),
+      card('A nap zenéje', [$('edDayMusic').closest('.ed-row')]),
+      asCard($('edTipsBox')));
+    $('edTipsBox').querySelector('summary').innerHTML = 'Magyarázó ablakok a nap végén (<span id="edTipsCount">' + ($('edTipsCount') ? $('edTipsCount').textContent : '0') + '</span>)';
+    // Hívások
+    pCalls.append(asCard($('edCallsBox')), asCard($('edIncomingBox')));
+    $('edCallsBox').querySelector('summary').innerHTML = '📞 Dóri hívja őket (<span id="edCallsCount">0</span>)';
+    $('edIncomingBox').querySelector('summary').innerHTML = '📲 Ők hívják Dórit (<span id="edIncomingCount">0</span>)';
+    // Beállítások
+    pSet.append(asCard($('edGhBox')), asCard($('edPushBox')));
+    meta.remove();
+    $('edTabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) setTab(b.dataset.tab); });
+    setTab('lines');
+  }
+  function setTab(name) {
+    tab = name;
+    root.querySelectorAll('.ed-panel').forEach(pn => { pn.hidden = pn.dataset.panel !== name; });
+    $('edTabs').querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
+    root.classList.toggle('tab-other', name !== 'lines');
+    if (name === 'calls') renderCalls();
+    root.querySelector('.ed-body').scrollTop = 0;
+  }
   function wire() {
+    layoutEditor();
     const daySel = $('edDay');
     for (let d = 1; d <= 24; d++) { const o = document.createElement('option'); o.value = d; o.textContent = d + '. nap'; daySel.appendChild(o); }
     daySel.addEventListener('change', () => loadDay(+daySel.value));
@@ -3077,7 +3166,7 @@ const editor = (() => {
     for (let n = 1; n <= 8; n++) { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' mp'; dl.appendChild(o); }
     $('edCallAdd').addEventListener('click', () => addCall('out'));
     $('edInAdd').addEventListener('click', () => addCall('in'));
-    $('edInJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); $('edIncomingBox').open = true; $('edIncomingBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
+    $('edInJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); setTab('calls'); });
     const iw = $('edInWindow');
     [1, 2, 3, 5, 10, 15, 20, 30, 45, 60].forEach(n => { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' percig'; iw.appendChild(o); });
     iw.addEventListener('change', () => callSet('window', +iw.value));
@@ -3086,8 +3175,8 @@ const editor = (() => {
     $('edInNBody').addEventListener('change', e => callSet('notifBody', e.target.value.trim()));
     $('edInPart').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setPart(b.dataset.part); });
     // Top-bar shortcut: back to the day if a call is open, unfold the day's calls and bring them into view.
-    $('edCallsJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); $('edCallsBox').open = true; $('edCallsBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
-    $('edCallBack').addEventListener('click', closeCall);
+    $('edCallsJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); setTab('calls'); });
+    $('edCallBack').addEventListener('click', () => { closeCall(); setTab('calls'); });
     $('edCallWho').addEventListener('click', () => pickCallChar(c => callSet('c', c), callKind === 'in' ? 'Ki hívja Dórit?' : 'Kit lehessen hívni?'));
     $('edCallFrom').addEventListener('change', e => callSet('from', e.target.value));
     $('edCallTo').addEventListener('change', e => callSet('to', e.target.value));
@@ -3149,7 +3238,7 @@ const editor = (() => {
     });
     $('edPublish').addEventListener('click', async () => {
       const b = $('edPublish');
-      if (!ghToken()) { $('edGhBox').open = true; $('edGhBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); $('edGhMsg').textContent = 'Előbb add meg a GitHub-kulcsot.'; return; }
+      if (!ghToken()) { setTab('settings'); $('edGhMsg').textContent = 'Előbb add meg a GitHub-kulcsot.'; return; }
       b.disabled = true; b.textContent = 'Közzététel…';
       try {
         await ghPublish(exportDays());
@@ -3193,7 +3282,7 @@ const editor = (() => {
     $('edPublish').hidden = dayStore.shared();
     $('edStatus').textContent = dayStore.shared()
       ? 'Figyelem: Dóri a GitHubos változatot látja. Itt a claude.ai-on nem lehet közzétenni, szerkeszteni a GitHubos oldalon érdemes: manokalendarium.github.io/advent2026/#szerk'
-      : (!ghToken() ? 'Itt a böngésződben mentődik. A közzétételhez add meg egyszer a GitHub-kulcsot (lent: 🚀 Közzététel beállítása).'
+      : (!ghToken() ? 'Itt a böngésződben mentődik. A közzétételhez add meg egyszer a GitHub-kulcsot a ⚙️ Beállítások fülön.'
         : dayStore.unpublished() ? 'Van még közzé nem tett változás. Ha kész, nyomd meg: 🚀 Közzététel.' : 'A GitHubról betöltve, minden közzétéve.');
   }
   return { open };
