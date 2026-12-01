@@ -2196,7 +2196,7 @@
    {
     "type": "walk",
     "to": "smx4w77bb",
-    "arrive": "17:00",
+    "arrive": "19:00",
     "bubbles": [],
     "label": "Palota"
    },
@@ -2225,6 +2225,34 @@
   ],
   "title": "Egy új ötlet"
  },
+ "nap02": {
+  "title": "",
+  "text": "",
+  "steps": [
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ok"
+   },
+   {
+    "type": "walk",
+    "to": "next",
+    "arrive": "",
+    "bubbles": [],
+    "label": ""
+   }
+  ],
+  "calls": [],
+  "incoming": []
+ },
  "utvonal": {
   "routes": {
    "1": [
@@ -2233,7 +2261,12 @@
      10.6046
     ]
    ],
-   "2": []
+   "2": [
+    [
+     0.3575,
+     10.1733
+    ]
+   ]
   },
   "stops": {
    "1": [
@@ -2248,7 +2281,13 @@
      "t": 0.9102
     }
    ],
-   "2": []
+   "2": [
+    {
+     "id": "smx4yudw8",
+     "name": "Félút",
+     "t": 0.6762
+    }
+   ]
   }
  }
 }
