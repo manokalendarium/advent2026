@@ -129,8 +129,9 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 .star { position: absolute; z-index: 2; width: 150px; height: 150px; margin: -75px 0 0 -75px; pointer-events: none; }
 
-.avatar { position: absolute; z-index: 6; width: 56px; height: 56px; margin: -110px 0 0 -28px; border-radius: 50%; border: 3px solid var(--icing); background: #e9dcc4 url(img/cornelia_neutral.png) no-repeat; background-size: 100px 137px; background-position: -22px -8px; image-rendering: pixelated; box-shadow: 0 4px 10px rgba(27, 39, 66, .35); pointer-events: none; transition: left .5s ease, top .5s ease; }
-.avatar::after { content: ""; position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); border: 7px solid transparent; border-top-color: var(--icing); }
+.avatar { position: absolute; z-index: 6; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; border: 3px solid var(--icing); background: #e9dcc4 url(img/cornelia_neutral.png) no-repeat; background-size: 100px 137px; background-position: -22px -8px; image-rendering: pixelated; box-shadow: 0 4px 10px rgba(27, 39, 66, .35); pointer-events: none; transition: left .5s ease, top .5s ease; transform-origin: 50% 100%; }
+.avatar[data-hop] { transition: none; }
+.avatar.x::after { content: ""; position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); border: 7px solid transparent; border-top-color: var(--icing); }
 
 /* No top bar for now: the map runs edge to edge, from the top of the screen to the bottom. */
 .top[hidden] { display: none; }
@@ -319,6 +320,15 @@ body.intromode #snow { display: none; }
 .ed-picbtn { width: 44px; height: 60px; flex: none; padding: 0; border: 2px solid #cdb994; border-radius: 6px; background: #3a2a20; overflow: hidden; cursor: pointer; }
 .ed-picbtn img, .ed-picbtn .pface { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; display: block; }
 .ed-meta .ed-btntext { flex: 1; min-width: 150px; width: auto; }
+.ed-cardform { display: none; gap: 6px; }
+.ed-cardform b { font-family: var(--f-display); font-size: 18px; }
+.ed-cardform > label { font-size: 12px; font-weight: 700; color: var(--muted); }
+.ed-cardform > input { border: 1px solid #cdb994; border-radius: 8px; padding: 9px 10px; background: #fffaf1; font-size: 16px; }
+.ed-comp.cardmode .ed-cardform { display: grid; }
+.ed-comp.cardmode .ed-comp-in > :not(.ed-cardform) { display: none !important; }
+.ed-seen { display: grid; gap: 6px; }
+.ed-seen summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ginger-deep); padding: 4px 0; }
+.ed-seen[open] { padding-bottom: 4px; }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -437,14 +447,27 @@ body.intromode #snow { display: none; }
         <input id="edTitle" placeholder="A nap címe (ez látszik a térképen)" aria-label="A nap címe">
         <textarea id="edDesc" rows="2" placeholder="Rövid leírás a térképre" aria-label="Leírás"></textarea>
         <div class="ed-row"><label>Kép a térképen</label><button type="button" class="ed-picbtn" id="edPicBtn" aria-label="A nap képe a térképen"></button><label for="edBtnText">Gomb szövege</label><input id="edBtnText" class="ed-btntext" placeholder="Indul a mai rész"></div>
+        <details class="ed-seen"><summary>Ha már látta a napot (cím, leírás, gomb)</summary>
+          <input id="edSeenTitle" placeholder="Cím, ha már látta (üresen: ugyanaz)" aria-label="Cím, ha már látta">
+          <textarea id="edSeenDesc" rows="2" placeholder="Leírás, ha már látta (üresen: ugyanaz)" aria-label="Leírás, ha már látta"></textarea>
+          <input id="edSeenBtn" placeholder="Gomb szövege, ha már látta (üresen: Újranézem)" aria-label="Gomb szövege, ha már látta">
+        </details>
         <div class="ed-row"><label for="edDayMusic">A nap zenéje</label><select id="edDayMusic"></select><button type="button" class="ed-mini" id="edDayMusicPlay" aria-label="A nap zenéjének meghallgatása">▶</button></div>
         <div class="ed-status" id="edStatus"></div>
       </div>
       <div class="ed-list" id="edList"></div>
     </div>
   </div>
-  <div class="ed-comp">
+  <div class="ed-comp" id="edComp">
     <div class="ed-comp-in">
+      <div class="ed-cardform" id="edCardForm">
+        <b>Címkártya</b>
+        <label for="edCardSub">Felső sor (lehet üres)</label><input id="edCardSub" placeholder="Lisztföldi advent">
+        <label for="edCardTitle">Nagy betűs cím</label><input id="edCardTitle" placeholder="Mák és dió nyomában">
+        <div class="ed-row"><label for="edCardMusic">Zene</label><select id="edCardMusic"></select></div>
+        <div class="ed-hint">A kártya kb. 5 másodpercig látszik, koppintásra továbbmegy. A listában a ↑ ↓ nyilakkal viheted máshova.</div>
+        <div class="ed-actions"><button type="button" class="ed-btn main" id="edCardSave">Mentés</button><button type="button" class="ed-btn" id="edCardCancel">Kész / Mégse</button></div>
+      </div>
       <div class="ed-stage" id="edStage">
         <button type="button" class="slot l" id="edSlotL"></button>
         <button type="button" class="slot r" id="edSlotR"></button>
@@ -536,7 +559,9 @@ function realDay() {
 }
 const REAL_DAY = realDay();
 let today = REAL_DAY;
-let avatar;
+// The travelling party shown beside today's node. Add more characters here later: { img: 'img/<file>.png' }.
+const PARTY = [{ img: 'img/cornelia_neutral.png' }];
+let partyEls = [];
 const clouds = {};
 
 function weekday(d) { return WEEKDAYS[new Date(2026, 11, d).getDay()]; }
@@ -577,10 +602,14 @@ function build() {
     world.appendChild(b);
   }
 
-  avatar = document.createElement('div');
-  avatar.className = 'avatar';
-  avatar.setAttribute('aria-hidden', 'true');
-  world.appendChild(avatar);
+  partyEls = PARTY.map(m => {
+    const el = document.createElement('div');
+    el.className = 'avatar';
+    el.setAttribute('aria-hidden', 'true');
+    el.style.backgroundImage = 'url("' + m.img + '")';
+    world.appendChild(el);
+    return el;
+  });
 }
 
 function layout() {
@@ -617,9 +646,56 @@ function layout() {
   placeAvatar();
 }
 
+// Where party member k stands next to day d's node: beside it, on whichever side has room.
+function slot(d, k) {
+  const p = pos[d], W = world.clientWidth;
+  const left = p.x > W * .55;
+  const off = 62 + k * 46;
+  return { x: p.x + (left ? -off : off), y: p.y + (d === 24 ? -6 : 0) };
+}
 function placeAvatar() {
-  avatar.style.left = pos[today].x + 'px';
-  avatar.style.top = (pos[today].y + (today === 24 ? -6 : 0)) + 'px';
+  partyEls.forEach((el, k) => {
+    if (el.dataset.hop) return;
+    const s = slot(today, k);
+    el.style.left = s.x + 'px';
+    el.style.top = s.y + 'px';
+  });
+}
+
+// New day: the party skips over from the last day she saw to today in small hops, then today's clouds part.
+function hopParty(from, to, done) {
+  const legs = [];
+  for (let d = from; d < to; d++) legs.push([d, d + 1]);
+  const HOPS = 3, DUR = 620, PAUSE = 120, LAG = 170;
+  let li = 0;
+  function leg() {
+    if (li >= legs.length) { partyEls.forEach(el => { delete el.dataset.hop; el.style.transform = ''; }); if (done) done(); return; }
+    const [a, b] = legs[li++];
+    const y = world.getBoundingClientRect().top + window.scrollY + pos[b].y - window.innerHeight * .55;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    let left = partyEls.length;
+    partyEls.forEach((el, k) => {
+      el.dataset.hop = '1';
+      const s0 = slot(a, k), s1 = slot(b, k);
+      const t0 = performance.now() + k * LAG;
+      const total = HOPS * DUR + (HOPS - 1) * PAUSE;
+      function frame(now) {
+        const e = Math.max(0, now - t0);
+        const h = Math.min(HOPS - 1, Math.floor(e / (DUR + PAUSE)));
+        const inHop = Math.min(1, (e - h * (DUR + PAUSE)) / DUR);
+        const prog = Math.min(1, (h + inHop) / HOPS);
+        const lift = Math.sin(Math.PI * inHop) * 30;
+        const squash = inHop >= 1 || inHop < .08 ? .9 : 1;
+        el.style.left = (s0.x + (s1.x - s0.x) * prog) + 'px';
+        el.style.top = (s0.y + (s1.y - s0.y) * prog - lift) + 'px';
+        el.style.transform = 'scale(' + (2 - squash) + ',' + squash + ') rotate(' + (Math.sin(Math.PI * 2 * inHop) * 7) + 'deg)';
+        if (e < total) requestAnimationFrame(frame);
+        else { el.style.transform = ''; if (--left === 0) setTimeout(leg, 450); }
+      }
+      requestAnimationFrame(frame);
+    });
+  }
+  leg();
 }
 
 function setToday(t, smooth) {
@@ -679,6 +755,9 @@ function openSheet(d) {
   const custom = window.dayStore && dayStore.day(d);
   if (custom && custom.title) title = custom.title;
   if (custom && custom.text) text = custom.text;
+  const watched = st !== 'locked' && isWatched(d);
+  if (watched && custom && custom.seenTitle) title = custom.seenTitle;
+  if (watched && custom && custom.seenText) text = custom.seenText;
   const secret = st === 'locked';
   const place = d >= 11 && today < 11 ? 'Rejtett tartomány' : placeOf(d);
   document.getElementById('sKicker').textContent = d + '. nap · ' + place;
@@ -692,8 +771,9 @@ function openSheet(d) {
   else frame.innerHTML = '<img alt="" src="img/' + pic + '.png">';
   const go = document.getElementById('sGo');
   go.disabled = secret;
-  go.textContent = st === 'done' ? 'Újranézem' : st === 'today' ? 'Indul a mai rész' : 'Még ' + (d - today) + ' alvás';
-  if (!secret && st === 'today' && custom && custom.button) go.textContent = custom.button;
+  if (secret) go.textContent = 'Még ' + (d - today) + ' alvás';
+  else if (watched) go.textContent = (custom && custom.seenButton) || 'Újranézem';
+  else go.textContent = (custom && custom.button) || (st === 'today' ? 'Indul a mai rész' : 'Megnézem');
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
   sheet.classList.add('open');
@@ -713,7 +793,8 @@ function closeSheet() {
 document.getElementById('sGo').addEventListener('click', () => {
   const steps = window.dayStore ? dayStore.steps(sheetDay) : [];
   if (sheetDay === 1 && typeof intro !== 'undefined') { closeSheet(); intro.replay(); return; }
-  if (steps.length && window.vn) { closeSheet(); vn.play(steps, null, 0, (dayStore.day(sheetDay) || {}).music); }
+  const d = sheetDay;
+  if (steps.length && window.vn) { closeSheet(); vn.play(steps, () => markWatched(d), 0, (dayStore.day(d) || {}).music); }
   else document.getElementById('sNote').hidden = false;
 });
 document.getElementById('sClose').addEventListener('click', closeSheet);
@@ -779,17 +860,31 @@ async function seenDoc() {
   const id = db && u ? await u.id() : null;
   return id ? db.doc('data/users/' + id + '/allapot') : null;
 }
+const STATE_KEY = 'advent_allapot';
+const viewer = { introSeen: false, latott: [], lastDay: 0 };
+try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; } catch (e) {}
+function saveViewer() {
+  try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {}
+  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay })).catch(() => {});
+}
+// Days she has watched to the end: the map card then shows the "already seen" title, text and button.
+function isWatched(d) { return viewer.latott.includes(d); }
+function markWatched(d) { if (!isWatched(d)) { viewer.latott.push(d); viewer.latott.sort((a, b) => a - b); saveViewer(); } }
 async function seenInDb() {
   try {
     const ref = await Promise.race([seenDoc(), new Promise(r => setTimeout(() => r(null), 6000))]);
     if (!ref) return false;
     const snap = await ref.get();
-    return !!(snap && snap.exists && snap.data().introSeen);
+    const v = snap && snap.exists ? snap.data() : {};
+    let changed = false;
+    if (v.introSeen && !viewer.introSeen) { viewer.introSeen = true; changed = true; }
+    if (v.lastDay && +v.lastDay > viewer.lastDay) { viewer.lastDay = +v.lastDay; changed = true; }
+    (Array.isArray(v.latott) ? v.latott : []).forEach(d => { if (!isWatched(d)) { viewer.latott.push(d); changed = true; } });
+    if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} }
+    return viewer.introSeen;
   } catch (e) { return false; }
 }
-async function markSeenInDb() {
-  try { const ref = await seenDoc(); if (ref) await ref.set({ introSeen: true }); } catch (e) {}
-}
+function markSeenInDb() { viewer.introSeen = true; saveViewer(); }
 // Day 1 narration, from the user's Notion text ("Első nap narráció"). Mr. Barkley narrates.
 // music: undefined keeps the previous track, null means silence.
 const INTRO = {
@@ -1178,8 +1273,9 @@ const intro = (() => {
   function afterNarration() {
     running = false;
     const steps = window.dayStore ? dayStore.steps(1) : [];
-    if (steps.length && window.vn) vn.play(steps, steps.some(s => s.type === 'card') ? toMap : titleCard, 0, (dayStore.day(1) || {}).music);
-    else titleCard();
+    const hasCard = steps.some(s => s.type === 'card');
+    if (steps.length && window.vn) vn.play(steps, () => { markWatched(1); (hasCard ? toMap : titleCard)(); }, 0, (dayStore.day(1) || {}).music);
+    else { markWatched(1); titleCard(); }
   }
 
   function titleCard() {
@@ -1246,6 +1342,7 @@ const intro = (() => {
   // After that (or from the 2nd on) the map comes up straight away; day 1 on the map replays the narration.
   let seen = false;
   try { seen = localStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
+  if (viewer.introSeen) seen = true;
   if (seen || REAL_DAY !== 1) titleEl.hidden = true;
   else {
     showCalendar();
@@ -1653,6 +1750,10 @@ const editor = (() => {
     comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
     $('edTitle').value = data.title || '';
     $('edBtnText').value = data.button || '';
+    $('edSeenTitle').value = data.seenTitle || '';
+    $('edSeenDesc').value = data.seenText || '';
+    $('edSeenBtn').value = data.seenButton || '';
+    $('edComp') && document.querySelector('.ed-seen') && (document.querySelector('.ed-seen').open = !!(data.seenTitle || data.seenText || data.seenButton));
     $('edDayMusic').value = data.music || '';
     renderPicBtn();
     $('edDesc').value = data.text || '';
@@ -1720,6 +1821,7 @@ const editor = (() => {
     $('edAnim').value = comp.anim || 'auto';
     $('edLoop').value = comp.loop || 'auto';
     $('edText').value = comp.text || '';
+    $('edComp').classList.toggle('cardmode', sel >= 0 && !!data.steps[sel] && data.steps[sel].type === 'card');
     $('edNewActs').hidden = sel >= 0;
     $('edEditActs').hidden = sel < 0;
     syncMotion();
@@ -1854,17 +1956,25 @@ const editor = (() => {
     const at = sel >= 0 ? sel + 1 : data.steps.length;
     data.steps.splice(at, 0, st);
     persist();
-    if (sel >= 0) cancelEdit(); else renderList();
     editCard(at);
   }
   function editCard(idx) {
     const st = data.steps[idx];
-    const sub = prompt('Címkártya felső sora (lehet üres):', st.sub == null ? 'Lisztföldi advent' : st.sub);
-    if (sub === null) return;
-    const title = prompt('Címkártya nagy betűs címe:', st.text || '');
-    if (title === null) return;
-    st.sub = sub.trim(); st.text = title.trim();
-    persist(); renderList();
+    sel = idx;
+    $('edCardSub').value = st.sub == null ? 'Lisztföldi advent' : st.sub;
+    $('edCardTitle').value = st.text || '';
+    $('edCardMusic').value = st.music || '';
+    render();
+    $('edCardTitle').focus();
+  }
+  function saveCard() {
+    const st = data.steps[sel];
+    if (!st || st.type !== 'card') return cancelEdit();
+    st.sub = $('edCardSub').value.trim();
+    st.text = $('edCardTitle').value.trim();
+    st.music = $('edCardMusic').value;
+    persist();
+    cancelEdit();
   }
   function editStep(idx) {
     sel = idx;
@@ -1993,13 +2103,19 @@ const editor = (() => {
     $('edOk').addEventListener('click', () => { if (commit()) $('edText').focus(); });
     $('edNext').addEventListener('click', nextCharacter);
     $('edCard').addEventListener('click', addCard);
+    $('edCardSave').addEventListener('click', saveCard);
+    $('edCardCancel').addEventListener('click', cancelEdit);
+    $('edCardMusic').innerHTML = $('edMusic').innerHTML;
     $('edSave').addEventListener('click', saveEdit);
     $('edCancel').addEventListener('click', cancelEdit);
     $('edPickClose').addEventListener('click', closePick);
     $('edPickBack').addEventListener('click', () => pickState && pickState.back && pickState.back());
     pick.addEventListener('click', e => { if (e.target === pick) closePick(); });
     let metaTimer = 0;
-    const meta = () => { clearTimeout(metaTimer); metaTimer = setTimeout(() => { data.title = $('edTitle').value.trim(); data.text = $('edDesc').value.trim(); const bt = $('edBtnText').value.trim(); if (bt) data.button = bt; else delete data.button; persist(); }, 700); };
+    const meta = () => { clearTimeout(metaTimer); metaTimer = setTimeout(() => { data.title = $('edTitle').value.trim(); data.text = $('edDesc').value.trim(); const bt = $('edBtnText').value.trim(); if (bt) data.button = bt; else delete data.button;
+      [['seenTitle', 'edSeenTitle'], ['seenText', 'edSeenDesc'], ['seenButton', 'edSeenBtn']].forEach(([k, id]) => { const v = $(id).value.trim(); if (v) data[k] = v; else delete data[k]; });
+      persist(); }, 700); };
+    ['edSeenTitle', 'edSeenDesc', 'edSeenBtn'].forEach(id => $(id).addEventListener('input', meta));
     $('edBtnText').addEventListener('input', meta);
     $('edTitle').addEventListener('input', meta);
     $('edDesc').addEventListener('input', meta);
@@ -2057,6 +2173,17 @@ const editor = (() => {
 })();
 
 
+// On the first visit of a new day, replay the walk from the last day she saw. Waits briefly for the db copy.
+(async function newDayArrival() {
+  await Promise.race([seenInDb(), new Promise(r => setTimeout(r, 1500))]);
+  const prev = viewer.lastDay;
+  if (viewer.lastDay !== REAL_DAY && REAL_DAY > (viewer.lastDay || 0)) { viewer.lastDay = REAL_DAY; saveViewer(); }
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prev || prev >= REAL_DAY || still || document.body.classList.contains('cinema') || today !== REAL_DAY) return;
+  setToday(prev, false);
+  setTimeout(() => hopParty(prev, REAL_DAY, () => { setToday(REAL_DAY, true); revealToday(150); }), 900);
+})();
+
 (function calendar() {
   const grid = document.getElementById('calGrid');
   const hint = document.getElementById('calHint');
@@ -2085,6 +2212,7 @@ const editor = (() => {
   });
   document.getElementById('again').addEventListener('click', () => {
     try { localStorage.removeItem(SEEN_KEY); } catch (e) {}
+    viewer.introSeen = false; viewer.latott = []; saveViewer();
     grid.querySelectorAll('.door').forEach(b => b.classList.remove('open', 'nope'));
     hint.textContent = 'Ma az 1-es ablakot nyithatod ki.';
     intro.showCalendar();

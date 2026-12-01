@@ -1,16 +1,25 @@
 {
  "nap01": {
   "button": "Segítsünk!",
-  "music": "zene_narr_takaritas",
+  "music": "zene_narr_latte",
   "pic": {
    "c": "barkley-telefon",
    "e": "neutral"
   },
   "steps": [
    {
+    "music": "",
+    "sub": "Lisztföldi advent",
+    "text": "Mák és dió nyomában",
+    "type": "card"
+   },
+   {
     "anim": "auto",
     "bg": "hatter/tesztafalu_kunyho",
-    "left": null,
+    "left": {
+     "c": "mobil",
+     "e": "ringing"
+    },
     "loop": "remeg_eros",
     "music": "",
     "right": null,
