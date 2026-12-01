@@ -1134,6 +1134,10 @@
    "label": "2. nap · az óra"
   },
   {
+   "id": "cut/n2_2b_digitalis_ora",
+   "label": "2. nap · digitális óra 08:30"
+  },
+  {
    "id": "cut/n2_3_oltozkodes",
    "label": "2. nap · öltözködés"
   },
