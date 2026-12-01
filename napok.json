@@ -1396,7 +1396,7 @@
      "e": "neutral"
     },
     "sp": "right",
-    "text": "Agnessel beszéltem, még ma érted küld egy fuvart, aki átvisz a kastélyába. Onnan fogtok indulni Kakaóerdőbe, Karamellandre, Sütőtökmezőre, majd Fahéjvárosba, ahonnan Cinabelle gépével indultok a Mákvölgyi repülőtérre."
+    "text": "Agnessel beszéltem, még ma elindul egy fuvar tőlük, aki átvisz a kastélyába, reggelre ér Tésztaszigetre. Onnan fogtok indulni Kakaóerdőbe, Karamellandre, Sütőtökmezőre, majd Fahéjvárosba, ahonnan Cinabelle gépével indultok a Mákvölgyi repülőtérre."
    },
    {
     "anim": "auto",
@@ -1412,7 +1412,7 @@
      "e": "neutral"
     },
     "sp": "right",
-    "text": "A fuvarod este 19:00-kor érkezik, kérlek, legyél kész addig."
+    "text": "A fuvarod holnap reggel érkezik, kérlek, legyél kész addig."
    },
    {
     "anim": "auto",
@@ -1444,7 +1444,7 @@
      "e": "neutral"
     },
     "sp": "left",
-    "text": "Legyen. 19:00-ra elkészülök, utána pedig indulhatunk!"
+    "text": "Legyen. Reggelre elkészülök, utána pedig indulhatunk!"
    },
    {
     "anim": "auto",
@@ -1531,7 +1531,7 @@
     "music": "",
     "right": null,
     "sp": "left",
-    "text": "ESTE INDULOK ALMÁSVÖLGYBE!!"
+    "text": "HOLNAP REGGEL INDULOK ALMÁSVÖLGYBE!!"
    },
    {
     "anim": "auto",
@@ -1712,13 +1712,13 @@
    {
     "music": "csend",
     "sub": "",
-    "text": "Pontban 19:00-kor megérkeztek Dóriért.",
+    "text": "Dóri estére visszament a palotába, hogy pihenjen.",
     "type": "card"
    },
    {
     "music": "csend",
     "sub": "",
-    "text": "Almásvölgyet viszont csak másnap reggel érik el.",
+    "text": "Holnap nagy út veszi kezdetét ismét.",
     "type": "card"
    }
   ],
