@@ -162,6 +162,24 @@ body.cinema .edit-open { display: none; }
 .demo[hidden] { display: none; }
 /* Skipping is for the editor only: Dóri watches everything. */
 body:not(.can-edit) .skip { display: none !important; }
+/* Walks between stops: the party waddles along the road in real time, with speech bubbles over them. */
+.avatar.walking { animation: waddle .62s ease-in-out infinite; transition: left 1s linear, top 1s linear; }
+@keyframes waddle { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-6px) rotate(4deg); } }
+.bubble { position: absolute; z-index: 7; max-width: 200px; padding: 7px 11px; border-radius: 14px; background: #fffaf1; color: var(--ink); font: 600 13px/1.3 var(--f-body); box-shadow: 0 3px 10px rgba(27, 39, 66, .3); transform: translate(-50%, -100%); pointer-events: none; opacity: 0; transition: opacity .35s ease; white-space: normal; text-align: center; }
+.bubble.on { opacity: 1; }
+.bubble::after { content: ''; position: absolute; left: 50%; bottom: -7px; margin-left: -7px; border: 7px solid transparent; border-bottom: 0; border-top-color: #fffaf1; }
+.bubble b { display: block; font-size: 11px; color: #b0562d; }
+.stop-flag { position: absolute; z-index: 7; transform: translate(-50%, -100%); padding: 3px 8px; border-radius: 9px; background: var(--night); color: var(--icing); font: 700 11px/1.2 var(--f-body); white-space: nowrap; pointer-events: none; box-shadow: 0 2px 6px rgba(27, 39, 66, .35); }
+.stop-flag::after { content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: var(--night); }
+.walk-chip { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 17; transform: translateX(-50%); max-width: calc(100vw - 32px); padding: 10px 16px; border: 0; border-radius: 999px; background: var(--night); color: var(--icing); font: 700 14px/1.25 var(--f-body); box-shadow: 0 6px 16px rgba(27, 39, 66, .4); cursor: default; }
+.walk-chip.ready { background: #2f7d4f; cursor: pointer; animation: chipPulse 1.6s ease-in-out infinite; }
+@keyframes chipPulse { 50% { transform: translateX(-50%) scale(1.05); } }
+body.routing .walk-chip { display: none; }
+.route-stops { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; }
+.route-stops span { display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 9px; border-radius: 999px; background: rgba(255, 250, 241, .14); }
+.route-stops span button { min-width: 24px; padding: 2px 6px; }
+.route-bar input { min-width: 0; flex: 1; border: 0; border-radius: 8px; padding: 7px 9px; font-size: 15px; }
+#rtStopMode[aria-pressed="true"] { background: #c8323c; color: #fff; }
 .map-fade { position: fixed; inset: 0; z-index: 39; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
 .map-fade.on { opacity: 1; transition: none; }
 .phone-btn { position: fixed; z-index: 16; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; border-radius: 50%; border: 3px solid var(--icing); background: radial-gradient(circle at 35% 30%, #3b4f82, var(--night)); color: var(--gold); display: grid; place-items: center; box-shadow: 0 6px 16px rgba(27, 39, 66, .45); cursor: pointer; }
@@ -446,8 +464,12 @@ body.intromode #snow { display: none; }
 .ed-cardform b { font-family: var(--f-display); font-size: 18px; }
 .ed-cardform > label { font-size: 12px; font-weight: 700; color: var(--muted); }
 .ed-cardform > input { border: 1px solid #cdb994; border-radius: 8px; padding: 9px 10px; background: #fffaf1; font-size: 16px; }
-.ed-comp.cardmode .ed-cardform { display: grid; }
-.ed-comp.cardmode .ed-comp-in > :not(.ed-cardform) { display: none !important; }
+.ed-cardform > select, .ed-cardform > textarea { border: 1px solid #cdb994; border-radius: 8px; padding: 9px 10px; background: #fffaf1; font: inherit; font-size: 16px; }
+.ed-comp.cardmode .ed-cardform:not(.ed-walkform) { display: grid; }
+.ed-comp.cardmode .ed-comp-in > :not(.ed-cardform), .ed-comp.cardmode .ed-walkform { display: none !important; }
+.ed-comp.walkmode .ed-walkform { display: grid; }
+.ed-comp.walkmode .ed-comp-in > :not(.ed-walkform) { display: none !important; }
+.ed-card .th .walkmark { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 12px; }
 .ed-seen { display: grid; gap: 6px; }
 .ed-seen summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ginger-deep); padding: 4px 0; }
 .ed-seen[open] { padding-bottom: 4px; }
@@ -601,8 +623,12 @@ body.intromode #snow { display: none; }
 <div class="route-bar" id="routeBar" hidden>
   <div class="route-row"><button type="button" id="rtPrev" aria-label="Előző szakasz">◀</button><b id="rtTitle">1. → 2. nap</b><button type="button" id="rtNext" aria-label="Következő szakasz">▶</button></div>
   <div class="route-hint">Koppints a térképen az út mentén, a kezdő naptól a következő felé haladva.</div>
+  <div class="route-row"><button type="button" id="rtStopMode" aria-pressed="false">+ Megálló</button><input id="rtStopName" placeholder="Megálló neve, pl. Pihenő a pataknál" aria-label="Az új megálló neve"></div>
+  <div class="route-stops" id="rtStops"></div>
   <div class="route-row"><button type="button" id="rtUndo">Vissza</button><button type="button" id="rtClear">Törlés</button><button type="button" id="rtTest">▶ Próba</button><button type="button" class="main" id="rtSave">Mentés</button><button type="button" id="rtClose">Kész</button></div>
 </div>
+
+<button type="button" class="walk-chip" id="walkChip" hidden></button>
 
 <div class="scrim" id="scrim" hidden></div>
 <section class="sheet" id="sheet" aria-hidden="true" aria-labelledby="sTitle">
@@ -739,6 +765,14 @@ body.intromode #snow { display: none; }
         <div class="ed-hint">A kártya kb. 5 másodpercig látszik, koppintásra továbbmegy. A listában a ↑ ↓ nyilakkal viheted máshova.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edCardSave">Mentés</button><button type="button" class="ed-btn" id="edCardCancel">Kész / Mégse</button></div>
       </div>
+      <div class="ed-cardform ed-walkform" id="edWalkForm">
+        <b>Séta a térképen</b>
+        <label for="edWalkTo">Hova mennek?</label><select id="edWalkTo"></select>
+        <label for="edWalkAt">Mikorra érjenek oda? (üresen: azonnal átugrálnak)</label><input id="edWalkAt" type="time">
+        <label for="edWalkBubbles">Szövegbuborékok útközben (soronként egy, pl. „Mák: Messze van még?”)</label><textarea id="edWalkBubbles" rows="5" placeholder="Mák: Messze van még?&#10;Dió: Nézd, egy mókus!&#10;Jó itt sétálni."></textarea>
+        <div class="ed-hint">A párbeszéd itt megáll, és a csapat valós időben elindul a térképen. A megadott időpontra érnek a megállóhoz, ott koppintással folytatódik a beszélgetés. Ha az időpont már elmúlt, vagy a napot újranézik, gyorsan átugrálnak. Megállót az Útvonal gombbal tehetsz le az útra.</div>
+        <div class="ed-actions"><button type="button" class="ed-btn main" id="edWalkSave">Mentés</button><button type="button" class="ed-btn" id="edWalkCancel">Kész / Mégse</button></div>
+      </div>
       <div class="ed-stage" id="edStage">
         <button type="button" class="slot l" id="edSlotL"></button>
         <button type="button" class="slot r" id="edSlotR"></button>
@@ -755,7 +789,7 @@ body.intromode #snow { display: none; }
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -978,10 +1012,20 @@ function slot(d, k) {
   const off = 62 + k * 46;
   return { x: p.x + (left ? -off : off), y: p.y + (d === 24 ? -6 : 0) };
 }
+// Where member k is right now: on the road during or after a walk on today's road, otherwise beside today's node.
+function partySpot(k) {
+  try {
+    const w = viewer.walk;
+    if (w && w.day === today) return roadSlot(w.day, walkT(w, Date.now()), k);
+    const at = viewer.at;
+    if (at && at.day === today) return roadSlot(at.day, at.t, k);
+  } catch (e) {}   // viewer state not loaded yet
+  return slot(today, k);
+}
 function placeAvatar() {
   partyEls.forEach((el, k) => {
     if (el.dataset.hop) return;
-    const s = slot(today, k);
+    const s = partySpot(k);
     el.style.left = s.x + 'px';
     el.style.top = s.y + 'px';
   });
@@ -1005,9 +1049,16 @@ function advanceDays(to, done) {
     partyEls.forEach(el => { el.dataset.hop = '1'; });   // the party waits at the old node
     world.classList.add('slowclouds');
     setToday(next, true);
+    // If a walk left them part-way along this road, they set off from there.
+    let t0 = 0;
+    try {
+      if (viewer.walk && viewer.walk.day === from) { t0 = viewer.walk.toT; viewer.at = { day: from, t: t0 }; viewer.walk = null; saveViewer(); }
+      else if (viewer.at && viewer.at.day === from) t0 = viewer.at.t;
+    } catch (e) {}
     setTimeout(() => {
       world.classList.remove('slowclouds');
-      travel(from, next, step);
+      if (t0 > 0) hopAlong(k => partialPath(from, t0, 1, k), step);
+      else travel(from, next, step);
     }, CLOUD_MS + 250);
   })();
 }
@@ -1027,16 +1078,63 @@ function routeOf(a) {
   return (DEFAULT_ROUTES[a] || []).map(([si, x, y]) => [x, SEG_RATIO * ((1 - SEG_OVERLAP) * (n - 1 - si) + y)]);
 }
 
+// ---- Stops on a road (placed with the route tool, stored as utvonal.stops[day] = [{id, name, t}]) ----
+// t is how far along the road from day a's node to day a+1's node, 0..1 by length.
+function stopsOf(a) { const s = routeDoc().stops && routeDoc().stops[a]; return Array.isArray(s) ? s : []; }
+function stopName(a, id) { if (id === 'next') return (a + 1) + '. nap'; const s = stopsOf(a).find(x => x.id === id); return s ? s.name : 'megálló'; }
+function stopT(a, id) { if (id === 'next') return 1; const s = stopsOf(a).find(x => x.id === id); return s ? +s.t : 1; }
+function roadPts(a, override) {
+  const W = world.clientWidth;
+  return [pos[a], ...(override || routeOf(a)).map(([x, y]) => ({ x: x * W, y: y * W })), pos[Math.min(24, a + 1)]];
+}
+function roadAcc(pts) { const acc = [0]; for (let i = 1; i < pts.length; i++) acc.push(acc[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y)); return acc; }
+function pointAt(pts, t) {
+  const acc = roadAcc(pts), d = Math.max(0, Math.min(1, t)) * acc[acc.length - 1];
+  let i = 1;
+  while (i < acc.length - 1 && acc[i] < d) i++;
+  const f = (d - acc[i - 1]) / ((acc[i] - acc[i - 1]) || 1);
+  return { x: pts[i - 1].x + (pts[i].x - pts[i - 1].x) * f, y: pts[i - 1].y + (pts[i].y - pts[i - 1].y) * f };
+}
+// The t of the road point nearest to p (for placing a stop with a tap).
+function nearestT(pts, p) {
+  const acc = roadAcc(pts), total = acc[acc.length - 1] || 1;
+  let best = { d: Infinity, t: 0 };
+  for (let i = 1; i < pts.length; i++) {
+    const a = pts[i - 1], b = pts[i], dx = b.x - a.x, dy = b.y - a.y, L2 = dx * dx + dy * dy || 1;
+    const f = Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / L2));
+    const q = { x: a.x + dx * f, y: a.y + dy * f }, d = Math.hypot(p.x - q.x, p.y - q.y);
+    if (d < best.d) best = { d, t: (acc[i - 1] + Math.sqrt(L2) * f) / total };
+  }
+  return best.t;
+}
+// Where party member k stands at t on day a's road: at the nodes their usual spot, on the road a little apart.
+function roadSlot(a, t, k) {
+  if (t <= 0.001) return slot(a, k);
+  if (t >= 0.999) return slot(Math.min(24, a + 1), k);
+  const p = pointAt(roadPts(a), t);
+  return { x: p.x + k * 34, y: p.y };
+}
+// The road from t0 to t1 for party member k, with the corner points in between.
+function partialPath(a, t0, t1, k) {
+  const pts = roadPts(a), acc = roadAcc(pts), total = acc[acc.length - 1] || 1;
+  const mids = pts.filter((_, i) => acc[i] / total > t0 && acc[i] / total < t1);
+  return [roadSlot(a, t0, k), ...mids, roadSlot(a, t1, k)];
+}
+
 // The party walks the road from day a to day b in many small bounces; the camera follows the leader.
 function travel(a, b, done, override) {
-  const SPEED = 70, HOP = 24, LIFT = 9, LAG = 420;
   const W = world.clientWidth;
   const mids = (override || routeOf(a)).map(([x, y]) => ({ x: x * W, y: y * W }));
+  hopAlong(k => [slot(a, k), ...mids, slot(b, k)], done);
+}
+function hopAlong(ptsFor, done) {
+  const SPEED = 70, HOP = 24, LIFT = 9, LAG = 420;
   let left = partyEls.length;
   let camY = window.scrollY;
   partyEls.forEach((el, k) => {
     el.dataset.hop = '1';
-    const pts = [slot(a, k), ...mids, slot(b, k)];
+    el.classList.remove('walking');
+    const pts = ptsFor(k);
     const acc = [0];
     for (let i = 1; i < pts.length; i++) acc.push(acc[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y));
     const total = acc[acc.length - 1] || 1;
@@ -1080,8 +1178,25 @@ let routeTool = null;
 function setupRouteTool() {
   const bar = document.getElementById('routeBar');
   const svg = document.getElementById('routeSvg');
-  let on = false, a = 1, pts = [];
+  let on = false, a = 1, pts = [], stops = [], stopMode = false;
   const W = () => world.clientWidth;
+  const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  function renderStops() {
+    const box = document.getElementById('rtStops');
+    box.textContent = '';
+    stops.forEach((s, i) => {
+      const sp = document.createElement('span');
+      sp.textContent = '⚑ ' + s.name;
+      const x = document.createElement('button');
+      x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', s.name + ' törlése');
+      x.addEventListener('click', e => { e.stopPropagation(); stops.splice(i, 1); draw(); });
+      sp.appendChild(x);
+      box.appendChild(sp);
+    });
+    const m = document.getElementById('rtStopMode');
+    m.setAttribute('aria-pressed', String(stopMode));
+    m.textContent = stopMode ? 'Koppints az útra…' : '+ Megálló';
+  }
   const ptsAttr = list => list.map(p => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join(' ');
   function draw() {
     if (!on) { svg.innerHTML = ''; return; }
@@ -1096,7 +1211,13 @@ function setupRouteTool() {
     const cur = [pos[a], ...pts.map(([x, y]) => ({ x: x * w, y: y * w })), pos[a + 1]];
     html += '<polyline points="' + ptsAttr(cur) + '" fill="none" stroke="#c8323c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>';
     pts.forEach(([x, y]) => { html += '<circle cx="' + (x * w).toFixed(1) + '" cy="' + (y * w).toFixed(1) + '" r="5" fill="#fffaf1" stroke="#c8323c" stroke-width="2"/>'; });
+    stops.forEach(s => {
+      const p = pointAt(cur, s.t);
+      html += '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="8" fill="#2f7d4f" stroke="#fffaf1" stroke-width="3"/>' +
+        '<text x="' + p.x.toFixed(1) + '" y="' + (p.y - 13).toFixed(1) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#1b2742" stroke="#fffaf1" stroke-width="4" paint-order="stroke">' + esc(s.name) + '</text>';
+    });
     svg.innerHTML = html;
+    renderStops();
     document.getElementById('rtTitle').textContent = a + '. → ' + (a + 1) + '. nap';
     document.getElementById('rtPrev').disabled = a <= 1;
     document.getElementById('rtNext').disabled = a >= 23;
@@ -1104,6 +1225,8 @@ function setupRouteTool() {
   function pick(d) {
     a = Math.max(1, Math.min(23, d));
     pts = routeOf(a).map(p => p.slice());
+    stops = stopsOf(a).map(s => Object.assign({}, s));
+    stopMode = false;
     draw();
     const y = world.getBoundingClientRect().top + window.scrollY + (pos[a].y + pos[a + 1].y) / 2 - window.innerHeight * .5;
     window.scrollTo(0, Math.max(0, y));
@@ -1128,6 +1251,8 @@ function setupRouteTool() {
     const doc = JSON.parse(JSON.stringify(routeDoc()));
     doc.routes = doc.routes || {};
     doc.routes[a] = pts.map(([x, y]) => [+x.toFixed(4), +y.toFixed(4)]);
+    doc.stops = doc.stops || {};
+    doc.stops[a] = stops.map(s => ({ id: s.id, name: s.name, t: +(+s.t).toFixed(4) }));
     dayStore.saveKey('utvonal', doc);
     const b = document.getElementById('rtSave');
     b.textContent = 'Mentve ✓';
@@ -1139,9 +1264,23 @@ function setupRouteTool() {
     if (!on) return;
     e.stopPropagation(); e.preventDefault();
     const r = world.getBoundingClientRect();
+    if (stopMode) {
+      // A stop snaps onto the road drawn so far.
+      const w = W(), line = [pos[a], ...pts.map(([x, y]) => ({ x: x * w, y: y * w })), pos[a + 1]];
+      const t = nearestT(line, { x: e.clientX - r.left, y: e.clientY - r.top });
+      const inp = document.getElementById('rtStopName');
+      const name = inp.value.trim() || 'Megálló ' + (stops.length + 1);
+      stops.push({ id: 's' + Date.now().toString(36), name, t });
+      stops.sort((p, q) => p.t - q.t);
+      inp.value = '';
+      stopMode = false;
+      draw();
+      return;
+    }
     pts.push([(e.clientX - r.left) / W(), (e.clientY - r.top) / W()]);
     draw();
   }, true);
+  document.getElementById('rtStopMode').addEventListener('click', () => { stopMode = !stopMode; renderStops(); });
   document.getElementById('routeOpen').addEventListener('click', open);
   document.getElementById('rtClose').addEventListener('click', close);
   document.getElementById('rtPrev').addEventListener('click', () => pick(a - 1));
@@ -1249,6 +1388,13 @@ function openSheet(d) {
   if (secret) go.textContent = 'Még ' + (d - today) + ' alvás';
   else if (watched) go.textContent = (custom && custom.seenButton) || 'Újranézem';
   else go.textContent = (custom && custom.button) || (st === 'today' ? 'Indul a mai rész' : 'Megnézem');
+  // Mid-walk the day goes on from the stop once they've arrived.
+  const wk = viewer.walk;
+  if (!secret && wk && wk.day === d) {
+    const ok = Date.now() >= wk.arrive;
+    go.disabled = !ok;
+    go.textContent = ok ? 'Folytatás: ' + wk.name : 'Úton vannak · érkezés ' + hhmmOf(wk.arrive);
+  }
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
   sheet.classList.add('open');
@@ -1267,8 +1413,10 @@ function closeSheet() {
 
 document.getElementById('sGo').addEventListener('click', () => {
   const steps = window.dayStore ? dayStore.steps(sheetDay) : [];
-  if (sheetDay === 1 && typeof intro !== 'undefined') { closeSheet(); intro.replay(); return; }
+  if (viewer.walk && viewer.walk.day === sheetDay) { closeSheet(); finishWalk(); return; }
+  if (sheetDay === 1 && typeof intro !== 'undefined') { storyDay = 1; closeSheet(); intro.replay(); return; }
   const d = sheetDay;
+  storyDay = d;
   if (steps.length && window.vn) { closeSheet(); vn.play(steps, () => markWatched(d), 0, (dayStore.day(d) || {}).music); }
   else document.getElementById('sNote').hidden = false;
 });
@@ -1336,11 +1484,12 @@ async function seenDoc() {
   return id ? db.doc('data/users/' + id + '/allapot') : null;
 }
 const STATE_KEY = 'advent_allapot';
-const viewer = { introSeen: false, latott: [], lastDay: 0, tipsSeen: [], calls: [], callLog: [], inc: {} };
-try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; if (Array.isArray(v.tipsSeen)) viewer.tipsSeen = v.tipsSeen; if (Array.isArray(v.calls)) viewer.calls = v.calls; if (Array.isArray(v.callLog)) viewer.callLog = v.callLog; if (v.inc && typeof v.inc === 'object') viewer.inc = v.inc; } catch (e) {}
+// walk: a walk in progress {day, idx, stop, name, fromT, toT, start, arrive, bubbles}; at: where the last walk left them {day, t}.
+const viewer = { introSeen: false, latott: [], lastDay: 0, tipsSeen: [], calls: [], callLog: [], inc: {}, walk: null, at: null };
+try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.walk && typeof v.walk === 'object') viewer.walk = v.walk; if (v.at && typeof v.at === 'object') viewer.at = v.at; if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; if (Array.isArray(v.tipsSeen)) viewer.tipsSeen = v.tipsSeen; if (Array.isArray(v.calls)) viewer.calls = v.calls; if (Array.isArray(v.callLog)) viewer.callLog = v.callLog; if (v.inc && typeof v.inc === 'object') viewer.inc = v.inc; } catch (e) {}
 function saveViewer() {
   try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {}
-  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay, tipsSeen: viewer.tipsSeen, calls: viewer.calls, callLog: viewer.callLog, inc: viewer.inc })).catch(() => {});
+  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay, tipsSeen: viewer.tipsSeen, calls: viewer.calls, callLog: viewer.callLog, inc: viewer.inc, walk: viewer.walk, at: viewer.at })).catch(() => {});
 }
 
 // ---- Phone calls (see tervek/2026-12-01-telefon-hivas-design.md) ----
@@ -1453,11 +1602,137 @@ async function seenInDb() {
     (Array.isArray(v.calls) ? v.calls : []).forEach(k => { if (!viewer.calls.includes(k)) { viewer.calls.push(k); changed = true; } });
     if (Array.isArray(v.callLog) && v.callLog.length > viewer.callLog.length) { viewer.callLog = v.callLog.slice(0, 30); changed = true; }
     if (v.inc && typeof v.inc === 'object') Object.keys(v.inc).forEach(k => { if (!viewer.inc[k]) { viewer.inc[k] = v.inc[k]; changed = true; } });
+    // A walk started on another device (or the browser storage was wiped): the newer one wins.
+    if (v.walk && typeof v.walk === 'object' && (!viewer.walk || v.walk.start > viewer.walk.start)) { viewer.walk = v.walk; changed = true; }
+    if (!viewer.walk && !viewer.at && v.at && typeof v.at === 'object') { viewer.at = v.at; changed = true; }
+    if (changed && typeof walkTick === 'function') { placeAvatar(); walkTick(); }
     if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} paintNodes(); }
     return viewer.introSeen;
   } catch (e) { return false; }
 }
 function markSeenInDb() { viewer.introSeen = true; saveViewer(); }
+
+// ---- Walks: a day step {type:'walk', to: stop id or 'next', arrive: 'HH:MM', bubbles: [lines]} ----
+// The story pauses, the party walks the road on the map in real time with chatter over their heads,
+// and once they arrive (at the set time) she continues the story from the chip or the day's card.
+let storyDay = 0;   // the day whose story is playing
+let nextBubble = 0, stopFlag = null;
+function walkT(w, now) {
+  if (!w.arrive || w.arrive <= w.start) return w.toT;
+  const f = Math.max(0, Math.min(1, (now - w.start) / (w.arrive - w.start)));
+  return w.fromT + (w.toT - w.fromT) * f;
+}
+function hhmmOf(ms) { const d = new Date(ms); return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+function scrollToParty() {
+  const el = partyEls[0];
+  if (!el) return;
+  const y = world.getBoundingClientRect().top + window.scrollY + (parseFloat(el.style.top) || 0) - window.innerHeight * .55;
+  window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+}
+// Called by the dialogue player at a walk step. False means: just show it as a short card and go on
+// (replays, older days, the editor's preview).
+function startWalk(st, idx, steps) {
+  const d = storyDay;
+  if (!d || d !== today || isWatched(d) || !document.getElementById('ed').hidden) return false;
+  let fromT = 0;   // where the story's previous walk ended
+  for (let j = idx - 1; j >= 0; j--) if (steps[j] && steps[j].type === 'walk') { fromT = stopT(d, steps[j].to); break; }
+  const toT = Math.max(fromT, stopT(d, st.to));
+  const now = Date.now();
+  let arrive = 0;
+  if (st.arrive && REAL_DAY === d) {
+    const [h, m] = String(st.arrive).split(':').map(Number);
+    const a = new Date(); a.setHours(h || 0, m || 0, 0, 0);
+    arrive = a.getTime();
+  }
+  const name = stopName(d, st.to);
+  const bubbles = (st.bubbles || []).filter(Boolean);
+  mapFadeIn();
+  if (arrive > now + 5000) {
+    viewer.walk = { day: d, idx, stop: st.to, name, fromT, toT, start: now, arrive, bubbles };
+    saveViewer();
+    nextBubble = now + 2500;
+    placeAvatar();
+    walkTick();
+    setTimeout(scrollToParty, 300);
+    return true;
+  }
+  // No time set, or it has passed already: they hop over now and the story goes on.
+  viewer.walk = null;
+  viewer.at = { day: d, t: toT };
+  saveViewer();
+  setTimeout(() => {
+    scrollToParty();
+    if (bubbles.length) sayBubble(bubbles);
+    hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); });
+  }, 1400);
+  return true;
+}
+function resumeStory(d, idx, steps) {
+  storyDay = d;
+  vn.play(steps || dayStore.steps(d), () => markWatched(d), idx + 1, (dayStore.day(d) || {}).music);
+}
+// After arriving: the chip or the day card's button continues the story (it's a tap, so iOS lets the music play).
+function finishWalk() {
+  const w = viewer.walk;
+  if (!w || Date.now() < w.arrive) return;
+  viewer.walk = null;
+  viewer.at = { day: w.day, t: w.toT };
+  saveViewer();
+  placeAvatar();
+  walkTick();
+  resumeStory(w.day, w.idx);
+}
+function sayBubble(list) {
+  if (!partyEls.length) return;
+  const line = String(list[Math.floor(Math.random() * list.length)]).split('{name}').join(PLAYER_NAME);
+  const m = /^([^:]{1,24}):\s*(.+)$/.exec(line);
+  const k = Math.floor(Math.random() * partyEls.length);
+  const el = document.createElement('div');
+  el.className = 'bubble';
+  if (m) { const b = document.createElement('b'); b.textContent = m[1]; el.append(b, m[2]); } else el.textContent = line;
+  world.appendChild(el);
+  const place = () => { const a = partyEls[k]; el.style.left = a.style.left; el.style.top = ((parseFloat(a.style.top) || 0) - 36) + 'px'; };
+  place();
+  requestAnimationFrame(() => el.classList.add('on'));
+  const iv = setInterval(place, 250);
+  setTimeout(() => { el.classList.remove('on'); setTimeout(() => { clearInterval(iv); el.remove(); }, 400); }, 4800);
+}
+function walkTick() {
+  const chip = document.getElementById('walkChip');
+  const w = viewer.walk;
+  if (!stopFlag) { stopFlag = document.createElement('div'); stopFlag.className = 'stop-flag'; stopFlag.hidden = true; world.appendChild(stopFlag); }
+  if (!w) {
+    chip.hidden = true;
+    stopFlag.hidden = true;
+    partyEls.forEach(el => el.classList.remove('walking'));
+    return;
+  }
+  const now = Date.now(), arrived = now >= w.arrive;
+  if (w.day === today) {
+    partyEls.forEach((el, k) => {
+      if (el.dataset.hop) return;
+      const s = roadSlot(w.day, walkT(w, now), k);
+      el.style.left = s.x + 'px';
+      el.style.top = s.y + 'px';
+      el.classList.toggle('walking', !arrived);
+    });
+    const p = w.toT >= 0.999 ? pos[Math.min(24, w.day + 1)] : pointAt(roadPts(w.day), w.toT);
+    stopFlag.textContent = '⚑ ' + w.name + (arrived ? '' : ' · ' + hhmmOf(w.arrive));
+    stopFlag.style.left = p.x + 'px';
+    stopFlag.style.top = (p.y - (w.toT >= 0.999 ? 30 : 12)) + 'px';
+    stopFlag.hidden = arrived;
+  } else stopFlag.hidden = true;
+  chip.hidden = false;
+  chip.classList.toggle('ready', arrived);
+  chip.textContent = arrived ? 'Megérkeztek: ' + w.name + ' · Folytatás ▶' : 'Úton: ' + w.name + ' felé · érkezés ' + hhmmOf(w.arrive);
+  const mapInView = document.visibilityState === 'visible' && document.getElementById('vn').hidden && document.getElementById('ed').hidden && !sheet.classList.contains('open');
+  if (!arrived && mapInView && w.day === today && w.bubbles && w.bubbles.length && now >= nextBubble) {
+    sayBubble(w.bubbles);
+    nextBubble = now + 9000 + Math.random() * 9000;
+  }
+}
+setInterval(walkTick, 1000);
+document.getElementById('walkChip').addEventListener('click', finishWalk);
 // Day 1 narration, from the user's Notion text ("Első nap narráció"). Mr. Barkley narrates.
 // music: undefined keeps the previous track, null means silence.
 const INTRO = {
@@ -1847,6 +2122,7 @@ const intro = (() => {
     running = false;
     const steps = window.dayStore ? dayStore.steps(1) : [];
     const hasCard = steps.some(s => s.type === 'card');
+    storyDay = 1;
     if (steps.length && window.vn) vn.play(steps, () => { markWatched(1); (hasCard ? toMap : titleCard)(); }, 0, (dayStore.day(1) || {}).music);
     else { markWatched(1); titleCard(); }
   }
@@ -2207,6 +2483,13 @@ const vn = (() => {
     const st = steps[idx];
     clearTimeout(cardTimer);
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
+    // A walk: on today's first watch the story pauses and the party walks on the map; elsewhere a short card.
+    if (st.type === 'walk') {
+      setRing(false);
+      if (!callMode && startWalk(st, idx, steps)) { leave(); return; }
+      showCard({ sub: 'Séta a térképen', text: '→ ' + (st.label || 'megálló') + (st.arrive ? ' · ' + st.arrive : ''), secs: 2.5 });
+      return;
+    }
     // Leaving a title card: its text fades first, then the black lifts off the next scene (typing waits for it).
     clearTimeout(cardFade);
     if (vnCard.classList.contains('black')) {
@@ -2288,7 +2571,7 @@ const vn = (() => {
 
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
-    if (auto !== true && i >= 0 && steps[i] && steps[i].type === 'card') return;
+    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk')) return;
     if (typing) {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
@@ -2300,6 +2583,18 @@ const vn = (() => {
     show(i);
   }
 
+  // Out of the story for a walk: like finish(), but the day isn't over, so the end callback doesn't run.
+  function leave() {
+    cancelAnimationFrame(raf);
+    clearTimeout(cardTimer);
+    clearTimeout(cardFade);
+    setRing(false);
+    vnCard.classList.remove('black', 'text');
+    box.style.visibility = '';
+    root.hidden = true;
+    kit.stopMusic(1.2);
+    onEnd = null;
+  }
   function finish() {
     cancelAnimationFrame(raf);
     clearTimeout(cardTimer);
@@ -2529,6 +2824,7 @@ const editor = (() => {
   const charName = id => { const c = chars[id]; return c ? c.label : id; };
   function speakerLabel(st) {
     if (st.type === 'card') return 'Címkártya';
+    if (st.type === 'walk') return 'Séta a térképen';
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
     const p = st[st.sp];
@@ -2595,13 +2891,16 @@ const editor = (() => {
       card.className = 'ed-card' + (idx === sel ? ' sel' : '');
       const th = document.createElement('div');
       th.className = 'th';
-      if (st.bg && st.type !== 'card') th.style.backgroundImage = 'url("' + st.bg + '.png")';
+      if (st.bg && !st.type) th.style.backgroundImage = 'url("' + st.bg + '.png")';
       if (st.type === 'card') { th.style.background = '#000'; th.innerHTML = '<span class="cardmark">Cím</span>'; }
-      const p = st.type !== 'card' && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
+      if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
+      const p = !st.type && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
       const mid = document.createElement('div');
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
-      const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text : st.text;
+      const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
+        : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
+        : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
       [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['⧉', 'Duplikálás', () => duplicate(idx)], ['✕', 'Törlés', b => askRemove(idx, b)]].forEach(([t, l, f]) => {
@@ -2610,7 +2909,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : editStep(idx));
+      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -2637,6 +2936,8 @@ const editor = (() => {
     $('edAdvNote').textContent = adv.length ? '· ' + adv.join(', ') : '';
     $('edText').value = comp.text || '';
     $('edComp').classList.toggle('cardmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'card');
+    $('edComp').classList.toggle('walkmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'walk');
+    $('edWalk').hidden = !!curCall();
     $('edNewActs').hidden = sel >= 0;
     $('edEditActs').hidden = sel < 0;
     syncMotion();
@@ -2764,7 +3065,38 @@ const editor = (() => {
     else $('edText').focus();
   }
 
-  function lastLine() { for (let j = S().length - 1; j >= 0; j--) if (S()[j].type !== 'card') return S()[j]; return null; }
+  function lastLine() { for (let j = S().length - 1; j >= 0; j--) if (!S()[j].type) return S()[j]; return null; }
+  // Walks: the story pauses here and the party walks on the map to a stop (see startWalk).
+  function addWalk() {
+    const st = { type: 'walk', to: 'next', arrive: '', bubbles: [], label: '' };
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, st);
+    persist();
+    editWalk(at);
+  }
+  function editWalk(idx) {
+    const st = S()[idx];
+    sel = idx;
+    const box = $('edWalkTo');
+    box.textContent = '';
+    stopsOf(day).forEach(s => box.add(new Option('⚑ ' + s.name, s.id)));
+    box.add(new Option('A következő nap pontja (' + (day + 1) + '. nap)', 'next'));
+    if (st.to && st.to !== 'next' && !stopsOf(day).some(s => s.id === st.to)) box.add(new Option('(törölt megálló)', st.to));
+    box.value = st.to || 'next';
+    $('edWalkAt').value = st.arrive || '';
+    $('edWalkBubbles').value = (st.bubbles || []).join('\n');
+    render();
+  }
+  function saveWalk() {
+    const st = S()[sel];
+    if (!st || st.type !== 'walk') return cancelEdit();
+    st.to = $('edWalkTo').value || 'next';
+    st.label = stopName(day, st.to);
+    st.arrive = $('edWalkAt').value || '';
+    st.bubbles = $('edWalkBubbles').value.split('\n').map(s => s.trim()).filter(Boolean);
+    persist();
+    cancelEdit();
+  }
   // Title cards: inserted after the selected line (or at the end), moved with the arrows, edited here.
   function addCard() {
     const st = { type: 'card', sub: 'Lisztföldi advent', text: 'Mák és dió nyomában', music: '' };
@@ -2962,7 +3294,7 @@ const editor = (() => {
     });
   }
   function callComp(cl) {
-    const last = S().filter(x => x.type !== 'card').slice(-1)[0];
+    const last = S().filter(x => !x.type).slice(-1)[0];
     if (last) return Object.assign(clone(last), { text: '', anim: 'auto', loop: 'auto', music: '' });
     return Object.assign(blank(), { left: { c: 'cornelia-teli', e: 'phone' }, right: { c: cl.c, e: CHARS[cl.c] && CHARS[cl.c].emotions.includes('phone') ? 'phone' : 'neutral' }, sp: 'right' });
   }
@@ -3205,6 +3537,9 @@ const editor = (() => {
     $('edCard').addEventListener('click', addCard);
     $('edCardSave').addEventListener('click', saveCard);
     $('edCardCancel').addEventListener('click', cancelEdit);
+    $('edWalk').addEventListener('click', addWalk);
+    $('edWalkSave').addEventListener('click', saveWalk);
+    $('edWalkCancel').addEventListener('click', cancelEdit);
     $('edCardMusic').innerHTML = $('edMusic').innerHTML;
     $('edSave').addEventListener('click', saveEdit);
     $('edCancel').addEventListener('click', cancelEdit);
