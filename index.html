@@ -320,6 +320,7 @@ body.intromode #snow { display: none; }
 .ed-card .who { font-weight: 700; font-size: 13px; color: var(--ginger-deep); }
 .ed-card .txt { font-size: 14px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .ed-card .ops { display: flex; gap: 2px; }
+.ed-card .ops button.arm { width: auto; padding: 0 8px; background: var(--berry); color: var(--icing); }
 .ed-card .ops button { width: 32px; height: 32px; border: 0; border-radius: 8px; background: #efe3cb; cursor: pointer; font-weight: 700; }
 .ed-comp { flex: none; border-top: 2px solid #cdb994; background: #fbf5ea; max-height: 72vh; overflow-y: auto; -webkit-overflow-scrolling: touch; }
 .ed-comp-in { max-width: 760px; margin: 0 auto; padding: 10px max(12px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)); display: grid; gap: 8px; }
@@ -1974,9 +1975,9 @@ const editor = (() => {
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
-      [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['⧉', 'Duplikálás', () => duplicate(idx)], ['✕', 'Törlés', () => remove(idx)]].forEach(([t, l, f]) => {
+      [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['⧉', 'Duplikálás', () => duplicate(idx)], ['✕', 'Törlés', b => askRemove(idx, b)]].forEach(([t, l, f]) => {
         const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-label', l);
-        b.addEventListener('click', e => { e.stopPropagation(); f(); });
+        b.addEventListener('click', e => { e.stopPropagation(); f(b); });
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
@@ -2192,8 +2193,15 @@ const editor = (() => {
     const card = list.querySelectorAll('.ed-card')[idx + 1];
     if (card) { card.scrollIntoView({ block: 'nearest' }); card.animate([{ background: '#f6d98c' }, { background: '#fffaf1' }], { duration: 900 }); }
   }
+  // confirm() is blocked inside the artifact frame: the first tap arms the button ("Biztos?"), the second deletes.
+  function askRemove(idx, btn) {
+    if (btn.dataset.arm) { remove(idx); return; }
+    btn.dataset.arm = '1';
+    btn.textContent = 'Biztos?';
+    btn.classList.add('arm');
+    setTimeout(() => { if (btn.isConnected) { delete btn.dataset.arm; btn.textContent = '✕'; btn.classList.remove('arm'); } }, 3000);
+  }
   function remove(idx) {
-    if (!confirm('Törlöd a ' + (idx + 1) + '. sort?')) return;
     data.steps.splice(idx, 1);
     if (sel === idx) cancelEdit(); else if (sel > idx) sel--;
     persist(); renderList();

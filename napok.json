@@ -6,6 +6,8 @@
    "c": "barkley-telefon",
    "e": "neutral"
   },
+  "seenText": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.\n\nA cél Mákvölgy, majd Diódomb, a tökéletes bejgli elkészítéséhez viszont békére van szükség.",
+  "seenTitle": "Egy új ötlet",
   "steps": [
    {
     "music": "csend",
