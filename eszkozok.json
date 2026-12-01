@@ -39,6 +39,19 @@
    "frame": ""
   },
   {
+   "id": "mobil",
+   "name": "Telefon",
+   "label": "Mobiltelefon",
+   "emotions": [
+    "neutral",
+    "ringing",
+    "gombos",
+    "ringing2"
+   ],
+   "voice": "",
+   "frame": ""
+  },
+  {
    "id": "cornelia",
    "name": "{name}",
    "label": "Dóri",

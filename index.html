@@ -1260,7 +1260,7 @@ const intro = (() => {
 
 // ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
 const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
-const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes' };
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)' };
 let CHARS = {};
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); });
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
@@ -1368,7 +1368,7 @@ const vn = (() => {
     sad: [0, -14, -1, .98, 0, 0, 0, 0, 0], angry: [12, 0, -2, 1.03, 10, .3, 0, 0, 0], worried: [0, -8, 0, .99, 2, .4, 0, 0, 0],
     thinking: [0, 0, -3, 1, 0, 0, 0, 0, 0], moved: [10, 4, -1, 1.02, 0, 0, 6, 1, .5], determined: [0, 6, 0, 1.03, 0, 0, 8, 1, .25],
     smug: [-6, 4, 2, 1.02, 0, 0, 0, 0, 0], shush: [10, 2, 0, 1.02, 0, 0, 0, 0, 0], confused: [-6, 0, 4, 1, 0, 0, 0, 0, 0],
-    phone: [0, 4, 0, 1.01, 0, 0, 8, 1, .3], speaker: [0, 2, 0, 1.01, 0, 0, 6, 1, .3], ringing: [0, 0, 0, 1, 14, .35, 0, 0, 0]
+    phone: [0, 4, 0, 1.01, 0, 0, 8, 1, .3], speaker: [0, 2, 0, 1.01, 0, 0, 6, 1, .3], ringing: [0, 0, 0, 1, 14, .35, 0, 0, 0], ringing2: [0, 0, 0, 1, 14, .35, 0, 0, 0]
   };
   const SPECIAL = { hop: [0, 0, 0, 1, 0, 0, 16, 1, .3], shake: [0, 0, 0, 1, 14, .35, 0, 0, 0] };
   // Continuous idle motion while an emotion is on screen: [dx, dy, tilt, scale] in game units.
@@ -1386,7 +1386,7 @@ const vn = (() => {
     lelegzik: t => [0, 0, 0, Math.sin(t * TAU * .3) * .005],
     nincs: () => [0, 0, 0, 0]
   };
-  const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg' };
+  const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg', ringing2: 'remeg' };
   window.vnMotion = { MOODS, SPECIAL, LOOPS, EMO_LOOP };
 
   const mk = id => { const el = document.getElementById(id); return { el, face: el.querySelector('.face'), key: '', mood: null, fx: null, start: -9, ox: 0, oy: 0, tilt: 0, sc: 1, loop: 'lelegzik', phase: Math.random() * 10 }; };
@@ -1449,6 +1449,38 @@ const vn = (() => {
     off.style.opacity = 0;
   }
 
+  // Phone ring: loops while a portrait with the "ringing" emotion is on screen (audio/sfx_csorges.mp3).
+  let ringBuf = null, ringLoad = null, ringSrc = null, ringGain = null, ringWanted = false;
+  function loadRing() {
+    const a = kit.audioContext();
+    if (!a || ringBuf || ringLoad) return;
+    ringLoad = fetch('audio/sfx_csorges.mp3').then(r => r.arrayBuffer())
+      .then(b => new Promise((res, rej) => a.decodeAudioData(b, res, rej)))
+      .then(b => { ringBuf = b; if (ringWanted) startRing(); })
+      .catch(() => { ringLoad = null; });
+  }
+  function startRing() {
+    const a = kit.audioContext();
+    if (!a || ringSrc) return;
+    if (!ringBuf) { loadRing(); return; }
+    if (a.state === 'suspended') a.resume();
+    ringGain = a.createGain();
+    ringGain.gain.value = .6;
+    ringGain.connect(a.destination);
+    ringSrc = a.createBufferSource();
+    ringSrc.buffer = ringBuf;
+    ringSrc.loop = true;
+    ringSrc.connect(ringGain);
+    ringSrc.start();
+  }
+  function setRing(on) {
+    ringWanted = on;
+    if (on) { startRing(); return; }
+    if (!ringSrc) return;
+    const a = kit.audioContext(), s = ringSrc, g = ringGain;
+    ringSrc = null;
+    try { g.gain.setTargetAtTime(0, a.currentTime, .04); s.stop(a.currentTime + .25); } catch (e) {}
+  }
   const vnCard = document.getElementById('vnCard');
   let cardTimer = 0;
   // A title card ("Lisztföldi advent / Mák és dió nyomában") placed anywhere in a day by the editor.
@@ -1463,7 +1495,7 @@ const vn = (() => {
   function show(idx) {
     const st = steps[idx];
     clearTimeout(cardTimer);
-    if (st.type === 'card') { if (st.music) kit.playMusic(st.music); showCard(st); return; }
+    if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
     vnCard.classList.remove('show');
     box.style.visibility = '';
     setBg(st.bg || '');
@@ -1472,6 +1504,7 @@ const vn = (() => {
     const narr = sp === 'narr';
     setSide('left', st.left, sp === 'left', narr, st.anim, st.loop);
     setSide('right', st.right, sp === 'right', narr, st.anim, st.loop);
+    setRing(!narr && [st.left, st.right].some(p => p && /^ringing/.test(p.e || '')));
     let who = '', frame = '';
     if (sp === 'left' || sp === 'right') {
       const c = st[sp] && chars[st[sp].c];
@@ -1549,6 +1582,7 @@ const vn = (() => {
   function finish() {
     cancelAnimationFrame(raf);
     clearTimeout(cardTimer);
+    setRing(false);
     vnCard.classList.remove('show');
     box.style.visibility = '';
     root.hidden = true;
@@ -1567,6 +1601,7 @@ const vn = (() => {
     const start = startMusic(list, from, dayMusic);
     kit.prime([...new Set(list.map(s => s.music).concat(start))].filter(m => m && m !== 'csend'));
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
+    if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     root.hidden = false;
     curBg = null;

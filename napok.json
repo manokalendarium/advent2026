@@ -1,5 +1,11 @@
 {
  "nap01": {
+  "button": "Segítsünk!",
+  "music": "zene_narr_takaritas",
+  "pic": {
+   "c": "barkley-telefon",
+   "e": "neutral"
+  },
   "steps": [
    {
     "anim": "auto",
