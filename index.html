@@ -94,6 +94,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .cloud { position: absolute; left: 0; right: 0; z-index: 6; pointer-events: none; clip-path: inset(-400px 0); }
 /* Gemini pixel-art clouds: each band is two cloud walls that part left and right. The wall texture tiles
    from the top of the map (--ty), so stacked closed bands read as one continuous cloud cover. */
+#world.slowclouds .cloud i { transition-duration: 2.8s, 2.8s; }
 .cloud i { position: absolute; top: -40px; bottom: -40px; width: 80%; display: block;
   transition: transform 1.6s cubic-bezier(.55, 0, .25, 1), opacity 1.6s ease; }
 .cloud i::before { content: ""; position: absolute; inset: 0; background: url(img/felho_oldal.png) 0 var(--ty, 0) / 100% auto repeat-y; }
@@ -662,11 +663,36 @@ function placeAvatar() {
   });
 }
 
+// One day forward: first today's clouds part slowly, then the party bounces over to the new node.
+const CLOUD_MS = 2800;
+let advancing = false;
+function advanceDays(to, done) {
+  if (advancing) return;
+  advancing = true;
+  (function step() {
+    if (today >= to) {
+      advancing = false;
+      partyEls.forEach(el => delete el.dataset.hop);
+      placeAvatar();
+      if (done) done();
+      return;
+    }
+    const from = today, next = today + 1;
+    partyEls.forEach(el => { el.dataset.hop = '1'; });   // the party waits at the old node
+    world.classList.add('slowclouds');
+    setToday(next, true);
+    setTimeout(() => {
+      world.classList.remove('slowclouds');
+      hopParty(from, next, step);
+    }, CLOUD_MS + 250);
+  })();
+}
+
 // New day: the party skips over from the last day she saw to today in small hops, then today's clouds part.
 function hopParty(from, to, done) {
   const legs = [];
   for (let d = from; d < to; d++) legs.push([d, d + 1]);
-  const HOPS = 3, DUR = 620, PAUSE = 120, LAG = 170;
+  const HOPS = 4, DUR = 720, PAUSE = 110, LAG = 200;
   let li = 0;
   function leg() {
     if (li >= legs.length) { partyEls.forEach(el => { delete el.dataset.hop; el.style.transform = ''; }); if (done) done(); return; }
@@ -684,8 +710,9 @@ function hopParty(from, to, done) {
         const h = Math.min(HOPS - 1, Math.floor(e / (DUR + PAUSE)));
         const inHop = Math.min(1, (e - h * (DUR + PAUSE)) / DUR);
         const prog = Math.min(1, (h + inHop) / HOPS);
-        const lift = Math.sin(Math.PI * inHop) * 30;
-        const squash = inHop >= 1 || inHop < .08 ? .9 : 1;
+        const lift = Math.sin(Math.PI * inHop) * 38;
+        // squash on take-off and landing, stretch in the air: a soft up-down bounce
+        const squash = inHop >= 1 || inHop < .1 ? .84 : inHop > .3 && inHop < .7 ? 1.07 : 1;
         el.style.left = (s0.x + (s1.x - s0.x) * prog) + 'px';
         el.style.top = (s0.y + (s1.y - s0.y) * prog - lift) + 'px';
         el.style.transform = 'scale(' + (2 - squash) + ',' + squash + ') rotate(' + (Math.sin(Math.PI * 2 * inHop) * 7) + 'deg)';
@@ -801,7 +828,7 @@ document.getElementById('sClose').addEventListener('click', closeSheet);
 scrim.addEventListener('click', closeSheet);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
 document.getElementById('prev').addEventListener('click', () => setToday(today - 1, true));
-document.getElementById('next').addEventListener('click', () => setToday(today + 1, true));
+document.getElementById('next').addEventListener('click', () => advanceDays(today + 1));
 
 let lastW = 0;
 window.addEventListener('resize', () => { if (world.clientWidth !== lastW) { lastW = world.clientWidth; layout(); } });
@@ -2181,7 +2208,7 @@ const editor = (() => {
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!prev || prev >= REAL_DAY || still || document.body.classList.contains('cinema') || today !== REAL_DAY) return;
   setToday(prev, false);
-  setTimeout(() => hopParty(prev, REAL_DAY, () => { setToday(REAL_DAY, true); revealToday(150); }), 900);
+  setTimeout(() => advanceDays(REAL_DAY), 900);
 })();
 
 (function calendar() {
