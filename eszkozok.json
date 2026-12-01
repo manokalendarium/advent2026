@@ -23,7 +23,8 @@
     "phone",
     "speaker",
     "phonewait",
-    "phonebored"
+    "phonebored",
+    "breathless"
    ],
    "voice": "cornelia",
    "frame": "cornelia"

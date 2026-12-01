@@ -819,7 +819,7 @@ body.intromode #snow { display: none; }
       <details class="ed-adv" id="edAdv"><summary>További beállítások <span id="edAdvNote"></span></summary>
       <div class="ed-row"><label for="edMusic">Zene</label><select id="edMusic"></select><button type="button" class="ed-mini" id="edMusicPlay" aria-label="Zene meghallgatása">▶</button></div>
       <div class="ed-row"><label for="edAnim">Belépő mozdulat</label><select id="edAnim"><option value="auto">az érzelemből</option><option value="hop">ugrás</option><option value="shake">rázás</option><option value="none">nincs</option></select><button type="button" class="ed-mini" id="edAnimPlay" aria-label="Mozdulat lejátszása">▶</button></div>
-      <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
+      <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="liheg">lihegés</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
@@ -2542,7 +2542,7 @@ const intro = (() => {
 
 // ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
 const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
-const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel' };
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel', breathless: 'kifulladt' };
 let CHARS = {};
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); });
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
@@ -2692,7 +2692,8 @@ const vn = (() => {
     thinking: [0, 0, -3, 1, 0, 0, 0, 0, 0], moved: [10, 4, -1, 1.02, 0, 0, 6, 1, .5], determined: [0, 6, 0, 1.03, 0, 0, 8, 1, .25],
     smug: [-6, 4, 2, 1.02, 0, 0, 0, 0, 0], shush: [10, 2, 0, 1.02, 0, 0, 0, 0, 0], confused: [-6, 0, 4, 1, 0, 0, 0, 0, 0],
     phone: [0, 4, 0, 1.01, 0, 0, 8, 1, .3], speaker: [0, 2, 0, 1.01, 0, 0, 6, 1, .3], ringing: [0, 0, 0, 1, 14, .35, 0, 0, 0], ringing2: [0, 0, 0, 1, 14, .35, 0, 0, 0],
-    phonelaugh: [0, 6, 0, 1.02, 0, 0, 10, 3, .6], phoneworried: [0, -8, 0, .99, 2, .4, 0, 0, 0]
+    phonelaugh: [0, 6, 0, 1.02, 0, 0, 10, 3, .6], phoneworried: [0, -8, 0, .99, 2, .4, 0, 0, 0],
+    breathless: [0, -10, 0, 1, 0, 0, 0, 0, 0]
   };
   const SPECIAL = { hop: [0, 0, 0, 1, 0, 0, 16, 1, .3], shake: [0, 0, 0, 1, 14, .35, 0, 0, 0] };
   // Continuous idle motion while an emotion is on screen: [dx, dy, tilt, scale] in game units.
@@ -2708,9 +2709,10 @@ const vn = (() => {
     sohajt: t => [0, Math.sin(t * TAU * .25) * 2.2 - 1, 0, Math.sin(t * TAU * .25) * .006],
     feszeng: t => [Math.sin(t * TAU * .6) * 2.2, Math.abs(Math.sin(t * TAU * .6)) * 1.2, 0, 0],
     lelegzik: t => [0, 0, 0, Math.sin(t * TAU * .3) * .005],
+    liheg: t => [0, Math.abs(Math.sin(t * TAU * .9)) * 3.2, 0, Math.sin(t * TAU * 1.8) * .009],   // panting after a run
     nincs: () => [0, 0, 0, 0]
   };
-  const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg', ringing2: 'remeg', phonelaugh: 'ugral', phoneworried: 'remeg_halk' };
+  const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg', ringing2: 'remeg', phonelaugh: 'ugral', phoneworried: 'remeg_halk', breathless: 'liheg' };
   window.vnMotion = { MOODS, SPECIAL, LOOPS, EMO_LOOP };
 
   const mk = id => { const el = document.getElementById(id); return { el, face: el.querySelector('.face'), key: '', mood: null, fx: null, start: -9, ox: 0, oy: 0, tilt: 0, sc: 1, loop: 'lelegzik', phase: Math.random() * 10 }; };
