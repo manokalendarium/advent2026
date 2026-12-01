@@ -44,9 +44,9 @@
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
-     "e": "thinking"
+     "e": "phone"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
     "right": {
      "c": "barkley-telefon",
@@ -54,6 +54,22 @@
     },
     "sp": "right",
     "text": "Szia Dóri! Itt Mr. Barkley."
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "loop": "ugral",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Mr Barkley! Jó reggelt!"
    },
    {
     "anim": "auto",
@@ -89,6 +105,22 @@
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "ring",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Hogy telnek a napjai, Mr. Barkley?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
      "e": "neutral"
     },
     "loop": "nincs",
@@ -98,7 +130,7 @@
      "e": "neutral"
     },
     "sp": "right",
-    "text": "Szia Dóri! Minden rendben, elkelt az utolsó csiga is. Szép munka!"
+    "text": "Végre van egy kis nyugalom, elkelt az utolsó csiga is. Szép munka!"
    },
    {
     "anim": "auto",
@@ -121,22 +153,6 @@
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
-     "e": "neutral"
-    },
-    "loop": "nincs",
-    "music": "",
-    "right": {
-     "c": "barkley-telefon",
-     "e": "neutral"
-    },
-    "sp": "left",
-    "text": "Igen, minden rendben. Képzelje, leesett az első porcukorhó!"
-   },
-   {
-    "anim": "auto",
-    "bg": "hatter/tesztafalu_kunyho",
-    "left": {
-     "c": "cornelia-teli",
      "e": "pleased"
     },
     "loop": "nincs",
@@ -153,6 +169,22 @@
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Igen, minden rendben. Képzelje, leesett az első porcukorhó!"
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
      "e": "laughing"
     },
     "loop": "remeg_halk",
@@ -165,7 +197,119 @@
     "text": "Egy kicsit hideg van, de legalább tudunk menni szánkózni!"
    },
    {
-    "anim": "auto",
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Ez szuperül hangzik! És voltatok már?"
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "loop": "feszeng",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Még nem."
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Mindenki azt mondja, hogy a szánkózás gyerekes, és nem szórakoztató."
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Pedig nagyon is szórakoztató."
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Majd meglátják, úgyis ráveszem őket."
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Teddyt már valamennyire sikerült is"
+   },
+   {
+    "anim": "none",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Igen, Teddy mindig vevő az ilyenekre."
+   },
+   {
+    "anim": "none",
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
@@ -177,15 +321,415 @@
      "c": "barkley-telefon",
      "e": "neutral"
     },
-    "sp": "left",
-    "text": "Minek köszönhetem a hívását?"
+    "sp": "right",
+    "text": "Mondd, Mami jól van? Nem fáradt el nagyon?"
    },
    {
     "anim": "auto",
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "lebeg",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
      "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Persze, soha jobban! Szeretne beszélni vele?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "lebeg",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Hogyne! Ott van ő is?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "lebeg",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Igen!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "loop": "remeg_eros",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "MAMI!!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "..."
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "laughing"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Kisunokám, itt állok az asztal másik végén, nem kell ordítani, ennyire még nem vagyok süket."
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Jaj, ne haragudj, nem láttalak a tésztamakettedtől, amit a palotáról mintázol!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Valaki keres telefonon."
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Kezit csókolom, drága Mami!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Hogy tetszik lenni?"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "surprised"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Mr. Barkley?"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "De rég hallottam a hangját!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Egyben vagyok még, köszönöm a kérdését!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Ön jól van? Tudott pihenni egy keveset?"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Csak egy keveset, de épp elég volt."
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Már készülök a karácsonyi szezonra!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Hát arra már mi is!"
+   },
+   {
+    "anim": "hop",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "A bejglikhez sok tészta kell, muszáj lassan elkezdenünk az előkészítést."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Nos, igen."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Ami azt illeti..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Ugye nem?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "sheepish"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Bocsánat, nekem muszáj visszamennem folytatni a makettet."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Jó volt hallani, Mr. Barkley. Minden jót!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Minden jót, Mami, tessék vigyázni magára!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Szóval?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
     },
     "loop": "nincs",
     "music": "",
@@ -226,7 +770,7 @@
      "e": "neutral"
     },
     "sp": "right",
-    "text": "Mivel idén ennyire sikeres volt a kombinált csiga, ezért arra gondoltam, hogy mi lenne, ha..."
+    "text": "Mivel idén ennyire sikeres volt a kombinált csiga, ezért arra gondoltam, mi lenne, ha..."
    },
    {
     "anim": "auto",
@@ -242,7 +786,55 @@
      "e": "neutral"
     },
     "sp": "right",
-    "text": "... a karácsonyi szezonra is összedobnánk egy kombinált sütit?"
+    "text": "... a karácsonyi szezonra is összedobnánk valami újat?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "ugral",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Ez fantasztikus ötlet, Mr. Barkley!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Például egy almás-kakaós-karamellás-sütőtökfűszeres-fahéjas mézeskalácsot?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Nem is rossz ötlet!"
    }
   ],
   "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",

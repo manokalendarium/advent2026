@@ -274,6 +274,13 @@ body.intromode #snow { display: none; }
 .vn-text .rest { visibility: hidden; }
 .vn-plate { position: absolute; top: -52px; left: -12px; padding: 1px 14px 2px; border: 10px solid transparent; border-image: url(ui/dlg_nameplate.png) 8 fill / 16px stretch; font-family: var(--f-sc); font-weight: 700; font-size: 16px; letter-spacing: .05em; color: var(--speaker); white-space: nowrap; image-rendering: pixelated; }
 .vn-plate.right { left: auto; right: -12px; }
+/* Character frames are 272x72 nine-slices with 24 px side / 20 px top-bottom borders (as in the game),
+   drawn at --fpx screen pixels per source pixel; the text sits ~10 source px inside the frame. */
+.vn-box.framed { border-width: calc(var(--fpx, 2px) * 20) calc(var(--fpx, 2px) * 24); border-image-slice: 20 24 fill; border-image-width: calc(var(--fpx, 2px) * 20) calc(var(--fpx, 2px) * 24); }
+.vn-box.framed .vn-text { margin: calc(var(--fpx, 2px) * 1) calc(var(--fpx, 2px) * 6) calc(var(--fpx, 2px) * 1); }
+.vn-box.framed .vn-plate { top: calc(var(--fpx, 2px) * -20 - 30px); left: calc(var(--fpx, 2px) * -24 + 10px); }
+.vn-box.framed .vn-plate.right { left: auto; right: calc(var(--fpx, 2px) * -24 + 10px); }
+.vn-box.framed .vn-arrow { right: calc(var(--fpx, 2px) * -12); bottom: calc(var(--fpx, 2px) * -10); }
 .vn-plate:empty { display: none; }
 .vn-arrow { position: absolute; right: -14px; bottom: -16px; width: 22px; height: 14px; image-rendering: pixelated; opacity: 0; animation: vnArrow 1s ease-in-out infinite; }
 .vn-arrow.on { opacity: 1; }
@@ -1660,8 +1667,9 @@ const vn = (() => {
 
   function measure() {
     const W = root.clientWidth, H = root.clientHeight;
-    const size = Math.max(17, Math.min(26, Math.round(H * .029)));
+    const size = Math.max(16, Math.min(26, Math.round(Math.min(H * .029, W * .05))));
     root.style.setProperty('--vn-size', size + 'px');
+    root.style.setProperty('--fpx', Math.max(1.4, Math.min(4.2, H * .0042, W * .0038)).toFixed(2) + 'px');
     const boxH = box.offsetHeight || 150;
     const ph = Math.min(H - 70, H * .7, W * .76 * 176 / 128);
     const pw = ph * 128 / 176;
@@ -1778,6 +1786,7 @@ const vn = (() => {
     plate.classList.toggle('right', sp === 'right');
     box.style.borderImageSource = 'url(ui/' + (frame ? 'frame_' + frame : 'dlg_box') + '.png)';
     box.classList.toggle('plain', !frame);
+    box.classList.toggle('framed', !!frame);
     kit.voice(voiceKey);
     text = (st.text || '').split('{name}').join(PLAYER_NAME);
     typed = 0; blipCount = 0; pitch = 1; typing = true;
