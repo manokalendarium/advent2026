@@ -164,6 +164,45 @@ body.cinema .edit-open { display: none; }
 body:not(.can-edit) .skip { display: none !important; }
 .map-fade { position: fixed; inset: 0; z-index: 39; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
 .map-fade.on { opacity: 1; transition: none; }
+.phone-btn { position: fixed; z-index: 16; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; border-radius: 50%; border: 3px solid var(--icing); background: radial-gradient(circle at 35% 30%, #3b4f82, var(--night)); color: var(--gold); display: grid; place-items: center; box-shadow: 0 6px 16px rgba(27, 39, 66, .45); cursor: pointer; }
+.phone-btn svg { width: 26px; height: 26px; }
+body.has-demo .phone-btn { bottom: calc(78px + env(safe-area-inset-bottom, 0px)); }
+body.cinema .phone-btn, body.routing .phone-btn { display: none; }
+.phone { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 14px; background: rgba(14, 20, 38, .55); animation: tipIn .3s ease; }
+.phone[hidden] { display: none; }
+.ph-body { position: relative; width: min(340px, 100%); height: min(640px, calc(100dvh - 28px)); border-radius: 38px; border: 10px solid #4a2a1a; box-shadow: inset 0 0 0 2px #f6e7cf, 0 14px 40px rgba(0, 0, 0, .5); background: linear-gradient(170deg, #26365e, #1b2742 55%, #3a2a4a); color: var(--icing); overflow: hidden; display: flex; flex-direction: column; animation: tipPop .35s cubic-bezier(.3, 1.3, .5, 1); }
+.ph-status { display: flex; justify-content: space-between; padding: 10px 20px 4px; font: 700 13px/1 var(--f-body); opacity: .9; }
+.ph-home { flex: 1; position: relative; padding: 26px 18px; }
+.ph-apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 10px; }
+.ph-app-ic { border: 0; background: none; color: var(--icing); display: grid; justify-items: center; gap: 6px; font: 600 12px/1.1 var(--f-body); cursor: pointer; }
+.ph-app-ic .ic { width: 60px; height: 60px; border-radius: 16px; display: grid; place-items: center; font-style: normal; font-size: 28px; box-shadow: 0 3px 0 rgba(0, 0, 0, .25); }
+.ph-app-ic .ic svg { width: 30px; height: 30px; }
+.ic.tel { background: linear-gradient(#6fd17e, #33a14c); color: #fff; }
+.ic.msg { background: linear-gradient(#6fb6ff, #2f7be0); }
+.ic.bake { background: linear-gradient(135deg, #f7b26a, #e2487a 55%, #8f4bd8); }
+.ph-app-ic.soon { opacity: .55; }
+.ph-toast { position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%); padding: 8px 14px; border-radius: 999px; background: rgba(0, 0, 0, .55); font-size: 13px; }
+.ph-toast[hidden] { display: none; }
+.ph-screen { flex: 1; min-height: 0; display: flex; flex-direction: column; background: #fffaf1; color: var(--ink); }
+.ph-screen[hidden] { display: none; }
+.ph-head { display: flex; align-items: center; gap: 6px; padding: 10px 12px 6px; }
+.ph-head b { font-family: var(--f-display); font-size: 22px; }
+.ph-back { border: 0; background: none; font: 700 30px/1 var(--f-body); color: var(--berry); width: 34px; cursor: pointer; }
+.ph-tabs { display: grid; grid-template-columns: 1fr 1fr; margin: 0 12px 6px; border-radius: 10px; overflow: hidden; border: 1px solid #e3d5b8; }
+.ph-tabs button { border: 0; background: #fffaf1; padding: 8px; font: 700 13px/1 var(--f-body); cursor: pointer; }
+.ph-tabs button[aria-pressed="true"] { background: var(--night); color: var(--icing); }
+.ph-list { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 0 8px 50px; }
+.ph-row { width: 100%; display: flex; align-items: center; gap: 12px; padding: 8px; border: 0; border-bottom: 1px solid #efe3cb; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.ph-row .nm { flex: 1; min-width: 0; font-weight: 700; font-size: 15px; }
+.ph-row .sub { display: block; font-weight: 600; font-size: 12px; color: var(--muted); }
+.ph-row .sub.miss { color: var(--berry); }
+.ph-row .go { color: #33a14c; font-size: 18px; }
+.ph-av { position: relative; flex: none; width: 46px; height: 46px; border-radius: 50%; overflow: hidden; background: #e9dcc4; border: 2px solid #e3d5b8; }
+.ph-av .pface { position: absolute; width: 92px; height: 126px; left: -23px; top: -6px; }
+.ph-empty { padding: 24px 12px; text-align: center; color: var(--muted); font-size: 14px; }
+.ph-homebar { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); width: 120px; height: 18px; border: 0; background: none; cursor: pointer; }
+.ph-homebar::after { content: ""; position: absolute; left: 10px; right: 10px; top: 7px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .8); }
+.ph-screen ~ .ph-homebar::after { background: rgba(0, 0, 0, .35); }
 .tip { position: fixed; inset: 0; z-index: 48; display: grid; place-items: center; padding: 20px; background: rgba(27, 39, 66, .55); animation: tipIn .5s ease; }
 .tip[hidden] { display: none; }
 .tip-card { width: min(380px, 100%); padding: 22px 20px 18px; border-radius: 18px; background: #fffaf1; color: var(--ink); box-shadow: 0 10px 30px rgba(27, 39, 66, .45); text-align: center; display: grid; gap: 10px; animation: tipPop .45s cubic-bezier(.3, 1.4, .5, 1); }
@@ -306,6 +345,20 @@ body.intromode #snow { display: none; }
 /* Character frames are 272x72 nine-slices with 24 px side / 20 px top-bottom borders (as in the game),
    drawn at --fpx screen pixels per source pixel; the text sits ~10 source px inside the frame. */
 /* The plain box (narrator, Mr. Barkley, phones) gets the same border and text inset, so every box is the same size. */
+/* Phone call: the screen split by a glowing zigzag; Dóri's place on the left, the callee's (dark until answered) on the right. */
+.vn-split { position: absolute; inset: 0; z-index: 1; display: none; }
+.vn.calling .vn-split { display: block; }
+.vn.calling .vn-bg { opacity: 0 !important; }
+.sp-l, .sp-r { position: absolute; inset: 0; background: #141d35 center / cover no-repeat; image-rendering: pixelated; }
+.sp-l { clip-path: polygon(0 0, 50% 0, 44% 14%, 55% 30%, 45% 48%, 56% 64%, 46% 82%, 52% 100%, 0 100%); }
+.sp-r { clip-path: polygon(50% 0, 100% 0, 100% 100%, 52% 100%, 46% 82%, 56% 64%, 45% 48%, 55% 30%, 44% 14%); background-color: #0c1226; filter: brightness(.25); transition: filter .7s ease; }
+.vn.answered .sp-r { filter: none; }
+.sp-bolt { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; filter: drop-shadow(0 0 6px #f0b94a) drop-shadow(0 0 2px #fff); }
+.vn.calling:not(.answered) .sp-bolt { animation: boltPulse .9s ease-in-out infinite; }
+@keyframes boltPulse { 50% { opacity: .45; } }
+.vn-hang { position: absolute; z-index: 6; left: 50%; top: 18%; transform: translateX(-50%); width: 64px; height: 64px; border-radius: 50%; border: 3px solid #fff; background: #d9363e; color: #fff; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .45); cursor: pointer; }
+.vn-hang[hidden] { display: none; }
+.vn-hang svg { width: 32px; height: 32px; }
 .vn-box.plain { border-width: calc(var(--fpx, 2px) * 20) calc(var(--fpx, 2px) * 24); border-image-slice: 16 fill; border-image-width: calc(var(--fpx, 2px) * 20) calc(var(--fpx, 2px) * 24); }
 .vn-box.plain .vn-text { margin: calc(var(--fpx, 2px) * 1) calc(var(--fpx, 2px) * 6) calc(var(--fpx, 2px) * 1); }
 .vn-box.plain .vn-plate { top: calc(var(--fpx, 2px) * -20 - 30px); left: calc(var(--fpx, 2px) * -24 + 10px); }
@@ -391,6 +444,19 @@ body.intromode #snow { display: none; }
 .ed-tip-top b { flex: 1; font-size: 12px; color: var(--muted); }
 .ed-tip-top button { width: 30px; height: 30px; border: 0; border-radius: 8px; background: #efe3cb; cursor: pointer; font-weight: 700; }
 .ed-tip-top button.arm { width: auto; padding: 0 8px; background: var(--berry); color: var(--icing); }
+.ed-calls { display: grid; gap: 6px; }
+.ed-callrow { display: flex; align-items: center; gap: 8px; padding: 6px; border: 1px solid #e3d5b8; border-radius: 10px; background: #fffaf1; cursor: pointer; }
+.ed-callrow .nm { flex: 1; min-width: 0; font-weight: 700; font-size: 14px; }
+.ed-callrow .nm small { display: block; font-weight: 600; color: var(--muted); }
+.ed-callrow button { width: 32px; height: 32px; border: 0; border-radius: 8px; background: #efe3cb; cursor: pointer; font-weight: 700; }
+.ed-callrow button.arm { width: auto; padding: 0 8px; background: var(--berry); color: var(--icing); }
+.ed-callbar { display: grid; gap: 8px; padding: 10px; border-radius: 12px; background: #e9f3ea; border: 2px solid #8fc79a; }
+.ed-callbar[hidden] { display: none; }
+.ed-callbar b { font-family: var(--f-display); font-size: 18px; }
+.ed-callbar input[type=time] { border: 1px solid #cdb994; border-radius: 8px; padding: 6px; background: #fffaf1; }
+.ed-check { display: inline-flex; gap: 6px; align-items: center; font-size: 13px !important; color: var(--ink) !important; }
+.ed-bgthumb { width: 86px; height: 48px; border: 2px solid #cdb994; border-radius: 8px; background: #222 center / cover no-repeat; image-rendering: pixelated; cursor: pointer; color: #fff; font-size: 11px; font-weight: 700; }
+.ed.calling .ed-meta { display: none; }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -439,6 +505,26 @@ body.intromode #snow { display: none; }
 
 <canvas id="snow" aria-hidden="true"></canvas>
 <div class="map-fade on" id="mapFade" aria-hidden="true"></div>
+<button type="button" class="phone-btn" id="phoneBtn" aria-label="Telefon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></button>
+<div class="phone" id="phone" hidden>
+  <div class="ph-body" role="dialog" aria-modal="true" aria-label="Telefon">
+    <div class="ph-status"><span id="phClock">12:00</span><span>▮▮▮ ◔</span></div>
+    <div class="ph-home" id="phHome">
+      <div class="ph-apps">
+        <button type="button" class="ph-app-ic" data-app="tel"><i class="ic tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></i><span>Telefon</span></button>
+        <button type="button" class="ph-app-ic soon" data-app="msg"><i class="ic msg">💬</i><span>Üzenetek</span></button>
+        <button type="button" class="ph-app-ic soon" data-app="bake"><i class="ic bake">📷</i><span>Bakestagram</span></button>
+      </div>
+      <div class="ph-toast" id="phToast" hidden>Hamarosan…</div>
+    </div>
+    <div class="ph-screen" id="phTel" hidden>
+      <div class="ph-head"><button type="button" class="ph-back" id="phBack" aria-label="Vissza">‹</button><b>Telefon</b></div>
+      <div class="ph-tabs"><button type="button" data-tab="contacts" aria-pressed="true">Névjegyek</button><button type="button" data-tab="recent" aria-pressed="false">Legutóbbiak</button></div>
+      <div class="ph-list" id="phList"></div>
+    </div>
+    <button type="button" class="ph-homebar" id="phHomeBar" aria-label="Kezdőképernyő / bezárás"></button>
+  </div>
+</div>
 <div class="tip" id="tip" hidden role="dialog" aria-modal="true" aria-labelledby="tipTitle">
   <div class="tip-card">
     <div class="tip-dots" id="tipDots"></div>
@@ -502,6 +588,8 @@ body.intromode #snow { display: none; }
   <div class="vn-bg" id="vnBg2"></div>
   <div class="vn-por gone" id="vnL"><div class="face"></div></div>
   <div class="vn-por gone" id="vnR"><div class="face"></div></div>
+  <div class="vn-split" id="vnSplit"><div class="sp-l"></div><div class="sp-r"></div><svg class="sp-bolt" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="50,0 44,14 55,30 45,48 56,64 46,82 52,100" fill="none" stroke="#ffe29a" stroke-width="5" vector-effect="non-scaling-stroke" stroke-linejoin="miter"/></svg></div>
+  <button type="button" class="vn-hang" id="vnHang" hidden aria-label="Hívás bontása"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 9c-3.3 0-6.3 1-8.7 2.6a1.2 1.2 0 0 0-.4 1.6l1.6 2.6a1.2 1.2 0 0 0 1.5.5l2.6-1.2a1.2 1.2 0 0 0 .7-1.1V12a12.6 12.6 0 0 1 5.4 0v2c0 .5.3.9.7 1.1l2.6 1.2a1.2 1.2 0 0 0 1.5-.5l1.6-2.6a1.2 1.2 0 0 0-.4-1.6A15.5 15.5 0 0 0 12 9z" fill="currentColor"/></svg></button>
   <div class="vn-box" id="vnBox" aria-live="polite">
     <div class="vn-plate" id="vnPlate"></div>
     <p class="vn-text"><span id="vnTyped"></span><span class="rest" id="vnRest"></span></p>
@@ -530,6 +618,11 @@ body.intromode #snow { display: none; }
           <textarea id="edSeenDesc" rows="2" placeholder="Leírás, ha már látta (üresen: ugyanaz)" aria-label="Leírás, ha már látta"></textarea>
           <input id="edSeenBtn" placeholder="Gomb szövege, ha már látta (üresen: Újranézem)" aria-label="Gomb szövege, ha már látta">
         </details>
+        <details class="ed-seen" id="edCallsBox"><summary>Hívások aznap (<span id="edCallsCount">0</span>)</summary>
+          <div class="ed-calls" id="edCalls"></div>
+          <div class="ed-row"><button type="button" class="ed-btn" id="edCallAdd">+ Új hívás</button></div>
+          <div class="ed-hint">Dóri a térképi telefonról hívhatja őket. Csak a mai nap hívásai élnek, egyszer játszódnak le, és Dóri nem látja, ki mikor elérhető.</div>
+        </details>
         <details class="ed-seen" id="edTipsBox"><summary>Magyarázó ablakok a nap végén (<span id="edTipsCount">0</span>)</summary>
           <div class="ed-tips" id="edTips"></div>
           <div class="ed-row"><button type="button" class="ed-btn" id="edTipAdd">+ Új ablak</button><button type="button" class="ed-btn ghost" id="edTipPreview">▶ Előnézet</button></div>
@@ -537,6 +630,14 @@ body.intromode #snow { display: none; }
         </details>
         <div class="ed-row"><label for="edDayMusic">A nap zenéje</label><select id="edDayMusic"></select><button type="button" class="ed-mini" id="edDayMusicPlay" aria-label="A nap zenéjének meghallgatása">▶</button></div>
         <div class="ed-status" id="edStatus"></div>
+      </div>
+      <div class="ed-callbar" id="edCallBar" hidden>
+        <div class="ed-row"><button type="button" class="ed-btn" id="edCallBack">← vissza a naphoz</button><b id="edCallTitle">Hívás</b></div>
+        <div class="ed-row"><label>Ki?</label><button type="button" class="ed-picbtn" id="edCallWho" aria-label="Kit lehet hívni"></button>
+          <label for="edCallFrom">Felveszi</label><input type="time" id="edCallFrom" aria-label="ettől"><span>–</span><input type="time" id="edCallTo" aria-label="eddig"><span class="ed-hint">(üresen: egész nap)</span></div>
+        <div class="ed-row"><label for="edCallDelay">Felvétel</label><select id="edCallDelay"></select>
+          <label class="ed-check"><input type="checkbox" id="edCallAfter"> Csak ha már megnézte a mai napot</label></div>
+        <div class="ed-row"><label>Hívott háttere</label><button type="button" class="ed-bgthumb" id="edCallBg"></button><label>Dóri háttere</label><button type="button" class="ed-bgthumb" id="edCallMyBg"></button></div>
       </div>
       <div class="ed-list" id="edList"></div>
     </div>
@@ -1146,11 +1247,67 @@ async function seenDoc() {
   return id ? db.doc('data/users/' + id + '/allapot') : null;
 }
 const STATE_KEY = 'advent_allapot';
-const viewer = { introSeen: false, latott: [], lastDay: 0, tipsSeen: [] };
-try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; if (Array.isArray(v.tipsSeen)) viewer.tipsSeen = v.tipsSeen; } catch (e) {}
+const viewer = { introSeen: false, latott: [], lastDay: 0, tipsSeen: [], calls: [], callLog: [] };
+try { const v = JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); if (v.introSeen) viewer.introSeen = true; if (Array.isArray(v.latott)) viewer.latott = v.latott; if (v.lastDay) viewer.lastDay = +v.lastDay; if (Array.isArray(v.tipsSeen)) viewer.tipsSeen = v.tipsSeen; if (Array.isArray(v.calls)) viewer.calls = v.calls; if (Array.isArray(v.callLog)) viewer.callLog = v.callLog; } catch (e) {}
 function saveViewer() {
   try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {}
-  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay, tipsSeen: viewer.tipsSeen })).catch(() => {});
+  seenDoc().then(ref => ref && ref.set({ introSeen: viewer.introSeen, latott: viewer.latott, lastDay: viewer.lastDay, tipsSeen: viewer.tipsSeen, calls: viewer.calls, callLog: viewer.callLog })).catch(() => {});
+}
+
+// ---- Phone calls (see tervek/2026-12-01-telefon-hivas-design.md) ----
+// Who is in the phone's contact list. Dóri herself is the caller, so she isn't in it.
+const CONTACTS = ['agnes-teli', 'casimir-teli', 'caroline-teli', 'teddy-teli', 'cinnabelle-teli', 'mami', 'barkley-telefon'];
+// "" from/to means all day; a window like 22:00–02:00 wraps past midnight.
+function inWindow(from, to, hhmm) {
+  if (!from && !to) return true;
+  const m = s => { const [h, mi] = String(s).split(':').map(Number); return h * 60 + (mi || 0); };
+  const t = m(hhmm), a = from ? m(from) : 0, b = to ? m(to) : 24 * 60 - 1;
+  return a <= b ? t >= a && t <= b : t >= a || t <= b;
+}
+function callKey(day, call) { return day + ':' + call.id; }
+// The call that answers when Dóri rings `c` right now: today's, in its time window, not played yet,
+// and (unless the call says otherwise) only once she has watched today's story. Hidden from her.
+function findCall(c, now) {
+  now = now || new Date();
+  const d = REAL_DAY;
+  const day = window.dayStore && dayStore.day(d);
+  const calls = day && Array.isArray(day.calls) ? day.calls : [];
+  const hhmm = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+  for (const call of calls) {
+    if (!call || call.c !== c) continue;
+    if (!inWindow(call.from || '', call.to || '', hhmm)) continue;
+    if (call.afterDay !== false && !isWatched(d)) continue;
+    if (viewer.calls.includes(callKey(d, call))) continue;
+    return { day: d, call };
+  }
+  return null;
+}
+function markCallPlayed(day, call) {
+  const k = callKey(day, call);
+  if (!viewer.calls.includes(k)) { viewer.calls.push(k); saveViewer(); }
+}
+function logCall(entry) {
+  viewer.callLog.unshift(Object.assign({ at: new Date().toISOString() }, entry));
+  viewer.callLog = viewer.callLog.slice(0, 30);
+  saveViewer();
+}
+// US busy signal, quick: 480 + 620 Hz beeps, about 1.5 s. Returns a handle to cut it short.
+function playBusy() {
+  const a = typeof intro !== 'undefined' && intro.kit ? intro.kit.audioContext() : null;
+  if (!a) return { stop() {} };
+  if (a.state === 'suspended') a.resume();
+  const g = a.createGain();
+  g.gain.value = 0;
+  g.connect(a.destination);
+  const oscs = [480, 620].map(f => { const o = a.createOscillator(); o.frequency.value = f; o.connect(g); o.start(); return o; });
+  const t0 = a.currentTime + .05;
+  for (let i = 0; i < 4; i++) {
+    g.gain.setValueAtTime(.12, t0 + i * .38);
+    g.gain.setValueAtTime(0, t0 + i * .38 + .19);
+  }
+  const end = t0 + 4 * .38;
+  oscs.forEach(o => o.stop(end));
+  return { stop() { try { g.gain.cancelScheduledValues(0); g.gain.value = 0; oscs.forEach(o => o.stop()); } catch (e) {} } };
 }
 // Days she has watched to the end: the map card then shows the "already seen" title, text and button.
 function isWatched(d) { return viewer.latott.includes(d); }
@@ -1166,6 +1323,8 @@ async function seenInDb() {
     if (v.lastDay && +v.lastDay > viewer.lastDay) { viewer.lastDay = +v.lastDay; changed = true; }
     (Array.isArray(v.tipsSeen) ? v.tipsSeen : []).forEach(d => { if (!viewer.tipsSeen.includes(d)) { viewer.tipsSeen.push(d); changed = true; } });
     (Array.isArray(v.latott) ? v.latott : []).forEach(d => { if (!isWatched(d)) { viewer.latott.push(d); changed = true; } });
+    (Array.isArray(v.calls) ? v.calls : []).forEach(k => { if (!viewer.calls.includes(k)) { viewer.calls.push(k); changed = true; } });
+    if (Array.isArray(v.callLog) && v.callLog.length > viewer.callLog.length) { viewer.callLog = v.callLog.slice(0, 30); changed = true; }
     if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} paintNodes(); }
     return viewer.introSeen;
   } catch (e) { return false; }
@@ -1895,7 +2054,7 @@ const vn = (() => {
       lineDelay = 1.5;
     }
     box.style.visibility = '';
-    setBg(st.bg || '');
+    if (!callMode) setBg(st.bg || '');
     if (st.music) kit.playMusic(st.music);
     const sp = st.sp || 'left';
     const narr = sp === 'narr';
@@ -1989,10 +2148,10 @@ const vn = (() => {
     box.style.visibility = '';
     root.hidden = true;
     kit.stopMusic(1.2);
-    const cb = onEnd;
+    const cb = onEnd, wasCall = callMode;
     onEnd = null;
     if (cb) cb();
-    if (!document.body.classList.contains('cinema') && document.getElementById('ed').hidden) mapFadeIn(showPendingTips);
+    if (!wasCall && !document.body.classList.contains('cinema') && document.getElementById('ed').hidden) mapFadeIn(showPendingTips);
   }
 
   // Must be called from a tap (iOS audio unlock happens synchronously here).
@@ -2000,16 +2159,18 @@ const vn = (() => {
     for (let j = from || 0; j >= 0; j--) if (list[j] && list[j].music) return list[j].music;
     return dayMusic || '';
   }
-  function play(list, done, from, dayMusic) {
+  function play(list, done, from, dayMusic, keepScene) {
     const start = startMusic(list, from, dayMusic);
     kit.prime([...new Set(list.map(s => s.music).concat(start))].filter(m => m && m !== 'csend'));
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     root.hidden = false;
-    curBg = null;
-    bgs.forEach(b => { b.style.opacity = 0; b.style.backgroundImage = 'none'; });
-    for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
+    if (!keepScene) {
+      curBg = null;
+      bgs.forEach(b => { b.style.opacity = 0; b.style.backgroundImage = 'none'; });
+      for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
+    }
     plate.textContent = ''; typedEl.textContent = ''; restEl.textContent = '';
     list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = 'por/' + p.c + '.png'; }); if (s.bg) new Image().src = s.bg + '.png'; });
     ASSETS.then(a => {
@@ -2022,13 +2183,116 @@ const vn = (() => {
     });
   }
 
-  root.addEventListener('click', e => { if (!e.target.closest('.skip')) advance(); });
-  document.getElementById('vnSkip').addEventListener('click', e => { e.stopPropagation(); finish(); });
-  document.addEventListener('keydown', e => { if (!root.hidden && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); advance(); } });
+  root.addEventListener('click', e => { if (e.target.closest('.skip') || e.target.closest('.vn-hang')) return; if (callMode && cs && !cs.answered) return; advance(); });
+  document.getElementById('vnSkip').addEventListener('click', e => { e.stopPropagation(); if (cs && !cs.answered) { endCall(false); return; } finish(); });
+  document.addEventListener('keydown', e => { if (!root.hidden && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); if (callMode && cs && !cs.answered) return; advance(); } });
   window.addEventListener('resize', () => { if (!root.hidden) measure(); });
-  return { play, portraitSrc, startMusic };
+  // ---- phone call mode ----
+  const split = document.getElementById('vnSplit');
+  const hang = document.getElementById('vnHang');
+  let callMode = false, cs = null;   // cs: { ring, busy, timer, end, answered, opts }
+  function stopCallSounds() {
+    if (!cs) return;
+    clearTimeout(cs.timer); clearTimeout(cs.end); clearTimeout(cs.start);
+    if (cs.ring) { cs.ring.pause(); cs.ring.currentTime = 0; }
+    if (cs.busy) cs.busy.stop();
+  }
+  function endCall(answered) {
+    if (!cs) return;
+    const o = cs.opts;
+    stopCallSounds();
+    cs = null;
+    callMode = false;
+    root.classList.remove('calling', 'answered');
+    hang.hidden = true;
+    cancelAnimationFrame(raf);
+    root.hidden = true;
+    if (!o.replay) {
+      if (answered && o.call) { markCallPlayed(o.day, o.call); logCall({ c: o.c, day: o.day, id: o.call.id, answered: true }); }
+      else logCall({ c: o.c, day: REAL_DAY, id: null, answered: false });
+    }
+    if (o.onEnd) o.onEnd(answered);
+    else if (typeof phone !== 'undefined') phone.open('tel');
+  }
+  // Ring `opts.c`. With opts.call it picks up after call.delay seconds and plays call.steps; without one it
+  // rings for 8 s and then gives the busy signal. Must start from a tap (iOS audio).
+  function call(opts) {
+    if (cs) endCall(false);
+    kit.prime([]);
+    kit.stopMusic(.3);
+    const cl = opts.call || null;
+    cs = { opts, ring: null, busy: null, timer: 0, end: 0, start: 0, answered: false };
+    callMode = true;
+    steps = []; i = -1; onEnd = null; typing = false;
+    root.classList.add('calling');
+    root.classList.remove('answered');
+    root.hidden = false;
+    curBg = null;
+    for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
+    const url = id => id ? 'url("' + id + '.png")' : 'none';
+    split.querySelector('.sp-l').style.backgroundImage = url((cl && cl.myBg) || 'hatter/tesztafalu_kunyho');
+    split.querySelector('.sp-r').style.backgroundImage = url(cl && cl.bg);
+    plate.textContent = '';
+    box.style.borderImageSource = 'url(ui/dlg_box.png)';
+    box.classList.add('plain'); box.classList.remove('framed');
+    const who = ((CHARS[opts.c] && CHARS[opts.c].name) || opts.c).split('{name}').join(PLAYER_NAME);
+    typedEl.textContent = 'Hívás: ' + who + '…';
+    restEl.textContent = '';
+    arrow.classList.remove('on');
+    hang.hidden = false;
+    const ring = new Audio('audio/sfx_kicsenges.mp3');
+    ring.loop = true;
+    ring.play().catch(() => {});
+    cs.ring = ring;
+    ASSETS.then(a => {
+      chars = Object.fromEntries(a.chars.map(c => [c.id, c]));
+      measure();
+      setSide('left', { c: 'cornelia-teli', e: 'phone' }, true, false);
+      setSide('right', null, false, true);
+      lastT = performance.now() / 1000;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(tick);
+    });
+    const mine = cs;
+    if (cl) {
+      cs.timer = setTimeout(() => {
+        if (cs !== mine) return;
+        ring.pause();
+        cs.answered = true;
+        hang.hidden = true;
+        root.classList.add('answered');
+        typedEl.textContent = '';
+        cs.start = setTimeout(() => { if (cs === mine) play(cl.steps || [], () => endCall(true), 0, null, true); }, 700);
+      }, Math.max(1, Math.min(8, +cl.delay || 3)) * 1000);
+    } else {
+      cs.timer = setTimeout(() => {
+        if (cs !== mine) return;
+        ring.pause();
+        cs.busy = playBusy();
+        hang.hidden = true;
+        typedEl.textContent = who + ' nem veszi fel.';
+        cs.end = setTimeout(() => { if (cs === mine) endCall(false); }, 2000);
+      }, 8000);
+    }
+  }
+  hang.addEventListener('click', e => { e.stopPropagation(); if (cs) endCall(false); });
+  return { play, portraitSrc, startMusic, call, inCall: () => !!cs };
 })();
 window.vn = vn;
+// Dóri rings someone from the phone: today's matching call picks up, otherwise it's busy.
+function startCall(c) {
+  phone.close();
+  const hit = findCall(c);
+  vn.call({ c, call: hit && hit.call, day: hit ? hit.day : REAL_DAY });
+}
+// Replaying an answered call from Recents: same call, no logging, always picks up.
+function replayCall(en) {
+  const day = dayStore.day(en.day);
+  const call = day && Array.isArray(day.calls) && day.calls.find(x => x.id === en.id);
+  phone.close();
+  if (call) vn.call({ c: en.c, call, day: en.day, replay: true });
+  else startCall(en.c);
+}
 
 // ---------- Day editor ----------
 const editor = (() => {
@@ -2052,7 +2316,11 @@ const editor = (() => {
     const src = dayStore.day(d);
     data = src ? clone(src) : { title: '', text: '', steps: [] };
     if (!Array.isArray(data.steps)) data.steps = [];
+    if (!Array.isArray(data.calls)) data.calls = [];
+    callIdx = -1;
     sel = -1;
+    root.classList.remove('calling');
+    if ($('edCallBar')) $('edCallBar').hidden = true;
     comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
     $('edTitle').value = data.title || '';
     $('edBtnText').value = data.button || '';
@@ -2069,11 +2337,14 @@ const editor = (() => {
 
   function persist() { dayStore.save(day, clone(data)); }
 
-  function render() { renderList(); renderComp(); }
+  // The lines being edited: the day's own, or (while editing a call) that call's.
+  let callIdx = -1;
+  function S() { return callIdx >= 0 && data.calls && data.calls[callIdx] ? data.calls[callIdx].steps : data.steps; }
+  function render() { renderList(); renderComp(); renderCalls(); }
 
   function renderList() {
     list.textContent = '';
-    if (!data.steps.length) {
+    if (!S().length) {
       const e = document.createElement('div');
       e.className = 'ed-empty';
       e.textContent = 'Ez a nap még üres. A szerkesztőben válaszd ki a szereplőket, írd be az első mondatot, és nyomd meg az OK-t.';
@@ -2082,9 +2353,9 @@ const editor = (() => {
     }
     const count = document.createElement('div');
     count.className = 'ed-count';
-    count.textContent = data.steps.length + ' sor · koppints egy sorra a javításhoz';
+    count.textContent = S().length + ' sor · koppints egy sorra a javításhoz';
     list.appendChild(count);
-    data.steps.forEach((st, idx) => {
+    S().forEach((st, idx) => {
       const card = document.createElement('div');
       card.className = 'ed-card' + (idx === sel ? ' sel' : '');
       const th = document.createElement('div');
@@ -2128,7 +2399,7 @@ const editor = (() => {
     $('edAnim').value = comp.anim || 'auto';
     $('edLoop').value = comp.loop || 'auto';
     $('edText').value = comp.text || '';
-    $('edComp').classList.toggle('cardmode', sel >= 0 && !!data.steps[sel] && data.steps[sel].type === 'card');
+    $('edComp').classList.toggle('cardmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'card');
     $('edNewActs').hidden = sel >= 0;
     $('edEditActs').hidden = sel < 0;
     syncMotion();
@@ -2195,8 +2466,8 @@ const editor = (() => {
   // The track this line will actually hear: its own choice, or whatever the earlier lines left playing.
   function effectiveMusic() {
     if (comp.music) return comp.music;
-    const upto = sel >= 0 ? sel : data.steps.length;
-    for (let j = upto - 1; j >= 0; j--) if (data.steps[j].music) return data.steps[j].music;
+    const upto = sel >= 0 ? sel : S().length;
+    for (let j = upto - 1; j >= 0; j--) if (S()[j].music) return S()[j].music;
     return data.music || '';
   }
   function setMusicBtn() {
@@ -2239,7 +2510,7 @@ const editor = (() => {
   function commit() {
     comp.text = $('edText').value;
     if (needText()) return false;
-    data.steps.push(snapshot());
+    S().push(snapshot());
     persist();
     comp.text = ''; comp.music = ''; comp.anim = 'auto'; comp.loop = 'auto';
     renderList();
@@ -2256,17 +2527,17 @@ const editor = (() => {
     else $('edText').focus();
   }
 
-  function lastLine() { for (let j = data.steps.length - 1; j >= 0; j--) if (data.steps[j].type !== 'card') return data.steps[j]; return null; }
+  function lastLine() { for (let j = S().length - 1; j >= 0; j--) if (S()[j].type !== 'card') return S()[j]; return null; }
   // Title cards: inserted after the selected line (or at the end), moved with the arrows, edited here.
   function addCard() {
     const st = { type: 'card', sub: 'Lisztföldi advent', text: 'Mák és dió nyomában', music: '' };
-    const at = sel >= 0 ? sel + 1 : data.steps.length;
-    data.steps.splice(at, 0, st);
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, st);
     persist();
     editCard(at);
   }
   function editCard(idx) {
-    const st = data.steps[idx];
+    const st = S()[idx];
     sel = idx;
     $('edCardSub').value = st.sub == null ? 'Lisztföldi advent' : st.sub;
     $('edCardTitle').value = st.text || '';
@@ -2275,7 +2546,7 @@ const editor = (() => {
     $('edCardTitle').focus();
   }
   function saveCard() {
-    const st = data.steps[sel];
+    const st = S()[sel];
     if (!st || st.type !== 'card') return cancelEdit();
     st.sub = $('edCardSub').value.trim();
     st.text = $('edCardTitle').value.trim();
@@ -2285,14 +2556,14 @@ const editor = (() => {
   }
   function editStep(idx) {
     sel = idx;
-    comp = Object.assign(blank(), clone(data.steps[idx]));
+    comp = Object.assign(blank(), clone(S()[idx]));
     render();
     $('edText').focus();
   }
   function saveEdit() {
     comp.text = $('edText').value;
     if (needText()) return;
-    data.steps[sel] = snapshot();
+    S()[sel] = snapshot();
     persist();
     cancelEdit();
   }
@@ -2303,14 +2574,14 @@ const editor = (() => {
   }
   function move(idx, dir) {
     const j = idx + dir;
-    if (j < 0 || j >= data.steps.length) return;
-    [data.steps[idx], data.steps[j]] = [data.steps[j], data.steps[idx]];
+    if (j < 0 || j >= S().length) return;
+    [S()[idx], S()[j]] = [S()[j], S()[idx]];
     if (sel === idx) sel = j; else if (sel === j) sel = idx;
     persist(); renderList();
   }
   // A copy goes right after the original.
   function duplicate(idx) {
-    data.steps.splice(idx + 1, 0, clone(data.steps[idx]));
+    S().splice(idx + 1, 0, clone(S()[idx]));
     if (sel > idx) sel++;
     persist(); renderList();
     const card = list.querySelectorAll('.ed-card')[idx + 1];
@@ -2325,7 +2596,7 @@ const editor = (() => {
     setTimeout(() => { if (btn.isConnected) { delete btn.dataset.arm; btn.textContent = '✕'; btn.classList.remove('arm'); } }, 3000);
   }
   function remove(idx) {
-    data.steps.splice(idx, 1);
+    S().splice(idx, 1);
     if (sel === idx) cancelEdit(); else if (sel > idx) sel--;
     persist(); renderList();
   }
@@ -2424,6 +2695,90 @@ const editor = (() => {
     }));
     openPick(c.label + ': melyik érzelem?', false, tiles, openPicPicker);
   }
+  // ----- calls of this day -----
+  const CALL_ALL_DAY = '';
+  function renderCalls() {
+    const box = $('edCalls');
+    if (!box) return;
+    const calls = data.calls || [];
+    $('edCallsCount').textContent = calls.length;
+    box.textContent = '';
+    calls.forEach((cl, i) => {
+      const row = document.createElement('div');
+      row.className = 'ed-callrow';
+      const av = document.createElement('span'); av.className = 'ph-av'; av.appendChild(portraitEl({ c: cl.c, e: (chars[cl.c] && chars[cl.c].emotions.includes('neutral')) ? 'neutral' : 'neutral' }));
+      const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = charName(cl.c);
+      const sm = document.createElement('small');
+      sm.textContent = ((cl.from || cl.to) ? (cl.from || '00:00') + '–' + (cl.to || '23:59') : 'egész nap') + ' · ' + (cl.steps || []).length + ' sor' + (cl.afterDay !== false ? ' · nap után' : '');
+      nm.appendChild(sm);
+      const del = document.createElement('button'); del.type = 'button'; del.textContent = '✕'; del.setAttribute('aria-label', 'Hívás törlése');
+      del.addEventListener('click', e => {
+        e.stopPropagation();
+        if (!del.dataset.arm) { del.dataset.arm = '1'; del.textContent = 'Biztos?'; del.classList.add('arm'); setTimeout(() => { if (del.isConnected) { delete del.dataset.arm; del.textContent = '✕'; del.classList.remove('arm'); } }, 3000); return; }
+        data.calls.splice(i, 1); persist(); renderCalls();
+      });
+      row.append(av, nm, del);
+      row.addEventListener('click', () => openCall(i));
+      box.appendChild(row);
+    });
+  }
+  function callComp(cl) {
+    const last = (cl.steps || []).filter(x => x.type !== 'card').slice(-1)[0];
+    if (last) return Object.assign(clone(last), { text: '', anim: 'auto', loop: 'auto', music: '' });
+    return Object.assign(blank(), { left: { c: 'cornelia-teli', e: 'phone' }, right: { c: cl.c, e: 'neutral' }, sp: 'right' });
+  }
+  function openCall(i) {
+    callIdx = i;
+    sel = -1;
+    const cl = data.calls[i];
+    if (!Array.isArray(cl.steps)) cl.steps = [];
+    comp = callComp(cl);
+    root.classList.add('calling');
+    $('edCallBar').hidden = false;
+    renderCallBar();
+    render();
+    $('edCallBar').scrollIntoView({ block: 'nearest' });
+  }
+  function closeCall() {
+    callIdx = -1;
+    sel = -1;
+    root.classList.remove('calling');
+    $('edCallBar').hidden = true;
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    render();
+  }
+  function renderCallBar() {
+    const cl = data.calls[callIdx];
+    if (!cl) return;
+    $('edCallTitle').textContent = 'Hívás: ' + charName(cl.c);
+    const who = $('edCallWho'); who.textContent = ''; who.appendChild(portraitEl({ c: cl.c, e: 'neutral' }));
+    $('edCallFrom').value = cl.from || ''; $('edCallTo').value = cl.to || '';
+    $('edCallDelay').value = String(cl.delay || 3);
+    $('edCallAfter').checked = cl.afterDay !== false;
+    const thumb = (el, id, empty) => { el.style.backgroundImage = id ? 'url("' + id + '.png")' : 'none'; el.textContent = id ? '' : empty; };
+    thumb($('edCallBg'), cl.bg, 'sötét');
+    thumb($('edCallMyBg'), cl.myBg, 'kunyhó');
+  }
+  function callSet(k, v) { const cl = data.calls[callIdx]; if (!cl) return; cl[k] = v; persist(); renderCallBar(); renderCalls(); }
+  function pickCallChar(then) {
+    const tiles = CONTACTS.map(c => ({ label: charName(c), por: { c, e: 'neutral' }, go: () => { closePick(); then(c); } }));
+    openPick('Kit lehessen hívni?', false, tiles);
+  }
+  function pickCallBg(field) {
+    const cl = data.calls[callIdx];
+    const tiles = [{ label: field === 'myBg' ? 'kunyhó (alap)' : 'sötét (nincs)', img: '', on: !cl[field], go: () => { closePick(); callSet(field, ''); } }];
+    assets.backgrounds.forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: cl[field] === b.id, go: () => { closePick(); callSet(field, b.id); } }));
+    openPick(field === 'myBg' ? 'Dóri háttere a hívásban' : 'A hívott háttere', true, tiles);
+  }
+  function addCall() {
+    pickCallChar(c => {
+      data.calls = data.calls || [];
+      data.calls.push({ id: Date.now().toString(36), c, from: CALL_ALL_DAY, to: CALL_ALL_DAY, delay: 3, afterDay: true, bg: '', myBg: '', steps: [] });
+      persist();
+      $('edCallsBox').open = true;
+      openCall(data.calls.length - 1);
+    });
+  }
   function openBgPicker() {
     const tiles = [{ label: 'fekete', img: '', on: !comp.bg, go: () => { comp.bg = ''; closePick(); } }];
     assets.backgrounds.forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: comp.bg === b.id, go: () => { comp.bg = b.id; closePick(); } }));
@@ -2443,6 +2798,17 @@ const editor = (() => {
     dm.addEventListener('change', () => { if (dm.value) data.music = dm.value; else delete data.music; persist(); playTrack(dm.value); });
     $('edDayMusicPlay').addEventListener('click', () => { if (intro.kit.current()) { intro.kit.stopMusic(.4); setMusicBtn(); } else playTrack(dm.value); });
     $('edPicBtn').addEventListener('click', openPicPicker);
+    const dl = $('edCallDelay');
+    for (let n = 1; n <= 8; n++) { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' mp'; dl.appendChild(o); }
+    $('edCallAdd').addEventListener('click', addCall);
+    $('edCallBack').addEventListener('click', closeCall);
+    $('edCallWho').addEventListener('click', () => pickCallChar(c => callSet('c', c)));
+    $('edCallFrom').addEventListener('change', e => callSet('from', e.target.value));
+    $('edCallTo').addEventListener('change', e => callSet('to', e.target.value));
+    dl.addEventListener('change', () => callSet('delay', +dl.value));
+    $('edCallAfter').addEventListener('change', e => callSet('afterDay', e.target.checked));
+    $('edCallBg').addEventListener('click', () => pickCallBg('bg'));
+    $('edCallMyBg').addEventListener('click', () => pickCallBg('myBg'));
     $('edTipAdd').addEventListener('click', () => { tipsData().push({ title: '', text: '' }); persist(); renderTips(); $('edTipsBox').open = true; const ins = $('edTips').querySelectorAll('input'); if (ins.length) ins[ins.length - 1].focus(); });
     $('edTipPreview').addEventListener('click', () => { const keep = dayStore.day(day); showTips(day, true); });
     const vo = $('edOffVoice');
@@ -2477,10 +2843,16 @@ const editor = (() => {
     $('edTitle').addEventListener('input', meta);
     $('edDesc').addEventListener('input', meta);
     $('edPlay').addEventListener('click', () => {
-      if (!data.steps.length) return;
+      if (callIdx >= 0) {
+        const cl = data.calls[callIdx];
+        intro.kit.stopMusic(.2);
+        vn.call({ c: cl.c, call: Object.assign({}, cl, { steps: sel >= 0 ? cl.steps.slice(sel) : cl.steps }), day, replay: true, onEnd: () => { setMusicBtn(); syncMotion(); } });
+        return;
+      }
+      if (!S().length) return;
       const from = sel >= 0 ? sel : 0;
-      if (!vn.startMusic(data.steps, from, data.music)) intro.kit.stopMusic(.3);
-      vn.play(data.steps, () => { setMusicBtn(); syncMotion(); }, from, data.music);
+      if (!vn.startMusic(S(), from, data.music)) intro.kit.stopMusic(.3);
+      vn.play(S(), () => { setMusicBtn(); syncMotion(); }, from, data.music);
     });
     $('edExport').addEventListener('click', () => {
       const all = dayStore.all(), out = {};
@@ -2493,7 +2865,7 @@ const editor = (() => {
     });
     $('edClose').addEventListener('click', () => { root.hidden = true; document.body.classList.remove('cinema'); intro.kit.stopMusic(.6); });
     dayStore.onStatus(t => { $('edStatus').textContent = t; });
-    dayStore.on(() => { if (!root.hidden && sel < 0 && !$('edText').value) { const src = dayStore.day(day); if (src && JSON.stringify(src.steps) !== JSON.stringify(data.steps)) { data = clone(src); renderList(); } } });
+    dayStore.on(() => { if (!root.hidden && sel < 0 && callIdx < 0 && !$('edText').value) { const src = dayStore.day(day); if (src && JSON.stringify(src.steps) !== JSON.stringify(data.steps)) { data = clone(src); renderList(); } } });
   }
 
   let wired = false;
@@ -2541,6 +2913,69 @@ const editor = (() => {
   if (!prev || prev >= REAL_DAY || still || document.body.classList.contains('cinema') || today !== REAL_DAY) return;
   setToday(prev, false);
   setTimeout(() => advanceDays(REAL_DAY), 900);
+})();
+
+// ---- The phone: home screen with apps; Telefon (contacts, recents) is the first one ----
+const phone = (() => {
+  const root = document.getElementById('phone');
+  const home = document.getElementById('phHome'), tel = document.getElementById('phTel'), list = document.getElementById('phList');
+  let tab = 'contacts', toastT = 0;
+  const nameOf = c => { const x = CHARS[c]; return ((x && x.name) || c).split('{name}').join(PLAYER_NAME); };
+  function avatar(c) {
+    const a = document.createElement('span');
+    a.className = 'ph-av';
+    const x = CHARS[c];
+    a.appendChild(portraitEl({ c, e: x && x.emotions.includes('neutral') ? 'neutral' : (x ? x.emotions[0] : 'neutral') }));
+    return a;
+  }
+  function when(iso) {
+    const t = new Date(iso);
+    return 'dec. ' + t.getDate() + '. ' + String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0');
+  }
+  function row(c, sub, miss, onTap, go) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'ph-row';
+    const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = nameOf(c);
+    if (sub) { const sm = document.createElement('span'); sm.className = 'sub' + (miss ? ' miss' : ''); sm.textContent = sub; nm.appendChild(sm); }
+    const g = document.createElement('span'); g.className = 'go'; g.textContent = go || '📞';
+    b.append(avatar(c), nm, g);
+    b.addEventListener('click', onTap);
+    return b;
+  }
+  function render() {
+    list.textContent = '';
+    tel.querySelectorAll('.ph-tabs button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.tab === tab)));
+    if (tab === 'contacts') {
+      CONTACTS.forEach(c => list.appendChild(row(c, '', false, () => startCall(c))));
+      return;
+    }
+    if (!viewer.callLog.length) { const e = document.createElement('div'); e.className = 'ph-empty'; e.textContent = 'Még nem hívtál senkit.'; list.appendChild(e); return; }
+    viewer.callLog.forEach(en => {
+      const replay = en.answered && en.id;
+      list.appendChild(row(en.c, (en.answered ? 'fogadott · ' : 'nem fogadott · ') + when(en.at), !en.answered,
+        () => { if (replay) replayCall(en); else startCall(en.c); }, replay ? '▶' : '📞'));
+    });
+  }
+  function show(which) {
+    home.hidden = which !== 'home';
+    tel.hidden = which !== 'tel';
+    if (which === 'tel') render();
+  }
+  function clock() { const t = new Date(); document.getElementById('phClock').textContent = String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0'); }
+  function open(which) { clock(); root.hidden = false; show(which || 'home'); }
+  function close() { root.hidden = true; }
+  document.getElementById('phoneBtn').addEventListener('click', () => open('home'));
+  root.addEventListener('click', e => { if (e.target === root) close(); });
+  document.getElementById('phHomeBar').addEventListener('click', () => { if (home.hidden) show('home'); else close(); });
+  document.getElementById('phBack').addEventListener('click', () => show('home'));
+  tel.querySelectorAll('.ph-tabs button').forEach(b => b.addEventListener('click', () => { tab = b.dataset.tab; render(); }));
+  root.querySelectorAll('.ph-app-ic').forEach(b => b.addEventListener('click', () => {
+    if (b.dataset.app === 'tel') { show('tel'); return; }
+    const t = document.getElementById('phToast');
+    t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 1400);
+  }));
+  return { open, close, render, show };
 })();
 
 // The map fades in on load too (unless the door calendar is up; it fades in after the intro instead).
