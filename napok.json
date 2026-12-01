@@ -835,6 +835,889 @@
     },
     "sp": "right",
     "text": "Nem is rossz ötlet!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "De én valami másra gondoltam."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Tudod, a karácsonyi abszolút sláger minden évben nem más mint..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... a bejgli."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Viszont azt hiszem te is tudod, hogy olyan nincs, hogy A bejgli."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Mindig vagy a diós, vagy a mákos, valaki az egyiket imádja, a másikat gyűlöli..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... valaki pedig fordítva, az egyiket gyűlöli, de mindent megadna a másikért."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Számoltam, osztottam, szoroztam, és arra jutottam, hogy a tökélétes bejgli elkészíthető."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Viszont ehhez szükségem lesz a segítségedre."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Hallgatom."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Nos, a tészta elkészítése szerintem nem fog nektek gondot okozni, minden évben tökéletes."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "A töltelék viszont kevert kell, hogy legyen."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Ha összedaráljuk a diót és a mákot, majd összekeverjük őket..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... adunk hozzá egy kis almaszószt ..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... egy csipet kakaót ..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... mellé egy kevés fahéjat ..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... csorgatunk rá egy kis karamellt ..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... majd megszórjuk egy kevés sütőtökfűszerrel, hogy kihozza az ízeket ..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... kijön a tökéletes bejgli."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Hát, ez így elsőre elég... rosszul hangzik, Mr. Barkley."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Tudom, de hidd el, a számok és az ízek nem hazudnak."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Végülis a csiga is fura volt először, és mégis siker lett."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Viszont van egy kis bökkenő."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Mákvölgy és Diódomb évtizedek óta háborúban áll, lehetetlennek tűnik békét tenni kettejük közt."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Gwi-bi Seedwell Császárnő és Do-yun Crakwell Császár ellentétei hatalmasok, elmondhatatlanul gyűlölik egymást."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Itt jössz te a képbe."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Béketeremtés?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Béketeremtés."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "De Mr. Barkley, Mákvölgy és Diódomb hivatalosan nem Lisztfölde része, távoli tartományok, mi még nem is láttuk őket."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Nagyon messze vannak, a tésztát is speciális szekerekkel szállítjuk hozzájuk."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Pontosan."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Rémlik?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Jaj ne."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Na jó, nem, csak viccelek! Nem kell megint szekérre szállnod."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Arra szeretnélek megkérni, hogy gyűjtsd össze a többi uralkodót. Szükségünk lesz a segítségükre."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Agnessel beszéltem, még ma érted küld egy fuvart, aki átvisz a kastélyába. Onnan fogtok indulni Kakaóerdőbe, Karamellandre, Sütőtökmezőre, majd Fahéjvárosba, ahonnan Cinabelle gépével indultok a Mákvölgyi repülőtérre."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "A fuvarod este 19:00-kor érkezik, kérlek, legyél kész addig."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Izgalmasan hangzik, rég találkoztam a többiekkel személyesen."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Legyen. 19:00-ra elkészülök, utána pedig indulhatunk!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Ez a beszéd!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Most mennem kell, egy macska beszaladt a pékségbe, és széttúrja az összes süteményt."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Sicc! KIFELE!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "MAMI!!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "ESTE INDULOK ALMÁSVÖLGYBE!!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "KEVERT BEJGLIT CSINÁLUNK KARÁCSONYRA!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "MÁKOS-DIÓS-ALMÁS-KAKAÓS-KARAMELLÁS-SÜTŐTÖKFŰSZERES-FAHÉJAS BEJGLIT!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "angry"
+    },
+    "sp": "right",
+    "text": "Dóri, itt vagyok 1 méterrel odébb, megsüketülök, ne ordíts!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "angry"
+    },
+    "sp": "left",
+    "text": "..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "text": "..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "text": "..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "text": "Rendben, jól hangzik. Csomagolok neked egy kis útravalót!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "A karácsonyi zoknidba teszem, ami a kilincsen van."
+   },
+   {
+    "music": "",
+    "sub": "Ajándék",
+    "text": "Nézd meg, mi van a zokniban!",
+    "type": "card"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Jaj mami, de kedves vagy, nagyon köszönöm!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Ugyan már, ez csak egy kis apróság."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "mami",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "text": "Na, ideje készülni! Irány!"
+   },
+   {
+    "music": "csend",
+    "sub": "",
+    "text": "Pontban 19:00-kor megérkeztek Dóriért.",
+    "type": "card"
+   },
+   {
+    "music": "csend",
+    "sub": "",
+    "text": "Almásvölgyet viszont csak másnap reggel érik el.",
+    "type": "card"
    }
   ],
   "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",
