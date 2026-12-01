@@ -179,7 +179,9 @@ body.routing .walk-chip { display: none; }
 .route-stops span { display: inline-flex; align-items: center; gap: 4px; padding: 3px 4px 3px 9px; border-radius: 999px; background: rgba(255, 250, 241, .14); }
 .route-stops span button { min-width: 24px; padding: 2px 6px; }
 .route-bar input { min-width: 0; flex: 1; border: 0; border-radius: 8px; padding: 7px 9px; font-size: 15px; }
-#rtStopMode[aria-pressed="true"] { background: #c8323c; color: #fff; }
+#rtStopMode[aria-pressed="true"], #rtNodeMode[aria-pressed="true"] { background: #c8323c; color: #fff; }
+body.nodemove .node { touch-action: none; cursor: grab; outline: 3px dashed #c8323c; outline-offset: 3px; }
+body.nodemove .node.dragging { cursor: grabbing; outline-style: solid; z-index: 9; }
 .map-fade { position: fixed; inset: 0; z-index: 39; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
 .map-fade.on { opacity: 1; transition: none; }
 .phone-btn { position: fixed; z-index: 16; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; border-radius: 50%; border: 3px solid var(--icing); background: radial-gradient(circle at 35% 30%, #3b4f82, var(--night)); color: var(--gold); display: grid; place-items: center; box-shadow: 0 6px 16px rgba(27, 39, 66, .45); cursor: pointer; }
@@ -623,6 +625,7 @@ body.intromode #snow { display: none; }
 <div class="route-bar" id="routeBar" hidden>
   <div class="route-row"><button type="button" id="rtPrev" aria-label="Előző szakasz">◀</button><b id="rtTitle">1. → 2. nap</b><button type="button" id="rtNext" aria-label="Következő szakasz">▶</button></div>
   <div class="route-hint">Koppints a térképen az út mentén, a kezdő naptól a következő felé haladva.</div>
+  <div class="route-row"><button type="button" id="rtNodeMode" aria-pressed="false">✥ Napok mozgatása</button><button type="button" id="rtNodeReset" hidden>Alaphelyére</button></div>
   <div class="route-row"><button type="button" id="rtStopMode" aria-pressed="false">+ Megálló</button><input id="rtStopName" placeholder="Megálló neve, pl. Pihenő a pataknál" aria-label="Az új megálló neve"></div>
   <div class="route-stops" id="rtStops"></div>
   <div class="route-row"><button type="button" id="rtUndo">Vissza</button><button type="button" id="rtClear">Törlés</button><button type="button" id="rtTest">▶ Próba</button><button type="button" class="main" id="rtSave">Mentés</button><button type="button" id="rtClose">Kész</button></div>
@@ -870,6 +873,7 @@ let today = REAL_DAY;
 const PARTY = [{ img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' }];
 let partyEls = [];
 const clouds = {};
+let nodeDrag = null;   // the day node being dragged in the route tool: {d, p: [x/W, y/W]}
 
 // Small explanation pop-ups at the end of a day (shown once, the first time she gets back to the map).
 // Written in the editor per day (day doc field `tips`); day 1 has these defaults until edited.
@@ -988,9 +992,12 @@ function layout() {
       sg.style.right = side === 'r' ? '8px' : 'auto';
     });
   });
+  // A day the owner moved with the route tool (utvonal.nodes[d] = [x/W, y/W]) stands there instead.
+  const moved = (routeDoc().nodes) || {};
   for (let d = 1; d <= 24; d++) {
     const [si, x, y] = POS[d];
-    pos[d] = { x: x * W, y: SEGMENTS[si].top + y * sh };
+    const o = nodeDrag && nodeDrag.d === d ? nodeDrag.p : moved[d];
+    pos[d] = Array.isArray(o) ? { x: o[0] * W, y: o[1] * W } : { x: x * W, y: SEGMENTS[si].top + y * sh };
     nodes[d].style.left = pos[d].x + 'px';
     nodes[d].style.top = pos[d].y + 'px';
   }
@@ -998,7 +1005,7 @@ function layout() {
   const cut = d => d >= 24 ? -60 : pos[d].y - Math.min(Math.max(100, (pos[d].y - pos[d + 1].y) * .6), pos[d].y - pos[d + 1].y - 34);
   for (let d = 2; d <= 24; d++) {
     clouds[d].style.top = cut(d) + 'px';
-    clouds[d].style.height = (cut(d - 1) - cut(d)) + 'px';
+    clouds[d].style.height = Math.max(0, cut(d - 1) - cut(d)) + 'px';
     clouds[d].style.setProperty('--ty', (40 - cut(d)) + 'px');
   }
   world.style.setProperty('--bh', (W * .8 * 398 / 480) + 'px');
@@ -1178,7 +1185,56 @@ let routeTool = null;
 function setupRouteTool() {
   const bar = document.getElementById('routeBar');
   const svg = document.getElementById('routeSvg');
-  let on = false, a = 1, pts = [], stops = [], stopMode = false;
+  let on = false, a = 1, pts = [], stops = [], stopMode = false, nodeMode = false, lastNode = 0;
+  // Moving days: drag a node; it's saved as soon as it's dropped (utvonal.nodes[d] = [x/W, y/W]).
+  function setNodeMode(v) {
+    nodeMode = v;
+    if (v) stopMode = false;
+    document.body.classList.toggle('nodemove', v);
+    const b = document.getElementById('rtNodeMode');
+    b.setAttribute('aria-pressed', String(v));
+    b.textContent = v ? 'Húzd a napokat · Kész' : '✥ Napok mozgatása';
+    document.getElementById('rtNodeReset').hidden = !(v && lastNode);
+    if (lastNode) document.getElementById('rtNodeReset').textContent = lastNode + '. nap vissza az alaphelyére';
+    renderStops();
+  }
+  function saveNode(d, p) {
+    const doc = JSON.parse(JSON.stringify(routeDoc()));
+    doc.nodes = doc.nodes || {};
+    if (p) doc.nodes[d] = [+p[0].toFixed(4), +p[1].toFixed(4)]; else delete doc.nodes[d];
+    dayStore.saveKey('utvonal', doc);
+    layout();
+    draw();
+  }
+  world.addEventListener('pointerdown', e => {
+    if (!on || !nodeMode) return;
+    const n = e.target.closest('.node');
+    if (!n) return;
+    e.preventDefault(); e.stopPropagation();
+    const d = +Object.keys(nodes).find(k => nodes[k] === n);
+    nodeDrag = { d, id: e.pointerId, p: [pos[d].x / W(), pos[d].y / W()] };
+    n.classList.add('dragging');
+    try { n.setPointerCapture(e.pointerId); } catch (err) {}
+  }, true);
+  world.addEventListener('pointermove', e => {
+    if (!nodeDrag || e.pointerId !== nodeDrag.id) return;
+    e.preventDefault();
+    const r = world.getBoundingClientRect(), w = W();
+    nodeDrag.p = [Math.max(0.03, Math.min(0.97, (e.clientX - r.left) / w)), Math.max(0, (e.clientY - r.top) / w)];
+    layout();
+    draw();
+  }, true);
+  const drop = e => {
+    if (!nodeDrag || e.pointerId !== nodeDrag.id) return;
+    const { d, p } = nodeDrag;
+    nodes[d].classList.remove('dragging');
+    nodeDrag = null;
+    lastNode = d;
+    saveNode(d, p);
+    setNodeMode(true);
+  };
+  world.addEventListener('pointerup', drop, true);
+  world.addEventListener('pointercancel', drop, true);
   const W = () => world.clientWidth;
   const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   function renderStops() {
@@ -1240,6 +1296,7 @@ function setupRouteTool() {
     pick(Math.min(today, 23));
   }
   function close() {
+    setNodeMode(false);
     on = false;
     world.classList.remove('routing');
     document.body.classList.remove('routing');
@@ -1263,6 +1320,7 @@ function setupRouteTool() {
   world.addEventListener('click', e => {
     if (!on) return;
     e.stopPropagation(); e.preventDefault();
+    if (nodeMode) return;   // moving days: taps don't add road points
     const r = world.getBoundingClientRect();
     if (stopMode) {
       // A stop snaps onto the road drawn so far.
@@ -1280,7 +1338,9 @@ function setupRouteTool() {
     pts.push([(e.clientX - r.left) / W(), (e.clientY - r.top) / W()]);
     draw();
   }, true);
-  document.getElementById('rtStopMode').addEventListener('click', () => { stopMode = !stopMode; renderStops(); });
+  document.getElementById('rtStopMode').addEventListener('click', () => { stopMode = !stopMode; if (stopMode && nodeMode) setNodeMode(false); renderStops(); });
+  document.getElementById('rtNodeMode').addEventListener('click', () => setNodeMode(!nodeMode));
+  document.getElementById('rtNodeReset').addEventListener('click', () => { if (lastNode) { saveNode(lastNode, null); lastNode = 0; setNodeMode(true); } });
   document.getElementById('routeOpen').addEventListener('click', open);
   document.getElementById('rtClose').addEventListener('click', close);
   document.getElementById('rtPrev').addEventListener('click', () => pick(a - 1));
@@ -2389,6 +2449,8 @@ const dayStore = (() => {
   return { init, day, steps, musicOf, save, saveKey, doc: k => days[k] || null, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, unpublished: () => { try { return !!localStorage.getItem('advent_napok'); } catch (e) { return false; } }, ready: () => ready };
 })();
 window.dayStore = dayStore;
+// Days moved in the route tool: re-place the nodes whenever the saved data arrives or changes.
+dayStore.on(() => { try { layout(); if (routeTool) routeTool.draw(); } catch (e) {} });
 
 // ---------- Dialogue player ----------
 const vn = (() => {
