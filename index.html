@@ -1328,10 +1328,7 @@ function setToday(t, smooth) {
     world.classList.add('still');
     requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove('still')));
   }
-  for (let d = 2; d <= 24; d++) {
-    clouds[d].classList.toggle('open', d <= today);
-    clouds[d].classList.toggle('edge', d === today + 1);
-  }
+  paintClouds();
   SEGMENTS[4].signEls[0].textContent = hidden ? '???' : 'Bejglibérc';
   document.getElementById('countNum').textContent = today;
   document.getElementById('dayOut').textContent = today;
@@ -1340,6 +1337,35 @@ function setToday(t, smooth) {
   document.getElementById('next').disabled = today === 24;
   layout();
   scrollToToday(smooth);
+}
+
+// Clouds are open up to today; once today's story has been watched, the next day's clouds part too,
+// so the road ahead and the next place show (the next node stays locked until its day).
+function cloudsOpenTo() {
+  let w = false;
+  try { w = isWatched(today); } catch (e) {}   // viewer state may not be loaded yet
+  return Math.min(24, today + (w ? 1 : 0));
+}
+function paintClouds() {
+  const to = cloudsOpenTo();
+  for (let d = 2; d <= 24; d++) {
+    clouds[d].classList.toggle('open', d <= to);
+    clouds[d].classList.toggle('edge', d === to + 1);
+  }
+}
+// After today's story ends for the first time: the next day's clouds part slowly while she watches.
+function revealNext() {
+  const n = today + 1;
+  if (n > 24 || !clouds[n]) return;
+  setTimeout(() => {
+    const y = world.getBoundingClientRect().top + window.scrollY + (pos[today].y + pos[n].y) / 2 - window.innerHeight * .5;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    setTimeout(() => {
+      world.classList.add('slowclouds');
+      paintClouds();
+      setTimeout(() => world.classList.remove('slowclouds'), CLOUD_MS + 250);
+    }, 700);
+  }, 900);
 }
 
 // Replays today's clouds parting, e.g. when the map first appears after the intro.
@@ -1587,7 +1613,7 @@ function playBusy() {
 }
 // Days she has watched to the end: the map card then shows the "already seen" title, text and button.
 function isWatched(d) { return viewer.latott.includes(d); }
-function markWatched(d) { if (!viewer.tipsSeen.includes(d)) pendingTips = d; if (!isWatched(d)) { viewer.latott.push(d); viewer.latott.sort((a, b) => a - b); saveViewer(); paintNodes(); } }
+function markWatched(d) { if (!viewer.tipsSeen.includes(d)) pendingTips = d; if (!isWatched(d)) { viewer.latott.push(d); viewer.latott.sort((a, b) => a - b); saveViewer(); paintNodes(); if (d === today) revealNext(); } }
 async function seenInDb() {
   try {
     const ref = await Promise.race([seenDoc(), new Promise(r => setTimeout(() => r(null), 6000))]);
@@ -1606,7 +1632,7 @@ async function seenInDb() {
     if (v.walk && typeof v.walk === 'object' && (!viewer.walk || v.walk.start > viewer.walk.start)) { viewer.walk = v.walk; changed = true; }
     if (!viewer.walk && !viewer.at && v.at && typeof v.at === 'object') { viewer.at = v.at; changed = true; }
     if (changed && typeof walkTick === 'function') { placeAvatar(); walkTick(); }
-    if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} paintNodes(); }
+    if (changed) { viewer.latott.sort((a, b) => a - b); try { localStorage.setItem(STATE_KEY, JSON.stringify(viewer)); } catch (e) {} paintNodes(); paintClouds(); }
     return viewer.introSeen;
   } catch (e) { return false; }
 }
@@ -3782,6 +3808,7 @@ const phone = (() => {
 
 // The map fades in on load too (unless the door calendar is up; it fades in after the intro instead).
 paintNodes();
+paintClouds();
 if (!document.body.classList.contains('cinema')) mapFadeIn();
 
 (function calendar() {
