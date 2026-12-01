@@ -1,0 +1,112 @@
+{
+ "nap01": {
+  "steps": [
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "Mr Barkley! Jó reggelt, minden rendben?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "Várjon, kihangosítom!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "Oké, itt vagyok!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "right",
+    "text": "Szia Dóri! Minden rendben, elkelt az utolsó csiga is. Szép munka!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "…"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "right",
+    "text": "Te jól vagy?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "Igen, minden rendben. Képzelje, leesett az első porcukorhó!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "loop": "remeg_halk",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "Egy kicsit hideg van, de legalább tudunk menni szánkózni!"
+   }
+  ],
+  "text": "",
+  "title": ""
+ }
+}

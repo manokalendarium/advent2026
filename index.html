@@ -1,0 +1,1931 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1b2742">
+<style>html,body{margin:0;padding:0}*,*::before,*::after{box-sizing:border-box}</style>
+<title>Adventi naptár</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Alegreya:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: a tall candy-map climbing from Tésztasziget (bottom) through snowy provinces to Szenteste (top); sticky night header, bottom sheet per day */
+:root {
+  --snow: #eef3f8;
+  --frost: #c9d6e6;
+  --night: #1b2742;
+  --dusk: #5b6d99;
+  --ink: #2b1d16;
+  --muted: #6a5a50;
+  --parch: #f4e6c8;
+  --parch-edge: #7a4f2a;
+  --gold: #f0b94a;
+  --gold-deep: #c98a24;
+  --ginger: #9c5a2b;
+  --ginger-deep: #6f3c19;
+  --berry: #c8323c;
+  --icing: #fffaf1;
+  --lockfg: #7d8ca6;
+  --wood: rgba(42, 26, 19, .9);
+  --cream: #f6e7cf;
+  --speaker: #e8a15c;
+  --f-sub: "Liberation Sans", Arial, Helvetica, sans-serif;
+  --f-display: "Alegreya", Georgia, "Times New Roman", serif;
+  --f-sc: "Alegreya SC", Georgia, "Times New Roman", serif;
+  --f-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+body { background: var(--snow); color: var(--ink); font-family: var(--f-body); font-size: 15px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--night); }
+
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9; background: var(--night); color: var(--icing); }
+.top-in { max-width: 520px; margin: 0 auto; padding-block: 12px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.top-text { min-width: 0; display: grid; gap: 2px; }
+.eyebrow { font-family: var(--f-sc); font-size: 13px; letter-spacing: .06em; color: var(--gold); }
+.top h1 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: 24px; line-height: 1.1; text-wrap: balance; }
+.sub { font-size: 13px; color: #c9d3e6; }
+.count { flex: none; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; border: 2px solid var(--gold); font-family: var(--f-display); font-weight: 800; color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1; }
+.count small { display: block; font-family: var(--f-body); font-weight: 600; font-size: 10px; color: #c9d3e6; margin-top: 2px; }
+.cane { height: 7px; background: repeating-linear-gradient(-45deg, var(--berry) 0 9px, var(--icing) 9px 18px); }
+
+.band { background: linear-gradient(to bottom, var(--night) 0%, #2d3d66 5%, var(--dusk) 11%, #a9b8d4 19%, var(--snow) 27%, var(--snow) 100%); padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+.map { max-width: 480px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+#world { position: relative; width: 100%; }
+
+.region { position: absolute; left: 0; width: 100%; }
+.island { position: absolute; left: 3%; width: 94%; top: 50%; transform: translateY(-50%); aspect-ratio: 480 / 272; max-width: 100%;
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 58%, transparent 100%); mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 58%, transparent 100%); z-index: 1; }
+.island img { display: block; width: 100%; height: 100%; image-rendering: pixelated; filter: saturate(.78) brightness(1.06); }
+.island::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(214, 230, 250, .38), rgba(255, 255, 255, .12)); mix-blend-mode: screen; }
+.island.night img { filter: saturate(.7) brightness(.72); }
+.island.night::after { background: linear-gradient(rgba(60, 80, 150, .45), rgba(30, 40, 90, .3)); mix-blend-mode: multiply; }
+
+.wall { position: absolute; left: 0; width: 100%; z-index: 1; overflow: visible;
+  -webkit-mask-image: radial-gradient(ellipse 54% 46% at 50% 50%, #000 68%, transparent 100%); mask-image: radial-gradient(ellipse 54% 46% at 50% 50%, #000 68%, transparent 100%); }
+
+.split { position: absolute; inset: 0; z-index: 1;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent); }
+.half { position: absolute; top: 0; bottom: 0; width: 50%; }
+.mak { left: 0; border-radius: 0 40px 40px 0; background-color: #2f3466;
+  background-image: radial-gradient(circle at 30% 40%, #141731 1.6px, transparent 2.2px), radial-gradient(circle at 70% 75%, #1c2046 1.3px, transparent 1.9px), linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, .08));
+  background-size: 14px 14px, 11px 11px, 100% 100%; }
+.dio { right: 0; border-radius: 40px 0 0 40px; background-color: #b98b55;
+  background-image: radial-gradient(ellipse 4px 3px at 50% 50%, #8a5b2c 60%, transparent 100%), radial-gradient(circle at 20% 30%, rgba(255, 238, 200, .35) 1.5px, transparent 2px), linear-gradient(to left, rgba(255, 255, 255, 0), rgba(255, 255, 255, .1));
+  background-size: 22px 18px, 13px 13px, 100% 100%; }
+.midwall { position: absolute; left: 50%; top: 5%; bottom: 5%; width: 16px; transform: translateX(-50%); border-radius: 6px; background: repeating-linear-gradient(to bottom, #fff 0 18px, #dbe5f1 18px 20px); box-shadow: 0 0 0 2px rgba(169, 188, 214, .9), 0 0 18px rgba(255, 255, 255, .7); transition: transform .6s ease, opacity .6s ease; transform-origin: bottom; }
+.fallen .midwall { opacity: 0; transform: translateX(-50%) scaleY(.05); }
+.halflabel { position: absolute; top: 5%; font-family: var(--f-sc); font-size: 13px; letter-spacing: .06em; padding: 3px 10px; border-radius: 999px; z-index: 2; }
+.halflabel.l { left: 8px; background: #1c2046; color: #d7dbff; }
+.halflabel.r { right: 8px; background: #7c5024; color: #fff0d6; }
+.fog { position: absolute; inset: -2% 0; z-index: 4; pointer-events: none; display: grid; place-items: center; text-align: center;
+  background: radial-gradient(ellipse 60% 30% at 30% 30%, rgba(255, 255, 255, .95), transparent 70%), radial-gradient(ellipse 60% 35% at 70% 55%, rgba(255, 255, 255, .95), transparent 70%), radial-gradient(ellipse 70% 30% at 40% 80%, rgba(255, 255, 255, .95), transparent 70%), rgba(233, 240, 248, .92);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 92%, transparent); transition: opacity .6s ease; }
+.fog b { display: block; font-family: var(--f-display); font-size: 44px; color: var(--dusk); letter-spacing: .1em; }
+.fog span { font-family: var(--f-sc); font-size: 14px; letter-spacing: .08em; color: var(--lockfg); }
+
+.seg { position: absolute; left: 0; width: 100%; z-index: 1; }
+.seg img { display: block; width: 100%; height: 100%; }
+.seg ~ .seg img { -webkit-mask-image: linear-gradient(to top, transparent 0, #000 12%); mask-image: linear-gradient(to top, transparent 0, #000 12%); }
+.seg .sign { transform: translateY(-50%); }
+.map { overflow-x: clip; }
+.cloud { position: absolute; left: 0; right: 0; z-index: 6; pointer-events: none; clip-path: inset(-400px 0); }
+/* Gemini pixel-art clouds: each band is two cloud walls that part left and right. The wall texture tiles
+   from the top of the map (--ty), so stacked closed bands read as one continuous cloud cover. */
+.cloud i { position: absolute; top: -40px; bottom: -40px; width: 80%; display: block;
+  transition: transform 1.6s cubic-bezier(.55, 0, .25, 1), opacity 1.6s ease; }
+.cloud i::before { content: ""; position: absolute; inset: 0; background: url(img/felho_oldal.png) 0 var(--ty, 0) / 100% auto repeat-y; }
+.cloud i.l { left: 0; }
+.cloud i.r { right: 0; }
+.cloud i.r::before { transform: scaleX(-1); background-position-y: calc(var(--ty, 0px) + 517px); }
+/* The lowest closed band ends in billows: the same wall texture, cut along a cloud-bank silhouette from Gemini. */
+.cloud.edge i { bottom: -70px; filter: drop-shadow(0 2px 0 #7f8bcb) drop-shadow(0 10px 6px rgba(70, 92, 130, .25)); }
+.cloud.edge i::before {
+  -webkit-mask: linear-gradient(#000, #000) 0 0 / 100% calc(100% - var(--bh, 200px) + 2px) no-repeat, url(img/felho_szel.png) 0 100% / 100% auto no-repeat;
+  mask: linear-gradient(#000, #000) 0 0 / 100% calc(100% - var(--bh, 200px) + 2px) no-repeat, url(img/felho_szel.png) 0 100% / 100% auto no-repeat; }
+.still .cloud i { transition: none; }
+.cloud.open i.l { transform: translateX(-100%); opacity: 0; }
+.cloud.open i.r { transform: translateX(100%); opacity: 0; }
+.sign { position: absolute; z-index: 5; font-family: var(--f-sc); font-weight: 700; font-size: 15px; letter-spacing: .04em; color: var(--ink); background: var(--parch); border: 2px solid var(--parch-edge); border-radius: 4px; padding: 3px 10px; box-shadow: 0 2px 0 rgba(43, 29, 22, .35); white-space: nowrap; }
+
+#road { position: absolute; inset: 0; z-index: 2; overflow: visible; pointer-events: none; }
+
+.node { position: absolute; z-index: 3; width: 52px; height: 52px; margin: -26px 0 0 -26px; padding: 0; border-radius: 50%; border: 3px solid var(--icing); display: grid; place-items: center; cursor: pointer; font: 800 22px/1 var(--f-display); font-variant-numeric: tabular-nums; box-shadow: 0 3px 0 rgba(43, 29, 22, .35), 0 6px 14px rgba(27, 39, 66, .25); -webkit-tap-highlight-color: transparent; }
+.node:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+.node.done { background: radial-gradient(circle at 35% 30%, #ffe29a, var(--gold) 55%, var(--gold-deep)); color: var(--ink); }
+.node.today { width: 66px; height: 66px; margin: -33px 0 0 -33px; font-size: 30px; color: var(--icing); background: radial-gradient(circle at 35% 30%, #d58a52, var(--ginger) 55%, var(--ginger-deep)); animation: glow 2.2s ease-in-out infinite; }
+.node.locked { background: radial-gradient(circle at 35% 30%, #f6f9fc, #cdd8e6 60%, #b3c1d4); color: var(--lockfg); border-color: #fff; }
+.node.locked::before { content: ""; position: absolute; top: -8px; left: 7px; right: 7px; height: 14px; background: #fff; border-radius: 10px 10px 6px 6px; box-shadow: 0 1px 0 var(--frost); }
+.node.big { width: 70px; height: 70px; margin: -35px 0 0 -35px; font-size: 30px; }
+.node.big.today { width: 78px; height: 78px; margin: -39px 0 0 -39px; }
+.badge { position: absolute; right: -5px; bottom: -5px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--icing); }
+.done .badge { background: var(--berry); }
+.locked .badge { background: #fff; border-color: var(--frost); }
+.today .badge { display: none; }
+.badge svg { width: 12px; height: 12px; }
+@keyframes glow { 0%, 100% { box-shadow: 0 3px 0 rgba(43, 29, 22, .35), 0 0 0 0 rgba(240, 185, 74, .7); } 50% { box-shadow: 0 3px 0 rgba(43, 29, 22, .35), 0 0 0 12px rgba(240, 185, 74, 0); } }
+
+.star { position: absolute; z-index: 2; width: 150px; height: 150px; margin: -75px 0 0 -75px; pointer-events: none; }
+
+.avatar { position: absolute; z-index: 6; width: 56px; height: 56px; margin: -110px 0 0 -28px; border-radius: 50%; border: 3px solid var(--icing); background: #e9dcc4 url(img/cornelia_neutral.png) no-repeat; background-size: 100px 137px; background-position: -22px -8px; image-rendering: pixelated; box-shadow: 0 4px 10px rgba(27, 39, 66, .35); pointer-events: none; transition: left .5s ease, top .5s ease; }
+.avatar::after { content: ""; position: absolute; left: 50%; bottom: -11px; transform: translateX(-50%); border: 7px solid transparent; border-top-color: var(--icing); }
+
+.caption { margin: 8px auto 0; max-width: 40ch; text-align: center; font-size: 13px; line-height: 1.5; color: var(--muted); }
+
+#snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 8; }
+
+.demo { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 15; display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 16px; max-width: calc(100% - 32px); border-radius: 999px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); white-space: nowrap; }
+.demo[hidden] { display: none; }
+.demo label { font-size: 13px; color: #c9d3e6; }
+.demo output { min-width: 2ch; text-align: center; font: 800 20px/1 var(--f-display); color: var(--gold); font-variant-numeric: tabular-nums; }
+.demo button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #2d3d66; color: var(--icing); font: 700 20px/1 var(--f-body); cursor: pointer; }
+.demo button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.demo button:disabled { opacity: .35; cursor: default; }
+
+.scrim { position: fixed; inset: 0; z-index: 19; background: rgba(27, 39, 66, .38); }
+.sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--icing); border-radius: 18px 18px 0 0; box-shadow: 0 -10px 30px rgba(27, 39, 66, .3); transform: translateY(105%); transition: transform .28s ease; }
+.sheet.open { transform: none; }
+.sheet-in { position: relative; max-width: 520px; margin: 0 auto; padding-block: 20px calc(20px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: start; }
+.pframe { width: 96px; height: 132px; border-radius: 10px; overflow: hidden; border: 2px solid var(--parch-edge); background: linear-gradient(#efe3cb, #d9c6a3); display: grid; place-items: center; }
+.pframe img { display: block; width: 96px; height: 132px; image-rendering: pixelated; }
+.pframe .unknown { font: 800 44px/1 var(--f-display); color: var(--parch-edge); text-align: center; }
+.pframe .unknown small { display: block; margin-top: 6px; font: 600 11px/1.2 var(--f-body); color: var(--muted); }
+.sheet-text { display: grid; gap: 6px; min-width: 0; padding-right: 36px; }
+.sheet .k { font-family: var(--f-sc); font-size: 13px; letter-spacing: .06em; color: var(--berry); }
+.sheet .date { font-size: 13px; color: var(--muted); }
+.sheet h2 { margin: 2px 0 0; font-family: var(--f-display); font-weight: 800; font-size: 25px; line-height: 1.1; text-wrap: balance; }
+.sheet p { margin: 0; line-height: 1.5; }
+.go { justify-self: start; margin-top: 8px; border: 0; border-radius: 999px; padding: 12px 20px; background: var(--berry); color: var(--icing); font: 700 15px/1 var(--f-body); cursor: pointer; box-shadow: 0 3px 0 #8e1f27; }
+.go:disabled { background: var(--frost); color: var(--lockfg); box-shadow: none; cursor: default; }
+.go:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.note { font-size: 13px; color: var(--muted); }
+.close { position: absolute; top: 14px; right: max(14px, env(safe-area-inset-right, 0px)); width: 36px; height: 36px; border-radius: 50%; border: 0; background: #efe6d6; color: var(--ink); font: 700 18px/1 var(--f-body); cursor: pointer; }
+.close:focus-visible { outline: 3px solid var(--berry); outline-offset: 2px; }
+
+.replay { flex: none; align-self: center; border: 1px solid rgba(240, 185, 74, .6); background: transparent; color: var(--gold); border-radius: 999px; padding: 7px 12px; font: 700 13px/1 var(--f-body); cursor: pointer; }
+.replay:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+body.cinema { overflow: hidden; }
+body.cinema .demo { display: none; }
+body.titlemode #snow { z-index: 41; }
+body.intromode #snow { display: none; }
+
+.overlay { position: fixed; inset: 0; z-index: 40; background: #000; }
+.overlay[hidden], .ed [hidden], .ed-pick[hidden] { display: none !important; }
+
+#title { cursor: pointer; overflow: hidden; background: #0e1424; transition: opacity .8s ease; }
+#title.out { opacity: 0; pointer-events: none; }
+#title .bg { position: absolute; inset: 0; background: url(img/menu_hatter.jpg) 72% 50% / cover no-repeat; filter: saturate(.62) brightness(.58) hue-rotate(-10deg); }
+#title .bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(14, 20, 36, .75), rgba(14, 20, 36, .1) 40%, rgba(14, 20, 36, .2) 65%, rgba(14, 20, 36, .85)); }
+#title .inner { position: relative; height: 100%; display: grid; align-content: center; justify-items: center; gap: 14px; text-align: center; padding-block: 24px 120px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+#title .logo { width: min(80vw, 440px); max-width: 100%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 6px 18px rgba(0, 0, 0, .55)); }
+.ribbon { position: relative; margin-top: -6px; padding: 7px 22px 8px; background: var(--berry); color: var(--icing); font-family: var(--f-display); font-weight: 800; font-size: clamp(22px, 6.4vw, 34px); line-height: 1.05; border-radius: 3px; box-shadow: 0 3px 0 #8e1f27, 0 10px 24px rgba(0, 0, 0, .35); text-wrap: balance; }
+.ribbon::before, .ribbon::after { content: ""; position: absolute; top: 8px; bottom: -8px; width: 18px; background: #9c232c; z-index: -1; }
+.ribbon::before { left: -12px; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 40% 50%); }
+.ribbon::after { right: -12px; clip-path: polygon(0 0, 100% 0, 60% 50%, 100% 100%, 0 100%); }
+.edition { font-family: var(--f-sc); font-size: 14px; letter-spacing: .14em; color: var(--gold); text-shadow: 0 2px 6px rgba(0, 0, 0, .6); }
+.tap { position: absolute; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom, 0px) + 7vh); display: grid; gap: 8px; justify-items: center; color: var(--icing); text-shadow: 0 2px 6px rgba(0, 0, 0, .8); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.tap b { font: 700 17px/1 var(--f-body); letter-spacing: .04em; animation: blink 1.6s steps(1) infinite; }
+.tap small { font-size: 12px; color: #c9d3e6; }
+@media (orientation: landscape) { .tap small { display: none; } }
+@keyframes blink { 50% { opacity: 0; } }
+
+#title.cal { display: block; overflow-x: hidden; overflow-y: auto; cursor: default; background: radial-gradient(ellipse at 50% 0%, #2a5240, #16301f 70%); }
+.cal-in { position: relative; z-index: 1; min-height: 100%; max-width: 460px; margin: 0 auto; display: grid; align-content: center; gap: 10px; text-align: center; padding-block: calc(env(safe-area-inset-top, 0px) + 28px) calc(env(safe-area-inset-bottom, 0px) + 28px); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.cal-kicker { margin: 0; font: 600 12px/1 var(--f-body); letter-spacing: .22em; text-transform: uppercase; color: #e9c46a; }
+.cal-h { margin: 0; font: 800 36px/1.05 var(--f-display); color: #fbf3e4; text-wrap: balance; }
+.cal-for { margin: 0 0 6px; font-size: 15px; color: #cfe0d3; }
+.cal-grid { overflow: hidden; padding: 6px; margin: -6px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; perspective: 900px; }
+.door { position: relative; aspect-ratio: 1 / 1.1; max-width: 100%; border: 0; padding: 0; border-radius: 8px; background: #0e2016; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.door:focus-visible { outline: 3px solid #e9c46a; outline-offset: 3px; }
+.door .inside { position: absolute; inset: 0; border-radius: 8px; background: radial-gradient(circle at 50% 45%, #fff3c4, #f0b94a 45%, #7a4a12); opacity: 0; transition: opacity .6s ease; }
+.door .leaf { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; border-radius: 8px; transform-origin: left center; transition: transform .9s cubic-bezier(.3, .7, .2, 1); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .14), 0 3px 0 rgba(0, 0, 0, .28); }
+.door b { font: 800 26px/1 var(--f-display); }
+.door.c0 .leaf { background: #b8323a; color: #fbe9d0; }
+.door.c1 .leaf { background: #f3e6cf; color: #1d3a2c; }
+.door.c2 .leaf { background: #2e6b4b; color: #fbe9d0; }
+.door.c3 .leaf { background: #d9a441; color: #3b2410; }
+.door.today .leaf { box-shadow: inset 0 0 0 2px #fff, 0 0 0 3px #e9c46a, 0 0 20px rgba(233, 196, 106, .7); animation: knock 2.6s ease-in-out infinite; }
+.door.open .leaf { transform: rotateY(-115deg); animation: none; }
+.door.open .inside { opacity: 1; }
+.door.nope .leaf { animation: nope .35s ease; }
+@keyframes knock { 0%, 78%, 100% { transform: none; } 84% { transform: rotate(-4deg); } 90% { transform: rotate(4deg); } 95% { transform: rotate(-2deg); } }
+@keyframes nope { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.cal-hint { margin: 6px 0 0; min-height: 1.5em; font-size: 14px; color: #cfe0d3; }
+.fadeblack { position: absolute; inset: 0; z-index: 5; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
+.fadeblack.on { opacity: 1; pointer-events: auto; }
+.demo .again { width: auto; padding: 0 12px; font-size: 13px; }
+
+#intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.subpanel { position: absolute; left: 50%; transform: translateX(-50%); width: min(78vw, 1500px); max-width: calc(100% - 32px); padding: .5em 1em .55em; border-radius: 6px; background: var(--wood); color: var(--cream); font-family: var(--f-sub); font-size: var(--sub-size, 18px); line-height: 1.35; text-align: center; opacity: 0; pointer-events: none; }
+.subpanel .who { color: var(--speaker); }
+.subpanel .rest { visibility: hidden; }
+.skip { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 12px); right: max(12px, env(safe-area-inset-right, 0px)); border: 0; border-radius: 999px; padding: 8px 14px; background: rgba(246, 231, 207, .14); color: var(--cream); font: 600 13px/1 var(--f-body); cursor: pointer; }
+.skip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.card { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.card.show { opacity: 1; }
+.card span { font-family: var(--f-sc); font-size: 15px; letter-spacing: .14em; color: var(--gold); }
+.card b { font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 8vw, 52px); line-height: 1.05; color: var(--icing); text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tap b, .door.today .leaf { animation: none; }
+  .node.today { animation: none; box-shadow: 0 3px 0 rgba(43, 29, 22, .35), 0 0 0 6px rgba(240, 185, 74, .45); }
+  .sheet, .avatar, .midwall, .fog, .cloud i { transition: none; }
+}
+
+/* Dialogue player: Hades-style, like the game. Background, two portraits, speaker frame and nameplate. */
+.vn { z-index: 45; background: #000; overflow: hidden; cursor: pointer; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.vn-bg { position: absolute; inset: 0; background: #000 center / cover no-repeat; image-rendering: pixelated; transition: opacity .6s ease; }
+.vn-por { position: absolute; bottom: 0; transform-origin: 50% 100%; transition: filter .25s ease, opacity .35s ease; will-change: transform; }
+.vn-por .face, .pface { width: 100%; height: 100%; background-repeat: no-repeat; image-rendering: pixelated; pointer-events: none; }
+.vn-por.dim { filter: brightness(.5) saturate(.8); }
+.vn-por.gone { opacity: 0; }
+.vn-box { position: absolute; left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 4; max-width: 980px; margin: 0 auto; border: 32px solid transparent; border-image: url(ui/dlg_box.png) 16 fill / 32px stretch; image-rendering: pixelated; color: var(--cream); }
+.vn-text { margin: -10px -6px; min-height: 3.9em; font-family: var(--f-sub); font-size: var(--vn-size, 18px); line-height: 1.38; text-shadow: 0 1px 0 rgba(0, 0, 0, .55); }
+.vn-text .rest { visibility: hidden; }
+.vn-plate { position: absolute; top: -52px; left: -12px; padding: 1px 14px 2px; border: 10px solid transparent; border-image: url(ui/dlg_nameplate.png) 8 fill / 16px stretch; font-family: var(--f-sc); font-weight: 700; font-size: 16px; letter-spacing: .05em; color: var(--speaker); white-space: nowrap; image-rendering: pixelated; }
+.vn-plate.right { left: auto; right: -12px; }
+.vn-plate:empty { display: none; }
+.vn-arrow { position: absolute; right: -14px; bottom: -16px; width: 22px; height: 14px; image-rendering: pixelated; opacity: 0; animation: vnArrow 1s ease-in-out infinite; }
+.vn-arrow.on { opacity: 1; }
+@keyframes vnArrow { 50% { transform: translateY(3px); } }
+.vn .skip { z-index: 6; }
+
+/* Day editor (only for the owner and editors) */
+.edit-open { flex: none; border: 1px solid rgba(240, 185, 74, .6); background: transparent; color: var(--gold); border-radius: 999px; padding: 7px 12px; font: 700 13px/1 var(--f-body); cursor: pointer; }
+.ed { z-index: 42; background: #f3ece0; color: var(--ink); display: flex; flex-direction: column; overflow: hidden; font-size: 15px; }
+.ed button, .ed select, .ed input, .ed textarea { font: inherit; color: inherit; }
+.ed-top { flex: none; display: flex; align-items: center; gap: 8px; padding: calc(10px + env(safe-area-inset-top, 0px)) max(12px, env(safe-area-inset-right, 0px)) 10px max(12px, env(safe-area-inset-left, 0px)); background: var(--night); color: var(--icing); }
+.ed-top h2 { margin: 0; flex: 1; min-width: 0; font-family: var(--f-display); font-size: 20px; }
+.ed-top select { border-radius: 8px; border: 0; padding: 7px 8px; background: #2d3d66; color: var(--icing); font-weight: 700; }
+.ed-btn { border: 1px solid #cdb994; background: #fffaf1; border-radius: 10px; padding: 9px 12px; font-weight: 700; cursor: pointer; }
+.ed-btn.main { background: var(--berry); color: var(--icing); border-color: #8e1f27; box-shadow: 0 2px 0 #8e1f27; }
+.ed-btn.alt { background: var(--night); color: var(--icing); border-color: var(--night); }
+.ed-btn.ghost { background: transparent; }
+.ed-top .ed-btn { background: #2d3d66; color: var(--icing); border-color: #2d3d66; }
+.ed-body { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.ed-wrap { max-width: 760px; margin: 0 auto; padding: 12px max(12px, env(safe-area-inset-right, 0px)) 16px max(12px, env(safe-area-inset-left, 0px)); display: grid; gap: 12px; }
+.ed-meta { display: grid; gap: 6px; }
+.ed-meta input, .ed-meta textarea { width: 100%; box-sizing: border-box; border: 1px solid #cdb994; border-radius: 8px; padding: 8px 10px; background: #fffaf1; }
+.ed-status { font-size: 12px; color: var(--muted); min-height: 1.2em; }
+.ed-list { display: grid; gap: 6px; }
+.ed-empty { padding: 14px; border: 1px dashed #cdb994; border-radius: 10px; color: var(--muted); text-align: center; }
+.ed-card { display: grid; grid-template-columns: 54px 1fr auto; gap: 8px; align-items: center; padding: 6px; border-radius: 10px; background: #fffaf1; border: 1px solid #e3d5b8; cursor: pointer; }
+.ed-card.sel { outline: 3px solid var(--gold); }
+.ed-card .th { width: 54px; height: 40px; border-radius: 6px; background: #222 center / cover; position: relative; overflow: hidden; image-rendering: pixelated; }
+.ed-card .th .pface { position: absolute; bottom: 0; height: 100%; width: auto; aspect-ratio: 128 / 176; }
+.ed-card .who { font-weight: 700; font-size: 13px; color: var(--ginger-deep); }
+.ed-card .txt { font-size: 14px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.ed-card .ops { display: flex; gap: 2px; }
+.ed-card .ops button { width: 32px; height: 32px; border: 0; border-radius: 8px; background: #efe3cb; cursor: pointer; font-weight: 700; }
+.ed-comp { flex: none; border-top: 2px solid #cdb994; background: #fbf5ea; max-height: 72vh; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.ed-comp-in { max-width: 760px; margin: 0 auto; padding: 10px max(12px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px)); display: grid; gap: 8px; }
+.ed-stage { position: relative; width: 100%; height: clamp(150px, 27vh, 250px); border-radius: 10px; overflow: hidden; background: #222 center / cover no-repeat; image-rendering: pixelated; }
+.ed-stage .slot { position: absolute; bottom: 0; height: 96%; aspect-ratio: 128 / 176; border: 0; padding: 0; background: rgba(255, 255, 255, .08); border-radius: 8px 8px 0 0; cursor: pointer; }
+
+.ed-stage .slot.l { left: 6%; }
+.ed-stage .slot.r { right: 6%; }
+.ed-stage .slot.dim .pface { filter: brightness(.55); }
+.ed-stage .slot .plus { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 700; text-shadow: 0 1px 2px #000; }
+.ed-stage .bgbtn { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); border: 0; border-radius: 999px; padding: 5px 10px; background: rgba(27, 39, 66, .8); color: var(--icing); font-weight: 700; font-size: 12px; cursor: pointer; }
+.ed-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.ed-row label { font-size: 12px; font-weight: 700; color: var(--muted); }
+.ed-row select, .ed-row input { border: 1px solid #cdb994; border-radius: 8px; padding: 7px 8px; background: #fffaf1; min-width: 0; }
+.ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
+.ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
+.ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
+.ed-seg button + button { border-left: 1px solid #cdb994; }
+.ed-seg button[aria-pressed="true"] { background: var(--night); color: var(--icing); }
+.ed-text { width: 100%; box-sizing: border-box; min-height: 74px; resize: vertical; border: 2px solid #cdb994; border-radius: 10px; padding: 10px; background: #fff; font-size: 16px; line-height: 1.35; }
+.ed-hint { font-size: 12px; color: var(--muted); }
+.ed-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.ed-actions .ed-btn { padding: 12px 10px; }
+.ed-pick { position: fixed; inset: 0; z-index: 44; background: rgba(27, 39, 66, .55); display: flex; align-items: flex-end; }
+.ed-pick-in { width: 100%; max-height: 80vh; display: flex; flex-direction: column; background: #fbf5ea; border-radius: 16px 16px 0 0; overflow: hidden; }
+.ed-pick-top { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid #e3d5b8; }
+.ed-pick-top b { flex: 1; font-family: var(--f-display); font-size: 18px; }
+.ed-grid { overflow-y: auto; padding: 10px 12px calc(14px + env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+.ed-grid.wide { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.ed-tile { border: 2px solid transparent; border-radius: 10px; background: #efe3cb; padding: 4px; cursor: pointer; display: grid; gap: 3px; text-align: center; font-size: 11px; font-weight: 700; line-height: 1.15; }
+.ed-tile.on { border-color: var(--berry); }
+.ed-tile img, .ed-tile .pface { width: 100%; height: auto; aspect-ratio: 128 / 176; object-fit: contain; image-rendering: pixelated; background-color: #3a2a20; border-radius: 6px; }
+.ed-grid.wide .ed-tile img { aspect-ratio: 480 / 272; object-fit: cover; }
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="top-in">
+    <div class="top-text">
+      <span class="eyebrow">Lisztföldi advent</span>
+      <h1>Mák és dió nyomában</h1>
+      <span class="sub" id="sub"></span>
+    </div>
+    <button type="button" class="edit-open" id="edOpen" hidden>Szerkesztő</button>
+    <button type="button" class="replay" id="replay" aria-label="Intró újranézése">Intró</button>
+    <div class="count" aria-label="Hányadik nap"><span><span id="countNum">9</span>/24<small>nap</small></span></div>
+  </div>
+  <div class="cane"></div>
+</header>
+
+<main class="band">
+  <div class="map">
+    <div id="world"></div>
+    <p class="caption">Próbaváltozat. A térkép képeit a Gemini rajzolta, a napok címei munkacímek.</p>
+  </div>
+</main>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<div class="demo" id="demo" hidden>
+  <label for="dayOut">Próba (csak te látod) · ma van:</label>
+  <button type="button" id="prev" aria-label="Előző nap">−</button>
+  <output id="dayOut">9</output>
+  <button type="button" id="next" aria-label="Következő nap">+</button>
+  <button type="button" class="again" id="again">Előről</button>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<section class="sheet" id="sheet" aria-hidden="true" aria-labelledby="sTitle">
+  <div class="sheet-in">
+    <div class="pframe" id="sPic"></div>
+    <div class="sheet-text">
+      <span class="k" id="sKicker"></span>
+      <span class="date" id="sDate"></span>
+      <h2 id="sTitle"></h2>
+      <p id="sText"></p>
+      <button type="button" class="go" id="sGo"></button>
+      <span class="note" id="sNote" hidden>Itt indul majd a jelenet. Ez még csak a térkép próbaváltozata.</span>
+    </div>
+    <button type="button" class="close" id="sClose" aria-label="Bezárás">×</button>
+  </div>
+</section>
+
+<div class="overlay cal" id="title">
+  <div class="cal-in">
+    <p class="cal-kicker">December</p>
+    <h1 class="cal-h">Adventi naptár</h1>
+    <p class="cal-for">Dórinak</p>
+    <div class="cal-grid" id="calGrid"></div>
+    <p class="cal-hint" id="calHint">Ma az 1-es ablakot nyithatod ki.</p>
+  </div>
+  <div class="fadeblack" id="fadeBlack"></div>
+</div>
+
+<div class="overlay" id="intro" hidden>
+  <canvas id="introCanvas" aria-hidden="true"></canvas>
+  <div class="subpanel" id="subPanel" aria-live="polite"><span class="who" id="subWho">Mr. Barkley:</span> <span id="subTyped"></span><span class="rest" id="subRest"></span></div>
+  <button type="button" class="skip" id="skip">Átugrás</button>
+  <div class="card" id="card"><span>Lisztföldi advent</span><b>Mák és dió nyomában</b></div>
+</div>
+
+<div class="overlay vn" id="vn" hidden>
+  <div class="vn-bg" id="vnBg1"></div>
+  <div class="vn-bg" id="vnBg2"></div>
+  <div class="vn-por gone" id="vnL"><div class="face"></div></div>
+  <div class="vn-por gone" id="vnR"><div class="face"></div></div>
+  <div class="vn-box" id="vnBox" aria-live="polite">
+    <div class="vn-plate" id="vnPlate"></div>
+    <p class="vn-text"><span id="vnTyped"></span><span class="rest" id="vnRest"></span></p>
+    <img class="vn-arrow" id="vnArrow" src="ui/dlg_arrow.png" alt="">
+  </div>
+  <button type="button" class="skip" id="vnSkip">Átugrás</button>
+</div>
+
+<div class="overlay ed" id="ed" hidden>
+  <div class="ed-top">
+    <h2>Napszerkesztő</h2>
+    <select id="edDay" aria-label="Melyik nap"></select>
+    <button type="button" class="ed-btn" id="edExport" hidden>napok.json ⤓</button>
+    <button type="button" class="ed-btn" id="edPlay">▶ Lejátszás</button>
+    <button type="button" class="ed-btn" id="edClose">Bezárás</button>
+  </div>
+  <div class="ed-body">
+    <div class="ed-wrap">
+      <div class="ed-meta">
+        <input id="edTitle" placeholder="A nap címe (ez látszik a térképen)" aria-label="A nap címe">
+        <textarea id="edDesc" rows="2" placeholder="Rövid leírás a térképre" aria-label="Leírás"></textarea>
+        <div class="ed-status" id="edStatus"></div>
+      </div>
+      <div class="ed-list" id="edList"></div>
+    </div>
+  </div>
+  <div class="ed-comp">
+    <div class="ed-comp-in">
+      <div class="ed-stage" id="edStage">
+        <button type="button" class="slot l" id="edSlotL"></button>
+        <button type="button" class="slot r" id="edSlotR"></button>
+        <button type="button" class="bgbtn" id="edBgBtn">Háttér cseréje</button>
+      </div>
+      <div class="ed-row"><label>Ki beszél?</label>
+        <div class="ed-seg" id="edSp"><button type="button" data-v="left">Bal</button><button type="button" data-v="right">Jobb</button><button type="button" data-v="narr">Narrátor</button><button type="button" data-v="off">Más</button></div>
+      </div>
+      <div class="ed-row" id="edOffRow" hidden><input id="edOffName" placeholder="Név, pl. Mr. Barkley (telefonon)" aria-label="A beszélő neve"><select id="edOffVoice" aria-label="Hang"></select></div>
+      <div class="ed-row"><label for="edMusic">Zene</label><select id="edMusic"></select><button type="button" class="ed-mini" id="edMusicPlay" aria-label="Zene meghallgatása">▶</button></div>
+      <div class="ed-row"><label for="edAnim">Belépő mozdulat</label><select id="edAnim"><option value="auto">az érzelemből</option><option value="hop">ugrás</option><option value="shake">rázás</option><option value="none">nincs</option></select><button type="button" class="ed-mini" id="edAnimPlay" aria-label="Mozdulat lejátszása">▶</button></div>
+      <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
+      <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
+      <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button></div>
+      <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
+    </div>
+  </div>
+</div>
+<div class="ed-pick" id="edPick" hidden>
+  <div class="ed-pick-in">
+    <div class="ed-pick-top"><b id="edPickTitle"></b><button type="button" class="ed-btn ghost" id="edPickBack" hidden>← Szereplők</button><button type="button" class="ed-btn" id="edPickClose">Kész</button></div>
+    <div class="ed-grid" id="edGrid"></div>
+  </div>
+</div>
+
+<script>
+const DAYS = {
+  1: ['Szezonzáró', 'A közös csiga minden idők legjobb szezonját hozta. Leesik az első porcukorhó, és a vezetők kimondják: karácsonyra közös bejgli lesz.', 'cornelia_laughing'],
+  2: ['Mami receptkönyve', 'Mák és dió kell hozzá, de ilyet Lisztföldén még senki nem látott. A lap hátoldalán egy régi térkép van.', 'mami_reading'],
+  3: ['Egy tepsi, két rúd', 'Mami elmeséli Rozi néni történetét, és egy mondatot ad útravalónak.', 'mami_moved'],
+  4: ['A réteskalendárium', 'Agnes 24 rétegű réteskalendáriumot süt, és Jigglest küldi Dórival, hogy legyen, aki panaszkodik.', 'agnes_smug'],
+  5: ['Karácsonyi vásár', 'Taffy mindenkihez hozzáragad a vásárban. Mr. Brown előveszi a nagyapja régi dióját.', 'brown_pleased'],
+  6: ['Mikulás Kakaóerdőben', 'Idén Casimir a Mikulás, és túl drámai. Milton elmeséli a háború legendáját.', 'casimir_laughing'],
+  7: ['Tökfűszeres bejgli?', 'Teddy mindenáron tökfűszert akar a bejglibe. Frothy meleg sálat köt az északi hidegre.', 'teddy_pleased'],
+  8: ['Cinnabelle első karácsonya', 'Cinnabelle túldíszíti a palotát. Dóri átadja Casimir versét, és indul a fahéjgép.', 'cinnabelle_pleased'],
+  9: ['Kényszerleszállás', 'A fahéjgép nem jut át a hófalon. Leszállás a hóviharban.', 'ceylon_neutral'],
+  10: ['Pip', 'Jiggles jégkockává fagy. Egy kis mákszem vezeti át őket a falon.', 'jiggles_shocked'],
+  11: ['A front', 'Mákkatapultok az egyik oldalon, dióágyúk a másikon. Dóri pont középre kerül.', 'cornelia_shocked'],
+  12: ['Do-yun Crackwell császár', 'Diódomb császára hangos, és mókusőrök vigyázzák. Elmondja a saját oldalát.', 'walter'],
+  13: ['Gwi-bi Seedwell császárnő', 'Mákvölgy császárnője melankolikus és büszke. Szerinte a másik ette meg Rozi utolsó bejglijének a csücskét.', 'poppy'],
+  14: ['Hógolyó-tűzszünet', 'Dóri egy napra tűzszünetet szervez. A hógolyócsatában a katonák megkedvelik egymást.', 'cornelia_determined'],
+  15: ['Rozi háza', 'A senki földjén áll Rozi háza, mintha megállt volna benne az idő.', 'cornelia_thinking'],
+  16: ['Pip vallomása', 'Pip bevallja, hogy évtizedekkel ezelőtt ő ette meg a csücsköt.', 'pip'],
+  17: ['Negyven év a semmiért', 'Mindkét uralkodó szégyelli magát. Bocsánatot viszont egyik sem kér elsőként.', 'cornelia_deadpan'],
+  18: ['Megjön Mami', 'A fahéjgép elhozza Mamit, és Agnes is vele tart.', 'mami_neutral'],
+  19: ['Rozi levele', 'Mami újra találkozik az ikrekkel, és felolvassa Rozi levelét.', 'mami_photo'],
+  20: ['Béketárgyalás', 'Ki írja alá elsőként? Mákfekete vagy dióbarna tintával? És milyen alakú legyen az asztal?', 'cornelia_confused'],
+  21: ['Leomlik a fal', 'Évtizedek óta először közösen szüretelik a mákot és a diót.', 'cornelia_laughing'],
+  22: ['Hazaút', 'Mindenki értük jön: Milton, Dulce, a tökhajó és a fahéjgép.', 'milton_pleased'],
+  23: ['A nagy közös sütés', 'Fahéjváros főterén minden tartomány íze belekerül a bejglibe.', 'dumpling_laughing'],
+  24: ['Szenteste', 'Egy tepsi, két rúd: elkészül Lisztfölde első közös bejglije.', 'cornelia_moved']
+};
+const NEWCAST = { 12: 'Do-yun Crackwell', 13: 'Gwi-bi Seedwell', 16: 'Pip' };
+const PLACE = { 1: 'Tésztasziget', 2: 'Tésztasziget', 3: 'Tésztasziget', 4: 'Almásvölgy', 5: 'Karamelland', 6: 'Kakaóerdő', 7: 'Sütőtökmező', 8: 'Fahéjváros', 9: 'A hófal', 10: 'A hófal', 12: 'Diódomb', 13: 'Mákvölgy', 16: 'Mákvölgy', 17: 'Diódomb', 19: 'Mákvölgy', 20: 'Diódomb', 22: 'Szenteste', 23: 'Szenteste', 24: 'Szenteste' };
+const SEGMENTS = [
+  { img: 'map1', signs: [['Tésztasziget', 'l', .92]] },
+  { img: 'map2', signs: [['Almásvölgy', 'r', .9], ['Karamelland', 'l', .42]] },
+  { img: 'map3', signs: [['Kakaóerdő', 'r', .92], ['Sütőtökmező', 'l', .45]] },
+  { img: 'map4', signs: [['Fahéjváros', 'l', .9], ['A hófal', 'r', .36]] },
+  { img: 'map5', signs: [['Bejglibérc', 'r', .95]] },
+  { img: 'map6', signs: [] },
+  { img: 'map7', signs: [['Szenteste', 'l', .9]] }
+];
+const POS = {
+  1: [0, .5, .84], 2: [0, .4, .6], 3: [0, .47, .3],
+  4: [1, .36, .68], 5: [1, .55, .2],
+  6: [2, .62, .74], 7: [2, .42, .3],
+  8: [3, .4, .72], 9: [3, .38, .42], 10: [3, .55, .17],
+  11: [4, .5, .86], 12: [4, .74, .62], 13: [4, .24, .5], 14: [4, .45, .25],
+  15: [5, .5, .77], 16: [5, .25, .62], 17: [5, .72, .55], 18: [5, .42, .42], 19: [5, .25, .3], 20: [5, .7, .3], 21: [5, .48, .1],
+  22: [6, .47, .85], 23: [6, .42, .6], 24: [6, .55, .4]
+};
+const SEG_RATIO = 1376 / 768;
+const SEG_OVERLAP = .12;
+const WEEKDAYS = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'];
+const CHECK = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.4 5 8.8 9.6 3.4" fill="none" stroke="#fffaf1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const LOCK = '<svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.5" y="5.2" width="7" height="5.3" rx="1.2" fill="#7d8ca6"/><path d="M4.1 5.4V4a1.9 1.9 0 0 1 3.8 0v1.4" fill="none" stroke="#7d8ca6" stroke-width="1.4"/></svg>';
+
+const world = document.getElementById('world');
+const nodes = {};
+const pos = {};
+// The real date decides which windows are open: before December 2026 only day 1, after the 24th all of them.
+function realDay() {
+  const n = new Date();
+  if (n.getFullYear() > 2026 || (n.getFullYear() === 2026 && n.getMonth() === 11 && n.getDate() > 24)) return 24;
+  if (n.getFullYear() < 2026 || n.getMonth() < 11) return 1;
+  return n.getDate();
+}
+const REAL_DAY = realDay();
+let today = REAL_DAY;
+let avatar;
+const clouds = {};
+
+function weekday(d) { return WEEKDAYS[new Date(2026, 11, d).getDay()]; }
+function placeOf(d) { return PLACE[d] || 'Bejglibérc'; }
+function sleeps(n) { return n === 0 ? 'ma van szenteste' : 'még ' + n + ' alvás szentestéig'; }
+
+function build() {
+  SEGMENTS.forEach(s => {
+    const el = document.createElement('div');
+    el.className = 'seg';
+    el.innerHTML = '<img alt="" src="map/' + s.img + '.jpg">';
+    s.signEls = s.signs.map(([name]) => {
+      const sg = document.createElement('span');
+      sg.className = 'sign';
+      sg.textContent = name;
+      el.appendChild(sg);
+      return sg;
+    });
+    s.el = el;
+    world.appendChild(el);
+  });
+
+  for (let d = 24; d >= 2; d--) {
+    const c = document.createElement('div');
+    c.className = 'cloud';
+    c.innerHTML = '<i class="l"></i><i class="r"></i>';
+    clouds[d] = c;
+    world.appendChild(c);
+  }
+
+  for (let d = 1; d <= 24; d++) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'node' + (d === 24 ? ' big' : '');
+    b.innerHTML = '<span>' + d + '</span><span class="badge"></span>';
+    b.addEventListener('click', () => openSheet(d));
+    nodes[d] = b;
+    world.appendChild(b);
+  }
+
+  avatar = document.createElement('div');
+  avatar.className = 'avatar';
+  avatar.setAttribute('aria-hidden', 'true');
+  world.appendChild(avatar);
+}
+
+function layout() {
+  const W = world.clientWidth;
+  const sh = W * SEG_RATIO;
+  const step = sh * (1 - SEG_OVERLAP);
+  const H = sh + step * (SEGMENTS.length - 1);
+  world.style.height = H + 'px';
+  SEGMENTS.forEach((s, i) => {
+    s.top = H - sh - i * step;
+    s.el.style.top = s.top + 'px';
+    s.el.style.height = sh + 'px';
+    s.signEls.forEach((sg, k) => {
+      const [, side, y] = s.signs[k];
+      sg.style.top = (y * sh) + 'px';
+      sg.style.left = side === 'l' ? '8px' : 'auto';
+      sg.style.right = side === 'r' ? '8px' : 'auto';
+    });
+  });
+  for (let d = 1; d <= 24; d++) {
+    const [si, x, y] = POS[d];
+    pos[d] = { x: x * W, y: SEGMENTS[si].top + y * sh };
+    nodes[d].style.left = pos[d].x + 'px';
+    nodes[d].style.top = pos[d].y + 'px';
+  }
+  // Cloud band d covers what opens on day d: from just above day d's node up to just above day d-1's node.
+  const cut = d => d >= 24 ? -60 : pos[d].y - Math.min(Math.max(100, (pos[d].y - pos[d + 1].y) * .6), pos[d].y - pos[d + 1].y - 34);
+  for (let d = 2; d <= 24; d++) {
+    clouds[d].style.top = cut(d) + 'px';
+    clouds[d].style.height = (cut(d - 1) - cut(d)) + 'px';
+    clouds[d].style.setProperty('--ty', (40 - cut(d)) + 'px');
+  }
+  world.style.setProperty('--bh', (W * .8 * 398 / 480) + 'px');
+  placeAvatar();
+}
+
+function placeAvatar() {
+  avatar.style.left = pos[today].x + 'px';
+  avatar.style.top = (pos[today].y + (today === 24 ? -6 : 0)) + 'px';
+}
+
+function setToday(t, smooth) {
+  today = Math.max(1, Math.min(24, t));
+  for (let d = 1; d <= 24; d++) {
+    const st = d < today ? 'done' : d === today ? 'today' : 'locked';
+    const b = nodes[d];
+    b.classList.remove('done', 'today', 'locked');
+    b.classList.add(st);
+    b.querySelector('.badge').innerHTML = st === 'done' ? CHECK : st === 'locked' ? LOCK : '';
+    const word = st === 'done' ? 'kész' : st === 'today' ? 'mai nap' : 'zárva';
+    b.setAttribute('aria-label', d + '. nap, ' + (d < 11 || today >= 11 ? placeOf(d) : 'rejtett tartomány') + ', ' + word);
+  }
+  const hidden = today < 11;
+  if (!smooth) {
+    world.classList.add('still');
+    requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove('still')));
+  }
+  for (let d = 2; d <= 24; d++) {
+    clouds[d].classList.toggle('open', d <= today);
+    clouds[d].classList.toggle('edge', d === today + 1);
+  }
+  SEGMENTS[4].signEls[0].textContent = hidden ? '???' : 'Bejglibérc';
+  document.getElementById('countNum').textContent = today;
+  document.getElementById('dayOut').textContent = today;
+  document.getElementById('sub').textContent = 'december ' + today + '., ' + weekday(today) + ' · ' + sleeps(24 - today);
+  document.getElementById('prev').disabled = today === 1;
+  document.getElementById('next').disabled = today === 24;
+  layout();
+  scrollToToday(smooth);
+}
+
+// Replays today's clouds parting, e.g. when the map first appears after the intro.
+function revealToday(delay) {
+  const c = clouds[today];
+  if (!c) return;
+  c.classList.remove('open');
+  setTimeout(() => { void c.offsetWidth; c.classList.add('open'); }, delay || 0);
+}
+
+function scrollToToday(smooth) {
+  const y = world.getBoundingClientRect().top + window.scrollY + pos[today].y - window.innerHeight * .55;
+  window.scrollTo({ top: Math.max(0, y), behavior: smooth ? 'smooth' : 'auto' });
+}
+
+const sheet = document.getElementById('sheet');
+const scrim = document.getElementById('scrim');
+let lastFocus = null;
+
+let sheetDay = 0;
+let demoAllowed = false; // the day-preview bar is only for editors (set in editorAccess)
+function openSheet(d) {
+  sheetDay = d;
+  lastFocus = document.activeElement;
+  const st = d < today ? 'done' : d === today ? 'today' : 'locked';
+  let [title, text, pic] = DAYS[d];
+  const custom = window.dayStore && dayStore.day(d);
+  if (custom && custom.title) title = custom.title;
+  if (custom && custom.text) text = custom.text;
+  const secret = st === 'locked';
+  const place = d >= 11 && today < 11 ? 'Rejtett tartomány' : placeOf(d);
+  document.getElementById('sKicker').textContent = d + '. nap · ' + place;
+  document.getElementById('sDate').textContent = 'december ' + d + '., ' + weekday(d);
+  document.getElementById('sTitle').textContent = secret ? 'Még titok' : title;
+  document.getElementById('sText').textContent = secret ? 'Ez az ablak ' + (d - today === 1 ? 'holnap' : (d - today) + ' nap múlva') + ' nyílik ki.' : text;
+  const frame = document.getElementById('sPic');
+  if (secret) frame.innerHTML = '<div class="unknown">' + d + '<small>zárva</small></div>';
+  else if (!pic) frame.innerHTML = '<div class="unknown">?<small>új szereplő:<br>' + NEWCAST[d] + '</small></div>';
+  else frame.innerHTML = '<img alt="" src="img/' + pic + '.png">';
+  const go = document.getElementById('sGo');
+  go.disabled = secret;
+  go.textContent = st === 'done' ? 'Újranézem' : st === 'today' ? 'Indul a mai rész' : 'Még ' + (d - today) + ' alvás';
+  document.getElementById('sNote').hidden = true;
+  scrim.hidden = false;
+  sheet.classList.add('open');
+  sheet.setAttribute('aria-hidden', 'false');
+  document.getElementById('demo').hidden = true;
+  document.getElementById('sClose').focus({ preventScroll: true });
+}
+
+function closeSheet() {
+  sheet.classList.remove('open');
+  sheet.setAttribute('aria-hidden', 'true');
+  scrim.hidden = true;
+  document.getElementById('demo').hidden = !demoAllowed;
+  if (lastFocus) lastFocus.focus({ preventScroll: true });
+}
+
+document.getElementById('sGo').addEventListener('click', () => {
+  const steps = window.dayStore ? dayStore.steps(sheetDay) : [];
+  if (sheetDay === 1 && typeof intro !== 'undefined') { closeSheet(); intro.replay(); return; }
+  if (steps.length && window.vn) { closeSheet(); vn.play(steps, null); }
+  else document.getElementById('sNote').hidden = false;
+});
+document.getElementById('sClose').addEventListener('click', closeSheet);
+scrim.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) closeSheet(); });
+document.getElementById('prev').addEventListener('click', () => setToday(today - 1, true));
+document.getElementById('next').addEventListener('click', () => setToday(today + 1, true));
+
+let lastW = 0;
+window.addEventListener('resize', () => { if (world.clientWidth !== lastW) { lastW = world.clientWidth; layout(); } });
+
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+build();
+lastW = world.clientWidth;
+setToday(today, false);
+// Fonts and images can shift the page while loading: land on today again once everything is in.
+window.addEventListener('load', () => { if (!document.body.classList.contains('cinema')) scrollToToday(false); });
+
+(function snow() {
+  const cv = document.getElementById('snow');
+  const ctx = cv.getContext('2d');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let flakes = [], w = 0, h = 0, dpr = 1;
+  function size() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth; h = window.innerHeight;
+    cv.width = w * dpr; cv.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.min(110, Math.round(w * h / 7000));
+    flakes = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, r: .8 + Math.random() * 2.2, v: .3 + Math.random() * .8, s: Math.random() * 6.28 }));
+  }
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    for (const f of flakes) {
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, 6.283);
+      ctx.fillStyle = 'rgba(255,255,255,.92)';
+      ctx.fill();
+      ctx.lineWidth = .7;
+      ctx.strokeStyle = 'rgba(110,130,165,.28)';
+      ctx.stroke();
+    }
+  }
+  function tick() {
+    for (const f of flakes) {
+      f.y += f.v; f.s += .01; f.x += Math.sin(f.s) * .35;
+      if (f.y > h + 4) { f.y = -4; f.x = Math.random() * w; }
+    }
+    draw();
+    requestAnimationFrame(tick);
+  }
+  size();
+  window.addEventListener('resize', size);
+  if (still) draw(); else requestAnimationFrame(tick);
+})();
+
+const PLAYER_NAME = 'Dóri';
+const SEEN_KEY = 'advent_intro_seen';
+// Also remembered in the viewer's own private db subtree, so a cleared browser storage doesn't bring the calendar back.
+async function seenDoc() {
+  if (typeof claude === 'undefined' || !claude.use) return null;
+  const [db, u] = await Promise.all([claude.use('db'), claude.use('user')]);
+  const id = db && u ? await u.id() : null;
+  return id ? db.doc('data/users/' + id + '/allapot') : null;
+}
+async function seenInDb() {
+  try {
+    const ref = await Promise.race([seenDoc(), new Promise(r => setTimeout(() => r(null), 6000))]);
+    if (!ref) return false;
+    const snap = await ref.get();
+    return !!(snap && snap.exists && snap.data().introSeen);
+  } catch (e) { return false; }
+}
+async function markSeenInDb() {
+  try { const ref = await seenDoc(); if (ref) await ref.set({ introSeen: true }); } catch (e) {}
+}
+// Day 1 narration, from the user's Notion text ("Első nap narráció"). Mr. Barkley narrates.
+// music: undefined keeps the previous track, null means silence.
+const INTRO = {
+  id: 'nap1_narracio',
+  speaker: 'Mr. Barkley',
+  music: null,
+  shots: [
+    { image: 'fekete', lines: ['Azt hiszem…', 'Hogy van egy új ötletem…'] },
+    { image: 'k18_pekseg', music: 'zene_narr_intro1', from: [1.15, 240, 136], to: [1.05, 240, 136], lines: ['Nos, kimondhatjuk, hogy az őszi szezon abszolút siker volt.'] },
+    { image: 'k18_csiga', from: [1.0, 240, 136], to: [1.1, 240, 136], lines: ['A kombinált csigáért több százan álltak sorba, volt, aki egy nap háromszor is!'] },
+    { image: 'j04_lisztfolde_felulrol', from: [1.2, 229, 128], to: [1.05, 229, 128], lines: ['Lisztfölde sosem volt még ennyire hatékony, és azt hiszem, hogy {name} megkoronázása az egész pékséget egy új szintre fogja emelni.'] },
+    { image: 'j05_barkley_kemence', from: [1.15, 200, 136], to: [1.15, 170, 136], lines: ['De még ne siessünk ennyire előre.'] },
+    { image: 'fekete', music: null, lines: ['Mi történt a szezon vége óta?'] },
+    { image: 'j07_dori_tron', music: 'zene_narr_intro2', from: [1.0, 229, 128], to: [1.3, 229, 140], lines: ['Szóval {name} Dough lett Tésztasziget királynője, ezzel Tésztafalu nemesi szintre emelkedett, és egy saját palotát is kapott a többi uralkodótól.'] },
+    { image: 'j08_dori_szekerek', from: [1.15, 200, 128], to: [1.15, 258, 128], lines: ['{name} annyira hatékony volt, hogy a királyi rangja mellé Lisztfölde koordinátorává is vált.'] },
+    { image: 'j09_pekseg_tele', from: [1.0, 240, 136], to: [1.1, 250, 130], lines: ['Ő irányította a sütik elkészítésének menetét, ezzel maximalizálva a raktárban lévő mennyiséget.', 'Ami hát, ki is ürült a szezon végére.'] },
+    { image: 'j10_agnes_oleli_mamit', from: [1.15, 200, 128], to: [1.05, 220, 128], lines: ['Agnes Crumble továbbra is tartotta Mamival a kapcsolatot.'] },
+    { image: 'j11_pletykaparti', from: [1.0, 229, 128], to: [1.12, 229, 136], lines: ['Mami is meglátogatta Agnest a kastélyában, ahol a hatalmas pletykapartik tovább folytatódtak.'] },
+    { image: 'k18_casimir_ir', from: [1.15, 240, 136], to: [1.05, 240, 136], lines: ['Casimir herceg nem hagyott fel a versírással, sőt, sokkal intenzívebben kezdte űzni.'] },
+    { image: 'j13_casimir_foto', from: [1.0, 229, 128], to: [1.25, 229, 110], lines: ['De valami más is belépett az életébe.'] },
+    { image: 'j14_szelfi_asztalon', from: [1.0, 229, 128], to: [1.3, 200, 110], hold: .6, lines: ['Vagy valaki más?'] },
+    { image: 'j15_terasz_csok', from: [1.15, 260, 128], to: [1.05, 229, 128], lines: ['Bizony-bizony, a nagy pillanat azóta megtörtént, és a két uralkodó már egy párt alkot!'] },
+    { image: 'j16_teddy_caroline', from: [1.05, 229, 128], to: [1.2, 260, 150], lines: ['Teddy és Caroline befutott a „Spices of Tomorrow” fesztiválsorozattal, amit minden évben terveznek megrendezni majd.'] },
+    { image: 'j17_szorakozohelyek', from: [1.2, 229, 128], to: [1.05, 229, 128], lines: ['Emellett minden tartományon nyitottak szórakozóhelyeket, hogy a helyiek kicsit ki tudjanak kapcsolódni a hétvégén.'] },
+    { image: 'j18_tejszin_trefa', from: [1.0, 229, 128], to: [1.15, 229, 120], lines: ['Cinnabelle királynő pedig nem volt többé magányos.'] },
+    { image: 'j19_nyakaba_ugrik', from: [1.15, 229, 140], to: [1.05, 229, 128], lines: ['Végre rátalált arra, amire mindig is vágyott.'] },
+    { image: 'j20_csok_oldalrol', from: [1.0, 229, 128], to: [1.15, 229, 120], hold: .8, lines: ['Egy igaz társra.'] },
+    { image: 'fekete', music: null },
+    { image: 'j22_tesztatelefon', music: 'zene_narr_intro1', from: [1.05, 229, 128], to: [1.25, 229, 110], hold: 1, lines: ['Nekem pedig, ahogy mondtam, támadt egy remek új ötletem!'] }
+  ]
+};
+
+const intro = (() => {
+  const C = { base: 1.6, perChar: .06, minShot: 3.5, crossfade: .8, startFade: 3, endFade: 3, lineFade: .25, cps: 45, blackBefore: 3, blackAfter: 1, upscale: 4, blipEvery: 2, blipVolume: .5, blipJitter: .06, wordRange: .1, lift: .08, drop: .1, musicVolume: .8, musicFade: 1.5 };
+  const shots = INTRO.shots;
+  const titleEl = document.getElementById('title');
+  const root = document.getElementById('intro');
+  const cv = document.getElementById('introCanvas');
+  const ctx = cv.getContext('2d');
+  const panel = document.getElementById('subPanel');
+  const whoEl = document.getElementById('subWho');
+  const typedEl = document.getElementById('subTyped');
+  const restEl = document.getElementById('subRest');
+  const card = document.getElementById('card');
+
+  const starts = [], durs = [], lineDurs = [];
+  let total = 0;
+  shots.forEach((s, i) => {
+    const ld = (s.lines || []).map(l => C.base + l.length * C.perChar);
+    lineDurs[i] = ld;
+    durs[i] = Math.max(ld.reduce((a, b) => a + b, 0), C.minShot) + (s.hold || 0);
+    starts[i] = total;
+    total += durs[i];
+  });
+
+  function locate(t) {
+    if (t >= total) return { shot: shots.length - 1, line: -1, shotTime: durs[shots.length - 1], progress: 1, finished: true };
+    let shot = 0;
+    while (shot < starts.length - 1 && t >= starts[shot + 1]) shot++;
+    const local = t - starts[shot];
+    let line = -1, acc = 0;
+    for (let i = 0; i < lineDurs[shot].length; i++) {
+      if (local < acc + lineDurs[shot][i]) { line = i; break; }
+      acc += lineDurs[shot][i];
+    }
+    return { shot, line, shotTime: local, progress: Math.min(1, local / durs[shot]), finished: false };
+  }
+
+  const ready = {};
+  const loading = {};
+  function load(name) {
+    if (name === 'fekete') return Promise.resolve(null);
+    if (!loading[name]) loading[name] = new Promise(res => {
+      const im = new Image();
+      im.onload = () => { ready[name] = im; res(im); };
+      im.onerror = () => res(null);
+      im.src = 'cut/' + name + '.png';
+    });
+    return loading[name];
+  }
+  function preload() { return Promise.all(shots.map(s => load(s.image))); }
+
+  const big = new Map();
+  function upscaled(name, winter) {
+    const key = name + (winter ? '#tel' : '');
+    if (big.has(key)) { const c = big.get(key); big.delete(key); big.set(key, c); return c; }
+    const im = ready[name];
+    if (!im) return null;
+    const w = im.naturalWidth, h = im.naturalHeight;
+    let src = im;
+    if (winter) {
+      const t = document.createElement('canvas');
+      t.width = w; t.height = h;
+      const x = t.getContext('2d');
+      x.drawImage(im, 0, 0);
+      try {
+        const d = x.getImageData(0, 0, w, h), p = d.data;
+        for (let i = 0; i < p.length; i += 4) {
+          const l = .3 * p[i] + .59 * p[i + 1] + .11 * p[i + 2];
+          const r = p[i] + (l - p[i]) * .3, g = p[i + 1] + (l - p[i + 1]) * .3, b = p[i + 2] + (l - p[i + 2]) * .3;
+          p[i] = Math.min(255, r * .9 + 8);
+          p[i + 1] = Math.min(255, g * .97 + 10);
+          p[i + 2] = Math.min(255, b * 1.06 + 22);
+        }
+        x.putImageData(d, 0, 0);
+        src = t;
+      } catch (e) { src = im; }
+    }
+    const c = document.createElement('canvas');
+    c.width = w * C.upscale; c.height = h * C.upscale;
+    const cx = c.getContext('2d');
+    cx.imageSmoothingEnabled = false;
+    cx.drawImage(src, 0, 0, c.width, c.height);
+    big.set(key, c);
+    while (big.size > 4) big.delete(big.keys().next().value);
+    return c;
+  }
+
+  function viewRect(w, h, pose) {
+    const z = Math.max(1, pose[0]);
+    const vw = w / z, vh = h / z;
+    return { x: Math.min(Math.max(pose[1] - vw / 2, 0), w - vw), y: Math.min(Math.max(pose[2] - vh / 2, 0), h - vh), w: vw, h: vh };
+  }
+  function poseAt(s, w, h, p) {
+    const a = s.from || [1, w / 2, h / 2], b = s.to || a, e = Math.max(0, p);
+    return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e];
+  }
+
+  let dpr = 1, W = 0, H = 0, area = { x: 0, y: 0, w: 0, h: 0 };
+  function measure() {
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = root.clientWidth; H = root.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    if (W / H >= 1.2) {
+      area = { x: 0, y: 0, w: W, h: H };
+      panel.style.top = 'auto';
+      panel.style.bottom = 'calc(5.5% + env(safe-area-inset-bottom, 0px))';
+      panel.style.setProperty('--sub-size', Math.max(15, Math.min(40, H * 40 / 1080 * 1.15)) + 'px');
+    } else {
+      const h = W * 272 / 480;
+      const top = Math.max(64, H * .4 - h / 2);
+      area = { x: 0, y: top, w: W, h };
+      panel.style.bottom = 'auto';
+      panel.style.top = (top + h + 18) + 'px';
+      panel.style.setProperty('--sub-size', '17px');
+    }
+  }
+
+  function drawOne(i, prog, alpha) {
+    const s = shots[i];
+    if (s.image === 'fekete' || alpha <= 0) return;
+    const src = upscaled(s.image, s.winter);
+    if (!src) return;
+    const w = src.width / C.upscale, h = src.height / C.upscale;
+    const v = viewRect(w, h, poseAt(s, w, h, prog));
+    const aa = area.w / area.h, va = v.w / v.h;
+    let sx = v.x, sy = v.y, sw = v.w, sh = v.h;
+    if (aa > va) { sh = v.w / aa; sy = v.y + (v.h - sh) / 2; }
+    else { sw = v.h * aa; sx = v.x + (v.w - sw) / 2; }
+    ctx.globalAlpha = Math.min(1, alpha);
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(src, sx * C.upscale, sy * C.upscale, sw * C.upscale, sh * C.upscale, area.x * dpr, area.y * dpr, area.w * dpr, area.h * dpr);
+    ctx.globalAlpha = 1;
+  }
+
+  const flakes = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random(), r: .5 + Math.random() * 1.4, v: .04 + Math.random() * .08, s: Math.random() * 6.28 }));
+  function drawSnow(alpha, dt) {
+    if (alpha <= 0) return;
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(area.x * dpr, area.y * dpr, area.w * dpr, area.h * dpr);
+    ctx.clip();
+    ctx.globalAlpha = alpha * .9;
+    ctx.fillStyle = '#ffffff';
+    const unit = area.h / 272;
+    for (const f of flakes) {
+      f.y += f.v * dt; f.s += dt * .8;
+      if (f.y > 1.02) { f.y = -.02; f.x = Math.random(); }
+      const x = (area.x + (f.x + Math.sin(f.s) * .01) * area.w) * dpr;
+      const y = (area.y + f.y * area.h) * dpr;
+      ctx.beginPath();
+      ctx.arc(x, y, f.r * unit * dpr, 0, 6.283);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  let ac = null, blipBuf = null;
+  const tracks = {};
+  let currentTrack = null;
+  function audioContext() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!ac) ac = new AC();
+    return ac;
+  }
+  function track(name) {
+    if (tracks[name]) return tracks[name];
+    const el = new Audio('audio/' + name + '.mp3');
+    el.loop = true;
+    el.preload = 'auto';
+    const t = { el, gain: null };
+    const a = audioContext();
+    if (a) {
+      try {
+        const src = a.createMediaElementSource(el);
+        t.gain = a.createGain();
+        t.gain.gain.value = 0;
+        src.connect(t.gain).connect(a.destination);
+      } catch (e) { t.gain = null; }
+    }
+    tracks[name] = t;
+    return t;
+  }
+  function unlockAudio() {
+    const a = audioContext();
+    if (a && a.state === 'suspended') a.resume();
+    const names = [...new Set([INTRO.music, ...shots.map(s => s.music)].filter(Boolean))];
+    names.forEach(n => {
+      const t = track(n);
+      if (t.unlocked) return;
+      t.unlocked = true;
+      const p = t.el.play();
+      if (p && p.then) p.then(() => { if (currentTrack !== n) { t.el.pause(); t.el.currentTime = 0; } }).catch(() => {});
+    });
+    if (window.dayStore) prime(dayStore.musicOf(1));
+    if (a && !blipBuf) {
+      fetch('audio/barkley.wav').then(r => r.arrayBuffer()).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).then(b => { blipBuf = b; }).catch(() => {});
+    }
+  }
+  function ramp(t, to, seconds, then) {
+    if (t.gain && ac) {
+      const now = ac.currentTime;
+      t.gain.gain.cancelScheduledValues(now);
+      t.gain.gain.setValueAtTime(t.gain.gain.value, now);
+      t.gain.gain.linearRampToValueAtTime(to, now + seconds);
+    } else {
+      t.el.volume = to;
+    }
+    clearTimeout(t.timer);
+    if (then) t.timer = setTimeout(then, seconds * 1000 + 50);
+  }
+  function playMusic(name) {
+    if (name === currentTrack) return;
+    if (currentTrack) { const old = tracks[currentTrack]; ramp(old, 0, C.musicFade, () => old.el.pause()); }
+    currentTrack = name;
+    if (!name) return;
+    const t = track(name);
+    t.el.currentTime = 0;
+    const p = t.el.play();
+    if (p && p.catch) p.catch(() => {});
+    ramp(t, C.musicVolume, C.musicFade);
+  }
+  function stopMusic(seconds) {
+    if (!currentTrack) return;
+    const old = tracks[currentTrack];
+    currentTrack = null;
+    ramp(old, 0, seconds, () => old.el.pause());
+  }
+  function musicFor(i) {
+    let name = INTRO.music;
+    for (let k = 0; k <= i; k++) if ('music' in shots[k]) name = shots[k].music;
+    playMusic(name);
+  }
+  const voices = {};
+  function voice(key) {
+    if (!key) return null;
+    if (!(key in voices)) {
+      voices[key] = null;
+      const a = audioContext();
+      if (a) fetch('hang/' + key + '.wav').then(r => r.arrayBuffer()).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).then(b => { voices[key] = b; }).catch(() => {});
+    }
+    return voices[key];
+  }
+  function voiceBlip(key, progress, pitch) {
+    const buf = voice(key);
+    if (!ac || !buf) return;
+    const contour = 1 + C.lift * Math.sin(progress * Math.PI) - C.drop * Math.max(0, progress - .8) / .2;
+    const src = ac.createBufferSource();
+    src.buffer = buf;
+    src.playbackRate.value = pitch * contour * (1 + (Math.random() * 2 - 1) * C.blipJitter);
+    const g = ac.createGain();
+    g.gain.value = C.blipVolume;
+    src.connect(g).connect(ac.destination);
+    src.start();
+  }
+  // Unlocks HTML audio elements for iOS: must run inside a tap.
+  function prime(names) {
+    const a = audioContext();
+    if (a && a.state === 'suspended') a.resume();
+    names.filter(Boolean).forEach(n => {
+      const t = track(n);
+      if (t.unlocked) return;
+      t.unlocked = true;
+      const p = t.el.play();
+      if (p && p.then) p.then(() => { if (currentTrack !== n) { t.el.pause(); t.el.currentTime = 0; } }).catch(() => {});
+    });
+  }
+
+  function blip(progress, wordPitch) {
+    if (!ac || !blipBuf) return;
+    const contour = 1 + C.lift * Math.sin(progress * Math.PI) - C.drop * Math.max(0, progress - .8) / .2;
+    const src = ac.createBufferSource();
+    src.buffer = blipBuf;
+    src.playbackRate.value = wordPitch * contour * (1 + (Math.random() * 2 - 1) * C.blipJitter);
+    const g = ac.createGain();
+    g.gain.value = C.blipVolume;
+    src.connect(g).connect(ac.destination);
+    src.start();
+  }
+
+  let running = false, clock = 0, last = 0, endStart = -1, endAlpha = 0, panelAlpha = 0;
+  let shownLine = -2, shownShot = -1, lineAt = 0, text = '', typed = 0, blipCount = 0, wordPitch = 1;
+
+  function setPanel(a) { panelAlpha = Math.max(0, Math.min(1, a)); panel.style.opacity = panelAlpha; }
+
+  function subtitle(p) {
+    if (p.line !== shownLine || p.shot !== shownShot) {
+      shownLine = p.line; shownShot = p.shot; lineAt = clock;
+      if (shownLine >= 0) {
+        text = shots[shownShot].lines[shownLine].split('{name}').join(PLAYER_NAME);
+        whoEl.textContent = (shots[shownShot].speaker || INTRO.speaker) + ':';
+        typedEl.textContent = '';
+        restEl.textContent = text;
+        typed = 0; blipCount = 0; wordPitch = 1;
+      }
+    }
+    const since = clock - lineAt;
+    if (shownLine >= 0) {
+      const n = Math.min(text.length, Math.floor(since * C.cps));
+      if (n > typed) {
+        let play = false;
+        for (let i = typed; i < n; i++) {
+          const ch = text[i];
+          if (/\s/.test(ch)) wordPitch = 1 + (Math.random() * 2 - 1) * C.wordRange;
+          else if (/[\p{L}\p{N}]/u.test(ch) && blipCount++ % C.blipEvery === 0) play = true;
+        }
+        typed = n;
+        typedEl.textContent = text.slice(0, n);
+        restEl.textContent = text.slice(n);
+        if (play) blip(n / Math.max(1, text.length), wordPitch);
+      }
+    }
+    setPanel(shownLine >= 0 ? since / C.lineFade : 0);
+  }
+
+  function frame(now) {
+    if (!running) return;
+    const dt = Math.min(.1, (now - last) / 1000);
+    last = now;
+    clock += dt;
+    const t = clock - C.blackBefore;
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    if (t < 0) { setPanel(0); requestAnimationFrame(frame); return; }
+    const p = locate(t);
+    if (!p.finished) musicFor(p.shot);
+    const s = shots[p.shot];
+    const prog = p.finished ? 1 + (t - total) / durs[p.shot] : p.progress;
+    const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < C.crossfade && !p.finished;
+    let snowAlpha = s.snow ? 1 : 0;
+    if (cross) {
+      const k = p.shotTime / C.crossfade;
+      drawOne(p.shot - 1, 1 + p.shotTime / durs[p.shot - 1], 1);
+      drawOne(p.shot, prog, k);
+      snowAlpha = (shots[p.shot - 1].snow ? 1 : 0) * (1 - k) + snowAlpha * k;
+    } else {
+      drawOne(p.shot, prog, 1);
+    }
+    drawSnow(snowAlpha, dt);
+    let black;
+    if (p.finished) {
+      if (endStart < 0) { endStart = t; endAlpha = panelAlpha; stopMusic(C.endFade + C.blackAfter + 3); }
+      black = Math.min(1, (t - endStart) / C.endFade);
+      setPanel(endAlpha * (1 - Math.min(1, (t - endStart) / C.lineFade)));
+      if (t - endStart >= C.endFade + C.blackAfter) { afterNarration(); return; }
+    } else {
+      subtitle(p);
+      black = Math.max(0, 1 - t / C.startFade);
+    }
+    if (black > 0) { ctx.fillStyle = 'rgba(0,0,0,' + black + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
+    requestAnimationFrame(frame);
+  }
+
+  // Day 1: the narration flows into the day's dialogue (written in the editor), then the title card.
+  function afterNarration() {
+    running = false;
+    const steps = window.dayStore ? dayStore.steps(1) : [];
+    if (steps.length && window.vn) vn.play(steps, titleCard);
+    else titleCard();
+  }
+
+  function titleCard() {
+    running = false;
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    card.classList.add('show');
+    setTimeout(() => card.classList.remove('show'), 4200);
+    setTimeout(toMap, 5600);
+  }
+
+  function toMap() {
+    running = false;
+    stopMusic(1.2);
+    root.hidden = true;
+    card.classList.remove('show');
+    setPanel(0);
+    document.body.classList.remove('cinema', 'intromode', 'titlemode');
+    try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+    markSeenInDb();
+    window.dispatchEvent(new Event('resize'));
+    scrollToToday(false);
+    revealToday(700);
+  }
+
+  function start() {
+    root.hidden = false;
+    document.body.classList.add('cinema', 'intromode');
+    document.body.classList.remove('titlemode');
+    measure();
+    running = true; clock = 0; endStart = -1; shownLine = -2; shownShot = -1; text = '';
+    card.classList.remove('show');
+    setPanel(0);
+    musicFor(0);
+    last = performance.now();
+    requestAnimationFrame(frame);
+  }
+
+  function begin() {
+    unlockAudio();
+    preload();
+    const fade = document.getElementById('fadeBlack');
+    fade.classList.add('on');
+    setTimeout(() => { titleEl.hidden = true; fade.classList.remove('on'); start(); }, 1500);
+  }
+
+  function showCalendar() {
+    titleEl.hidden = false;
+    document.body.classList.add('cinema', 'titlemode');
+  }
+
+  window.addEventListener('resize', () => { if (!root.hidden) measure(); });
+  document.addEventListener('visibilitychange', () => {
+    const t = currentTrack && tracks[currentTrack];
+    if (!t) return;
+    if (document.hidden) t.el.pause();
+    else if (running) t.el.play().catch(() => {});
+  });
+
+  document.getElementById('skip').addEventListener('click', toMap);
+  document.getElementById('replay').addEventListener('click', () => { unlockAudio(); preload(); start(); });
+
+  // The little door calendar only greets her on December 1st, and only until she has opened it once.
+  // After that (or from the 2nd on) the map comes up straight away; day 1 on the map replays the narration.
+  let seen = false;
+  try { seen = localStorage.getItem(SEEN_KEY) === '1'; } catch (e) {}
+  if (seen || REAL_DAY !== 1) titleEl.hidden = true;
+  else {
+    showCalendar();
+    seenInDb().then(s => { if (s && !titleEl.hidden && root.hidden) { titleEl.hidden = true; document.body.classList.remove('cinema', 'titlemode'); } });
+  }
+  preload();
+  function replay() { unlockAudio(); preload(); start(); }
+  const kit = { audioContext, track, prime, voice, voiceBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
+  return { start, begin, replay, showCalendar, kit };
+})();
+
+
+// ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
+const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes' };
+let CHARS = {};
+ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); });
+// Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
+function paintPortrait(el, p) {
+  const c = p && CHARS[p.c];
+  if (!c) { el.style.backgroundImage = 'none'; return; }
+  const n = c.emotions.length, i = Math.max(0, c.emotions.indexOf(p.e || 'neutral'));
+  el.style.backgroundImage = 'url("por/' + c.id + '.png")';
+  el.style.backgroundSize = (n * 100) + '% 100%';
+  el.style.backgroundPosition = (n > 1 ? i / (n - 1) * 100 : 0) + '% 0';
+}
+function portraitEl(p) { const d = document.createElement('div'); d.className = 'pface'; paintPortrait(d, p); return d; }
+const emoLabel = e => EMO_HU[e] || e.replace(/_/g, ' ');
+const musicLabel = m => m.replace(/^zene_/, '').replace(/_/g, ' ');
+
+// ---------- Day data: the shared store the editor writes, or a baked napok.json when hosted elsewhere ----------
+const dayStore = (() => {
+  const days = {};
+  const listeners = new Set();
+  let db = null, dbKeys = new Set(), live = false;
+  // Resolves once the saved days are in memory, so the editor never starts from an empty day and overwrites it.
+  let markReady;
+  const ready = new Promise(r => { markReady = r; });
+  const key = d => 'nap' + String(d).padStart(2, '0');
+  const emit = () => listeners.forEach(f => { try { f(); } catch (e) {} });
+  function day(d) { return days[key(d)] || null; }
+  function steps(d) { const x = day(d); return x && Array.isArray(x.steps) ? x.steps : []; }
+  function musicOf(d) { return [...new Set(steps(d).map(s => s.music).filter(m => m && m !== 'csend'))]; }
+
+  async function init() {
+    try {
+      const r = await fetch('napok.json', { cache: 'no-cache' });
+      if (r.ok) { Object.assign(days, await r.json()); emit(); }
+    } catch (e) {}
+    try { db = typeof claude !== 'undefined' && claude.use ? await claude.use('db') : null; } catch (e) { db = null; }
+    if (!db) {
+      try { Object.assign(days, JSON.parse(localStorage.getItem('advent_napok') || '{}')); } catch (e) {}
+      emit();
+      markReady();
+      return;
+    }
+    db.collection('napok').onSnapshot(snap => {
+      const fresh = {};
+      snap.docs.forEach(doc => { if (doc.exists) fresh[doc.id] = doc.data(); });
+      dbKeys.forEach(k => { if (!(k in fresh) && !(k in pending)) delete days[k]; });
+      dbKeys = new Set(Object.keys(fresh));
+      Object.keys(fresh).forEach(k => { if (!(k in pending)) days[k] = fresh[k]; });
+      live = !snap.metadata.fromCache;
+      emit();
+      markReady();
+    }, () => { emit(); markReady(); });
+  }
+
+  // One write at a time per day; a burst of edits collapses into the latest state.
+  const pending = {}, writing = {};
+  async function flush(k) {
+    if (writing[k]) return;
+    writing[k] = true;
+    try {
+      while (k in pending) {
+        const data = pending[k];
+        delete pending[k];
+        await db.doc('napok/' + k).set(data);
+      }
+      status('Mentve');
+    } catch (e) {
+      status(e && e.code === 'quota_exceeded' ? 'Betelt a tárhely, nem sikerült menteni.' : 'Nem sikerült menteni (' + ((e && e.code) || 'hiba') + ').');
+    } finally { writing[k] = false; }
+  }
+  let statusFn = () => {};
+  function status(t) { statusFn(t); }
+  let isReady = false;
+  ready.then(() => { isReady = true; });
+  function save(d, data) {
+    const k = key(d);
+    if (!isReady) { status('Még töltődnek a mentett napok, próbáld újra egy pillanat múlva.'); return; }
+    days[k] = data;
+    emit();
+    if (db) { status('Mentés…'); pending[k] = data; flush(k); }
+    else {
+      try { localStorage.setItem('advent_napok', JSON.stringify(days)); status('Mentve ebben a böngészőben (megosztott tárhely itt nem érhető el)'); }
+      catch (e) { status('Nem sikerült menteni.'); }
+    }
+  }
+  return { init, day, steps, musicOf, save, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, ready: () => ready };
+})();
+window.dayStore = dayStore;
+
+// ---------- Dialogue player ----------
+const vn = (() => {
+  const kit = intro.kit;
+  const root = document.getElementById('vn');
+  const bgs = [document.getElementById('vnBg1'), document.getElementById('vnBg2')];
+  const box = document.getElementById('vnBox');
+  const plate = document.getElementById('vnPlate');
+  const typedEl = document.getElementById('vnTyped');
+  const restEl = document.getElementById('vnRest');
+  const arrow = document.getElementById('vnArrow');
+  const CPS = 42;
+  // The game's PortraitMotion moods: [offsetX, offsetY, tilt, scale, shake, shakeTime, bobHeight, bobs, bobTime]
+  const MOODS = {
+    pleased: [0, 6, 0, 1.02, 0, 0, 14, 2, .5], offended: [-14, 0, 3, 1, 16, .35, 0, 0, 0], sheepish: [0, -18, 0, .96, 3, .3, 0, 0, 0],
+    deadpan: [0, -4, -2, 1, 0, 0, 0, 0, 0], surprised: [-10, 6, 2, 1.02, 0, 0, 10, 1, .22], panicked: [0, 8, 0, 1.03, 20, .5, 0, 0, 0],
+    tired: [0, -12, -2, .98, 0, 0, 0, 0, 0], laughing: [0, 6, 0, 1.02, 0, 0, 10, 3, .6], shocked: [-12, 8, 3, 1.03, 14, .35, 0, 0, 0],
+    sad: [0, -14, -1, .98, 0, 0, 0, 0, 0], angry: [12, 0, -2, 1.03, 10, .3, 0, 0, 0], worried: [0, -8, 0, .99, 2, .4, 0, 0, 0],
+    thinking: [0, 0, -3, 1, 0, 0, 0, 0, 0], moved: [10, 4, -1, 1.02, 0, 0, 6, 1, .5], determined: [0, 6, 0, 1.03, 0, 0, 8, 1, .25],
+    smug: [-6, 4, 2, 1.02, 0, 0, 0, 0, 0], shush: [10, 2, 0, 1.02, 0, 0, 0, 0, 0], confused: [-6, 0, 4, 1, 0, 0, 0, 0, 0],
+    phone: [0, 4, 0, 1.01, 0, 0, 8, 1, .3], speaker: [0, 2, 0, 1.01, 0, 0, 6, 1, .3], ringing: [0, 0, 0, 1, 14, .35, 0, 0, 0]
+  };
+  const SPECIAL = { hop: [0, 0, 0, 1, 0, 0, 16, 1, .3], shake: [0, 0, 0, 1, 14, .35, 0, 0, 0] };
+  // Continuous idle motion while an emotion is on screen: [dx, dy, tilt, scale] in game units.
+  const TAU = Math.PI * 2;
+  const tremble = (t, a) => [(Math.sin(t * 93) + .6 * Math.sin(t * 61)) * a, Math.sin(t * 79) * a * .5, 0, 0];
+  const LOOPS = {
+    remeg: t => tremble(t, 1.6),
+    remeg_eros: t => tremble(t, 2.8),
+    remeg_halk: t => tremble(t, .8),
+    ugral: t => [0, Math.abs(Math.sin(t * Math.PI * 2.2)) * 5, 0, 0],
+    lebeg: t => [0, Math.sin(t * TAU * .7) * 2.5, 0, Math.sin(t * TAU * .3) * .004],
+    ring: t => [0, 0, Math.sin(t * TAU * .35) * 1.1, Math.sin(t * TAU * .3) * .004],
+    sohajt: t => [0, Math.sin(t * TAU * .25) * 2.2 - 1, 0, Math.sin(t * TAU * .25) * .006],
+    feszeng: t => [Math.sin(t * TAU * .6) * 2.2, Math.abs(Math.sin(t * TAU * .6)) * 1.2, 0, 0],
+    lelegzik: t => [0, 0, 0, Math.sin(t * TAU * .3) * .005],
+    nincs: () => [0, 0, 0, 0]
+  };
+  const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg' };
+  window.vnMotion = { MOODS, SPECIAL, LOOPS, EMO_LOOP };
+
+  const mk = id => { const el = document.getElementById(id); return { el, face: el.querySelector('.face'), key: '', mood: null, fx: null, start: -9, ox: 0, oy: 0, tilt: 0, sc: 1, loop: 'lelegzik', phase: Math.random() * 10 }; };
+  const sides = { left: mk('vnL'), right: mk('vnR') };
+  let chars = {}, steps = [], i = -1, onEnd = null, raf = 0, lastT = 0, bgIndex = 0, curBg = null;
+  let typing = false, text = '', typed = 0, lineAt = 0, blipCount = 0, pitch = 1, voiceKey = '';
+  let k = 1;
+
+  function measure() {
+    const W = root.clientWidth, H = root.clientHeight;
+    const size = Math.max(16, Math.min(24, Math.round(H * .026)));
+    root.style.setProperty('--vn-size', size + 'px');
+    const boxH = box.offsetHeight || 150;
+    const ph = Math.min(H - 70, H * .7, W * .76 * 176 / 128);
+    const pw = ph * 128 / 176;
+    k = ph / 704;
+    const wide = W > H * 1.1;
+    const lift = Math.max(0, boxH - ph * .16);
+    for (const name of ['left', 'right']) {
+      const st = sides[name].el.style;
+      st.width = pw + 'px'; st.height = ph + 'px';
+      st.bottom = lift + 'px';
+      const edge = wide ? W * .07 : -pw * .16;
+      st.left = name === 'left' ? edge + 'px' : 'auto';
+      st.right = name === 'right' ? edge + 'px' : 'auto';
+    }
+  }
+
+  function portraitSrc(p) { return p && p.c ? p.c + '_' + (p.e || 'neutral') : ''; }
+
+  function setSide(name, p, speaking, hide, anim, loop) {
+    const s = sides[name];
+    const src = portraitSrc(p);
+    s.el.classList.toggle('gone', !src || hide);
+    s.el.classList.toggle('dim', !speaking);
+    s.el.style.zIndex = speaking ? 3 : 2;
+    let trigger = false;
+    if (src !== s.key) {
+      if (src) paintPortrait(s.face, p);
+      s.key = src;
+      s.mood = (p && MOODS[p.e]) || null;
+      s.loop = (p && EMO_LOOP[p.e]) || 'lelegzik';
+      trigger = !!src;
+    }
+    if (speaking && loop && loop !== 'auto' && LOOPS[loop]) s.loop = loop;
+    if (speaking && anim && anim !== 'auto') trigger = true;
+    if (trigger) {
+      s.fx = speaking && anim === 'none' ? null : speaking && SPECIAL[anim] ? SPECIAL[anim] : s.mood;
+      s.start = performance.now() / 1000;
+    }
+  }
+
+  function setBg(id) {
+    if (id === curBg) return;
+    curBg = id;
+    bgIndex = 1 - bgIndex;
+    const on = bgs[bgIndex], off = bgs[1 - bgIndex];
+    on.style.backgroundImage = id ? 'url("' + id + '.png")' : 'none';
+    on.style.opacity = 1;
+    off.style.opacity = 0;
+  }
+
+  function show(idx) {
+    const st = steps[idx];
+    setBg(st.bg || '');
+    if (st.music) kit.playMusic(st.music);
+    const sp = st.sp || 'left';
+    const narr = sp === 'narr';
+    setSide('left', st.left, sp === 'left', narr, st.anim, st.loop);
+    setSide('right', st.right, sp === 'right', narr, st.anim, st.loop);
+    let who = '', frame = '';
+    if (sp === 'left' || sp === 'right') {
+      const c = st[sp] && chars[st[sp].c];
+      if (c) { who = c.name; voiceKey = c.voice; frame = c.frame; } else voiceKey = '';
+    } else if (sp === 'off') { who = st.name || ''; voiceKey = st.voice || ''; }
+    else { voiceKey = st.voice || 'barkley'; }
+    plate.textContent = who.split('{name}').join(PLAYER_NAME);
+    plate.classList.toggle('right', sp === 'right');
+    box.style.borderImageSource = 'url(ui/' + (frame ? 'frame_' + frame : 'dlg_box') + '.png)';
+    kit.voice(voiceKey);
+    text = (st.text || '').split('{name}').join(PLAYER_NAME);
+    typed = 0; blipCount = 0; pitch = 1; typing = true;
+    lineAt = performance.now() / 1000;
+    typedEl.textContent = '';
+    restEl.textContent = text;
+    arrow.classList.remove('on');
+    measure();
+  }
+
+  function typeTick(t) {
+    if (!typing) return;
+    const n = Math.min(text.length, Math.floor((t - lineAt) * CPS));
+    if (n > typed) {
+      let play = false;
+      for (let j = typed; j < n; j++) {
+        const ch = text[j];
+        if (/\s/.test(ch)) pitch = 1 + (Math.random() * 2 - 1) * .1;
+        else if (/[\p{L}\p{N}]/u.test(ch) && blipCount++ % 2 === 0) play = true;
+      }
+      typed = n;
+      typedEl.textContent = text.slice(0, n);
+      restEl.textContent = text.slice(n);
+      if (play) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch);
+    }
+    if (typed >= text.length) { typing = false; arrow.classList.add('on'); }
+  }
+
+  function tick(now) {
+    const t = now / 1000, dt = Math.min(.1, t - lastT);
+    lastT = t;
+    const a = 1 - Math.exp(-dt / .06);
+    for (const name of ['left', 'right']) {
+      const s = sides[name], m = s.mood;
+      s.ox += ((m ? m[0] : 0) - s.ox) * a;
+      s.oy += ((m ? m[1] : 0) - s.oy) * a;
+      s.tilt += ((m ? m[2] : 0) - s.tilt) * a;
+      s.sc += ((m ? m[3] : 1) - s.sc) * a;
+      let ex = 0, ey = 0;
+      const f = s.fx, e = t - s.start;
+      if (f && e >= 0) {
+        if (f[5] > 0 && e < f[5]) ex += Math.sin(e * 18 * 2 * Math.PI) * f[4] * (1 - e / f[5]);
+        if (f[7] > 0 && f[8] > 0 && e < f[8]) ey += Math.abs(Math.sin(e / f[8] * f[7] * Math.PI)) * f[6];
+      }
+      const sign = name === 'right' ? -1 : 1;
+      const L = (LOOPS[s.loop] || LOOPS.lelegzik)(t + s.phase);
+      s.el.style.transform = 'translate(' + ((s.ox + ex + L[0]) * sign * k).toFixed(2) + 'px,' + (-(s.oy + ey + L[1]) * k).toFixed(2) + 'px) rotate(' + (-(s.tilt + L[2]) * sign).toFixed(2) + 'deg) scale(' + (s.sc + L[3]).toFixed(4) + ')';
+    }
+    typeTick(t);
+    raf = requestAnimationFrame(tick);
+  }
+
+  function advance() {
+    if (typing) {
+      typed = text.length; typing = false;
+      typedEl.textContent = text; restEl.textContent = '';
+      arrow.classList.add('on');
+      return;
+    }
+    i++;
+    if (i >= steps.length) { finish(); return; }
+    show(i);
+  }
+
+  function finish() {
+    cancelAnimationFrame(raf);
+    root.hidden = true;
+    kit.stopMusic(1.2);
+    const cb = onEnd;
+    onEnd = null;
+    if (cb) cb();
+  }
+
+  // Must be called from a tap (iOS audio unlock happens synchronously here).
+  function play(list, done, from) {
+    kit.prime([...new Set(list.map(s => s.music).filter(m => m && m !== 'csend'))]);
+    steps = list; onEnd = done || null; i = (from || 0) - 1;
+    root.hidden = false;
+    curBg = null;
+    bgs.forEach(b => { b.style.opacity = 0; b.style.backgroundImage = 'none'; });
+    for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
+    plate.textContent = ''; typedEl.textContent = ''; restEl.textContent = '';
+    list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = 'por/' + p.c + '.png'; }); if (s.bg) new Image().src = s.bg + '.png'; });
+    ASSETS.then(a => {
+      chars = Object.fromEntries(a.chars.map(c => [c.id, c]));
+      measure();
+      lastT = performance.now() / 1000;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(tick);
+      advance();
+    });
+  }
+
+  root.addEventListener('click', e => { if (!e.target.closest('.skip')) advance(); });
+  document.getElementById('vnSkip').addEventListener('click', e => { e.stopPropagation(); finish(); });
+  document.addEventListener('keydown', e => { if (!root.hidden && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); advance(); } });
+  window.addEventListener('resize', () => { if (!root.hidden) measure(); });
+  return { play, portraitSrc };
+})();
+window.vn = vn;
+
+// ---------- Day editor ----------
+const editor = (() => {
+  const $ = id => document.getElementById(id);
+  const root = $('ed'), list = $('edList'), pick = $('edPick'), grid = $('edGrid');
+  let assets = null, chars = {}, day = 1, data = null, sel = -1, comp = null, pickState = null;
+
+  const clone = o => JSON.parse(JSON.stringify(o));
+  const blank = () => ({ bg: '', music: '', left: { c: 'cornelia-teli', e: 'neutral' }, right: null, sp: 'left', name: '', voice: '', anim: 'auto', loop: 'auto', text: '' });
+  const charName = id => { const c = chars[id]; return c ? c.label : id; };
+  function speakerLabel(st) {
+    if (st.sp === 'narr') return 'Narrátor';
+    if (st.sp === 'off') return st.name || 'Más';
+    const p = st[st.sp];
+    return p ? charName(p.c) + ' · ' + emoLabel(p.e) : '(nincs szereplő)';
+  }
+
+  function loadDay(d) {
+    day = d;
+    const src = dayStore.day(d);
+    data = src ? clone(src) : { title: '', text: '', steps: [] };
+    if (!Array.isArray(data.steps)) data.steps = [];
+    sel = -1;
+    comp = data.steps.length ? Object.assign(clone(data.steps[data.steps.length - 1]), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    $('edTitle').value = data.title || '';
+    $('edDesc').value = data.text || '';
+    render();
+  }
+
+  function persist() { dayStore.save(day, clone(data)); }
+
+  function render() { renderList(); renderComp(); }
+
+  function renderList() {
+    list.textContent = '';
+    if (!data.steps.length) {
+      const e = document.createElement('div');
+      e.className = 'ed-empty';
+      e.textContent = 'Ez a nap még üres. Lent válaszd ki a szereplőket, írd be az első mondatot, és nyomd meg az OK-t.';
+      list.appendChild(e);
+      return;
+    }
+    data.steps.forEach((st, idx) => {
+      const card = document.createElement('div');
+      card.className = 'ed-card' + (idx === sel ? ' sel' : '');
+      const th = document.createElement('div');
+      th.className = 'th';
+      if (st.bg) th.style.backgroundImage = 'url("' + st.bg + '.png")';
+      const p = st.sp === 'left' || st.sp === 'right' ? st[st.sp] : null;
+      if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
+      const mid = document.createElement('div');
+      const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
+      const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.text;
+      mid.append(who, txt);
+      const ops = document.createElement('div'); ops.className = 'ops';
+      [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['✕', 'Törlés', () => remove(idx)]].forEach(([t, l, f]) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.setAttribute('aria-label', l);
+        b.addEventListener('click', e => { e.stopPropagation(); f(); });
+        ops.appendChild(b);
+      });
+      card.append(th, mid, ops);
+      card.addEventListener('click', () => editStep(idx));
+      list.appendChild(card);
+    });
+  }
+
+  function renderComp() {
+    const stage = $('edStage');
+    stage.style.backgroundImage = comp.bg ? 'url("' + comp.bg + '.png")' : 'none';
+    [['left', $('edSlotL')], ['right', $('edSlotR')]].forEach(([side, slot]) => {
+      slot.textContent = '';
+      const p = comp[side];
+      if (p) slot.appendChild(portraitEl(p));
+      else { const s = document.createElement('span'); s.className = 'plus'; s.textContent = '+ szereplő'; slot.appendChild(s); }
+      slot.classList.toggle('dim', comp.sp !== side);
+      slot.setAttribute('aria-label', (side === 'left' ? 'Bal' : 'Jobb') + ' oldali szereplő' + (p ? ': ' + charName(p.c) + ', ' + emoLabel(p.e) : ''));
+    });
+    [...$('edSp').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === comp.sp)));
+    $('edOffRow').hidden = comp.sp !== 'off';
+    $('edOffName').value = comp.name || '';
+    $('edOffVoice').value = comp.voice || '';
+    $('edMusic').value = comp.music || '';
+    $('edAnim').value = comp.anim || 'auto';
+    $('edLoop').value = comp.loop || 'auto';
+    $('edText').value = comp.text || '';
+    $('edNewActs').hidden = sel >= 0;
+    $('edEditActs').hidden = sel < 0;
+    syncMotion();
+  }
+
+  // ----- live motion preview on the stage (same moods and loops as the player) -----
+  const mkMotion = () => ({ key: '', mood: null, fx: null, start: -9, ox: 0, oy: 0, tilt: 0, sc: 1, loop: 'lelegzik', phase: Math.random() * 10 });
+  const motion = { left: mkMotion(), right: mkMotion() };
+  let mRaf = 0, mLast = 0;
+  function syncMotion() {
+    const M = window.vnMotion;
+    if (!M) return;
+    const now = performance.now() / 1000;
+    for (const side of ['left', 'right']) {
+      const s = motion[side], p = comp[side];
+      const key = p ? p.c + '_' + (p.e || 'neutral') : '';
+      if (key !== s.key) {
+        s.key = key;
+        s.mood = (p && M.MOODS[p.e]) || null;
+        s.ox = s.oy = s.tilt = 0; s.sc = 1;
+        s.fx = s.mood; s.start = now;
+      }
+      const own = comp.sp === side && comp.loop && comp.loop !== 'auto' && M.LOOPS[comp.loop];
+      s.loop = own ? comp.loop : (p && M.EMO_LOOP[p.e]) || 'lelegzik';
+    }
+    if (!mRaf && !root.hidden) { mLast = now; mRaf = requestAnimationFrame(motionTick); }
+  }
+  // Plays the chosen entrance move on whoever is speaking.
+  function fireAnim() {
+    const M = window.vnMotion, side = comp.sp;
+    if (!M || (side !== 'left' && side !== 'right') || !comp[side]) return;
+    const s = motion[side];
+    s.ox = s.oy = s.tilt = 0; s.sc = 1;
+    s.fx = comp.anim === 'none' ? null : M.SPECIAL[comp.anim] || s.mood;
+    s.start = performance.now() / 1000;
+  }
+  function motionTick(now) {
+    if (root.hidden) { mRaf = 0; return; }
+    const M = window.vnMotion, t = now / 1000, dt = Math.min(.1, t - mLast);
+    mLast = t;
+    const a = 1 - Math.exp(-dt / .06);
+    for (const [side, slot] of [['left', $('edSlotL')], ['right', $('edSlotR')]]) {
+      const s = motion[side], m = s.mood, el = slot.querySelector('.pface');
+      if (!el) continue;
+      s.ox += ((m ? m[0] : 0) - s.ox) * a;
+      s.oy += ((m ? m[1] : 0) - s.oy) * a;
+      s.tilt += ((m ? m[2] : 0) - s.tilt) * a;
+      s.sc += ((m ? m[3] : 1) - s.sc) * a;
+      let ex = 0, ey = 0;
+      const f = s.fx, e = t - s.start;
+      if (f && e >= 0) {
+        if (f[5] > 0 && e < f[5]) ex += Math.sin(e * 18 * 2 * Math.PI) * f[4] * (1 - e / f[5]);
+        if (f[7] > 0 && f[8] > 0 && e < f[8]) ey += Math.abs(Math.sin(e / f[8] * f[7] * Math.PI)) * f[6];
+      }
+      const sign = side === 'right' ? -1 : 1, k = slot.clientHeight / 704;
+      const L = (M.LOOPS[s.loop] || M.LOOPS.lelegzik)(t + s.phase);
+      el.style.transformOrigin = '50% 100%';
+      el.style.transform = 'translate(' + ((s.ox + ex + L[0]) * sign * k).toFixed(2) + 'px,' + (-(s.oy + ey + L[1]) * k).toFixed(2) + 'px) rotate(' + (-(s.tilt + L[2]) * sign).toFixed(2) + 'deg) scale(' + (s.sc + L[3]).toFixed(4) + ')';
+    }
+    mRaf = requestAnimationFrame(motionTick);
+  }
+
+  // ----- music preview -----
+  // The track this line will actually hear: its own choice, or whatever the earlier lines left playing.
+  function effectiveMusic() {
+    if (comp.music) return comp.music;
+    const upto = sel >= 0 ? sel : data.steps.length;
+    for (let j = upto - 1; j >= 0; j--) if (data.steps[j].music) return data.steps[j].music;
+    return '';
+  }
+  function setMusicBtn() {
+    const on = !!intro.kit.current();
+    $('edMusicPlay').textContent = on ? '■' : '▶';
+    $('edMusicPlay').setAttribute('aria-label', on ? 'Zene leállítása' : 'Zene meghallgatása');
+  }
+  function previewMusic(force) {
+    const kit = intro.kit;
+    if (!force && kit.current()) { kit.stopMusic(.4); setMusicBtn(); return; }
+    const name = effectiveMusic();
+    if (!name || name === 'csend') { kit.stopMusic(.4); setMusicBtn(); return; }
+    kit.prime([name]);
+    kit.playMusic(name);
+    setMusicBtn();
+  }
+
+  function snapshot() {
+    const st = { bg: comp.bg || '', music: comp.music || '', left: comp.left ? clone(comp.left) : null, right: comp.right ? clone(comp.right) : null, sp: comp.sp, anim: comp.anim || 'auto', loop: comp.loop || 'auto', text: comp.text.trim() };
+    if (comp.sp === 'off') { st.name = comp.name || ''; st.voice = comp.voice || ''; }
+    return st;
+  }
+
+  function needText() {
+    const t = $('edText');
+    if (t.value.trim()) return false;
+    t.focus();
+    t.animate([{ borderColor: '#c8323c' }, { borderColor: '#cdb994' }], { duration: 900 });
+    return true;
+  }
+
+  function commit() {
+    comp.text = $('edText').value;
+    if (needText()) return false;
+    data.steps.push(snapshot());
+    persist();
+    comp.text = ''; comp.music = ''; comp.anim = 'auto'; comp.loop = 'auto';
+    renderList();
+    renderComp();
+    list.lastElementChild && list.lastElementChild.scrollIntoView({ block: 'nearest' });
+    return true;
+  }
+
+  function nextCharacter() {
+    if (!commit()) return;
+    comp.sp = comp.sp === 'left' ? 'right' : 'left';
+    renderComp();
+    if (!comp[comp.sp]) openCharPicker(comp.sp);
+    else $('edText').focus();
+  }
+
+  function editStep(idx) {
+    sel = idx;
+    comp = Object.assign(blank(), clone(data.steps[idx]));
+    render();
+    $('edText').focus();
+  }
+  function saveEdit() {
+    comp.text = $('edText').value;
+    if (needText()) return;
+    data.steps[sel] = snapshot();
+    persist();
+    cancelEdit();
+  }
+  function cancelEdit() {
+    sel = -1;
+    comp = data.steps.length ? Object.assign(clone(data.steps[data.steps.length - 1]), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    render();
+  }
+  function move(idx, dir) {
+    const j = idx + dir;
+    if (j < 0 || j >= data.steps.length) return;
+    [data.steps[idx], data.steps[j]] = [data.steps[j], data.steps[idx]];
+    if (sel === idx) sel = j; else if (sel === j) sel = idx;
+    persist(); renderList();
+  }
+  function remove(idx) {
+    if (!confirm('Törlöd a ' + (idx + 1) + '. sort?')) return;
+    data.steps.splice(idx, 1);
+    if (sel === idx) cancelEdit(); else if (sel > idx) sel--;
+    persist(); renderList();
+  }
+
+  // ----- pickers -----
+  function openPick(title, wide, tiles, back) {
+    $('edPickTitle').textContent = title;
+    $('edPickBack').hidden = !back;
+    pickState = { back };
+    grid.className = 'ed-grid' + (wide ? ' wide' : '');
+    grid.textContent = '';
+    tiles.forEach(t => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'ed-tile' + (t.on ? ' on' : '');
+      if (t.por) b.appendChild(portraitEl(t.por));
+      else if (t.img !== undefined) { const im = document.createElement('img'); im.alt = ''; im.loading = 'lazy'; if (t.img) im.src = t.img; b.appendChild(im); }
+      const s = document.createElement('span'); s.textContent = t.label; b.appendChild(s);
+      b.addEventListener('click', t.go);
+      grid.appendChild(b);
+    });
+    pick.hidden = false;
+  }
+  function closePick() { pick.hidden = true; pickState = null; renderComp(); }
+
+  function openCharPicker(side) {
+    const tiles = [{ label: 'Senki', img: '', on: !comp[side], go: () => { comp[side] = null; closePick(); } }];
+    assets.chars.forEach(c => tiles.push({
+      label: c.label, por: { c: c.id, e: c.emotions.includes('neutral') ? 'neutral' : c.emotions[0] },
+      on: comp[side] && comp[side].c === c.id, go: () => openEmoPicker(side, c.id)
+    }));
+    openPick((side === 'left' ? 'Bal' : 'Jobb') + ' oldal: ki legyen?', false, tiles);
+  }
+  function openEmoPicker(side, cid) {
+    const c = chars[cid];
+    const tiles = c.emotions.map(e => ({
+      label: emoLabel(e), por: { c: cid, e }, on: comp[side] && comp[side].c === cid && comp[side].e === e,
+      go: () => { comp[side] = { c: cid, e }; closePick(); $('edText').focus(); }
+    }));
+    openPick(c.label + ': melyik érzelem?', false, tiles, () => openCharPicker(side));
+  }
+  function openBgPicker() {
+    const tiles = [{ label: 'fekete', img: '', on: !comp.bg, go: () => { comp.bg = ''; closePick(); } }];
+    assets.backgrounds.forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: comp.bg === b.id, go: () => { comp.bg = b.id; closePick(); } }));
+    openPick('Háttér', true, tiles);
+  }
+
+  function wire() {
+    const daySel = $('edDay');
+    for (let d = 1; d <= 24; d++) { const o = document.createElement('option'); o.value = d; o.textContent = d + '. nap'; daySel.appendChild(o); }
+    daySel.addEventListener('change', () => loadDay(+daySel.value));
+    const mus = $('edMusic');
+    [['', 'marad, ami szólt'], ['csend', 'csend (leáll)']].concat(assets.music.map(m => [m, musicLabel(m)])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; mus.appendChild(o); });
+    mus.addEventListener('change', () => { comp.music = mus.value; previewMusic(true); });
+    $('edMusicPlay').addEventListener('click', () => previewMusic(false));
+    const vo = $('edOffVoice');
+    [['', 'hang nélkül']].concat(assets.voices.map(v => [v, v + ' hangja'])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; vo.appendChild(o); });
+    vo.addEventListener('change', () => { comp.voice = vo.value; });
+    $('edOffName').addEventListener('input', e => { comp.name = e.target.value; });
+    $('edAnim').addEventListener('change', e => { comp.anim = e.target.value; fireAnim(); });
+    $('edAnimPlay').addEventListener('click', fireAnim);
+    $('edLoop').addEventListener('change', e => { comp.loop = e.target.value; syncMotion(); });
+    $('edText').addEventListener('input', e => { comp.text = e.target.value; });
+    $('edSp').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; comp.sp = b.dataset.v; renderComp(); if ((comp.sp === 'left' || comp.sp === 'right') && !comp[comp.sp]) openCharPicker(comp.sp); });
+    $('edSlotL').addEventListener('click', () => comp.left ? openEmoPicker('left', comp.left.c) : openCharPicker('left'));
+    $('edSlotR').addEventListener('click', () => comp.right ? openEmoPicker('right', comp.right.c) : openCharPicker('right'));
+    $('edBgBtn').addEventListener('click', openBgPicker);
+    $('edOk').addEventListener('click', () => { if (commit()) $('edText').focus(); });
+    $('edNext').addEventListener('click', nextCharacter);
+    $('edSave').addEventListener('click', saveEdit);
+    $('edCancel').addEventListener('click', cancelEdit);
+    $('edPickClose').addEventListener('click', closePick);
+    $('edPickBack').addEventListener('click', () => pickState && pickState.back && pickState.back());
+    pick.addEventListener('click', e => { if (e.target === pick) closePick(); });
+    let metaTimer = 0;
+    const meta = () => { clearTimeout(metaTimer); metaTimer = setTimeout(() => { data.title = $('edTitle').value.trim(); data.text = $('edDesc').value.trim(); persist(); }, 700); };
+    $('edTitle').addEventListener('input', meta);
+    $('edDesc').addEventListener('input', meta);
+    $('edPlay').addEventListener('click', () => { if (data.steps.length) { intro.kit.stopMusic(.2); vn.play(data.steps, () => { setMusicBtn(); syncMotion(); }, sel >= 0 ? sel : 0); } });
+    $('edExport').addEventListener('click', () => {
+      const all = dayStore.all(), out = {};
+      Object.keys(all).sort().forEach(k => { if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
+      a.download = 'napok.json';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    });
+    $('edClose').addEventListener('click', () => { root.hidden = true; document.body.classList.remove('cinema'); intro.kit.stopMusic(.6); });
+    dayStore.onStatus(t => { $('edStatus').textContent = t; });
+    dayStore.on(() => { if (!root.hidden && sel < 0 && !$('edText').value) { const src = dayStore.day(day); if (src && JSON.stringify(src.steps) !== JSON.stringify(data.steps)) { data = clone(src); renderList(); } } });
+  }
+
+  let wired = false;
+  async function open() {
+    assets = await ASSETS;
+    chars = Object.fromEntries(assets.chars.map(c => [c.id, c]));
+    if (!wired) { wire(); wired = true; }
+    root.hidden = false;
+    document.body.classList.add('cinema');
+    $('edDay').value = String(Math.max(1, Math.min(24, today)));
+    $('edStatus').textContent = 'Mentett napok betöltése…';
+    await Promise.race([dayStore.ready(), new Promise(r => setTimeout(r, 12000))]);
+    loadDay(+$('edDay').value);
+    setMusicBtn();
+    $('edExport').hidden = dayStore.shared();
+    $('edStatus').textContent = dayStore.shared() ? 'A változások automatikusan mentődnek, Dóri is ezt látja majd.' : 'Itt csak ebben a böngészőben mentődik. Ha kész, a napok.json ⤓ gombbal mentsd le, és tedd fel a GitHubra.';
+  }
+  return { open };
+})();
+
+(async function editorAccess() {
+  const btn = document.getElementById('edOpen');
+  btn.addEventListener('click', () => editor.open());
+  dayStore.init();
+  let can = /(^|[#&])szerk/.test(location.hash);
+  try {
+    const u = typeof claude !== 'undefined' && claude.use ? await claude.use('user') : null;
+    if (u && await u.canEdit()) can = true;
+  } catch (e) {}
+  btn.hidden = !can;
+  demoAllowed = can;
+  if (!sheet.classList.contains('open')) document.getElementById('demo').hidden = !can;
+})();
+
+
+(function calendar() {
+  const grid = document.getElementById('calGrid');
+  const hint = document.getElementById('calHint');
+  const openable = 1;
+  const order = [7, 1, 18, 12, 3, 22, 15, 9, 20, 5, 24, 11, 2, 16, 8, 21, 13, 4, 19, 10, 23, 6, 14, 17];
+  order.forEach((d, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'door c' + (i % 4) + (d === openable ? ' today' : '');
+    b.setAttribute('aria-label', d + '. ablak' + (d === openable ? ', ma kinyitható' : ', még zárva'));
+    b.innerHTML = '<span class="inside"></span><span class="leaf"><b>' + d + '</b></span>';
+    b.addEventListener('click', () => {
+      if (d !== openable) {
+        b.classList.remove('nope');
+        void b.offsetWidth;
+        b.classList.add('nope');
+        hint.textContent = 'Ez az ablak még ' + (d - openable) + ' alvás múlva nyílik.';
+        return;
+      }
+      if (b.classList.contains('open')) return;
+      b.classList.add('open');
+      hint.textContent = '';
+      setTimeout(() => intro.begin(), 900);
+    });
+    grid.appendChild(b);
+  });
+  document.getElementById('again').addEventListener('click', () => {
+    try { localStorage.removeItem(SEEN_KEY); } catch (e) {}
+    grid.querySelectorAll('.door').forEach(b => b.classList.remove('open', 'nope'));
+    hint.textContent = 'Ma az 1-es ablakot nyithatod ki.';
+    intro.showCalendar();
+  });
+})();
+</script>
+
+</body>
+</html>

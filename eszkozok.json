@@ -1,0 +1,1022 @@
+{
+ "chars": [
+  {
+   "id": "cornelia-teli",
+   "name": "{name}",
+   "label": "Dóri (téli)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "thinking",
+    "surprised",
+    "confused",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "deadpan",
+    "shocked",
+    "phone",
+    "speaker"
+   ],
+   "voice": "cornelia",
+   "frame": "cornelia"
+  },
+  {
+   "id": "barkley-telefon",
+   "name": "Mr. Barkley",
+   "label": "Barkley telefonja",
+   "emotions": [
+    "neutral",
+    "ringing",
+    "diszes"
+   ],
+   "voice": "barkley",
+   "frame": ""
+  },
+  {
+   "id": "cornelia",
+   "name": "{name}",
+   "label": "Dóri",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "thinking",
+    "surprised",
+    "confused",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "deadpan",
+    "shocked",
+    "bite",
+    "bow",
+    "card",
+    "envelope",
+    "nose",
+    "paper",
+    "pocket",
+    "polaroid",
+    "pumpkin",
+    "shush",
+    "sip",
+    "sneeze",
+    "uniform_neutral"
+   ],
+   "voice": "cornelia",
+   "frame": "cornelia"
+  },
+  {
+   "id": "agnes-teli",
+   "name": "Agnes Crumble",
+   "label": "Agnes Crumble (téli)",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "agnes",
+   "frame": "agnes"
+  },
+  {
+   "id": "agnes",
+   "name": "Agnes Crumble",
+   "label": "Agnes Crumble",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "deadpan",
+    "shocked",
+    "envelope",
+    "polaroid",
+    "shout",
+    "teapot",
+    "wipe"
+   ],
+   "voice": "agnes",
+   "frame": "agnes"
+  },
+  {
+   "id": "casimir-teli",
+   "name": "Casimir Truffle",
+   "label": "Casimir Truffle (téli)",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "casimir",
+   "frame": "casimir"
+  },
+  {
+   "id": "casimir",
+   "name": "Casimir Truffle",
+   "label": "Casimir Truffle",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked",
+    "letter",
+    "letterread",
+    "shout"
+   ],
+   "voice": "casimir",
+   "frame": "casimir"
+  },
+  {
+   "id": "caroline-teli",
+   "name": "Caroline Glaze",
+   "label": "Caroline Glaze (téli)",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "caroline",
+   "frame": "caroline"
+  },
+  {
+   "id": "caroline",
+   "name": "Caroline Glaze",
+   "label": "Caroline Glaze",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked",
+    "card",
+    "envelope",
+    "fury",
+    "glass",
+    "letterread",
+    "pointdown",
+    "pointleft",
+    "shout"
+   ],
+   "voice": "caroline",
+   "frame": "caroline"
+  },
+  {
+   "id": "teddy-teli",
+   "name": "Teddy Spice",
+   "label": "Teddy Spice (téli)",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "teddy",
+   "frame": "teddy"
+  },
+  {
+   "id": "teddy",
+   "name": "Teddy Spice",
+   "label": "Teddy Spice",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked",
+    "highfive",
+    "letterread",
+    "shout"
+   ],
+   "voice": "teddy",
+   "frame": "teddy"
+  },
+  {
+   "id": "cinnabelle-teli",
+   "name": "Cinnabelle Swirl",
+   "label": "Cinnabelle Swirl (téli)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked"
+   ],
+   "voice": "cinnabelle",
+   "frame": "cinnabelle"
+  },
+  {
+   "id": "cinnabelle",
+   "name": "Cinnabelle Swirl",
+   "label": "Cinnabelle Swirl",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked"
+   ],
+   "voice": "cinnabelle",
+   "frame": "cinnabelle"
+  },
+  {
+   "id": "mami",
+   "name": "Mami",
+   "label": "Mami",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "glasses",
+    "panicked",
+    "photo",
+    "reading",
+    "tired"
+   ],
+   "voice": "mami",
+   "frame": "mami"
+  },
+  {
+   "id": "doyun",
+   "name": "Do-yun Crackwell",
+   "label": "Do-yun Crackwell",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked"
+   ],
+   "voice": "",
+   "frame": ""
+  },
+  {
+   "id": "gwibi",
+   "name": "Gwi-bi Seedwell",
+   "label": "Gwi-bi Seedwell",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "shocked"
+   ],
+   "voice": "",
+   "frame": ""
+  },
+  {
+   "id": "jiggles",
+   "name": "Jiggles",
+   "label": "Jiggles",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "angry",
+    "shocked",
+    "matte_angry",
+    "matte_offended",
+    "matte_sad",
+    "spit"
+   ],
+   "voice": "jiggles",
+   "frame": "jiggles"
+  },
+  {
+   "id": "dumpling",
+   "name": "Dumpling",
+   "label": "Dumpling",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "sad",
+    "offended",
+    "shocked",
+    "cry",
+    "orange_pleased",
+    "orange_sad",
+    "orange_sneeze"
+   ],
+   "voice": "dumpling",
+   "frame": "dumpling"
+  },
+  {
+   "id": "milton",
+   "name": "Milton",
+   "label": "Milton",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "thinking",
+    "sad"
+   ],
+   "voice": "milton",
+   "frame": "milton"
+  },
+  {
+   "id": "spike",
+   "name": "Spike",
+   "label": "Spike",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "shocked"
+   ],
+   "voice": "spike",
+   "frame": "spike"
+  },
+  {
+   "id": "chip",
+   "name": "Chip",
+   "label": "Chip",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "moved",
+    "determined",
+    "thinking",
+    "sheepish",
+    "shocked",
+    "bean",
+    "paper",
+    "wink"
+   ],
+   "voice": "chip",
+   "frame": "chip"
+  },
+  {
+   "id": "brown",
+   "name": "Mr. Brown",
+   "label": "Mr. Brown",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "thinking",
+    "surprised",
+    "sheepish",
+    "worried",
+    "sad",
+    "shocked"
+   ],
+   "voice": "brown",
+   "frame": "brown"
+  },
+  {
+   "id": "brittle",
+   "name": "Brittle",
+   "label": "Brittle",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "thinking",
+    "sheepish",
+    "worried",
+    "sad",
+    "deadpan",
+    "shocked",
+    "bow"
+   ],
+   "voice": "brittle",
+   "frame": "brittle"
+  },
+  {
+   "id": "freddie",
+   "name": "Freddie Fudge",
+   "label": "Freddie Fudge",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "smug",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended"
+   ],
+   "voice": "freddie",
+   "frame": "freddie"
+  },
+  {
+   "id": "frothy",
+   "name": "Frothy",
+   "label": "Frothy",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "moved",
+    "offended",
+    "angry",
+    "asleep",
+    "sleepy"
+   ],
+   "voice": "frothy",
+   "frame": "frothy"
+  },
+  {
+   "id": "dulce",
+   "name": "Dulce",
+   "label": "Dulce",
+   "emotions": [
+    "neutral",
+    "smug",
+    "thinking",
+    "surprised",
+    "offended"
+   ],
+   "voice": "dulce",
+   "frame": "dulce"
+  },
+  {
+   "id": "taffy",
+   "name": "Taffy",
+   "label": "Taffy",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "thinking",
+    "angry",
+    "deadpan"
+   ],
+   "voice": "taffy",
+   "frame": "taffy"
+  },
+  {
+   "id": "ceylon",
+   "name": "Ceylon",
+   "label": "Ceylon",
+   "emotions": [
+    "neutral",
+    "thinking"
+   ],
+   "voice": "ceylon",
+   "frame": "ceylon"
+  },
+  {
+   "id": "djjack",
+   "name": "DJ Jack",
+   "label": "DJ Jack",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "djjack",
+   "frame": "djjack"
+  },
+  {
+   "id": "lumberjack",
+   "name": "LumberJack",
+   "label": "LumberJack",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "lumberjack",
+   "frame": "lumberjack"
+  },
+  {
+   "id": "hayden",
+   "name": "Hayden",
+   "label": "Hayden",
+   "emotions": [
+    "neutral",
+    "megaphone",
+    "shout"
+   ],
+   "voice": "hayden",
+   "frame": "hayden"
+  },
+  {
+   "id": "robert",
+   "name": "Robert",
+   "label": "Robert",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "thinking"
+   ],
+   "voice": "robert",
+   "frame": "robert"
+  },
+  {
+   "id": "redgranny",
+   "name": "Red és Granny",
+   "label": "Red és Granny",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "redgranny",
+   "frame": "redgranny"
+  },
+  {
+   "id": "shelly",
+   "name": "Shelly",
+   "label": "Shelly",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "",
+   "frame": ""
+  },
+  {
+   "id": "guards",
+   "name": "Őrök",
+   "label": "Őrök",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "",
+   "frame": ""
+  }
+ ],
+ "backgrounds": [
+  {
+   "id": "hatter/almasvolgy_domb",
+   "label": "almasvolgy domb"
+  },
+  {
+   "id": "hatter/almasvolgy_eloszto",
+   "label": "almasvolgy eloszto"
+  },
+  {
+   "id": "hatter/almasvolgy_erkely",
+   "label": "almasvolgy erkely"
+  },
+  {
+   "id": "hatter/almasvolgy_erkely_este",
+   "label": "almasvolgy erkely este"
+  },
+  {
+   "id": "hatter/almasvolgy_foutca",
+   "label": "almasvolgy foutca"
+  },
+  {
+   "id": "hatter/almasvolgy_kastely_este",
+   "label": "almasvolgy kastely este"
+  },
+  {
+   "id": "hatter/almasvolgy_kikoto_narancs",
+   "label": "almasvolgy kikoto narancs"
+  },
+  {
+   "id": "hatter/almasvolgy_magsor",
+   "label": "almasvolgy magsor"
+  },
+  {
+   "id": "hatter/almasvolgy_tronterem",
+   "label": "almasvolgy tronterem"
+  },
+  {
+   "id": "hatter/almasvolgy_tronterem_narancs",
+   "label": "almasvolgy tronterem narancs"
+  },
+  {
+   "id": "hatter/fahejvaros_foter",
+   "label": "fahejvaros foter"
+  },
+  {
+   "id": "hatter/fahejvaros_tronterem",
+   "label": "fahejvaros tronterem"
+  },
+  {
+   "id": "hatter/kakaoerdo_bolt",
+   "label": "kakaoerdo bolt"
+  },
+  {
+   "id": "hatter/kakaoerdo_domb",
+   "label": "kakaoerdo domb"
+  },
+  {
+   "id": "hatter/kakaoerdo_eg",
+   "label": "kakaoerdo eg"
+  },
+  {
+   "id": "hatter/kakaoerdo_erdo",
+   "label": "kakaoerdo erdo"
+  },
+  {
+   "id": "hatter/kakaoerdo_fal",
+   "label": "kakaoerdo fal"
+  },
+  {
+   "id": "hatter/kakaoerdo_fujtato",
+   "label": "kakaoerdo fujtato"
+  },
+  {
+   "id": "hatter/kakaoerdo_hatar",
+   "label": "kakaoerdo hatar"
+  },
+  {
+   "id": "hatter/kakaoerdo_kapu",
+   "label": "kakaoerdo kapu"
+  },
+  {
+   "id": "hatter/kakaoerdo_muzeum",
+   "label": "kakaoerdo muzeum"
+  },
+  {
+   "id": "hatter/kakaoerdo_osveny",
+   "label": "kakaoerdo osveny"
+  },
+  {
+   "id": "hatter/kakaoerdo_tiszta",
+   "label": "kakaoerdo tiszta"
+  },
+  {
+   "id": "hatter/kakaoerdo_torony",
+   "label": "kakaoerdo torony"
+  },
+  {
+   "id": "hatter/kakaoerdo_torony_este",
+   "label": "kakaoerdo torony este"
+  },
+  {
+   "id": "hatter/kakaoerdo_varos",
+   "label": "kakaoerdo varos"
+  },
+  {
+   "id": "hatter/karamelland_brown",
+   "label": "karamelland brown"
+  },
+  {
+   "id": "hatter/karamelland_folyo",
+   "label": "karamelland folyo"
+  },
+  {
+   "id": "hatter/karamelland_hatar",
+   "label": "karamelland hatar"
+  },
+  {
+   "id": "hatter/karamelland_konyha",
+   "label": "karamelland konyha"
+  },
+  {
+   "id": "hatter/karamelland_muhely",
+   "label": "karamelland muhely"
+  },
+  {
+   "id": "hatter/karamelland_tronterem",
+   "label": "karamelland tronterem"
+  },
+  {
+   "id": "hatter/karamelland_visko",
+   "label": "karamelland visko"
+  },
+  {
+   "id": "hatter/sutotokmezo_fahaz",
+   "label": "sutotokmezo fahaz"
+  },
+  {
+   "id": "hatter/sutotokmezo_folyoso",
+   "label": "sutotokmezo folyoso"
+  },
+  {
+   "id": "hatter/sutotokmezo_kavezo",
+   "label": "sutotokmezo kavezo"
+  },
+  {
+   "id": "hatter/sutotokmezo_tronterem",
+   "label": "sutotokmezo tronterem"
+  },
+  {
+   "id": "hatter/sutotokmezo_ut",
+   "label": "sutotokmezo ut"
+  },
+  {
+   "id": "hatter/sutotokmezo_utca",
+   "label": "sutotokmezo utca"
+  },
+  {
+   "id": "hatter/tesztafalu_kunyho",
+   "label": "tesztafalu kunyho"
+  },
+  {
+   "id": "cut/c0_versus",
+   "label": "jelenet: c0 versus"
+  },
+  {
+   "id": "cut/c4_cornelia_kneading",
+   "label": "jelenet: c4 cornelia kneading"
+  },
+  {
+   "id": "cut/j04_lisztfolde_felulrol",
+   "label": "jelenet: j04 lisztfolde felulrol"
+  },
+  {
+   "id": "cut/j05_barkley_kemence",
+   "label": "jelenet: j05 barkley kemence"
+  },
+  {
+   "id": "cut/j07_dori_tron",
+   "label": "jelenet: j07 dori tron"
+  },
+  {
+   "id": "cut/j08_dori_szekerek",
+   "label": "jelenet: j08 dori szekerek"
+  },
+  {
+   "id": "cut/j09_pekseg_tele",
+   "label": "jelenet: j09 pekseg tele"
+  },
+  {
+   "id": "cut/j10_agnes_oleli_mamit",
+   "label": "jelenet: j10 agnes oleli mamit"
+  },
+  {
+   "id": "cut/j11_pletykaparti",
+   "label": "jelenet: j11 pletykaparti"
+  },
+  {
+   "id": "cut/j13_casimir_foto",
+   "label": "jelenet: j13 casimir foto"
+  },
+  {
+   "id": "cut/j14_szelfi_asztalon",
+   "label": "jelenet: j14 szelfi asztalon"
+  },
+  {
+   "id": "cut/j15_terasz_csok",
+   "label": "jelenet: j15 terasz csok"
+  },
+  {
+   "id": "cut/j16_teddy_caroline",
+   "label": "jelenet: j16 teddy caroline"
+  },
+  {
+   "id": "cut/j17_szorakozohelyek",
+   "label": "jelenet: j17 szorakozohelyek"
+  },
+  {
+   "id": "cut/j18_tejszin_trefa",
+   "label": "jelenet: j18 tejszin trefa"
+  },
+  {
+   "id": "cut/j19_nyakaba_ugrik",
+   "label": "jelenet: j19 nyakaba ugrik"
+  },
+  {
+   "id": "cut/j20_csok_oldalrol",
+   "label": "jelenet: j20 csok oldalrol"
+  },
+  {
+   "id": "cut/j22_tesztatelefon",
+   "label": "jelenet: j22 tesztatelefon"
+  },
+  {
+   "id": "cut/k14_repul",
+   "label": "jelenet: k14 repul"
+  },
+  {
+   "id": "cut/k16_hidak_kesz",
+   "label": "jelenet: k16 hidak kesz"
+  },
+  {
+   "id": "cut/k17_kemence",
+   "label": "jelenet: k17 kemence"
+  },
+  {
+   "id": "cut/k18_casimir_ir",
+   "label": "jelenet: k18 casimir ir"
+  },
+  {
+   "id": "cut/k18_csiga",
+   "label": "jelenet: k18 csiga"
+  },
+  {
+   "id": "cut/k18_erkely",
+   "label": "jelenet: k18 erkely"
+  },
+  {
+   "id": "cut/k18_kezek",
+   "label": "jelenet: k18 kezek"
+  },
+  {
+   "id": "cut/k18_meghajol",
+   "label": "jelenet: k18 meghajol"
+  },
+  {
+   "id": "cut/k18_pekseg",
+   "label": "jelenet: k18 pekseg"
+  },
+  {
+   "id": "cut/k18_randi",
+   "label": "jelenet: k18 randi"
+  },
+  {
+   "id": "cut/k18_tabla",
+   "label": "jelenet: k18 tabla"
+  },
+  {
+   "id": "cut/k18_terkep",
+   "label": "jelenet: k18 terkep"
+  },
+  {
+   "id": "cut/k7_fujtatok",
+   "label": "jelenet: k7 fujtatok"
+  },
+  {
+   "id": "cut/k8_tokfej_kesz",
+   "label": "jelenet: k8 tokfej kesz"
+  },
+  {
+   "id": "cut/k_derekig",
+   "label": "jelenet: k derekig"
+  },
+  {
+   "id": "cut/k_repules",
+   "label": "jelenet: k repules"
+  },
+  {
+   "id": "cut/s10_bakery",
+   "label": "jelenet: s10 bakery"
+  },
+  {
+   "id": "cut/s12_barkley_counter",
+   "label": "jelenet: s12 barkley counter"
+  },
+  {
+   "id": "cut/s16_oven_open",
+   "label": "jelenet: s16 oven open"
+  },
+  {
+   "id": "cut/s17_tepsi",
+   "label": "jelenet: s17 tepsi"
+  },
+  {
+   "id": "cut/zsakba",
+   "label": "jelenet: zsakba"
+  }
+ ],
+ "music": [
+  "zene_almasvolgy_erkely",
+  "zene_almasvolgy_este",
+  "zene_almasvolgy_tronterem",
+  "zene_almasvolgy_varos",
+  "zene_fahejvaros_foter",
+  "zene_fahejvaros_tronterem",
+  "zene_kakaoerdo_erdo",
+  "zene_kakaoerdo_fujtato",
+  "zene_kakaoerdo_muzeum",
+  "zene_kakaoerdo_torony",
+  "zene_kakaoerdo_torony_este",
+  "zene_kakaoerdo_varos",
+  "zene_karamelland_brown",
+  "zene_karamelland_dune",
+  "zene_karamelland_folyo",
+  "zene_karamelland_konyha",
+  "zene_karamelland_tronterem",
+  "zene_narr_brigad",
+  "zene_narr_emlek",
+  "zene_narr_fahejgep",
+  "zene_narr_fahejvaros",
+  "zene_narr_fesztival",
+  "zene_narr_fujtatok",
+  "zene_narr_hajo",
+  "zene_narr_hidak",
+  "zene_narr_intro1",
+  "zene_narr_intro2",
+  "zene_narr_kakaoerdo",
+  "zene_narr_karamelland",
+  "zene_narr_latte",
+  "zene_narr_sutes",
+  "zene_narr_takaritas",
+  "zene_narr_tesztafalu",
+  "zene_narr_vegyesz",
+  "zene_narr_zsak",
+  "zene_sutotok_fahaz",
+  "zene_sutotok_fesztival",
+  "zene_sutotok_kavezo",
+  "zene_sutotok_ut",
+  "zene_tesztafalu_kunyho",
+  "zene_vege"
+ ],
+ "voices": [
+  "agnes",
+  "barkley",
+  "brittle",
+  "brown",
+  "caroline",
+  "caroline_b",
+  "casimir",
+  "ceylon",
+  "chip",
+  "cinnabelle",
+  "cornelia",
+  "djjack",
+  "dulce",
+  "dumpling",
+  "freddie",
+  "frothy",
+  "hayden",
+  "jiggles",
+  "lumberjack",
+  "mami",
+  "milton",
+  "redgranny",
+  "robert",
+  "spike",
+  "taffy",
+  "teddy"
+ ]
+}
