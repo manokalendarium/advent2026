@@ -802,9 +802,9 @@ body.intromode #snow { display: none; }
         <button type="button" class="ed-narrprev" id="edNarrPrev"><span>Kép választása</span></button>
         <label for="edNarrMove">Mozgás</label><select id="edNarrMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kép</option></select>
         <label for="edNarrText">Mr. Barkley szövege (soronként egy felirat, koppintásra jön a következő)</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
-        <label for="edNarrWait">Mennyi idő után menjen tovább? (másodperc, minden felirat kiírása után; 0 = csak koppintásra)</label><input id="edNarrWait" type="number" min="0" max="60" step="0.5" inputmode="decimal" placeholder="4">
+        <label for="edNarrWait">Mennyi idő után menjen tovább? (másodperc, minden felirat kiírása után; üresen: mint az intróban, a szöveg hosszától függ)</label><input id="edNarrWait" type="number" min="0" max="60" step="0.5" inputmode="decimal" placeholder="mint az intróban">
         <div class="ed-row"><label for="edNarrMusic">Zene</label><select id="edNarrMusic"></select></div>
-        <div class="ed-hint">Koppintással előbb is továbbléphet. Előtte elsötétül a kép, és a narráció feketéből úszik be; utána is feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
+        <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, Mr. Barkley felirata magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
       <div class="ed-stage" id="edStage">
@@ -1853,15 +1853,17 @@ function scrollToParty() {
   const y = world.getBoundingClientRect().top + window.scrollY + (parseFloat(el.style.top) || 0) - window.innerHeight * .55;
   window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
 }
-// Called by the dialogue player at a walk step. False means: just show it as a short card and go on
-// (replays, older days, the editor's preview).
-function startWalk(st, idx, steps) {
+// Called by the dialogue player at a walk step (false: the step is skipped).
+// On another day than today, or from the editor's ▶ Lejátszás, the walk is still shown on the map:
+// they hop along that day's road to the stop (nothing is saved), then the story goes on.
+function startWalk(st, idx, steps, onEnd) {
   const d = storyDay;
-  if (!d || d !== today || !document.getElementById('ed').hidden) return false;
+  if (!d || !partyEls.length) return false;
   let fromT = 0;   // where the story's previous walk ended
   for (let j = idx - 1; j >= 0; j--) if (steps[j] && steps[j].type === 'walk') { fromT = stopT(d, steps[j].to); break; }
   const toT = Math.max(fromT, stopT(d, st.to));
   const now = Date.now();
+  if (d !== today || !document.getElementById('ed').hidden) { showWalk(d, idx, steps, fromT, toT, (st.bubbles || []).filter(Boolean), onEnd); return true; }
   try { intro.leaveForWalk(); } catch (e) {}   // day 1 plays inside the intro, which covers the map
   // First watch or replay alike: before the set time they walk there in real time; after it (or with no time)
   // they hop over now. Either way they stay where today's story leaves them.
@@ -1895,6 +1897,26 @@ function startWalk(st, idx, steps) {
     hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); });
   }, 1400 + wait);
   return true;
+}
+function showWalk(d, idx, steps, fromT, toT, bubbles, onEnd) {
+  const ed = document.getElementById('ed');
+  const fromEditor = !ed.hidden;
+  if (fromEditor) ed.hidden = true;   // the editor covers the map
+  try { intro.leaveForWalk(); } catch (e) {}
+  // That day's road may still be under clouds: part them for the show.
+  let parted = false;
+  [d, d + 1].forEach(k => { if (clouds[k] && !clouds[k].classList.contains('open')) { clouds[k].classList.add('open'); parted = true; } });
+  if (parted) { world.classList.add('slowclouds'); setTimeout(() => world.classList.remove('slowclouds'), CLOUD_MS + 250); }
+  mapFadeIn();
+  setTimeout(() => {
+    if (bubbles.length) sayBubble(bubbles);
+    hopAlong(k => partialPath(d, fromT, toT, k), () => setTimeout(() => {
+      const back = () => { placeAvatar(); paintClouds(); if (fromEditor) ed.hidden = false; if (onEnd) onEnd(); };
+      storyDay = d;
+      if (idx + 1 >= steps.length) { back(); return; }
+      vn.play(steps, back, idx + 1, (dayStore.day(d) || {}).music);
+    }, 700));
+  }, parted ? 1400 + CLOUD_MS : 1400);
 }
 function resumeStory(d, idx, steps, replay) {
   storyDay = d;
@@ -2011,7 +2033,12 @@ const INTRO = {
 
 const intro = (() => {
   const C = { base: 1.6, perChar: .06, minShot: 3.5, crossfade: .8, startFade: 3, endFade: 3, lineFade: .25, cps: 45, blackBefore: 3, blackAfter: 1, upscale: 4, blipEvery: 2, blipVolume: .5, blipJitter: .06, wordRange: .1, lift: .08, drop: .1, musicVolume: .8, musicFade: 1.5 };
-  const shots = INTRO.shots;
+  // The shots being played: day 1's intro, or a narration put together in the editor (playSeq).
+  let shots = INTRO.shots;
+  let seqDone = null, seqBase = null;
+  // A narration inside a day: same look as the intro, just a shorter lead-in from black.
+  const SEQ = { blackBefore: .4, startFade: 1.8, endFade: 1.8, blackAfter: .4 };
+  const T = () => seqDone ? SEQ : C;
   const titleEl = document.getElementById('title');
   const root = document.getElementById('intro');
   const cv = document.getElementById('introCanvas');
@@ -2024,13 +2051,21 @@ const intro = (() => {
 
   const starts = [], durs = [], lineDurs = [];
   let total = 0;
-  shots.forEach((s, i) => {
-    const ld = (s.lines || []).map(l => C.base + l.length * C.perChar);
-    lineDurs[i] = ld;
-    durs[i] = Math.max(ld.reduce((a, b) => a + b, 0), C.minShot) + (s.hold || 0);
-    starts[i] = total;
-    total += durs[i];
-  });
+  // A line stays as long as the intro's rule says (by its length), or, with the editor's "wait",
+  // for its writing time plus that many seconds.
+  function prepare(list) {
+    shots = list;
+    starts.length = durs.length = lineDurs.length = 0;
+    total = 0;
+    list.forEach((s, i) => {
+      const ld = (s.lines || []).map(l => s.wait > 0 ? l.length / C.cps + s.wait : C.base + l.length * C.perChar);
+      lineDurs[i] = ld;
+      durs[i] = Math.max(ld.reduce((a, b) => a + b, 0), C.minShot) + (s.hold || 0);
+      starts[i] = total;
+      total += durs[i];
+    });
+  }
+  prepare(INTRO.shots);
 
   function locate(t) {
     if (t >= total) return { shot: shots.length - 1, line: -1, shotTime: durs[shots.length - 1], progress: 1, finished: true };
@@ -2053,7 +2088,7 @@ const intro = (() => {
       const im = new Image();
       im.onload = () => { ready[name] = im; res(im); };
       im.onerror = () => res(null);
-      im.src = 'cut/' + name + '.png';
+      im.src = (name.includes('/') ? name : 'cut/' + name) + '.png';   // editor narrations: 'cut/…' or 'hatter/…'
     });
     return loading[name];
   }
@@ -2100,8 +2135,17 @@ const intro = (() => {
     const vw = w / z, vh = h / z;
     return { x: Math.min(Math.max(pose[1] - vw / 2, 0), w - vw), y: Math.min(Math.max(pose[2] - vh / 2, 0), h - vh), w: vw, h: vh };
   }
+  // The editor's moves as camera poses [zoom, centre x, centre y] on the picture.
+  const MOVES = {
+    in: (w, h) => [[1, w / 2, h / 2], [1.15, w / 2, h / 2]],
+    out: (w, h) => [[1.15, w / 2, h / 2], [1, w / 2, h / 2]],
+    left: (w, h) => [[1.15, w * .58, h / 2], [1.15, w * .42, h / 2]],
+    right: (w, h) => [[1.15, w * .42, h / 2], [1.15, w * .58, h / 2]],
+    none: (w, h) => [[1, w / 2, h / 2], [1, w / 2, h / 2]]
+  };
   function poseAt(s, w, h, p) {
-    const a = s.from || [1, w / 2, h / 2], b = s.to || a, e = Math.max(0, p);
+    const mv = !s.from && s.move && MOVES[s.move] ? MOVES[s.move](w, h) : null;
+    const a = mv ? mv[0] : s.from || [1, w / 2, h / 2], b = mv ? mv[1] : s.to || a, e = Math.max(0, p);
     return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e];
   }
 
@@ -2237,7 +2281,7 @@ const intro = (() => {
     ramp(old, 0, seconds, () => old.el.pause());
   }
   function musicFor(i) {
-    let name = INTRO.music;
+    let name = seqDone ? seqBase : INTRO.music;   // a narration keeps the music that was playing, unless a shot sets one
     for (let k = 0; k <= i; k++) if ('music' in shots[k]) name = shots[k].music;
     playMusic(name);
   }
@@ -2328,7 +2372,8 @@ const intro = (() => {
     const dt = Math.min(.1, (now - last) / 1000);
     last = now;
     clock += dt;
-    const t = clock - C.blackBefore;
+    const TT = T();
+    const t = clock - TT.blackBefore;
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, cv.width, cv.height);
     if (t < 0) { setPanel(0); requestAnimationFrame(frame); return; }
@@ -2349,13 +2394,13 @@ const intro = (() => {
     drawSnow(snowAlpha, dt);
     let black;
     if (p.finished) {
-      if (endStart < 0) { endStart = t; endAlpha = panelAlpha; stopMusic(C.endFade + C.blackAfter + 3); }
-      black = Math.min(1, (t - endStart) / C.endFade);
+      if (endStart < 0) { endStart = t; endAlpha = panelAlpha; if (!seqDone) stopMusic(C.endFade + C.blackAfter + 3); }
+      black = Math.min(1, (t - endStart) / TT.endFade);
       setPanel(endAlpha * (1 - Math.min(1, (t - endStart) / C.lineFade)));
-      if (t - endStart >= C.endFade + C.blackAfter) { afterNarration(); return; }
+      if (t - endStart >= TT.endFade + TT.blackAfter) { afterNarration(); return; }
     } else {
       subtitle(p);
-      black = Math.max(0, 1 - t / C.startFade);
+      black = Math.max(0, 1 - t / TT.startFade);
     }
     if (black > 0) { ctx.fillStyle = 'rgba(0,0,0,' + black + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
     requestAnimationFrame(frame);
@@ -2364,6 +2409,7 @@ const intro = (() => {
   // Day 1: the narration flows into the day's dialogue (written in the editor), then the title card.
   function afterNarration() {
     running = false;
+    if (seqDone) { endSeq(); return; }
     const steps = window.dayStore ? dayStore.steps(1) : [];
     const hasCard = steps.some(s => s.type === 'card');
     storyDay = 1;
@@ -2407,6 +2453,37 @@ const intro = (() => {
     try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
     markSeenInDb();
     window.dispatchEvent(new Event('resize'));
+  }
+
+  // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
+  // done() runs once it has faded back to black.
+  function playSeq(list, done) {
+    prepare(list);
+    seqDone = done || (() => {});
+    seqBase = currentTrack;
+    const go = () => {
+      root.hidden = false;
+      root.style.zIndex = '46';
+      card.classList.remove('show');
+      measure();
+      running = true; clock = 0; endStart = -1; shownLine = -2; shownShot = -1; text = '';
+      setPanel(0);
+      last = performance.now();
+      requestAnimationFrame(frame);
+    };
+    Promise.race([Promise.all(list.map(s => load(s.image))), new Promise(r => setTimeout(r, 3000))]).then(go);
+  }
+  function endSeq() {
+    running = false;
+    setPanel(0);
+    ctx.fillStyle = '#000';
+    ctx.fillRect(0, 0, cv.width, cv.height);
+    root.hidden = true;
+    root.style.zIndex = '';
+    const cb = seqDone;
+    seqDone = null; seqBase = null;
+    prepare(INTRO.shots);
+    cb();
   }
 
   function start() {
@@ -2459,7 +2536,7 @@ const intro = (() => {
   preload();
   function replay() { unlockAudio(); preload(); start(); }
   const kit = { audioContext, track, prime, voice, voiceBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
-  return { start, begin, replay, showCalendar, leaveForWalk, kit };
+  return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
 })();
 
 
@@ -2808,16 +2885,44 @@ const vn = (() => {
       cardFade = setTimeout(() => { fading = false; startNarrLine(0); }, 900);
     }, hadText ? 1100 : wasBlack ? 60 : 950);
   }
+  // Narration steps in a row are one intro-style sequence (Mr. Barkley, crossfading pictures with slow moves,
+  // subtitles, music), played by the intro's own player. The dialogue fades to black first and comes back from black.
+  function narrShot(st) {
+    const s = { image: st.img || 'fekete', move: st.move || 'in', lines: narrLines(st).filter(Boolean) };
+    if (st.music === 'csend') s.music = null; else if (st.music) s.music = st.music;
+    if (st.wait != null && st.wait !== '' && +st.wait > 0) s.wait = +st.wait;
+    return s;
+  }
+  function playNarration(idx) {
+    let j = idx;
+    const list = [];
+    while (j < steps.length && steps[j] && steps[j].type === 'narr') list.push(narrShot(steps[j++]));
+    clearTimeout(cardFade);
+    typing = false; fading = true;
+    box.style.visibility = 'hidden';
+    const wasBlack = vnCard.classList.contains('black'), hadText = vnCard.classList.contains('text');
+    vnCard.classList.remove('text');
+    vnCard.classList.add('black');
+    cardFade = setTimeout(() => {
+      intro.playSeq(list, () => {
+        if (root.hidden) return;   // the story was closed meanwhile
+        fading = false;
+        i = j - 1;
+        advance(true);
+      });
+    }, hadText ? 1100 : wasBlack ? 60 : 950);
+  }
   function show(idx) {
     const st = steps[idx];
     clearTimeout(cardTimer);
-    if (st.type === 'narr') { setRing(false); showNarr(st); return; }
+    if (st.type === 'narr') { setRing(false); playNarration(idx); return; }
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
     // A walk: on today's first watch the story pauses and the party walks on the map; elsewhere a short card.
     if (st.type === 'walk') {
       setRing(false);
-      if (!callMode && startWalk(st, idx, steps)) { leave(); return; }
-      showCard({ sub: 'Séta a térképen', text: '→ ' + (st.label || 'megálló') + (st.arrive ? ' · ' + st.arrive : ''), secs: 2.5 });
+      const cb = onEnd;
+      if (!callMode && startWalk(st, idx, steps, cb)) { leave(); return; }
+      advance(true);   // nowhere to show it: the story just goes on
       return;
     }
     // Leaving a narration: fade to black first, then the scene comes back as after a title card.
@@ -3267,7 +3372,7 @@ const editor = (() => {
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
-        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + ' · ' + (st.wait === 0 ? 'koppintásra' : (st.wait == null ? 4 : st.wait) + ' mp')
+        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '')
         : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
@@ -3478,7 +3583,7 @@ const editor = (() => {
   // Narration (always Mr. Barkley): a picture with a slow move, subtitle lines and optional music.
   let narrPickImg = '';
   function addNarr() {
-    const st = { type: 'narr', img: '', move: 'in', text: '', wait: 4, music: '' };
+    const st = { type: 'narr', img: '', move: 'in', text: '', music: '' };
     const at = sel >= 0 ? sel + 1 : S().length;
     S().splice(at, 0, st);
     persist();
@@ -3495,7 +3600,7 @@ const editor = (() => {
     narrPickImg = st.img || '';
     $('edNarrMove').value = st.move || 'in';
     $('edNarrText').value = st.text || '';
-    $('edNarrWait').value = st.wait != null && st.wait !== '' ? st.wait : 4;
+    $('edNarrWait').value = st.wait != null && st.wait !== '' && +st.wait > 0 ? st.wait : '';
     $('edNarrMusic').value = st.music || '';
     paintNarrPrev();
     render();
@@ -3508,7 +3613,7 @@ const editor = (() => {
     st.move = $('edNarrMove').value;
     st.text = $('edNarrText').value.split('\n').map(s => s.trim()).filter(Boolean).join('\n');
     const w = parseFloat(String($('edNarrWait').value).replace(',', '.'));
-    st.wait = isFinite(w) ? Math.max(0, Math.min(60, w)) : 4;
+    if (isFinite(w) && w > 0) st.wait = Math.min(60, w); else delete st.wait;
     st.music = $('edNarrMusic').value;
     persist();
     cancelEdit();
@@ -3998,6 +4103,7 @@ const editor = (() => {
       if (!S().length) return;
       const from = sel >= 0 ? sel : 0;
       if (!vn.startMusic(S(), from, data.music)) intro.kit.stopMusic(.3);
+      storyDay = day;   // a walk step in the preview walks on this day's road
       vn.play(S(), () => { setMusicBtn(); syncMotion(); }, from, data.music);
     });
     $('edPublish').addEventListener('click', async () => {
