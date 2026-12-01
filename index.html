@@ -796,8 +796,9 @@ body.intromode #snow { display: none; }
         <button type="button" class="ed-narrprev" id="edNarrPrev"><span>Kép választása</span></button>
         <label for="edNarrMove">Mozgás</label><select id="edNarrMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kép</option></select>
         <label for="edNarrText">Mr. Barkley szövege (soronként egy felirat, koppintásra jön a következő)</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
+        <label for="edNarrWait">Mennyi idő után menjen tovább? (másodperc, minden felirat kiírása után; 0 = csak koppintásra)</label><input id="edNarrWait" type="number" min="0" max="60" step="0.5" inputmode="decimal" placeholder="4">
         <div class="ed-row"><label for="edNarrMusic">Zene</label><select id="edNarrMusic"></select></div>
-        <div class="ed-hint">Előtte elsötétül a kép, és a narráció feketéből úszik be; utána is feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
+        <div class="ed-hint">Koppintással előbb is továbbléphet. Előtte elsötétül a kép, és a narráció feketéből úszik be; utána is feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
       <div class="ed-stage" id="edStage">
@@ -2647,7 +2648,15 @@ const vn = (() => {
     none: ['scale(1)', 'scale(1)']
   };
   function narrLines(st) { const l = String((st && st.text) || '').split('\n').map(s => s.trim()).filter(Boolean); return l.length ? l : ['']; }
+  // Seconds a narration line stays after it is fully written, then it moves on by itself (0: only a tap moves on).
+  function narrWait(st) { const w = st && st.wait != null && st.wait !== '' ? +st.wait : 4; return isFinite(w) ? Math.max(0, w) : 4; }
+  function narrDone() {
+    clearTimeout(cardTimer);
+    const w = narrWait(steps[i]);
+    if (w > 0) cardTimer = setTimeout(() => advance(true), w * 1000);
+  }
   function startNarrLine(n) {
+    clearTimeout(cardTimer);
     narrLine = n;
     text = (narrLines(steps[i])[n] || '').split('{name}').join(PLAYER_NAME);
     typedEl = narrTyped; restEl = narrRest;
@@ -2657,6 +2666,7 @@ const vn = (() => {
     typed = 0; blipCount = 0; pitch = 1; typing = !!text;
     lineAt = performance.now() / 1000 + (n === 0 ? .3 : 0);
     narrTyped.textContent = ''; narrRest.textContent = text;
+    if (!text) narrDone();   // a picture without words
   }
   function showNarr(st) {
     clearTimeout(cardFade);
@@ -2673,7 +2683,10 @@ const vn = (() => {
       narrImg.style.backgroundImage = st.img ? 'url("' + st.img + '.png")' : 'none';
       narrImg.style.transform = m[0];
       void narrImg.offsetWidth;
-      narrImg.style.transition = 'transform ' + (st.secs || 20) + 's linear';
+      // The move lasts about as long as the picture is on screen (each line: writing + its wait).
+      const ls = narrLines(st), w = narrWait(st) || 4;
+      const dur = Math.max(8, Math.min(45, ls.reduce((s, l) => s + l.length / CPS + w, 1.5)));
+      narrImg.style.transition = 'transform ' + dur.toFixed(1) + 's linear';
       narrImg.style.transform = m[1];
       narrSub.hidden = true;
       narrTyped.textContent = ''; narrRest.textContent = '';
@@ -2755,7 +2768,7 @@ const vn = (() => {
       restEl.textContent = text.slice(n);
       if (play) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch);
     }
-    if (typed >= text.length) { typing = false; arrow.classList.add('on'); }
+    if (typed >= text.length) { typing = false; arrow.classList.add('on'); if (typedEl === narrTyped) narrDone(); }
   }
 
   function tick(now) {
@@ -2790,6 +2803,7 @@ const vn = (() => {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
       arrow.classList.add('on');
+      if (typedEl === narrTyped) narrDone();
       return;
     }
     // A narration with several lines: the next line comes on the same picture.
@@ -3137,7 +3151,7 @@ const editor = (() => {
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
-        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ')
+        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + ' · ' + (st.wait === 0 ? 'koppintásra' : (st.wait == null ? 4 : st.wait) + ' mp')
         : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
@@ -3340,7 +3354,7 @@ const editor = (() => {
   // Narration (always Mr. Barkley): a picture with a slow move, subtitle lines and optional music.
   let narrPickImg = '';
   function addNarr() {
-    const st = { type: 'narr', img: '', move: 'in', text: '', music: '' };
+    const st = { type: 'narr', img: '', move: 'in', text: '', wait: 4, music: '' };
     const at = sel >= 0 ? sel + 1 : S().length;
     S().splice(at, 0, st);
     persist();
@@ -3357,6 +3371,7 @@ const editor = (() => {
     narrPickImg = st.img || '';
     $('edNarrMove').value = st.move || 'in';
     $('edNarrText').value = st.text || '';
+    $('edNarrWait').value = st.wait != null && st.wait !== '' ? st.wait : 4;
     $('edNarrMusic').value = st.music || '';
     paintNarrPrev();
     render();
@@ -3368,6 +3383,8 @@ const editor = (() => {
     st.img = narrPickImg;
     st.move = $('edNarrMove').value;
     st.text = $('edNarrText').value.split('\n').map(s => s.trim()).filter(Boolean).join('\n');
+    const w = parseFloat(String($('edNarrWait').value).replace(',', '.'));
+    st.wait = isFinite(w) ? Math.max(0, Math.min(60, w)) : 4;
     st.music = $('edNarrMusic').value;
     persist();
     cancelEdit();
