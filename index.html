@@ -1633,11 +1633,22 @@ function scrollToParty() {
 // (replays, older days, the editor's preview).
 function startWalk(st, idx, steps) {
   const d = storyDay;
-  if (!d || d !== today || isWatched(d) || !document.getElementById('ed').hidden) return false;
+  if (!d || d !== today || !document.getElementById('ed').hidden) return false;
   let fromT = 0;   // where the story's previous walk ended
   for (let j = idx - 1; j >= 0; j--) if (steps[j] && steps[j].type === 'walk') { fromT = stopT(d, steps[j].to); break; }
   const toT = Math.max(fromT, stopT(d, st.to));
   const now = Date.now();
+  // Replaying today's day: they still walk to the stop on the map (quickly, nothing saved), then the story goes on.
+  if (isWatched(d)) {
+    const bubblesR = (st.bubbles || []).filter(Boolean);
+    mapFadeIn();
+    setTimeout(() => {
+      scrollToParty();
+      if (bubblesR.length) sayBubble(bubblesR);
+      hopAlong(k => partialPath(d, fromT, toT, k), () => setTimeout(() => resumeStory(d, idx, steps, true), 700));
+    }, 1400);
+    return true;
+  }
   let arrive = 0;
   if (st.arrive && REAL_DAY === d) {
     const [h, m] = String(st.arrive).split(':').map(Number);
@@ -1667,9 +1678,10 @@ function startWalk(st, idx, steps) {
   }, 1400);
   return true;
 }
-function resumeStory(d, idx, steps) {
+function resumeStory(d, idx, steps, replay) {
   storyDay = d;
-  vn.play(steps || dayStore.steps(d), () => markWatched(d), idx + 1, (dayStore.day(d) || {}).music);
+  // After a replay the party goes back to where it really is.
+  vn.play(steps || dayStore.steps(d), () => { markWatched(d); if (replay) placeAvatar(); }, idx + 1, (dayStore.day(d) || {}).music);
 }
 // After arriving: the chip or the day card's button continues the story (it's a tap, so iOS lets the music play).
 function finishWalk() {
