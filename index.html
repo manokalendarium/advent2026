@@ -149,6 +149,8 @@ body.cinema .edit-open { display: none; }
 
 .demo { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 15; display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 16px; max-width: calc(100% - 32px); border-radius: 999px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); white-space: nowrap; }
 .demo[hidden] { display: none; }
+/* Skipping is for the editor only: Dóri watches everything. */
+body:not(.can-edit) .skip { display: none !important; }
 .route-bar { position: fixed; left: 8px; right: 8px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 18; max-width: 520px; margin: 0 auto; padding: 10px; border-radius: 16px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); display: grid; gap: 8px; }
 .route-bar[hidden] { display: none; }
 .route-row { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; }
@@ -594,7 +596,7 @@ function realDay() {
 const REAL_DAY = realDay();
 let today = REAL_DAY;
 // The travelling party shown beside today's node. Add more characters here later: { img: 'img/<file>.png' }.
-const PARTY = [{ img: 'img/cornelia_neutral.png' }];
+const PARTY = [{ img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' }];
 let partyEls = [];
 const clouds = {};
 
@@ -644,6 +646,8 @@ function build() {
     el.className = 'avatar';
     el.setAttribute('aria-hidden', 'true');
     el.style.backgroundImage = 'url("' + m.img + '")';
+    if (m.size) el.style.backgroundSize = m.size;
+    if (m.pos) el.style.backgroundPosition = m.pos;
     world.appendChild(el);
     return el;
   });
@@ -2369,6 +2373,7 @@ const editor = (() => {
   demoAllowed = can;
   if (can && !routeTool) setupRouteTool();
   document.body.classList.toggle('has-demo', can);
+  document.body.classList.toggle('can-edit', can);
   if (!sheet.classList.contains('open')) document.getElementById('demo').hidden = !can;
 })();
 
