@@ -1,6 +1,187 @@
 {
  "nap01": {
   "button": "Segítsünk!",
+  "calls": [
+   {
+    "afterDay": false,
+    "bg": "hatter/almasvolgy_magsor",
+    "c": "agnes-teli",
+    "delay": 3,
+    "from": "",
+    "id": "mx4k6vmw",
+    "myBg": "hatter/fahejvaros_tronterem",
+    "steps": [
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "speaker"
+      },
+      "loop": "nincs",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "smug"
+      },
+      "sp": "right",
+      "text": "Dóri?"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "pleased"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "smug"
+      },
+      "sp": "left",
+      "text": "Szia Agnes! Hallom, hogy jöttök értem reggel!"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "pleased"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sheepish"
+      },
+      "sp": "right",
+      "text": "Bizony! Már készítjük a kocsikat! Várod már?"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "laughing"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sheepish"
+      },
+      "sp": "left",
+      "text": "Igen, már nagyon! Te is jössz?"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "laughing"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sad"
+      },
+      "sp": "right",
+      "text": "Sajnos én nem tudok menni, tudod, dolgom van..."
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "laughing"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sad"
+      },
+      "sp": "right",
+      "text": "Olyan... nemesi dolgom."
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "moved"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sad"
+      },
+      "sp": "left",
+      "text": "Nem baj nem baj, úgyis találkozunk!"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "sad"
+      },
+      "sp": "left",
+      "text": "Most mennem kell. Szia Agnes!"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": {
+       "c": "agnes",
+       "e": "pleased"
+      },
+      "sp": "right",
+      "text": "Szia Dóri!"
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "speaker"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": null,
+      "sp": "right",
+      "text": "..."
+     },
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": null,
+      "loop": "auto",
+      "music": "",
+      "right": null,
+      "sp": "right",
+      "text": "..."
+     }
+    ],
+    "to": ""
+   }
+  ],
   "music": "zene_narr_latte",
   "pic": {
    "c": "mobil",
