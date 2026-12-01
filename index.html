@@ -149,6 +149,18 @@ body.cinema .edit-open { display: none; }
 
 .demo { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 15; display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 16px; max-width: calc(100% - 32px); border-radius: 999px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); white-space: nowrap; }
 .demo[hidden] { display: none; }
+.route-bar { position: fixed; left: 8px; right: 8px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 18; max-width: 520px; margin: 0 auto; padding: 10px; border-radius: 16px; background: var(--night); color: var(--icing); box-shadow: 0 6px 18px rgba(27, 39, 66, .4); display: grid; gap: 8px; }
+.route-bar[hidden] { display: none; }
+.route-row { display: flex; gap: 6px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.route-row b { min-width: 110px; text-align: center; font-family: var(--f-display); font-size: 18px; }
+.route-row button { border: 0; border-radius: 10px; padding: 9px 12px; background: #2d3d66; color: var(--icing); font: 700 14px/1 var(--f-body); cursor: pointer; }
+.route-row button.main { background: var(--berry); }
+.route-row button:disabled { opacity: .35; }
+.route-hint { font-size: 12px; color: #c9d3e6; text-align: center; }
+#routeSvg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; z-index: 7; pointer-events: none; }
+#world.routing .cloud { display: none; }
+body.routing .band { padding-bottom: 200px; }
+#world.routing { cursor: crosshair; }
 .demo label { font-size: 13px; color: #c9d3e6; }
 .demo output { min-width: 2ch; text-align: center; font: 800 20px/1 var(--f-display); color: var(--gold); font-variant-numeric: tabular-nums; }
 .demo button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: #2d3d66; color: var(--icing); font: 700 20px/1 var(--f-body); cursor: pointer; }
@@ -384,6 +396,13 @@ body.intromode #snow { display: none; }
   <output id="dayOut">9</output>
   <button type="button" id="next" aria-label="Következő nap">+</button>
   <button type="button" class="again" id="again">Előről</button>
+  <button type="button" class="again" id="routeOpen">Útvonal</button>
+</div>
+
+<div class="route-bar" id="routeBar" hidden>
+  <div class="route-row"><button type="button" id="rtPrev" aria-label="Előző szakasz">◀</button><b id="rtTitle">1. → 2. nap</b><button type="button" id="rtNext" aria-label="Következő szakasz">▶</button></div>
+  <div class="route-hint">Koppints a térképen az út mentén, a kezdő naptól a következő felé haladva.</div>
+  <div class="route-row"><button type="button" id="rtUndo">Vissza</button><button type="button" id="rtClear">Törlés</button><button type="button" id="rtTest">▶ Próba</button><button type="button" class="main" id="rtSave">Mentés</button><button type="button" id="rtClose">Kész</button></div>
 </div>
 
 <div class="scrim" id="scrim" hidden></div>
@@ -603,6 +622,9 @@ function build() {
     world.appendChild(b);
   }
 
+  const rs = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  rs.id = 'routeSvg';
+  world.appendChild(rs);
   partyEls = PARTY.map(m => {
     const el = document.createElement('div');
     el.className = 'avatar';
@@ -683,46 +705,163 @@ function advanceDays(to, done) {
     setToday(next, true);
     setTimeout(() => {
       world.classList.remove('slowclouds');
-      hopParty(from, next, step);
+      travel(from, next, step);
     }, CLOUD_MS + 250);
   })();
 }
 
-// New day: the party skips over from the last day she saw to today in small hops, then today's clouds part.
-function hopParty(from, to, done) {
-  const legs = [];
-  for (let d = from; d < to; d++) legs.push([d, d + 1]);
-  const HOPS = 4, DUR = 720, PAUSE = 110, LAG = 200;
-  let li = 0;
-  function leg() {
-    if (li >= legs.length) { partyEls.forEach(el => { delete el.dataset.hop; el.style.transform = ''; }); if (done) done(); return; }
-    const [a, b] = legs[li++];
-    const y = world.getBoundingClientRect().top + window.scrollY + pos[b].y - window.innerHeight * .55;
-    window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
-    let left = partyEls.length;
-    partyEls.forEach((el, k) => {
-      el.dataset.hop = '1';
-      const s0 = slot(a, k), s1 = slot(b, k);
-      const t0 = performance.now() + k * LAG;
-      const total = HOPS * DUR + (HOPS - 1) * PAUSE;
-      function frame(now) {
-        const e = Math.max(0, now - t0);
-        const h = Math.min(HOPS - 1, Math.floor(e / (DUR + PAUSE)));
-        const inHop = Math.min(1, (e - h * (DUR + PAUSE)) / DUR);
-        const prog = Math.min(1, (h + inHop) / HOPS);
-        const lift = Math.sin(Math.PI * inHop) * 38;
-        // squash on take-off and landing, stretch in the air: a soft up-down bounce
-        const squash = inHop >= 1 || inHop < .1 ? .84 : inHop > .3 && inHop < .7 ? 1.07 : 1;
-        el.style.left = (s0.x + (s1.x - s0.x) * prog) + 'px';
-        el.style.top = (s0.y + (s1.y - s0.y) * prog - lift) + 'px';
-        el.style.transform = 'scale(' + (2 - squash) + ',' + squash + ') rotate(' + (Math.sin(Math.PI * 2 * inHop) * 7) + 'deg)';
-        if (e < total) requestAnimationFrame(frame);
-        else { el.style.transform = ''; if (--left === 0) setTimeout(leg, 450); }
+// ---- Roads between days ----
+// Drawn by the owner with the route tool (stored in the db doc napok/utvonal as {routes: {from: [[x/W, y/W], ...]}}).
+// Until a road is drawn, these defaults (map coordinates: [segment, x, y]) are used.
+const DEFAULT_ROUTES = {
+  1: [[0, .47, .78], [0, .41, .73], [0, .36, .67], [0, .37, .62]],
+  2: [[0, .45, .57], [0, .5, .54], [0, .5, .49], [0, .47, .44], [0, .42, .39], [0, .41, .34], [0, .44, .31]]
+};
+function routeDoc() { return (window.dayStore && dayStore.doc && dayStore.doc('utvonal')) || {}; }
+function routeOf(a) {
+  const r = routeDoc().routes && routeDoc().routes[a];
+  if (Array.isArray(r)) return r;
+  const n = SEGMENTS.length;
+  return (DEFAULT_ROUTES[a] || []).map(([si, x, y]) => [x, SEG_RATIO * ((1 - SEG_OVERLAP) * (n - 1 - si) + y)]);
+}
+
+// The party walks the road from day a to day b in many small bounces; the camera follows the leader.
+function travel(a, b, done, override) {
+  const SPEED = 70, HOP = 24, LIFT = 9, LAG = 420;
+  const W = world.clientWidth;
+  const mids = (override || routeOf(a)).map(([x, y]) => ({ x: x * W, y: y * W }));
+  let left = partyEls.length;
+  let camY = window.scrollY;
+  partyEls.forEach((el, k) => {
+    el.dataset.hop = '1';
+    const pts = [slot(a, k), ...mids, slot(b, k)];
+    const acc = [0];
+    for (let i = 1; i < pts.length; i++) acc.push(acc[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y));
+    const total = acc[acc.length - 1] || 1;
+    const hops = Math.max(3, Math.round(total / HOP));
+    const t0 = performance.now() + k * LAG;
+    const at = dist => {
+      let i = 1;
+      while (i < acc.length - 1 && acc[i] < dist) i++;
+      const f = (dist - acc[i - 1]) / ((acc[i] - acc[i - 1]) || 1);
+      return { x: pts[i - 1].x + (pts[i].x - pts[i - 1].x) * f, y: pts[i - 1].y + (pts[i].y - pts[i - 1].y) * f };
+    };
+    function frame(now) {
+      const e = Math.max(0, now - t0) / 1000;
+      const dist = Math.min(total, e * SPEED);
+      const prog = dist / total * hops;
+      const phase = dist >= total ? 1 : prog - Math.floor(prog);
+      const p = at(dist);
+      const lift = Math.sin(Math.PI * phase) * LIFT;
+      const squash = phase < .12 || phase > .9 ? .88 : 1.05;
+      el.style.left = p.x + 'px';
+      el.style.top = (p.y - lift) + 'px';
+      el.style.transform = 'scale(' + (2 - squash).toFixed(3) + ',' + squash + ') rotate(' + (Math.sin(Math.PI * 2 * phase) * 5).toFixed(2) + 'deg)';
+      if (k === 0) {
+        const target = world.getBoundingClientRect().top + window.scrollY + p.y - window.innerHeight * .55;
+        camY += (target - camY) * .05;
+        window.scrollTo(0, Math.max(0, camY));
       }
-      requestAnimationFrame(frame);
-    });
+      if (dist < total) requestAnimationFrame(frame);
+      else {
+        el.style.transform = '';
+        delete el.dataset.hop;
+        if (--left === 0 && done) setTimeout(done, 300);
+      }
+    }
+    requestAnimationFrame(frame);
+  });
+}
+
+// ---- Route tool (editors only): tap along the road from one day to the next ----
+let routeTool = null;
+function setupRouteTool() {
+  const bar = document.getElementById('routeBar');
+  const svg = document.getElementById('routeSvg');
+  let on = false, a = 1, pts = [];
+  const W = () => world.clientWidth;
+  const ptsAttr = list => list.map(p => p.x.toFixed(1) + ',' + p.y.toFixed(1)).join(' ');
+  function draw() {
+    if (!on) { svg.innerHTML = ''; return; }
+    const w = W();
+    svg.setAttribute('viewBox', '0 0 ' + w + ' ' + world.clientHeight);
+    let html = '';
+    for (let d = 1; d < 24; d++) {
+      if (d === a) continue;
+      const line = [pos[d], ...routeOf(d).map(([x, y]) => ({ x: x * w, y: y * w })), pos[d + 1]];
+      html += '<polyline points="' + ptsAttr(line) + '" fill="none" stroke="rgba(27,39,66,.35)" stroke-width="3" stroke-dasharray="6 6"/>';
+    }
+    const cur = [pos[a], ...pts.map(([x, y]) => ({ x: x * w, y: y * w })), pos[a + 1]];
+    html += '<polyline points="' + ptsAttr(cur) + '" fill="none" stroke="#c8323c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>';
+    pts.forEach(([x, y]) => { html += '<circle cx="' + (x * w).toFixed(1) + '" cy="' + (y * w).toFixed(1) + '" r="5" fill="#fffaf1" stroke="#c8323c" stroke-width="2"/>'; });
+    svg.innerHTML = html;
+    document.getElementById('rtTitle').textContent = a + '. → ' + (a + 1) + '. nap';
+    document.getElementById('rtPrev').disabled = a <= 1;
+    document.getElementById('rtNext').disabled = a >= 23;
   }
-  leg();
+  function pick(d) {
+    a = Math.max(1, Math.min(23, d));
+    pts = routeOf(a).map(p => p.slice());
+    draw();
+    const y = world.getBoundingClientRect().top + window.scrollY + (pos[a].y + pos[a + 1].y) / 2 - window.innerHeight * .5;
+    window.scrollTo(0, Math.max(0, y));
+  }
+  function open() {
+    on = true;
+    world.classList.add('routing');
+    document.body.classList.add('routing');
+    bar.hidden = false;
+    document.getElementById('demo').hidden = true;
+    pick(Math.min(today, 23));
+  }
+  function close() {
+    on = false;
+    world.classList.remove('routing');
+    document.body.classList.remove('routing');
+    bar.hidden = true;
+    document.getElementById('demo').hidden = !demoAllowed;
+    draw();
+  }
+  function save() {
+    const doc = JSON.parse(JSON.stringify(routeDoc()));
+    doc.routes = doc.routes || {};
+    doc.routes[a] = pts.map(([x, y]) => [+x.toFixed(4), +y.toFixed(4)]);
+    dayStore.saveKey('utvonal', doc);
+    const b = document.getElementById('rtSave');
+    b.textContent = 'Mentve ✓';
+    setTimeout(() => { b.textContent = 'Mentés'; }, 1400);
+    draw();
+  }
+  // Taps on the map add a point; while drawing, nodes don't open their cards.
+  world.addEventListener('click', e => {
+    if (!on) return;
+    e.stopPropagation(); e.preventDefault();
+    const r = world.getBoundingClientRect();
+    pts.push([(e.clientX - r.left) / W(), (e.clientY - r.top) / W()]);
+    draw();
+  }, true);
+  document.getElementById('routeOpen').addEventListener('click', open);
+  document.getElementById('rtClose').addEventListener('click', close);
+  document.getElementById('rtPrev').addEventListener('click', () => pick(a - 1));
+  document.getElementById('rtNext').addEventListener('click', () => pick(a + 1));
+  document.getElementById('rtUndo').addEventListener('click', () => { pts.pop(); draw(); });
+  document.getElementById('rtClear').addEventListener('click', () => { pts = []; draw(); });
+  document.getElementById('rtSave').addEventListener('click', save);
+  document.getElementById('rtTest').addEventListener('click', () => {
+    const keep = pts.map(p => p.slice()), from = a;
+    on = false;
+    world.classList.remove('routing');
+    svg.innerHTML = '';
+    bar.hidden = true;
+    setToday(from, false);
+    partyEls.forEach(el => { el.dataset.hop = '1'; });
+    setTimeout(() => travel(from, from + 1, () => {
+      setToday(from + 1, false);
+      on = true; world.classList.add('routing'); bar.hidden = false; pts = keep; draw();
+    }, keep), 500);
+  });
+  window.addEventListener('resize', () => { if (on) draw(); });
+  routeTool = { draw };
 }
 
 function setToday(t, smooth) {
@@ -1458,8 +1597,8 @@ const dayStore = (() => {
   function status(t) { statusFn(t); }
   let isReady = false;
   ready.then(() => { isReady = true; });
-  function save(d, data) {
-    const k = key(d);
+  function save(d, data) { saveKey(key(d), data); }
+  function saveKey(k, data) {
     if (!isReady) { status('Még töltődnek a mentett napok, próbáld újra egy pillanat múlva.'); return; }
     days[k] = data;
     emit();
@@ -1469,7 +1608,7 @@ const dayStore = (() => {
       catch (e) { status('Nem sikerült menteni.'); }
     }
   }
-  return { init, day, steps, musicOf, save, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, ready: () => ready };
+  return { init, day, steps, musicOf, save, saveKey, doc: k => days[k] || null, on: f => listeners.add(f), onStatus: f => { statusFn = f; }, shared: () => !!db, all: () => days, ready: () => ready };
 })();
 window.dayStore = dayStore;
 
@@ -2154,7 +2293,7 @@ const editor = (() => {
     });
     $('edExport').addEventListener('click', () => {
       const all = dayStore.all(), out = {};
-      Object.keys(all).sort().forEach(k => { if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
+      Object.keys(all).sort().forEach(k => { if (k === 'utvonal' && all[k]) { out[k] = all[k]; return; } if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
       a.download = 'napok.json';
@@ -2195,6 +2334,7 @@ const editor = (() => {
   } catch (e) {}
   btn.hidden = !can;
   demoAllowed = can;
+  if (can && !routeTool) setupRouteTool();
   document.body.classList.toggle('has-demo', can);
   if (!sheet.classList.contains('open')) document.getElementById('demo').hidden = !can;
 })();

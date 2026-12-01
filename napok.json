@@ -8,9 +8,9 @@
   },
   "steps": [
    {
-    "music": "",
-    "sub": "Lisztföldi advent",
-    "text": "Mák és dió nyomában",
+    "music": "csend",
+    "sub": "December 1",
+    "text": "Egy új ötlet",
     "type": "card"
    },
    {
@@ -21,10 +21,10 @@
      "e": "ringing"
     },
     "loop": "remeg_eros",
-    "music": "",
+    "music": "zene_narr_latte",
     "right": null,
     "sp": "left",
-    "text": "*csörög*"
+    "text": "..."
    },
    {
     "anim": "auto",
@@ -37,7 +37,23 @@
     "music": "",
     "right": null,
     "sp": "left",
-    "text": "Mr Barkley! Jó reggelt, minden rendben?"
+    "text": "Igen, tessék? Dóri Dough vagyok."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "auto",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Szia Dóri! Itt Mr. Barkley."
    },
    {
     "anim": "auto",
@@ -105,22 +121,6 @@
     "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
-     "e": "pleased"
-    },
-    "loop": "nincs",
-    "music": "",
-    "right": {
-     "c": "barkley-telefon",
-     "e": "neutral"
-    },
-    "sp": "right",
-    "text": "Te jól vagy?"
-   },
-   {
-    "anim": "auto",
-    "bg": "hatter/tesztafalu_kunyho",
-    "left": {
-     "c": "cornelia-teli",
      "e": "neutral"
     },
     "loop": "nincs",
@@ -131,6 +131,22 @@
     },
     "sp": "left",
     "text": "Igen, minden rendben. Képzelje, leesett az első porcukorhó!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Te jól vagy?"
    },
    {
     "anim": "auto",
