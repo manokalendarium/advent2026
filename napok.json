@@ -4,11 +4,21 @@
    {
     "anim": "auto",
     "bg": "hatter/tesztafalu_kunyho",
+    "left": null,
+    "loop": "remeg_eros",
+    "music": "",
+    "right": null,
+    "sp": "left",
+    "text": "*csörög*"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
     "left": {
      "c": "cornelia-teli",
      "e": "phone"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
     "right": null,
     "sp": "left",
@@ -21,7 +31,7 @@
      "c": "cornelia-teli",
      "e": "speaker"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
     "right": null,
     "sp": "left",
@@ -34,9 +44,12 @@
      "c": "cornelia-teli",
      "e": "pleased"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "left",
     "text": "Oké, itt vagyok!"
    },
@@ -47,9 +60,12 @@
      "c": "cornelia-teli",
      "e": "neutral"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "right",
     "text": "Szia Dóri! Minden rendben, elkelt az utolsó csiga is. Szép munka!"
    },
@@ -60,9 +76,12 @@
      "c": "cornelia-teli",
      "e": "pleased"
     },
-    "loop": "auto",
+    "loop": "ring",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "left",
     "text": "…"
    },
@@ -73,9 +92,12 @@
      "c": "cornelia-teli",
      "e": "pleased"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "right",
     "text": "Te jól vagy?"
    },
@@ -86,9 +108,12 @@
      "c": "cornelia-teli",
      "e": "neutral"
     },
-    "loop": "auto",
+    "loop": "nincs",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "left",
     "text": "Igen, minden rendben. Képzelje, leesett az első porcukorhó!"
    },
@@ -101,12 +126,95 @@
     },
     "loop": "remeg_halk",
     "music": "",
-    "right": null,
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
     "sp": "left",
     "text": "Egy kicsit hideg van, de legalább tudunk menni szánkózni!"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Minek köszönhetem a hívását?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Nos, te is jól tudod, hogy közeleg a karácsonyi szezon, ami ugyanolyan fontos, mint az őszi..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "text": "Igeeen?"
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "Mivel idén ennyire sikeres volt a kombinált csiga, ezért arra gondoltam, hogy mi lenne, ha..."
+   },
+   {
+    "anim": "auto",
+    "bg": "hatter/tesztafalu_kunyho",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "loop": "nincs",
+    "music": "",
+    "right": {
+     "c": "barkley-telefon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "text": "... a karácsonyi szezonra is összedobnánk egy kombinált sütit?"
    }
   ],
-  "text": "",
-  "title": ""
+  "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",
+  "title": "Egy új ötlet"
  }
 }

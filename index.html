@@ -235,6 +235,8 @@ body.intromode #snow { display: none; }
 .skip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .card { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .card.show { opacity: 1; }
+.vn-card { z-index: 5; background: #000; pointer-events: none; }
+.vn-card span:empty { display: none; }
 .card span { font-family: var(--f-sc); font-size: 15px; letter-spacing: .14em; color: var(--gold); }
 .card b { font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 8vw, 52px); line-height: 1.05; color: var(--icing); text-wrap: balance; }
 
@@ -252,7 +254,9 @@ body.intromode #snow { display: none; }
 .vn-por.dim { filter: brightness(.5) saturate(.8); }
 .vn-por.gone { opacity: 0; }
 .vn-box { position: absolute; left: max(8px, env(safe-area-inset-left, 0px)); right: max(8px, env(safe-area-inset-right, 0px)); bottom: calc(10px + env(safe-area-inset-bottom, 0px)); z-index: 4; max-width: 980px; margin: 0 auto; border: 32px solid transparent; border-image: url(ui/dlg_box.png) 16 fill / 32px stretch; image-rendering: pixelated; color: var(--cream); }
-.vn-text { margin: -10px -6px; min-height: 3.9em; font-family: var(--f-sub); font-size: var(--vn-size, 18px); line-height: 1.38; text-shadow: 0 1px 0 rgba(0, 0, 0, .55); }
+.vn-text { margin: -2px 6px; min-height: 4.2em; font-family: var(--f-sub); font-size: var(--vn-size, 18px); line-height: 1.38; text-shadow: 0 1px 0 rgba(0, 0, 0, .55); }
+.vn-box.plain { color: #2b1d16; }
+.vn-box.plain .vn-text { text-shadow: none; }
 .vn-text .rest { visibility: hidden; }
 .vn-plate { position: absolute; top: -52px; left: -12px; padding: 1px 14px 2px; border: 10px solid transparent; border-image: url(ui/dlg_nameplate.png) 8 fill / 16px stretch; font-family: var(--f-sc); font-weight: 700; font-size: 16px; letter-spacing: .05em; color: var(--speaker); white-space: nowrap; image-rendering: pixelated; }
 .vn-plate.right { left: auto; right: -12px; }
@@ -285,6 +289,7 @@ body.intromode #snow { display: none; }
 .ed-card.sel { outline: 3px solid var(--gold); }
 .ed-card .th { width: 54px; height: 40px; border-radius: 6px; background: #222 center / cover; position: relative; overflow: hidden; image-rendering: pixelated; }
 .ed-card .th .pface { position: absolute; bottom: 0; height: 100%; width: auto; aspect-ratio: 128 / 176; }
+.ed-card .th .cardmark { position: absolute; inset: 0; display: grid; place-items: center; color: var(--gold); font: 700 11px/1 var(--f-sc); }
 .ed-card .who { font-weight: 700; font-size: 13px; color: var(--ginger-deep); }
 .ed-card .txt { font-size: 14px; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .ed-card .ops { display: flex; gap: 2px; }
@@ -311,6 +316,9 @@ body.intromode #snow { display: none; }
 }
 @media (max-width: 899px) { .ed-comp { max-height: 60vh; } }
 .ed-count { font-size: 12px; font-weight: 700; color: var(--muted); }
+.ed-picbtn { width: 44px; height: 60px; flex: none; padding: 0; border: 2px solid #cdb994; border-radius: 6px; background: #3a2a20; overflow: hidden; cursor: pointer; }
+.ed-picbtn img, .ed-picbtn .pface { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; display: block; }
+.ed-meta .ed-btntext { flex: 1; min-width: 150px; width: auto; }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -320,6 +328,7 @@ body.intromode #snow { display: none; }
 .ed-hint { font-size: 12px; color: var(--muted); }
 .ed-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .ed-actions .ed-btn { padding: 12px 10px; }
+.ed-actions .ed-wide { grid-column: 1 / -1; padding: 9px 10px; }
 .ed-pick { position: fixed; inset: 0; z-index: 44; background: rgba(27, 39, 66, .55); display: flex; align-items: flex-end; }
 .ed-pick-in { width: 100%; max-height: 80vh; display: flex; flex-direction: column; background: #fbf5ea; border-radius: 16px 16px 0 0; overflow: hidden; }
 .ed-pick-top { display: flex; align-items: center; gap: 8px; padding: 12px 14px; border-bottom: 1px solid #e3d5b8; }
@@ -410,6 +419,7 @@ body.intromode #snow { display: none; }
     <p class="vn-text"><span id="vnTyped"></span><span class="rest" id="vnRest"></span></p>
     <img class="vn-arrow" id="vnArrow" src="ui/dlg_arrow.png" alt="">
   </div>
+  <div class="card vn-card" id="vnCard"><span></span><b></b></div>
   <button type="button" class="skip" id="vnSkip">Átugrás</button>
 </div>
 
@@ -426,6 +436,8 @@ body.intromode #snow { display: none; }
       <div class="ed-meta">
         <input id="edTitle" placeholder="A nap címe (ez látszik a térképen)" aria-label="A nap címe">
         <textarea id="edDesc" rows="2" placeholder="Rövid leírás a térképre" aria-label="Leírás"></textarea>
+        <div class="ed-row"><label>Kép a térképen</label><button type="button" class="ed-picbtn" id="edPicBtn" aria-label="A nap képe a térképen"></button><label for="edBtnText">Gomb szövege</label><input id="edBtnText" class="ed-btntext" placeholder="Indul a mai rész"></div>
+        <div class="ed-row"><label for="edDayMusic">A nap zenéje</label><select id="edDayMusic"></select><button type="button" class="ed-mini" id="edDayMusicPlay" aria-label="A nap zenéjének meghallgatása">▶</button></div>
         <div class="ed-status" id="edStatus"></div>
       </div>
       <div class="ed-list" id="edList"></div>
@@ -447,7 +459,7 @@ body.intromode #snow { display: none; }
       <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -675,11 +687,13 @@ function openSheet(d) {
   document.getElementById('sText').textContent = secret ? 'Ez az ablak ' + (d - today === 1 ? 'holnap' : (d - today) + ' nap múlva') + ' nyílik ki.' : text;
   const frame = document.getElementById('sPic');
   if (secret) frame.innerHTML = '<div class="unknown">' + d + '<small>zárva</small></div>';
+  else if (custom && custom.pic && custom.pic.c) { frame.textContent = ''; frame.appendChild(portraitEl(custom.pic)); }
   else if (!pic) frame.innerHTML = '<div class="unknown">?<small>új szereplő:<br>' + NEWCAST[d] + '</small></div>';
   else frame.innerHTML = '<img alt="" src="img/' + pic + '.png">';
   const go = document.getElementById('sGo');
   go.disabled = secret;
   go.textContent = st === 'done' ? 'Újranézem' : st === 'today' ? 'Indul a mai rész' : 'Még ' + (d - today) + ' alvás';
+  if (!secret && st === 'today' && custom && custom.button) go.textContent = custom.button;
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
   sheet.classList.add('open');
@@ -699,7 +713,7 @@ function closeSheet() {
 document.getElementById('sGo').addEventListener('click', () => {
   const steps = window.dayStore ? dayStore.steps(sheetDay) : [];
   if (sheetDay === 1 && typeof intro !== 'undefined') { closeSheet(); intro.replay(); return; }
-  if (steps.length && window.vn) { closeSheet(); vn.play(steps, null); }
+  if (steps.length && window.vn) { closeSheet(); vn.play(steps, null, 0, (dayStore.day(sheetDay) || {}).music); }
   else document.getElementById('sNote').hidden = false;
 });
 document.getElementById('sClose').addEventListener('click', closeSheet);
@@ -1164,7 +1178,7 @@ const intro = (() => {
   function afterNarration() {
     running = false;
     const steps = window.dayStore ? dayStore.steps(1) : [];
-    if (steps.length && window.vn) vn.play(steps, titleCard);
+    if (steps.length && window.vn) vn.play(steps, steps.some(s => s.type === 'card') ? toMap : titleCard, 0, (dayStore.day(1) || {}).music);
     else titleCard();
   }
 
@@ -1225,7 +1239,7 @@ const intro = (() => {
     else if (running) t.el.play().catch(() => {});
   });
 
-  document.getElementById('skip').addEventListener('click', toMap);
+  document.getElementById('skip').addEventListener('click', () => { if (running) afterNarration(); else toMap(); });
   document.getElementById('replay').addEventListener('click', () => { unlockAudio(); preload(); start(); });
 
   // The little door calendar only greets her on December 1st, and only until she has opened it once.
@@ -1274,7 +1288,7 @@ const dayStore = (() => {
   const emit = () => listeners.forEach(f => { try { f(); } catch (e) {} });
   function day(d) { return days[key(d)] || null; }
   function steps(d) { const x = day(d); return x && Array.isArray(x.steps) ? x.steps : []; }
-  function musicOf(d) { return [...new Set(steps(d).map(s => s.music).filter(m => m && m !== 'csend'))]; }
+  function musicOf(d) { const x = day(d); return [...new Set(steps(d).map(s => s.music).concat(x && x.music))].filter(m => m && m !== 'csend'); }
 
   async function init() {
     try {
@@ -1383,7 +1397,7 @@ const vn = (() => {
 
   function measure() {
     const W = root.clientWidth, H = root.clientHeight;
-    const size = Math.max(16, Math.min(24, Math.round(H * .026)));
+    const size = Math.max(17, Math.min(26, Math.round(H * .029)));
     root.style.setProperty('--vn-size', size + 'px');
     const boxH = box.offsetHeight || 150;
     const ph = Math.min(H - 70, H * .7, W * .76 * 176 / 128);
@@ -1435,8 +1449,23 @@ const vn = (() => {
     off.style.opacity = 0;
   }
 
+  const vnCard = document.getElementById('vnCard');
+  let cardTimer = 0;
+  // A title card ("Lisztföldi advent / Mák és dió nyomában") placed anywhere in a day by the editor.
+  function showCard(st) {
+    vnCard.querySelector('span').textContent = st.sub == null ? 'Lisztföldi advent' : st.sub;
+    vnCard.querySelector('b').textContent = (st.text || '').split('{name}').join(PLAYER_NAME);
+    vnCard.classList.add('show');
+    box.style.visibility = 'hidden';
+    typing = false; text = '';
+    cardTimer = setTimeout(advance, (st.secs || 5) * 1000);
+  }
   function show(idx) {
     const st = steps[idx];
+    clearTimeout(cardTimer);
+    if (st.type === 'card') { if (st.music) kit.playMusic(st.music); showCard(st); return; }
+    vnCard.classList.remove('show');
+    box.style.visibility = '';
     setBg(st.bg || '');
     if (st.music) kit.playMusic(st.music);
     const sp = st.sp || 'left';
@@ -1452,6 +1481,7 @@ const vn = (() => {
     plate.textContent = who.split('{name}').join(PLAYER_NAME);
     plate.classList.toggle('right', sp === 'right');
     box.style.borderImageSource = 'url(ui/' + (frame ? 'frame_' + frame : 'dlg_box') + '.png)';
+    box.classList.toggle('plain', !frame);
     kit.voice(voiceKey);
     text = (st.text || '').split('{name}').join(PLAYER_NAME);
     typed = 0; blipCount = 0; pitch = 1; typing = true;
@@ -1518,6 +1548,9 @@ const vn = (() => {
 
   function finish() {
     cancelAnimationFrame(raf);
+    clearTimeout(cardTimer);
+    vnCard.classList.remove('show');
+    box.style.visibility = '';
     root.hidden = true;
     kit.stopMusic(1.2);
     const cb = onEnd;
@@ -1526,8 +1559,14 @@ const vn = (() => {
   }
 
   // Must be called from a tap (iOS audio unlock happens synchronously here).
-  function play(list, done, from) {
-    kit.prime([...new Set(list.map(s => s.music).filter(m => m && m !== 'csend'))]);
+  function startMusic(list, from, dayMusic) {
+    for (let j = from || 0; j >= 0; j--) if (list[j] && list[j].music) return list[j].music;
+    return dayMusic || '';
+  }
+  function play(list, done, from, dayMusic) {
+    const start = startMusic(list, from, dayMusic);
+    kit.prime([...new Set(list.map(s => s.music).concat(start))].filter(m => m && m !== 'csend'));
+    if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     root.hidden = false;
     curBg = null;
@@ -1549,7 +1588,7 @@ const vn = (() => {
   document.getElementById('vnSkip').addEventListener('click', e => { e.stopPropagation(); finish(); });
   document.addEventListener('keydown', e => { if (!root.hidden && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); advance(); } });
   window.addEventListener('resize', () => { if (!root.hidden) measure(); });
-  return { play, portraitSrc };
+  return { play, portraitSrc, startMusic };
 })();
 window.vn = vn;
 
@@ -1563,6 +1602,7 @@ const editor = (() => {
   const blank = () => ({ bg: '', music: '', left: { c: 'cornelia-teli', e: 'neutral' }, right: null, sp: 'left', name: '', voice: '', anim: 'auto', loop: 'auto', text: '' });
   const charName = id => { const c = chars[id]; return c ? c.label : id; };
   function speakerLabel(st) {
+    if (st.type === 'card') return 'Címkártya';
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
     const p = st[st.sp];
@@ -1575,8 +1615,11 @@ const editor = (() => {
     data = src ? clone(src) : { title: '', text: '', steps: [] };
     if (!Array.isArray(data.steps)) data.steps = [];
     sel = -1;
-    comp = data.steps.length ? Object.assign(clone(data.steps[data.steps.length - 1]), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
     $('edTitle').value = data.title || '';
+    $('edBtnText').value = data.button || '';
+    $('edDayMusic').value = data.music || '';
+    renderPicBtn();
     $('edDesc').value = data.text || '';
     render();
   }
@@ -1603,12 +1646,13 @@ const editor = (() => {
       card.className = 'ed-card' + (idx === sel ? ' sel' : '');
       const th = document.createElement('div');
       th.className = 'th';
-      if (st.bg) th.style.backgroundImage = 'url("' + st.bg + '.png")';
-      const p = st.sp === 'left' || st.sp === 'right' ? st[st.sp] : null;
+      if (st.bg && st.type !== 'card') th.style.backgroundImage = 'url("' + st.bg + '.png")';
+      if (st.type === 'card') { th.style.background = '#000'; th.innerHTML = '<span class="cardmark">Cím</span>'; }
+      const p = st.type !== 'card' && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
       const mid = document.createElement('div');
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
-      const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.text;
+      const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
       [['↑', 'Feljebb', () => move(idx, -1)], ['↓', 'Lejjebb', () => move(idx, 1)], ['✕', 'Törlés', () => remove(idx)]].forEach(([t, l, f]) => {
@@ -1617,7 +1661,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => editStep(idx));
+      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -1709,12 +1753,20 @@ const editor = (() => {
     if (comp.music) return comp.music;
     const upto = sel >= 0 ? sel : data.steps.length;
     for (let j = upto - 1; j >= 0; j--) if (data.steps[j].music) return data.steps[j].music;
-    return '';
+    return data.music || '';
   }
   function setMusicBtn() {
     const on = !!intro.kit.current();
     $('edMusicPlay').textContent = on ? '■' : '▶';
     $('edMusicPlay').setAttribute('aria-label', on ? 'Zene leállítása' : 'Zene meghallgatása');
+    $('edDayMusicPlay').textContent = on ? '■' : '▶';
+  }
+  function playTrack(name) {
+    const kit = intro.kit;
+    if (!name || name === 'csend') { kit.stopMusic(.4); setMusicBtn(); return; }
+    kit.prime([name]);
+    kit.playMusic(name);
+    setMusicBtn();
   }
   function previewMusic(force) {
     const kit = intro.kit;
@@ -1760,6 +1812,25 @@ const editor = (() => {
     else $('edText').focus();
   }
 
+  function lastLine() { for (let j = data.steps.length - 1; j >= 0; j--) if (data.steps[j].type !== 'card') return data.steps[j]; return null; }
+  // Title cards: inserted after the selected line (or at the end), moved with the arrows, edited here.
+  function addCard() {
+    const st = { type: 'card', sub: 'Lisztföldi advent', text: 'Mák és dió nyomában', music: '' };
+    const at = sel >= 0 ? sel + 1 : data.steps.length;
+    data.steps.splice(at, 0, st);
+    persist();
+    if (sel >= 0) cancelEdit(); else renderList();
+    editCard(at);
+  }
+  function editCard(idx) {
+    const st = data.steps[idx];
+    const sub = prompt('Címkártya felső sora (lehet üres):', st.sub == null ? 'Lisztföldi advent' : st.sub);
+    if (sub === null) return;
+    const title = prompt('Címkártya nagy betűs címe:', st.text || '');
+    if (title === null) return;
+    st.sub = sub.trim(); st.text = title.trim();
+    persist(); renderList();
+  }
   function editStep(idx) {
     sel = idx;
     comp = Object.assign(blank(), clone(data.steps[idx]));
@@ -1775,7 +1846,7 @@ const editor = (() => {
   }
   function cancelEdit() {
     sel = -1;
-    comp = data.steps.length ? Object.assign(clone(data.steps[data.steps.length - 1]), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
     render();
   }
   function move(idx, dir) {
@@ -1829,6 +1900,30 @@ const editor = (() => {
     }));
     openPick(c.label + ': melyik érzelem?', false, tiles, () => openCharPicker(side));
   }
+  // The day's picture on the map card: any character and emotion, or the default.
+  function renderPicBtn() {
+    const b = $('edPicBtn');
+    b.textContent = '';
+    if (data.pic && data.pic.c) b.appendChild(portraitEl(data.pic));
+    else if (DAYS[day] && DAYS[day][2]) { const im = document.createElement('img'); im.alt = ''; im.src = 'img/' + DAYS[day][2] + '.png'; b.appendChild(im); }
+  }
+  function openPicPicker() {
+    const def = DAYS[day] && DAYS[day][2];
+    const tiles = [{ label: 'alap', img: def ? 'img/' + def + '.png' : '', on: !data.pic, go: () => { delete data.pic; persist(); closePick(); renderPicBtn(); } }];
+    assets.chars.forEach(c => tiles.push({
+      label: c.label, por: { c: c.id, e: c.emotions.includes('neutral') ? 'neutral' : c.emotions[0] },
+      on: data.pic && data.pic.c === c.id, go: () => openPicEmo(c.id)
+    }));
+    openPick('Kép a térképen: ki legyen?', false, tiles);
+  }
+  function openPicEmo(cid) {
+    const c = chars[cid];
+    const tiles = c.emotions.map(e => ({
+      label: emoLabel(e), por: { c: cid, e }, on: data.pic && data.pic.c === cid && data.pic.e === e,
+      go: () => { data.pic = { c: cid, e }; persist(); closePick(); renderPicBtn(); }
+    }));
+    openPick(c.label + ': melyik érzelem?', false, tiles, openPicPicker);
+  }
   function openBgPicker() {
     const tiles = [{ label: 'fekete', img: '', on: !comp.bg, go: () => { comp.bg = ''; closePick(); } }];
     assets.backgrounds.forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: comp.bg === b.id, go: () => { comp.bg = b.id; closePick(); } }));
@@ -1843,6 +1938,11 @@ const editor = (() => {
     [['', 'marad, ami szólt'], ['csend', 'csend (leáll)']].concat(assets.music.map(m => [m, musicLabel(m)])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; mus.appendChild(o); });
     mus.addEventListener('change', () => { comp.music = mus.value; previewMusic(true); });
     $('edMusicPlay').addEventListener('click', () => previewMusic(false));
+    const dm = $('edDayMusic');
+    [['', 'nincs (csak a sorok zenéje)']].concat(assets.music.map(m => [m, musicLabel(m)])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; dm.appendChild(o); });
+    dm.addEventListener('change', () => { if (dm.value) data.music = dm.value; else delete data.music; persist(); playTrack(dm.value); });
+    $('edDayMusicPlay').addEventListener('click', () => { if (intro.kit.current()) { intro.kit.stopMusic(.4); setMusicBtn(); } else playTrack(dm.value); });
+    $('edPicBtn').addEventListener('click', openPicPicker);
     const vo = $('edOffVoice');
     [['', 'hang nélkül']].concat(assets.voices.map(v => [v, v + ' hangja'])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; vo.appendChild(o); });
     vo.addEventListener('change', () => { comp.voice = vo.value; });
@@ -1857,16 +1957,23 @@ const editor = (() => {
     $('edBgBtn').addEventListener('click', openBgPicker);
     $('edOk').addEventListener('click', () => { if (commit()) $('edText').focus(); });
     $('edNext').addEventListener('click', nextCharacter);
+    $('edCard').addEventListener('click', addCard);
     $('edSave').addEventListener('click', saveEdit);
     $('edCancel').addEventListener('click', cancelEdit);
     $('edPickClose').addEventListener('click', closePick);
     $('edPickBack').addEventListener('click', () => pickState && pickState.back && pickState.back());
     pick.addEventListener('click', e => { if (e.target === pick) closePick(); });
     let metaTimer = 0;
-    const meta = () => { clearTimeout(metaTimer); metaTimer = setTimeout(() => { data.title = $('edTitle').value.trim(); data.text = $('edDesc').value.trim(); persist(); }, 700); };
+    const meta = () => { clearTimeout(metaTimer); metaTimer = setTimeout(() => { data.title = $('edTitle').value.trim(); data.text = $('edDesc').value.trim(); const bt = $('edBtnText').value.trim(); if (bt) data.button = bt; else delete data.button; persist(); }, 700); };
+    $('edBtnText').addEventListener('input', meta);
     $('edTitle').addEventListener('input', meta);
     $('edDesc').addEventListener('input', meta);
-    $('edPlay').addEventListener('click', () => { if (data.steps.length) { intro.kit.stopMusic(.2); vn.play(data.steps, () => { setMusicBtn(); syncMotion(); }, sel >= 0 ? sel : 0); } });
+    $('edPlay').addEventListener('click', () => {
+      if (!data.steps.length) return;
+      const from = sel >= 0 ? sel : 0;
+      if (!vn.startMusic(data.steps, from, data.music)) intro.kit.stopMusic(.3);
+      vn.play(data.steps, () => { setMusicBtn(); syncMotion(); }, from, data.music);
+    });
     $('edExport').addEventListener('click', () => {
       const all = dayStore.all(), out = {};
       Object.keys(all).sort().forEach(k => { if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
