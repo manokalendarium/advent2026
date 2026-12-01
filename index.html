@@ -293,6 +293,15 @@ body.intromode #snow { display: none; }
 .ed-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .ed-row label { font-size: 12px; font-weight: 700; color: var(--muted); }
 .ed-row select, .ed-row input { border: 1px solid #cdb994; border-radius: 8px; padding: 7px 8px; background: #fffaf1; min-width: 0; }
+/* Wide screens: lines on the left, the composer on the right, each scrolling on its own. */
+@media (min-width: 900px) {
+  .ed { display: grid; grid-template-columns: minmax(0, 1fr) minmax(440px, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  .ed-top { grid-column: 1 / -1; }
+  .ed-body { min-height: 0; }
+  .ed-comp { min-height: 0; max-height: none; border-top: 0; border-left: 2px solid #cdb994; }
+}
+@media (max-width: 899px) { .ed-comp { max-height: 60vh; } }
+.ed-count { font-size: 12px; font-weight: 700; color: var(--muted); }
 .ed-mini { width: 36px; height: 34px; flex: none; border: 1px solid #cdb994; border-radius: 8px; background: var(--night); color: var(--icing); font-size: 13px; cursor: pointer; }
 .ed-seg { display: inline-flex; border: 1px solid #cdb994; border-radius: 10px; overflow: hidden; }
 .ed-seg button { border: 0; background: #fffaf1; padding: 8px 10px; font-weight: 700; font-size: 13px; cursor: pointer; }
@@ -1572,10 +1581,14 @@ const editor = (() => {
     if (!data.steps.length) {
       const e = document.createElement('div');
       e.className = 'ed-empty';
-      e.textContent = 'Ez a nap még üres. Lent válaszd ki a szereplőket, írd be az első mondatot, és nyomd meg az OK-t.';
+      e.textContent = 'Ez a nap még üres. A szerkesztőben válaszd ki a szereplőket, írd be az első mondatot, és nyomd meg az OK-t.';
       list.appendChild(e);
       return;
     }
+    const count = document.createElement('div');
+    count.className = 'ed-count';
+    count.textContent = data.steps.length + ' sor · koppints egy sorra a javításhoz';
+    list.appendChild(count);
     data.steps.forEach((st, idx) => {
       const card = document.createElement('div');
       card.className = 'ed-card' + (idx === sel ? ' sel' : '');
