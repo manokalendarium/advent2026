@@ -6,8 +6,502 @@
  },
  "nap01": {
   "button": "Segítsünk!",
-  "calls": [],
-  "incoming": [],
+  "calls": [
+   {
+    "id": "mx4s3riu",
+    "c": "agnes-teli",
+    "from": "16:00",
+    "to": "18:00",
+    "delay": 5,
+    "afterDay": true,
+    "bg": "hatter/almasvolgy_erkely_este",
+    "myBg": "hatter/tesztafalu_kunyho",
+    "steps": [
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Agnes Crumble, szolgálatára jelentkezik, úrnő!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Agnes!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Csak azért hívlak, hogy én lassan elkészülök. Ti elindultatok már?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phonelaugh"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "SRÁCOK! ELINDULTATOK MÁR?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phonelaugh"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "..."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": null,
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "MÉG NEM!! ITT VAGYUNK, NEM LÁTOD?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Még nem indultak el. De hamarosan útra kelnek. Ne aggódj."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szuper! Várlak titeket!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Mi is téged! Vigyázz magadra!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Agnes!"
+     }
+    ]
+   }
+  ],
+  "incoming": [
+   {
+    "id": "mx4sb0ut",
+    "c": "agnes-teli",
+    "at": "18:05",
+    "window": 5,
+    "bg": "hatter/almasvolgy_erkely_este",
+    "myBg": "hatter/tesztafalu_kunyho",
+    "steps": [
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Dóri!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Csak azért hívlak, hogy elindultunk érted! Reggelre fogunk odaérni, körülbelül 09:00-re."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Készen vagy?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Agnes!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Igen, bepakoltam mindent."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szerinted milyen hosszú lesz az út visszafele?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phonelaugh"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Annyira biztos nem lesz hosszú, mint amikor egy zsákban jöttél!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonebored"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Viccet félretéve, szerintem gyorsan hazajutunk, a visszafele út mindig gyorsabb."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonebored"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "De nekem a visszafele út lesz az odafele út."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonebored"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "..."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonebored"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Jogos."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonebored"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phonelaugh"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "De nem lesz olyan vészes, ígérem!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Na megyek, mert a többiek már nyígnak, hogy nem tudják merre kell menni."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phonelaugh"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Én vagyok a GPS."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Dóri, reggel találkozunk!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Jó utat nektek!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "speaker"
+      },
+      "right": null,
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "..."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": null,
+      "right": null,
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "..."
+     }
+    ],
+    "callback": [
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phone"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szia Agnes! Kerestél!"
+     }
+    ]
+   }
+  ],
   "music": "zene_narr_latte",
   "pic": {
    "c": "mobil",
