@@ -660,6 +660,9 @@ body.intromode #snow { display: none; }
           <div class="ed-row"><input id="edPushToken" class="ed-btntext" placeholder="Admin kulcs (egyszer kell beírni)" aria-label="Admin kulcs"><button type="button" class="ed-btn" id="edPushLoad">Frissítés</button></div>
           <div class="ed-calls" id="edPushList"></div>
           <div class="ed-row"><button type="button" class="ed-btn" id="edPushTest">Próbaértesítés a teszteszközökre</button><button type="button" class="ed-btn ghost" id="edPushRun">Ütemező most</button></div>
+          <div class="ed-row"><label>Alap hívás-értesítés</label><input id="edNotifCallT" class="ed-btntext" placeholder="📞 {hivo} hív…"><input id="edNotifCallB" class="ed-btntext" placeholder="Koppints, és vedd fel!"></div>
+          <div class="ed-row"><label>Egyéb értesítés</label><input id="edNotifGenT" class="ed-btntext" placeholder="🔔 Adventi naptár"><input id="edNotifGenB" class="ed-btntext" placeholder="Valami történt, nézz be!"></div>
+          <div class="ed-hint">A {hivo} helyére a hívó neve, a {name} helyére Dóri neve kerül. A hívásoknál külön szöveg is megadható, az felülírja ezt. A változás a GitHubra töltés után él.</div>
           <div class="ed-hint" id="edPushMsg">Teszt: csak a próbaküldéseket kapja. Éles: megkapja a beállított bejövő hívásokat. Dóri telefonja legyen csak éles.</div>
         </details>
         <details class="ed-seen" id="edTipsBox"><summary>Magyarázó ablakok a nap végén (<span id="edTipsCount">0</span>)</summary>
@@ -675,6 +678,7 @@ body.intromode #snow { display: none; }
         <div class="ed-row"><label>Ki?</label><button type="button" class="ed-picbtn" id="edCallWho" aria-label="Kit lehet hívni"></button>
           <label for="edCallFrom" class="only-out">Felveszi</label><input type="time" id="edCallFrom" class="only-out" aria-label="ettől"><span class="only-out">–</span><input type="time" id="edCallTo" class="only-out" aria-label="eddig"><span class="ed-hint only-out">(üresen: egész nap)</span></div>
         <div class="ed-row only-in"><label for="edInAt">Hív ekkor</label><input type="time" id="edInAt"><label for="edInWindow">Csörög</label><select id="edInWindow"></select></div>
+        <div class="ed-row only-in"><label for="edInNTitle">Értesítés</label><input id="edInNTitle" class="ed-btntext" placeholder="📞 {hivo} hív…"><input id="edInNBody" class="ed-btntext" placeholder="Koppints, és vedd fel!"></div>
         <div class="ed-row only-in"><div class="ed-seg" id="edInPart"><button type="button" data-part="steps">Beszélgetés</button><button type="button" data-part="callback">Visszahíváskor előtte</button></div></div>
         <div class="ed-row only-out"><label for="edCallDelay">Felvétel</label><select id="edCallDelay"></select>
           <label class="ed-check"><input type="checkbox" id="edCallAfter"> Csak ha már megnézte a mai napot</label></div>
@@ -2921,6 +2925,8 @@ const editor = (() => {
     $('edCallDelay').value = String(cl.delay || 3);
     $('edCallAfter').checked = cl.afterDay !== false;
     $('edInAt').value = cl.at || '';
+    $('edInNTitle').value = cl.notifTitle || '';
+    $('edInNBody').value = cl.notifBody || '';
     $('edInWindow').value = String(incWindow(cl));
     [...$('edInPart').children].forEach(b => b.setAttribute('aria-pressed', String(b.dataset.part === inPart)));
     const thumb = (el, id, empty) => { el.style.backgroundImage = id ? 'url("' + id + '.png")' : 'none'; el.textContent = id ? '' : empty; };
@@ -3007,6 +3013,17 @@ const editor = (() => {
     $('edDayMusicPlay').addEventListener('click', () => { if (intro.kit.current()) { intro.kit.stopMusic(.4); setMusicBtn(); } else playTrack(dm.value); });
     $('edPicBtn').addEventListener('click', openPicPicker);
     $('edPushToken').value = pushToken();
+    const notifFields = { edNotifCallT: 'callTitle', edNotifCallB: 'callBody', edNotifGenT: 'genTitle', edNotifGenB: 'genBody' };
+    const fillNotif = () => { const n = (dayStore.doc('beallitasok') || {}).notif || {}; Object.entries(notifFields).forEach(([id, k]) => { if (document.activeElement !== $(id)) $(id).value = n[k] || ''; }); };
+    fillNotif();
+    $('edPushBox').addEventListener('toggle', fillNotif);
+    Object.entries(notifFields).forEach(([id, k]) => $(id).addEventListener('change', () => {
+      const doc = JSON.parse(JSON.stringify(dayStore.doc('beallitasok') || {}));
+      doc.notif = doc.notif || {};
+      const v = $(id).value.trim();
+      if (v) doc.notif[k] = v; else delete doc.notif[k];
+      dayStore.saveKey('beallitasok', doc);
+    }));
     $('edPushToken').addEventListener('change', e => { try { localStorage.setItem('advent_admin', e.target.value.trim()); } catch (x) {} loadDevices(); });
     $('edPushLoad').addEventListener('click', loadDevices);
     $('edPushBox').addEventListener('toggle', () => { if ($('edPushBox').open && pushToken()) loadDevices(); });
@@ -3021,6 +3038,8 @@ const editor = (() => {
     [1, 2, 3, 5, 10, 15, 20, 30, 45, 60].forEach(n => { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' percig'; iw.appendChild(o); });
     iw.addEventListener('change', () => callSet('window', +iw.value));
     $('edInAt').addEventListener('change', e => callSet('at', e.target.value));
+    $('edInNTitle').addEventListener('change', e => callSet('notifTitle', e.target.value.trim()));
+    $('edInNBody').addEventListener('change', e => callSet('notifBody', e.target.value.trim()));
     $('edInPart').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setPart(b.dataset.part); });
     // Top-bar shortcut: back to the day if a call is open, unfold the day's calls and bring them into view.
     $('edCallsJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); $('edCallsBox').open = true; $('edCallsBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
@@ -3086,7 +3105,7 @@ const editor = (() => {
     });
     $('edExport').addEventListener('click', () => {
       const all = dayStore.all(), out = {};
-      Object.keys(all).sort().forEach(k => { if (k === 'utvonal' && all[k]) { out[k] = all[k]; return; } if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
+      Object.keys(all).sort().forEach(k => { if ((k === 'utvonal' || k === 'beallitasok') && all[k]) { out[k] = all[k]; return; } if (all[k] && Array.isArray(all[k].steps) && (all[k].steps.length || all[k].title || all[k].text)) out[k] = all[k]; });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: 'application/json' }));
       a.download = 'napok.json';
