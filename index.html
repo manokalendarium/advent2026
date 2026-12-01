@@ -3151,6 +3151,8 @@ const VAPID_PUBLIC = 'BDxOVGWGZng2GXJwH3l5TA0WaDuzAyoQPOi4_7eloF9qNQSo_KEldm9rxb
 const pushUi = (() => {
   const canSW = 'serviceWorker' in navigator && !/claude\.ai$|claudeusercontent|claude\.site/.test(location.hostname);
   const reg = canSW ? navigator.serviceWorker.register('sw.js').catch(() => null) : Promise.resolve(null);
+  // Subscribing needs an *active* service worker; on the very first visit it is still installing.
+  const ready = () => canSW ? Promise.race([reg.then(r => r ? navigator.serviceWorker.ready : null), new Promise(res => setTimeout(() => res(null), 8000))]) : Promise.resolve(null);
   if (canSW) navigator.serviceWorker.addEventListener('message', e => { if (e.data && e.data.type === 'advent-incoming' && typeof incomingTick === 'function') incomingTick(); });
   const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
   const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
@@ -3164,7 +3166,7 @@ const pushUi = (() => {
       if (ios && !standalone) { txt('Az értesítésekhez előbb tedd ki az oldalt a kezdőképernyőre (Megosztás → Főképernyőhöz adás), és onnan nyisd meg.'); btn('', false); return; }
       txt('Ezen az eszközön nem tudok értesítést küldeni.'); btn('', false); return;
     }
-    const r = await reg;
+    const r = await ready();
     const sub = r && await r.pushManager.getSubscription();
     if (Notification.permission === 'granted' && sub) { txt('Bekapcsolva ✓ Szólok, ha valaki hív.'); btn('Újra összekötöm', true); return; }
     if (Notification.permission === 'denied') { txt('Az értesítések le vannak tiltva. A Beállítások → Értesítések menüben engedélyezheted.'); btn('', false); return; }
@@ -3174,14 +3176,15 @@ const pushUi = (() => {
     try {
       const perm = await Notification.requestPermission();
       if (perm !== 'granted') { refresh(); return; }
-      const r = await reg;
-      if (!r) { txt('Nem sikerült elindítani az értesítéseket.'); return; }
+      txt('Bekapcsolás…'); btn('Bekapcsolom', false);
+      const r = await ready();
+      if (!r) { txt('Nem sikerült elindítani az értesítéseket (a háttérfolyamat nem indult el). Zárd be az appot, nyisd meg újra, és próbáld még egyszer.'); btn('Újra próbálom', true); return; }
       let sub = await r.pushManager.getSubscription();
       if (!sub) sub = await r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes() });
       const res = await fetch(PUSH_API + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sub: sub.toJSON(), label: label() }) });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       refresh();
-    } catch (e) { txt('Nem sikerült bekapcsolni (' + (e && e.message || 'hiba') + '). Próbáld újra később.'); }
+    } catch (e) { txt('Nem sikerült bekapcsolni: ' + ((e && (e.name + ' ' + e.message)) || 'hiba') + '. Zárd be az appot, nyisd meg újra, és próbáld még egyszer.'); btn('Újra próbálom', true); }
   }
   document.getElementById('phNotifBtn').addEventListener('click', enable);
   return { refresh, available: () => canSW };
