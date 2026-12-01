@@ -2716,7 +2716,16 @@ const vn = (() => {
   }
 
   root.addEventListener('click', e => { if (e.target.closest('.skip') || e.target.closest('.vn-hang') || e.target.closest('.vn-inbtns')) return; if (callMode && cs && !cs.answered) return; advance(); });
-  document.getElementById('vnSkip').addEventListener('click', e => { e.stopPropagation(); if (cs && !cs.answered) { endCall(false); return; } finish(); });
+  document.getElementById('vnSkip').addEventListener('click', e => {
+    e.stopPropagation();
+    if (cs && !cs.answered) { endCall(false); return; }
+    // Skipping the talk doesn't skip the journey: it jumps to the next walk step, if the story has one.
+    if (!callMode && document.getElementById('ed').hidden) {
+      const j = steps.findIndex((s, k) => k > i && s && s.type === 'walk');
+      if (j >= 0) { clearTimeout(cardTimer); clearTimeout(cardFade); typing = false; i = j - 1; advance(true); return; }
+    }
+    finish();
+  });
   document.addEventListener('keydown', e => { if (!root.hidden && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); if (callMode && cs && !cs.answered) return; advance(); } });
   window.addEventListener('resize', () => { if (!root.hidden) measure(); });
   // ---- phone call mode ----
