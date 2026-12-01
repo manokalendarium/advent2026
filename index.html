@@ -1677,15 +1677,19 @@ function startWalk(st, idx, steps) {
   const toT = Math.max(fromT, stopT(d, st.to));
   const now = Date.now();
   try { intro.leaveForWalk(); } catch (e) {}   // day 1 plays inside the intro, which covers the map
-  // Replaying today's day: they still walk to the stop on the map (quickly, nothing saved), then the story goes on.
+  // Replaying today's day: they walk to the stop quickly (no waiting for the set time) and stay there,
+  // since that is where today's story leaves them; then the story goes on.
   if (isWatched(d)) {
     const bubblesR = (st.bubbles || []).filter(Boolean);
     mapFadeIn();
     const waitR = partNextNow() ? CLOUD_MS : 0;
+    viewer.walk = null;
+    viewer.at = { day: d, t: toT };
+    saveViewer();
     setTimeout(() => {
       scrollToParty();
       if (bubblesR.length) sayBubble(bubblesR);
-      hopAlong(k => partialPath(d, fromT, toT, k), () => setTimeout(() => resumeStory(d, idx, steps, true), 700));
+      hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); });
     }, 1400 + waitR);
     return true;
   }
