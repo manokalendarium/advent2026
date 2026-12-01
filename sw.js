@@ -1,6 +1,6 @@
 // Service worker for the GitHub Pages copy: turns the (empty) pushes from the advent-push Worker into
 // notifications. It looks up who is calling right now in napok.json, so no payload is needed.
-const VERSION = 'v1';
+const VERSION = 'v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
@@ -24,9 +24,10 @@ async function whoIsCalling() {
 
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
-    let body = '🔔 Valami történt az adventi naptárban!';
-    try { const who = await whoIsCalling(); if (who) body = '📞 ' + who + ' hív…'; } catch (err) {}
-    await self.registration.showNotification('Advent', { body, icon: 'icon-180.png', badge: 'icon-180.png', tag: 'advent-call', renotify: true });
+    // iOS already shows "from Advent" under the title, so the title carries the message itself.
+    let title = '🔔 Adventi naptár', body = 'Valami történt, nézz be!';
+    try { const who = await whoIsCalling(); if (who) { title = '📞 ' + who + ' hív…'; body = 'Koppints, és vedd fel!'; } } catch (err) {}
+    await self.registration.showNotification(title, { body, icon: 'icon-180.png', badge: 'icon-180.png', tag: 'advent-call', renotify: true });
   })());
 });
 
