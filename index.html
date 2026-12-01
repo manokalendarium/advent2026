@@ -603,6 +603,7 @@ body.intromode #snow { display: none; }
   <div class="ed-top">
     <h2>Napszerkesztő</h2>
     <select id="edDay" aria-label="Melyik nap"></select>
+    <button type="button" class="ed-btn" id="edCallsJump">📞 Hívások</button>
     <button type="button" class="ed-btn" id="edExport" hidden>napok.json ⤓</button>
     <button type="button" class="ed-btn" id="edPlay">▶ Lejátszás</button>
     <button type="button" class="ed-btn" id="edClose">Bezárás</button>
@@ -2801,6 +2802,8 @@ const editor = (() => {
     const dl = $('edCallDelay');
     for (let n = 1; n <= 8; n++) { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' mp'; dl.appendChild(o); }
     $('edCallAdd').addEventListener('click', addCall);
+    // Top-bar shortcut: back to the day if a call is open, unfold the day's calls and bring them into view.
+    $('edCallsJump').addEventListener('click', () => { if (callIdx >= 0) closeCall(); $('edCallsBox').open = true; $('edCallsBox').scrollIntoView({ block: 'start', behavior: 'smooth' }); });
     $('edCallBack').addEventListener('click', closeCall);
     $('edCallWho').addEventListener('click', () => pickCallChar(c => callSet('c', c)));
     $('edCallFrom').addEventListener('change', e => callSet('from', e.target.value));
