@@ -182,6 +182,32 @@
     "to": ""
    }
   ],
+  "incoming": [
+   {
+    "at": "12:01",
+    "bg": "hatter/kakaoerdo_torony_este",
+    "c": "cinnabelle-teli",
+    "callback": [],
+    "id": "mx4l3ufl",
+    "myBg": "hatter/tesztafalu_kunyho",
+    "steps": [
+     {
+      "anim": "auto",
+      "bg": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "loop": "auto",
+      "music": "",
+      "right": null,
+      "sp": "left",
+      "text": "hali"
+     }
+    ],
+    "window": 5
+   }
+  ],
   "music": "zene_narr_latte",
   "pic": {
    "c": "mobil",

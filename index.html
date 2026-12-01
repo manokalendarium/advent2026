@@ -182,6 +182,9 @@ body.cinema .phone-btn, body.routing .phone-btn { display: none; }
 .ph-app-ic .ic svg { width: 30px; height: 30px; }
 .ic.tel { background: linear-gradient(#6fd17e, #33a14c); color: #fff; }
 .ic.msg { background: linear-gradient(#6fb6ff, #2f7be0); }
+.ic.notif { background: linear-gradient(#ffd36e, #f0a030); }
+.ph-notif { padding: 18px 16px; display: grid; gap: 14px; text-align: center; font-size: 15px; line-height: 1.45; }
+.ph-notif p { margin: 0; }
 .ic.bake { background: linear-gradient(135deg, #f7b26a, #e2487a 55%, #8f4bd8); }
 .ph-app-ic.soon { opacity: .55; }
 .ph-toast { position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%); padding: 8px 14px; border-radius: 999px; background: rgba(0, 0, 0, .55); font-size: 13px; }
@@ -528,6 +531,7 @@ body.intromode #snow { display: none; }
         <button type="button" class="ph-app-ic" data-app="tel"><i class="ic tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg></i><span>Telefon</span></button>
         <button type="button" class="ph-app-ic soon" data-app="msg"><i class="ic msg">💬</i><span>Üzenetek</span></button>
         <button type="button" class="ph-app-ic soon" data-app="bake"><i class="ic bake">📷</i><span>Bakestagram</span></button>
+        <button type="button" class="ph-app-ic" data-app="notif"><i class="ic notif">🔔</i><span>Értesítések</span></button>
       </div>
       <div class="ph-toast" id="phToast" hidden>Hamarosan…</div>
     </div>
@@ -535,6 +539,13 @@ body.intromode #snow { display: none; }
       <div class="ph-head"><button type="button" class="ph-back" id="phBack" aria-label="Vissza">‹</button><b>Telefon</b></div>
       <div class="ph-tabs"><button type="button" data-tab="contacts" aria-pressed="true">Névjegyek</button><button type="button" data-tab="recent" aria-pressed="false">Legutóbbiak</button></div>
       <div class="ph-list" id="phList"></div>
+    </div>
+    <div class="ph-screen" id="phNotif" hidden>
+      <div class="ph-head"><button type="button" class="ph-back" data-back aria-label="Vissza">‹</button><b>Értesítések</b></div>
+      <div class="ph-notif">
+        <p id="phNotifText">Ha bekapcsolod, szól a telefonod, amikor valaki hív.</p>
+        <button type="button" class="tip-btn" id="phNotifBtn">Bekapcsolom</button>
+      </div>
     </div>
     <button type="button" class="ph-homebar" id="phHomeBar" aria-label="Kezdőképernyő / bezárás"></button>
   </div>
@@ -644,6 +655,12 @@ body.intromode #snow { display: none; }
           <div class="ed-calls" id="edIncoming"></div>
           <div class="ed-row"><button type="button" class="ed-btn" id="edInAdd">+ Új bejövő hívás</button></div>
           <div class="ed-hint">A szereplő a megadott időben felhívja Dórit. Ha nem veszi fel, vissza kell hívnia: ilyenkor a „Visszahíváskor előtte” sorok jönnek, utána a beszélgetés.</div>
+        </details>
+        <details class="ed-seen" id="edPushBox"><summary>🔔 Értesítések: eszközök és próba</summary>
+          <div class="ed-row"><input id="edPushToken" class="ed-btntext" placeholder="Admin kulcs (egyszer kell beírni)" aria-label="Admin kulcs"><button type="button" class="ed-btn" id="edPushLoad">Frissítés</button></div>
+          <div class="ed-calls" id="edPushList"></div>
+          <div class="ed-row"><button type="button" class="ed-btn" id="edPushTest">Próbaértesítés a teszteszközökre</button><button type="button" class="ed-btn ghost" id="edPushRun">Ütemező most</button></div>
+          <div class="ed-hint" id="edPushMsg">Teszt: csak a próbaküldéseket kapja. Éles: megkapja a beállított bejövő hívásokat. Dóri telefonja legyen csak éles.</div>
         </details>
         <details class="ed-seen" id="edTipsBox"><summary>Magyarázó ablakok a nap végén (<span id="edTipsCount">0</span>)</summary>
           <div class="ed-tips" id="edTips"></div>
@@ -2939,6 +2956,37 @@ const editor = (() => {
       }
     }, kind === 'in' ? 'Ki hívja Dórit?' : 'Kit lehessen hívni?');
   }
+  // ----- push devices (owner) -----
+  const pushToken = () => { try { return localStorage.getItem('advent_admin') || ''; } catch (e) { return ''; } };
+  async function pushApi(path, method, body) {
+    const res = await fetch(PUSH_API + path, { method: method || 'GET', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + pushToken() }, body: body ? JSON.stringify(body) : undefined });
+    if (res.status === 401) throw new Error('rossz admin kulcs');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }
+  async function loadDevices() {
+    const box = $('edPushList'), msg = $('edPushMsg');
+    box.textContent = '';
+    try {
+      const list = await pushApi('/devices');
+      if (!list.length) { box.textContent = 'Még nincs feliratkozott eszköz.'; return; }
+      list.forEach(d => {
+        const row = document.createElement('div'); row.className = 'ed-callrow';
+        const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = d.label || d.id;
+        const sm = document.createElement('small'); sm.textContent = (d.test ? 'teszt' : '') + (d.test && d.live !== false ? ' + ' : '') + (d.live !== false ? 'éles' : '') || 'semmi';
+        nm.appendChild(sm);
+        const mk = (t, title, f) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.title = title; b.setAttribute('aria-label', title); b.addEventListener('click', e => { e.stopPropagation(); f(b); }); return b; };
+        row.append(nm,
+          mk(d.test ? '🧪✓' : '🧪', 'Teszteszköz ki/be', async () => { await pushApi('/devices/' + d.id, 'POST', { test: !d.test }); loadDevices(); }),
+          mk(d.live !== false ? '📣✓' : '📣', 'Éles értesítések ki/be', async () => { await pushApi('/devices/' + d.id, 'POST', { live: d.live === false }); loadDevices(); }),
+          mk('▶', 'Próba erre az eszközre', async () => { const r = await pushApi('/test', 'POST', { id: d.id }); msg.textContent = 'Elküldve: ' + JSON.stringify(r.sent); }),
+          mk('✕', 'Eszköz törlése', async b => { if (!b.dataset.arm) { b.dataset.arm = '1'; b.textContent = 'Biztos?'; b.classList.add('arm'); setTimeout(() => { if (b.isConnected) { delete b.dataset.arm; b.textContent = '✕'; b.classList.remove('arm'); } }, 3000); return; } await pushApi('/devices/' + d.id, 'DELETE'); loadDevices(); }));
+        box.appendChild(row);
+      });
+    } catch (e) {
+      box.textContent = 'Nem érem el az értesítés-szervert: ' + e.message + (pushUi.available() ? '' : ' (a claude.ai-os nézetben ez nem működik, nyisd meg a GitHubos oldalt #szerk-kel).');
+    }
+  }
   function openBgPicker() {
     const tiles = [{ label: 'fekete', img: '', on: !comp.bg, go: () => { comp.bg = ''; closePick(); } }];
     assets.backgrounds.forEach(b => tiles.push({ label: b.label, img: b.id + '.png', on: comp.bg === b.id, go: () => { comp.bg = b.id; closePick(); } }));
@@ -2958,6 +3006,12 @@ const editor = (() => {
     dm.addEventListener('change', () => { if (dm.value) data.music = dm.value; else delete data.music; persist(); playTrack(dm.value); });
     $('edDayMusicPlay').addEventListener('click', () => { if (intro.kit.current()) { intro.kit.stopMusic(.4); setMusicBtn(); } else playTrack(dm.value); });
     $('edPicBtn').addEventListener('click', openPicPicker);
+    $('edPushToken').value = pushToken();
+    $('edPushToken').addEventListener('change', e => { try { localStorage.setItem('advent_admin', e.target.value.trim()); } catch (x) {} loadDevices(); });
+    $('edPushLoad').addEventListener('click', loadDevices);
+    $('edPushBox').addEventListener('toggle', () => { if ($('edPushBox').open && pushToken()) loadDevices(); });
+    $('edPushTest').addEventListener('click', async () => { try { const r = await pushApi('/test', 'POST', {}); $('edPushMsg').textContent = 'Elküldve ' + r.sent.length + ' teszteszközre.'; } catch (e) { $('edPushMsg').textContent = 'Hiba: ' + e.message; } });
+    $('edPushRun').addEventListener('click', async () => { try { const r = await pushApi('/run', 'POST', {}); $('edPushMsg').textContent = 'Ütemező: ' + JSON.stringify(r); } catch (e) { $('edPushMsg').textContent = 'Hiba: ' + e.message; } });
     const dl = $('edCallDelay');
     for (let n = 1; n <= 8; n++) { const o = document.createElement('option'); o.value = String(n); o.textContent = n + ' mp'; dl.appendChild(o); }
     $('edCallAdd').addEventListener('click', () => addCall('out'));
@@ -3091,6 +3145,50 @@ const editor = (() => {
   setTimeout(() => advanceDays(REAL_DAY), 900);
 })();
 
+// ---- Push notifications (GitHub Pages copy only: the claude.ai frame can't run a service worker) ----
+const PUSH_API = 'https://advent-push.advent-push.workers.dev';
+const VAPID_PUBLIC = 'BDxOVGWGZng2GXJwH3l5TA0WaDuzAyoQPOi4_7eloF9qNQSo_KEldm9rxb9hnkKXrcaaxvDhsswhYJPT-9C3Obs';
+const pushUi = (() => {
+  const canSW = 'serviceWorker' in navigator && !/claude\.ai$|claudeusercontent|claude\.site/.test(location.hostname);
+  const reg = canSW ? navigator.serviceWorker.register('sw.js').catch(() => null) : Promise.resolve(null);
+  if (canSW) navigator.serviceWorker.addEventListener('message', e => { if (e.data && e.data.type === 'advent-incoming' && typeof incomingTick === 'function') incomingTick(); });
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const keyBytes = () => { const b = atob(VAPID_PUBLIC.replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(b, ch => ch.charCodeAt(0)); };
+  const label = () => (/iPhone/.test(navigator.userAgent) ? 'iPhone' : /iPad/.test(navigator.userAgent) ? 'iPad' : /Android/.test(navigator.userAgent) ? 'Android' : 'Gép') + ' · ' +
+    new Date().toLocaleString('hu-HU', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  const txt = t => { document.getElementById('phNotifText').textContent = t; };
+  const btn = (t, on) => { const b = document.getElementById('phNotifBtn'); b.textContent = t; b.hidden = !on; };
+  async function refresh() {
+    if (!canSW || !('PushManager' in window) || !('Notification' in window)) {
+      if (ios && !standalone) { txt('Az értesítésekhez előbb tedd ki az oldalt a kezdőképernyőre (Megosztás → Főképernyőhöz adás), és onnan nyisd meg.'); btn('', false); return; }
+      txt('Ezen az eszközön nem tudok értesítést küldeni.'); btn('', false); return;
+    }
+    const r = await reg;
+    const sub = r && await r.pushManager.getSubscription();
+    if (Notification.permission === 'granted' && sub) { txt('Bekapcsolva ✓ Szólok, ha valaki hív.'); btn('Újra összekötöm', true); return; }
+    if (Notification.permission === 'denied') { txt('Az értesítések le vannak tiltva. A Beállítások → Értesítések menüben engedélyezheted.'); btn('', false); return; }
+    txt('Ha bekapcsolod, szól a telefonod, amikor valaki hív.'); btn('Bekapcsolom', true);
+  }
+  async function enable() {
+    try {
+      const perm = await Notification.requestPermission();
+      if (perm !== 'granted') { refresh(); return; }
+      const r = await reg;
+      if (!r) { txt('Nem sikerült elindítani az értesítéseket.'); return; }
+      let sub = await r.pushManager.getSubscription();
+      if (!sub) sub = await r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes() });
+      const res = await fetch(PUSH_API + '/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sub: sub.toJSON(), label: label() }) });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      refresh();
+    } catch (e) { txt('Nem sikerült bekapcsolni (' + (e && e.message || 'hiba') + '). Próbáld újra később.'); }
+  }
+  document.getElementById('phNotifBtn').addEventListener('click', enable);
+  return { refresh, available: () => canSW };
+})();
+// Coming back to the app (e.g. from a notification): check for a ringing call straight away.
+document.addEventListener('visibilitychange', () => { if (!document.hidden && typeof incomingTick === 'function') incomingTick(); });
+
 // ---- The phone: home screen with apps; Telefon (contacts, recents) is the first one ----
 const phone = (() => {
   const root = document.getElementById('phone');
@@ -3136,7 +3234,9 @@ const phone = (() => {
   function show(which) {
     home.hidden = which !== 'home';
     tel.hidden = which !== 'tel';
+    document.getElementById('phNotif').hidden = which !== 'notif';
     if (which === 'tel') render();
+    if (which === 'notif') pushUi.refresh();
   }
   function clock() { const t = new Date(); document.getElementById('phClock').textContent = String(t.getHours()).padStart(2, '0') + ':' + String(t.getMinutes()).padStart(2, '0'); }
   function open(which) { clock(); root.hidden = false; show(which || 'home'); }
@@ -3145,9 +3245,11 @@ const phone = (() => {
   root.addEventListener('click', e => { if (e.target === root) close(); });
   document.getElementById('phHomeBar').addEventListener('click', () => { if (home.hidden) show('home'); else close(); });
   document.getElementById('phBack').addEventListener('click', () => show('home'));
+  root.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => show('home')));
   tel.querySelectorAll('.ph-tabs button').forEach(b => b.addEventListener('click', () => { tab = b.dataset.tab; render(); }));
   root.querySelectorAll('.ph-app-ic').forEach(b => b.addEventListener('click', () => {
     if (b.dataset.app === 'tel') { show('tel'); return; }
+    if (b.dataset.app === 'notif') { show('notif'); return; }
     const t = document.getElementById('phToast');
     t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 1400);
   }));
