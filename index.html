@@ -1664,6 +1664,7 @@ function startWalk(st, idx, steps) {
   for (let j = idx - 1; j >= 0; j--) if (steps[j] && steps[j].type === 'walk') { fromT = stopT(d, steps[j].to); break; }
   const toT = Math.max(fromT, stopT(d, st.to));
   const now = Date.now();
+  try { intro.leaveForWalk(); } catch (e) {}   // day 1 plays inside the intro, which covers the map
   // Replaying today's day: they still walk to the stop on the map (quickly, nothing saved), then the story goes on.
   if (isWatched(d)) {
     const bubblesR = (st.bubbles || []).filter(Boolean);
@@ -1707,7 +1708,11 @@ function startWalk(st, idx, steps) {
 function resumeStory(d, idx, steps, replay) {
   storyDay = d;
   // After a replay the party goes back to where it really is.
-  vn.play(steps || dayStore.steps(d), () => { markWatched(d); if (replay) placeAvatar(); }, idx + 1, (dayStore.day(d) || {}).music);
+  const end = () => { markWatched(d); if (replay) placeAvatar(); };
+  const list = steps || dayStore.steps(d);
+  // The walk was the story's last step: it simply ends here.
+  if (idx + 1 >= list.length) { end(); mapFadeIn(showPendingTips); return; }
+  vn.play(list, end, idx + 1, (dayStore.day(d) || {}).music);
 }
 // After arriving: the chip or the day card's button continues the story (it's a tap, so iOS lets the music play).
 function finishWalk() {
@@ -2189,6 +2194,19 @@ const intro = (() => {
     mapFadeIn(showPendingTips);
   }
 
+  // A walk step in day 1's story: the intro's cover lifts so the map (and the walking party) shows.
+  function leaveForWalk() {
+    if (root.hidden && !document.body.classList.contains('cinema')) return;
+    running = false;
+    root.hidden = true;
+    card.classList.remove('show');
+    setPanel(0);
+    document.body.classList.remove('cinema', 'intromode', 'titlemode');
+    try { localStorage.setItem(SEEN_KEY, '1'); } catch (e) {}
+    markSeenInDb();
+    window.dispatchEvent(new Event('resize'));
+  }
+
   function start() {
     root.hidden = false;
     document.body.classList.add('cinema', 'intromode');
@@ -2239,7 +2257,7 @@ const intro = (() => {
   preload();
   function replay() { unlockAudio(); preload(); start(); }
   const kit = { audioContext, track, prime, voice, voiceBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
-  return { start, begin, replay, showCalendar, kit };
+  return { start, begin, replay, showCalendar, leaveForWalk, kit };
 })();
 
 
