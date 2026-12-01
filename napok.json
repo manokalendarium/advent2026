@@ -6,7 +6,164 @@
  },
  "nap01": {
   "button": "Segítsünk!",
-  "calls": [],
+  "calls": [
+   {
+    "id": "mx4txtpd",
+    "c": "mami",
+    "from": "16:05",
+    "to": "20:00",
+    "delay": 8,
+    "afterDay": true,
+    "bg": "hatter/tesztafalu_kunyho",
+    "myBg": "hatter/tesztafalu_kunyho",
+    "steps": [
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "mami",
+       "e": "neutral"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Szívem, nem kell hívnod, itt vagyok melletted."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "mami",
+       "e": "neutral"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Mi a gond?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "laughing"
+      },
+      "right": {
+       "c": "mami",
+       "e": "neutral"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Ó, igaz, nem láttalak megint!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "right": {
+       "c": "mami",
+       "e": "neutral"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Semmi, szeretlek!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "right": {
+       "c": "mami",
+       "e": "moved"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Én is téged, kisunokám!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "neutral"
+      },
+      "right": {
+       "c": "mami",
+       "e": "pleased"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Készen állsz a nagy útra?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "worried"
+      },
+      "right": {
+       "c": "mami",
+       "e": "pleased"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Kicsit izgulok."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "determined"
+      },
+      "right": {
+       "c": "mami",
+       "e": "pleased"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "De biztos, hogy nagyon jó kis kaland lesz ez is!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "determined"
+      },
+      "right": {
+       "c": "mami",
+       "e": "neutral"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Ebben biztos vagyok!"
+     }
+    ]
+   }
+  ],
   "incoming": [
    {
     "id": "mx4sb0ut",
@@ -2035,6 +2192,20 @@
     "sub": "",
     "text": "Holnap nagy út veszi kezdetét ismét.",
     "type": "card"
+   },
+   {
+    "type": "walk",
+    "to": "smx4w77bb",
+    "arrive": "17:00",
+    "bubbles": [],
+    "label": "Palota"
+   },
+   {
+    "type": "walk",
+    "to": "next",
+    "arrive": "23:59",
+    "bubbles": [],
+    "label": "2. nap"
    }
   ],
   "text": "Mr. Barkley a karácsonyi szezonra egy új recepttel készül, amihez szüksége lesz egy kis segítségre.",
@@ -2053,5 +2224,31 @@
    }
   ],
   "title": "Egy új ötlet"
+ },
+ "utvonal": {
+  "routes": {
+   "1": [
+    [
+     0.7575,
+     10.6046
+    ]
+   ],
+   "2": []
+  },
+  "stops": {
+   "1": [
+    {
+     "id": "smx4w77bb",
+     "name": "Palota",
+     "t": 0.5508
+    },
+    {
+     "id": "smx4w7s93",
+     "name": "Indulás",
+     "t": 0.9102
+    }
+   ],
+   "2": []
+  }
  }
 }
