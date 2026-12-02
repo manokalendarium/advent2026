@@ -902,7 +902,12 @@ function realDay() {
 const REAL_DAY = realDay();
 let today = REAL_DAY;
 // The travelling party shown beside today's node. Add more characters here later: { img: 'img/<file>.png' }.
-const PARTY = [{ img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' }];
+// `from`: the first day a member travels with the party (Agnes picks Dóri up on day 2).
+const PARTY = [
+  { img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' },
+  { img: 'img/agnes_teli_neutral.png', size: '80px 110px', pos: '-12px -14px', from: 2 }
+];
+const inParty = k => today >= ((PARTY[k] && PARTY[k].from) || 1);
 let partyEls = [];
 const clouds = {};
 let nodeDrag = null;   // the day node being dragged in the route tool: {d, p: [x/W, y/W]}
@@ -1063,6 +1068,7 @@ function partySpot(k) {
 }
 function placeAvatar() {
   partyEls.forEach((el, k) => {
+    el.hidden = !inParty(k);
     if (el.dataset.hop) return;
     const s = partySpot(k);
     el.style.left = s.x + 'px';
@@ -2015,7 +2021,8 @@ function sayBubble(list) {
   if (!partyEls.length) return;
   const line = String(list[Math.floor(Math.random() * list.length)]).split('{name}').join(PLAYER_NAME);
   const m = /^([^:]{1,24}):\s*(.+)$/.exec(line);
-  const k = Math.floor(Math.random() * partyEls.length);
+  const here = partyEls.map((_, i) => i).filter(i => inParty(i));
+  const k = here[Math.floor(Math.random() * here.length)] || 0;
   const el = document.createElement('div');
   el.className = 'bubble';
   if (m) { const b = document.createElement('b'); b.textContent = m[1]; el.append(b, m[2]); } else el.textContent = line;
@@ -2208,12 +2215,14 @@ const intro = (() => {
     const vw = w / z, vh = h / z;
     return { x: Math.min(Math.max(pose[1] - vw / 2, 0), w - vw), y: Math.min(Math.max(pose[2] - vh / 2, 0), h - vh), w: vw, h: vh };
   }
-  // The editor's moves as camera poses [zoom, centre x, centre y] on the picture.
+  // The editor's moves as camera poses [zoom, centre x, centre y] on the picture. None of them starts or ends
+  // at zoom 1 or at the picture's edge, so the move keeps going while the picture fades in and out
+  // (the pose is extrapolated past both ends during the crossfades).
   const MOVES = {
-    in: (w, h) => [[1, w / 2, h / 2], [1.15, w / 2, h / 2]],
-    out: (w, h) => [[1.15, w / 2, h / 2], [1, w / 2, h / 2]],
-    left: (w, h) => [[1.15, w * .58, h / 2], [1.15, w * .42, h / 2]],
-    right: (w, h) => [[1.15, w * .42, h / 2], [1.15, w * .58, h / 2]],
+    in: (w, h) => [[1.06, w / 2, h / 2], [1.2, w / 2, h / 2]],
+    out: (w, h) => [[1.2, w / 2, h / 2], [1.06, w / 2, h / 2]],
+    left: (w, h) => [[1.2, w * .57, h / 2], [1.2, w * .43, h / 2]],
+    right: (w, h) => [[1.2, w * .43, h / 2], [1.2, w * .57, h / 2]],
     none: (w, h) => [[1, w / 2, h / 2], [1, w / 2, h / 2]]
   };
   function poseAt(s, w, h, p) {
@@ -2464,7 +2473,8 @@ const intro = (() => {
     let snowAlpha = s.snow ? 1 : 0;
     if (cross) {
       const k = p.shotTime / C.crossfade;
-      drawOne(p.shot - 1, 1 + p.shotTime / durs[p.shot - 1], 1);
+      // Into a black shot the old picture fades out (instead of staying and then popping to black).
+      drawOne(p.shot - 1, 1 + p.shotTime / durs[p.shot - 1], s.image === 'fekete' ? 1 - k : 1);
       drawOne(p.shot, prog, k);
       snowAlpha = (shots[p.shot - 1].snow ? 1 : 0) * (1 - k) + snowAlpha * k;
     } else {
