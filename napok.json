@@ -3684,7 +3684,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "A számlát én állom! Te menj el addig a mosdóba!"
+    "text": "A számlát intézem! Te menj el addig a mosdóba!"
    },
    {
     "bg": "hatter/apfel_bar_belso",
@@ -3709,6 +3709,32 @@
     "right": {
      "c": "agnes-teli",
      "e": "wipe"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
