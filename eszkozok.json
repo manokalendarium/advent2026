@@ -922,6 +922,10 @@
    "label": "almasvolgy magsor"
   },
   {
+   "id": "hatter/almasvolgy_telikert",
+   "label": "almasvolgy telikert"
+  },
+  {
    "id": "hatter/almasvolgy_tronterem",
    "label": "almasvolgy tronterem"
   },
@@ -1193,6 +1197,42 @@
   {
    "id": "cut/n2_15_egyszerre_isznak",
    "label": "2. nap · egyszerre isznak a kávéba"
+  },
+  {
+   "id": "cut/n2_16_suti_vitrin",
+   "label": "2. nap · almás sütik a vitrinben"
+  },
+  {
+   "id": "cut/n2_17_kave_tabla",
+   "label": "2. nap · kávék a táblán"
+  },
+  {
+   "id": "cut/n2_18_ket_kave",
+   "label": "2. nap · elkészült a két kávé"
+  },
+  {
+   "id": "cut/n2_19_almasvolgy_kapu",
+   "label": "2. nap · Almásvölgy kapuja"
+  },
+  {
+   "id": "cut/n2_20_jiggles_beugrik",
+   "label": "2. nap · Jiggles beugrik az ablakon"
+  },
+  {
+   "id": "cut/n2_21_kastely_fele",
+   "label": "2. nap · úton a kastély felé"
+  },
+  {
+   "id": "cut/n2_22_lepakolas",
+   "label": "2. nap · lepakolás a kastélynál"
+  },
+  {
+   "id": "cut/n2_23_manok_borondok",
+   "label": "2. nap · a manók felviszik a bőröndöket"
+  },
+  {
+   "id": "cut/n2_24_telikert_kave",
+   "label": "2. nap · kávé a télikertben"
   },
   {
    "id": "cut/c0_versus",
