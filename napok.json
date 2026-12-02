@@ -2229,7 +2229,7 @@
     "img": "cut/n2_1_ebredes",
     "move": "in",
     "text": "Eljött hát a reggel. A nap felébredt, a hold elbújt, Dóri pedig hatalmas ásítással indította a napot.",
-    "music": "",
+    "music": "zene_narr_fujtatok",
     "wait": 4
    },
    {
@@ -2258,7 +2258,10 @@
     "type": "walk",
     "to": "smx55oo0k",
     "arrive": "",
-    "bubbles": [],
+    "bubbles": [
+     "Még odaérek!",
+     "MÉG ODAÉREK!"
+    ],
     "label": "Mami"
    },
    {
@@ -2272,12 +2275,12 @@
    {
     "type": "card",
     "sub": "December 2",
-    "text": "Úton útfélen",
-    "music": ""
+    "text": "Úton-útfélen",
+    "music": "csend"
    },
    {
     "bg": "hatter/tesztafalu_kunyho",
-    "music": "",
+    "music": "zene_kakaoerdo_varos",
     "left": {
      "c": "cornelia-teli",
      "e": "breathless"
@@ -2322,6 +2325,827 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Szia kisunokám! Hát mi ez a nagy rohanás?"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak szerettem volna még elköszönni tőled, mielőtte elindulunk."
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "mami",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hiányozni fogsz, de majd hozok neked szuvenírt!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "mami",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy is, csak annyit kérek, hogy vigyázz magadra, rendben?"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "mami",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, az menni fog!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mami",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most viszont rohanok tovább!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mami",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, vigyázz magadra! Ügyes legyél!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "mami",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várj!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "mami",
+     "e": "panicked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ELTETTED AZ ÚTRAVALÓT?"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "mami",
+     "e": "panicked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "IGEN! MÁR MEGETTEM! SZIA MAMI!"
+   },
+   {
+    "bg": "hatter/tesztafalu_kunyho",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "mami",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "walk",
+    "to": "smx5suj8p",
+    "arrive": "",
+    "bubbles": [
+     "Gyerünk, gyerünk!"
+    ],
+    "label": "Híd"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_6_hidnal_agnes",
+    "move": "in",
+    "text": "Dóri éppenhogy, de odaért időben a hídhoz, ahol Agnes már várt rá.",
+    "music": "zene_almasvolgy_tronterem"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_7_agnes_olel",
+    "move": "out",
+    "text": "Gondolta, kihasználja azt a lendületet, amivel rohant, és egy hatalmas öleléssel köszöntötte barátját.",
+    "music": ""
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát ilyen köszöntést is rég kaptam már!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Muszáj volt!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem volt rossz."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Készen állsz az útra? Eltettél mindent?"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Tettem be..."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fogkefét"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "3 pólót"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "2 nadrágot"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "3 sapkát"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "egy másik szemüveget"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "4 könyvet"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "egy új bakancsot, ha ez elázna"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "fehérneműt"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ékszereket"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, értem! Mindent!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, mindent!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát rendben, akkor azt hiszem, ideje elindulnunk."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Messze van még Almásvölgy."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, menjünk!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "De várj, Agnes..."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "ring",
+    "text": "A hintót mi húzza? Hol vannak a lovak?"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Motoros hintó, kedvesem"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyorsabb, mintha lovak húznák maguk után."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ráadásul önvezető."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hihetetlen!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, azt hiszem, ideje indulni."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyetértek."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A terv a következő:"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha most elindulunk, akkor délre félúton leszünk."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Idefele megálltam egy szuper kis kávézóban, Apfel Bar a neve."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ott fogunk megpihenni egy kicsit, majd indulunk tovább."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almásávölgyet körülbelül 17:00 magasságában érjük el, ott vár ránk Jiggles, segít kipakolni majd, váltunk pár szót."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Utána pedig irány a kastélyom, ahol már be van rendezve neked egy szoba. Másnap pedig indulunk Kakaóerdőbe."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekem viszont biztos, hogy meg kell állnom majd pisilni valahol."
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem gond, nekem is! Megoldjuk!"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Akkor indulhatunk?"
+   },
+   {
+    "bg": "hatter/tesztasziget_hid_hinto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Induljunk!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "Egy gyors beszélgetés után ideje volt útnak indulni.",
+    "music": "zene_almasvolgy_erkely"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_8_borond_a_hintora",
+    "move": "in",
+    "text": "Gyorsan feldobták a hintóra Dóri bőröndjét,",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_9_beszallas",
+    "move": "out",
+    "text": "majd be is szálltak.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_11_a_hintoban",
+    "move": "right",
+    "text": "Az út hosszú lesz, de abban egyetértettek, hogy bőven van mit mesélni az elmúlt időszakről.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_10_uton_almasvolgybe",
+    "move": "right",
+    "text": "Az út tehát elkezdődött, havas tájakon mentek tovább Almásvölgy fele.",
+    "music": ""
+   },
+   {
+    "type": "walk",
+    "to": "smx5u90qw",
+    "arrive": "12:00",
+    "bubbles": [],
+    "label": "Apfel Bar"
    }
   ],
   "calls": [],
@@ -2351,7 +3175,11 @@
     ],
     [
      0.5265,
-     10.4585
+     10.4733
+    ],
+    [
+     0.6494,
+     9.9417
     ]
    ]
   },
@@ -2386,7 +3214,25 @@
       0.7515,
       10.8208
      ],
-     "t": 0.218
+     "t": 0.1172
+    },
+    {
+     "id": "smx5suj8p",
+     "name": "Híd",
+     "p": [
+      0.5265,
+      10.4733
+     ],
+     "t": 0.3134
+    },
+    {
+     "id": "smx5u90qw",
+     "name": "Apfel Bar",
+     "p": [
+      0.6494,
+      9.9417
+     ],
+     "t": 0.5705
     }
    ]
   },
@@ -2394,6 +3240,10 @@
    "2": [
     0.7432,
     10.5723
+   ],
+   "3": [
+    0.7189,
+    9.033
    ]
   }
  }
