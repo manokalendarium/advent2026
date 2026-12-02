@@ -182,7 +182,7 @@ body.routing .walk-chip { display: none; }
 .route-stops .rt-stop select, .route-stops .rt-stop input { flex: none; min-width: 0; border: 0; border-radius: 6px; padding: 3px 6px; font-size: 13px; }
 .route-stops .rt-stop [hidden] { display: none; }
 .route-bar input { min-width: 0; flex: 1; border: 0; border-radius: 8px; padding: 7px 9px; font-size: 15px; }
-#rtStopMode[aria-pressed="true"], #rtNodeMode[aria-pressed="true"] { background: #c8323c; color: #fff; }
+#rtStopMode[aria-pressed="true"], #rtNodeMode[aria-pressed="true"], #rtInsMode[aria-pressed="true"] { background: #c8323c; color: #fff; }
 body.nodemove .node { touch-action: none; cursor: grab; outline: 3px dashed #c8323c; outline-offset: 3px; }
 body.nodemove .node.dragging { cursor: grabbing; outline-style: solid; z-index: 9; }
 .map-fade { position: fixed; inset: 0; z-index: 39; background: #000; opacity: 0; pointer-events: none; transition: opacity 1.4s ease; }
@@ -643,7 +643,8 @@ body.intromode #snow { display: none; }
 
 <div class="route-bar" id="routeBar" hidden>
   <div class="route-row"><button type="button" id="rtPrev" aria-label="Előző szakasz">◀</button><b id="rtTitle">1. → 2. nap</b><button type="button" id="rtNext" aria-label="Következő szakasz">▶</button></div>
-  <div class="route-hint">Koppints a térképen az út mentén, a kezdő naptól a következő felé haladva.</div>
+  <div class="route-hint">Koppints a térképen az út mentén, a kezdő naptól a következő felé haladva. A fehér pontokat és a megállókat el is húzhatod. A „Beszúrás” móddal két meglévő pont közé teszel újat (pl. egy megálló elé).</div>
+  <div class="route-row"><button type="button" id="rtInsMode" aria-pressed="false">+ Pont beszúrása</button></div>
   <div class="route-row"><button type="button" id="rtNodeMode" aria-pressed="false">✥ Napok mozgatása</button><button type="button" id="rtNodeReset" hidden>Alaphelyére</button></div>
   <div class="route-row"><button type="button" id="rtStopMode" aria-pressed="false">+ Megálló</button><input id="rtStopName" placeholder="Megálló neve, pl. Pihenő a pataknál" aria-label="Az új megálló neve"></div>
   <div class="route-stops" id="rtStops"></div>
@@ -1305,7 +1306,7 @@ function setupRouteTool() {
       t.addEventListener('change', () => { s.to = t.value; });
       const x = document.createElement('button');
       x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', s.name + ' törlése');
-      x.addEventListener('click', e => { e.stopPropagation(); stops.splice(i, 1); draw(); });
+      x.addEventListener('click', e => { e.stopPropagation(); remember(); stops.splice(i, 1); draw(); });
       sp.append(nm, sel, f, dash, t, x);
       box.appendChild(sp);
     });
@@ -1345,6 +1346,7 @@ function setupRouteTool() {
     const w0 = W(), line0 = [pos[a], ...pts.map(([x, y]) => ({ x: x * w0, y: y * w0 })), pos[a + 1]];
     stops = stopsOf(a).map(s => { const c = Object.assign({}, s); if (!Array.isArray(c.p)) { const q = pointAt(line0, +c.t || 0); c.p = [q.x / w0, q.y / w0]; } return c; });
     stopMode = false;
+    history.length = 0;   // undo belongs to one stretch of road
     draw();
     const y = world.getBoundingClientRect().top + window.scrollY + (pos[a].y + pos[a + 1].y) / 2 - window.innerHeight * .5;
     window.scrollTo(0, Math.max(0, y));
@@ -1359,6 +1361,7 @@ function setupRouteTool() {
   }
   function close() {
     setNodeMode(false);
+    if (insMode) setInsMode(false);
     on = false;
     world.classList.remove('routing');
     document.body.classList.remove('routing');
@@ -1383,26 +1386,81 @@ function setupRouteTool() {
     setTimeout(() => { b.textContent = 'Mentés'; }, 1400);
     draw();
   }
+  // Undo: every change to the road or its stops can be stepped back.
+  const history = [];
+  const remember = () => { history.push(JSON.stringify({ pts, stops })); if (history.length > 60) history.shift(); };
+  // A new road point goes into the stretch of road nearest to the tap (so the road bends through it).
+  function insertPoint(p) {
+    const w = W(), line = [pos[a], ...pts.map(([x, y]) => ({ x: x * w, y: y * w })), pos[a + 1]];
+    let best = { d: Infinity, i: 1 };
+    for (let i = 1; i < line.length; i++) {
+      const A = line[i - 1], B = line[i], dx = B.x - A.x, dy = B.y - A.y, L2 = dx * dx + dy * dy || 1;
+      const f = Math.max(0, Math.min(1, ((p.x - A.x) * dx + (p.y - A.y) * dy) / L2));
+      const d = Math.hypot(p.x - (A.x + dx * f), p.y - (A.y + dy * f));
+      if (d < best.d) best = { d, i };
+    }
+    const pt = [p.x / w, p.y / w];
+    pts.splice(best.i - 1, 0, pt);
+    return pt;
+  }
+  // Dragging a white road point (or a stop, which is a road point too) moves it; the road follows.
+  let insMode = false, drag = null, swallowClick = false;
+  const hitPoint = (cx, cy) => {
+    const r = world.getBoundingClientRect(), w = W(), x = cx - r.left, y = cy - r.top;
+    let best = -1, bd = 20;
+    pts.forEach(([px, py], i) => { const d = Math.hypot(px * w - x, py * w - y); if (d < bd) { bd = d; best = i; } });
+    return best;
+  };
+  world.addEventListener('touchstart', e => {
+    if (on && !nodeMode && e.touches.length === 1 && hitPoint(e.touches[0].clientX, e.touches[0].clientY) >= 0) e.preventDefault();   // no scrolling while dragging a point
+  }, { capture: true, passive: false });
+  world.addEventListener('pointerdown', e => {
+    if (!on || nodeMode || stopMode) return;
+    const i = hitPoint(e.clientX, e.clientY);
+    if (i < 0) return;
+    e.preventDefault(); e.stopPropagation();
+    remember();
+    const old = pts[i].slice();
+    drag = { i, id: e.pointerId, moved: false, stop: stops.find(s => Array.isArray(s.p) && Math.abs(s.p[0] - old[0]) < 1e-4 && Math.abs(s.p[1] - old[1]) < 1e-4) };
+    try { world.setPointerCapture(e.pointerId); } catch (err) {}
+  }, true);
+  world.addEventListener('pointermove', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    e.preventDefault();
+    const r = world.getBoundingClientRect(), w = W();
+    pts[drag.i] = [(e.clientX - r.left) / w, (e.clientY - r.top) / w];
+    if (drag.stop) drag.stop.p = pts[drag.i].slice();
+    drag.moved = true;
+    draw();
+  }, true);
+  const endDrag = e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (!drag.moved) history.pop();   // just a tap on a point: nothing changed
+    drag = null;
+    swallowClick = true;   // the click that follows the drag must not add a point
+    setTimeout(() => { swallowClick = false; }, 400);
+  };
+  world.addEventListener('pointerup', endDrag, true);
+  world.addEventListener('pointercancel', endDrag, true);
   // Taps on the map add a point; while drawing, nodes don't open their cards.
   world.addEventListener('click', e => {
     if (!on) return;
     e.stopPropagation(); e.preventDefault();
     if (nodeMode) return;   // moving days: taps don't add road points
+    if (swallowClick) { swallowClick = false; return; }
     const r = world.getBoundingClientRect();
+    if (insMode) {
+      remember();
+      insertPoint({ x: e.clientX - r.left, y: e.clientY - r.top });
+      draw();
+      return;
+    }
     if (stopMode) {
       // A stop goes exactly where she taps, as a road point: the road is bent to pass through it,
       // inserted on the stretch of road nearest to the tap.
-      const w = W(), line = [pos[a], ...pts.map(([x, y]) => ({ x: x * w, y: y * w })), pos[a + 1]];
-      const p = { x: e.clientX - r.left, y: e.clientY - r.top };
-      let best = { d: Infinity, i: 1 };
-      for (let i = 1; i < line.length; i++) {
-        const A = line[i - 1], B = line[i], dx = B.x - A.x, dy = B.y - A.y, L2 = dx * dx + dy * dy || 1;
-        const f = Math.max(0, Math.min(1, ((p.x - A.x) * dx + (p.y - A.y) * dy) / L2));
-        const d = Math.hypot(p.x - (A.x + dx * f), p.y - (A.y + dy * f));
-        if (d < best.d) best = { d, i };
-      }
-      const pt = [p.x / w, p.y / w];
-      pts.splice(best.i - 1, 0, pt);
+      remember();
+      const w = W();
+      const pt = insertPoint({ x: e.clientX - r.left, y: e.clientY - r.top });
       const inp = document.getElementById('rtStopName');
       const name = inp.value.trim() || 'Megálló ' + (stops.length + 1);
       stops.push({ id: 's' + Date.now().toString(36), name, p: pt.slice(), stay: 0 });
@@ -1413,18 +1471,33 @@ function setupRouteTool() {
       draw();
       return;
     }
+    remember();
     pts.push([(e.clientX - r.left) / W(), (e.clientY - r.top) / W()]);
     draw();
   }, true);
-  document.getElementById('rtStopMode').addEventListener('click', () => { stopMode = !stopMode; if (stopMode && nodeMode) setNodeMode(false); renderStops(); });
-  document.getElementById('rtNodeMode').addEventListener('click', () => setNodeMode(!nodeMode));
+  function setInsMode(v) {
+    insMode = v;
+    if (v) { stopMode = false; if (nodeMode) setNodeMode(false); }
+    const b = document.getElementById('rtInsMode');
+    b.setAttribute('aria-pressed', String(v));
+    b.textContent = v ? 'Beszúrás: koppints az útra · Kész' : '+ Pont beszúrása';
+    renderStops();
+  }
+  document.getElementById('rtInsMode').addEventListener('click', () => setInsMode(!insMode));
+  document.getElementById('rtStopMode').addEventListener('click', () => { stopMode = !stopMode; if (stopMode && nodeMode) setNodeMode(false); if (stopMode && insMode) setInsMode(false); renderStops(); });
+  document.getElementById('rtNodeMode').addEventListener('click', () => { if (!nodeMode && insMode) setInsMode(false); setNodeMode(!nodeMode); });
   document.getElementById('rtNodeReset').addEventListener('click', () => { if (lastNode) { saveNode(lastNode, null); lastNode = 0; setNodeMode(true); } });
   document.getElementById('routeOpen').addEventListener('click', open);
   document.getElementById('rtClose').addEventListener('click', close);
   document.getElementById('rtPrev').addEventListener('click', () => pick(a - 1));
   document.getElementById('rtNext').addEventListener('click', () => pick(a + 1));
-  document.getElementById('rtUndo').addEventListener('click', () => { pts.pop(); draw(); });
-  document.getElementById('rtClear').addEventListener('click', () => { pts = []; draw(); });
+  document.getElementById('rtUndo').addEventListener('click', () => {
+    if (!history.length) return;
+    const h = JSON.parse(history.pop());
+    pts = h.pts; stops = h.stops;
+    draw();
+  });
+  document.getElementById('rtClear').addEventListener('click', () => { remember(); pts = []; draw(); });
   document.getElementById('rtSave').addEventListener('click', save);
   document.getElementById('rtTest').addEventListener('click', () => {
     const keep = pts.map(p => p.slice()), from = a;
