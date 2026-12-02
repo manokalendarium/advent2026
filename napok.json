@@ -3146,6 +3146,992 @@
     "arrive": "12:00",
     "bubbles": [],
     "label": "Apfel Bar"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_12_apfel_bar_megallnak",
+    "move": "in",
+    "text": "3 óra megállás nélküli utazás után végre elérték az Apfel Bar-t",
+    "music": "zene_kakaoerdo_muzeum",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_13_besetalnak",
+    "move": "out",
+    "text": "Ideje volt egy kicsit kiszállni, és meginni valamit.",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_16_suti_vitrin",
+    "move": "right",
+    "text": "A kávézó telis-tele volt finomabbnál finomabb süteményekkel.\nAlmás rétes, csigák, almás háromszög, almás torta, rengeteg minden.",
+    "music": "zene_sutotok_kavezo"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_17_kave_tabla",
+    "move": "in",
+    "text": "A kávékínálat is jó volt, nem volt nagy a választék, de a legjobbakat azért el tudták készíteni.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_14_rendelnek",
+    "move": "out",
+    "text": "Dóri és Agnes egy - egy Almafűszeres Latte-t kértek,\ndesszertnek pedig egy - egy almás rétest választottak.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_18_ket_kave",
+    "move": "right",
+    "text": "A két kávé hamar el is készült, még almás mintát is kaptak a kávé tetejére.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_15_egyszerre_isznak",
+    "move": "left",
+    "text": "Elfoglaltak egy asztalt, és egy kicsit átmelegedtek a kinti fagy után.",
+    "music": ""
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm.."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon finom!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Neked is ízlik?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almásvölgy legjobb kávéját iszod, Dóri."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Persze, hogy ízlik!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na és mondd, neked mit mondott Mr. Barkley?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, mivel az őszi szezon idén volt a legsikeresebb, köszönhetően a kombinált csigának..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "... ezért a karácsonyi rohamra is szeretne készülni valami különlegessel!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmm, igen, a vegyes bejglit említette nekem is."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár elég szarul hangzik így elsőre. Nem?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De, mondtam is neki."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viszont meggyőződése, hogy jól fog sikerülni."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kiszámolta!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerinted hogy fognak fogadni minket a Mákvölgyiek?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Sose jártunk még arra, nem találkoztunk velük, én még csak beszélni sem beszéltem Gwi-bi császárnővel."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, nem tudom."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én sem beszéltem még velük. Nem tudom, milyen lehet a személyisége."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De biztos Ő is nagyon kedves!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gondolod?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Persze, ez Lisztfölde! Itt mindenki kedves!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kivéve amikor lebombázzák Almásvölgyet, Fahéjvárost, Karamellandet."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "coffee"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "... és Kakaóerdőt, nem?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Majd kiderül."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nnnna! Ideje hintóra pattanni!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A számlát én állom! Te menj el addig a mosdóba!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rohanok!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "wipe"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jiggles! Indulunk."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Készen állsz? Körülbelül 17:00 körül érünk Almásvölgybe."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hóvihar?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyszerű..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor számolj rá még egy órát. 18:00?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "agnes-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, 18:00 akkor. Sietünk!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Visszatértem!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szuper. Akkor megyek én is gyorsan."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Mami! Csak azért hívlak, mert megálltunk egy kávézóban megpihenni."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pár perc és indulunk tovább. 17:00 körül érünk Almásvölgybe."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, vigyázok magamra! Szia Mami!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, gyors voltam?"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Eléggé!"
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felhívtam Mamit, mondtam neki, hogy 17:00 körül érünk Almásvölgybe."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Öhm..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na igen..."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hóvihar van, 1 órát csúszunk."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfelejtettem mondani."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyszerű."
+   },
+   {
+    "bg": "hatter/apfel_bar_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor visszahívom Mamit."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_18b_kavezobol_ki",
+    "move": "left",
+    "text": "Miután rendezték a számlát, Agnes és Dóri visszaszáltak a hintóba, hogy elinduljanak Almásvölgy felé.",
+    "music": "zene_kakaoerdo_erdo"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_21_kastely_fele",
+    "move": "right",
+    "text": "Almásvölgyet a hóvihar miatt 18:00-kor fogják elérni.\nAddig pedig szundítanak egy nagyot!",
+    "music": ""
+   },
+   {
+    "type": "walk",
+    "to": "smx60g6pn",
+    "arrive": "18:00",
+    "bubbles": [],
+    "label": "Almásvölgy városa"
    }
   ],
   "calls": [],
@@ -3154,7 +4140,8 @@
    "c": "cornelia-teli",
    "e": "phone"
   },
-  "button": "Indulás!"
+  "button": "Indulás!",
+  "travel": "together"
  },
  "utvonal": {
   "routes": {
@@ -3260,6 +4247,10 @@
     [
      0.514,
      9.4398
+    ],
+    [
+     0.5295,
+     9.3405
     ]
    ]
   },
@@ -3294,7 +4285,7 @@
       0.7515,
       10.8208
      ],
-     "t": 0.0961
+     "t": 0.0958
     },
     {
      "id": "smx5suj8p",
@@ -3303,7 +4294,7 @@
       0.5265,
       10.4733
      ],
-     "t": 0.2569
+     "t": 0.2563
     },
     {
      "id": "smx5u90qw",
@@ -3312,7 +4303,16 @@
       0.6494,
       9.9417
      ],
-     "t": 0.5462
+     "t": 0.545
+    },
+    {
+     "id": "smx60g6pn",
+     "name": "Almásvölgy városa",
+     "p": [
+      0.5295,
+      9.3405
+     ],
+     "t": 0.8608
     }
    ]
   },
