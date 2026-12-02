@@ -24,7 +24,8 @@
     "speaker",
     "phonewait",
     "phonebored",
-    "breathless"
+    "breathless",
+    "coffee"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
@@ -117,7 +118,8 @@
     "wipe",
     "phone",
     "phonelaugh",
-    "phoneworried"
+    "phoneworried",
+    "coffee"
    ],
    "voice": "agnes",
    "frame": "agnes"
