@@ -930,6 +930,10 @@
    "label": "almasvolgy tronterem narancs"
   },
   {
+   "id": "hatter/apfel_bar_belso",
+   "label": "apfel bar belso"
+  },
+  {
    "id": "hatter/fahejvaros_foter",
    "label": "fahejvaros foter"
   },
@@ -1173,6 +1177,22 @@
   {
    "id": "cut/n2_11_a_hintoban",
    "label": "2. nap · sztorizgatás a hintóban"
+  },
+  {
+   "id": "cut/n2_12_apfel_bar_megallnak",
+   "label": "2. nap · megállnak az Apfel Barnál"
+  },
+  {
+   "id": "cut/n2_13_besetalnak",
+   "label": "2. nap · besétálnak az Apfel Barba"
+  },
+  {
+   "id": "cut/n2_14_rendelnek",
+   "label": "2. nap · rendelnek"
+  },
+  {
+   "id": "cut/n2_15_egyszerre_isznak",
+   "label": "2. nap · egyszerre isznak a kávéba"
   },
   {
    "id": "cut/c0_versus",
