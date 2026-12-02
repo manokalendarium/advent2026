@@ -728,6 +728,7 @@ body.intromode #snow { display: none; }
         <input id="edTitle" placeholder="A nap címe (ez látszik a térképen)" aria-label="A nap címe">
         <textarea id="edDesc" rows="2" placeholder="Rövid leírás a térképre" aria-label="Leírás"></textarea>
         <div class="ed-row"><label>Kép a térképen</label><button type="button" class="ed-picbtn" id="edPicBtn" aria-label="A nap képe a térképen"></button><label for="edBtnText">Gomb szövege</label><input id="edBtnText" class="ed-btntext" placeholder="Indul a mai rész"></div>
+        <div class="ed-row"><label for="edTravel">Úton a térképen</label><select id="edTravel"><option value="">gyalog: mindenki a maga ritmusában lépked</option><option value="together">járművel (pl. hintóval): együtt döccennek</option></select></div>
         <details class="ed-seen"><summary>Ha már látta a napot (cím, leírás, gomb)</summary>
           <input id="edSeenTitle" placeholder="Cím, ha már látta (üresen: ugyanaz)" aria-label="Cím, ha már látta">
           <textarea id="edSeenDesc" rows="2" placeholder="Leírás, ha már látta (üresen: ugyanaz)" aria-label="Leírás, ha már látta"></textarea>
@@ -1102,7 +1103,7 @@ function advanceDays(to, done) {
     } catch (e) {}
     setTimeout(() => {
       world.classList.remove('slowclouds');
-      if (t0 > 0) hopAlong(k => partialPath(from, t0, 1, k), step);
+      if (t0 > 0) hopAlong(k => partialPath(from, t0, 1, k), step, from);
       else travel(from, next, step);
     }, CLOUD_MS + 250);
   })();
@@ -1177,10 +1178,21 @@ function partialPath(a, t0, t1, k) {
 function travel(a, b, done, override) {
   const W = world.clientWidth;
   const mids = (override || routeOf(a)).map(([x, y]) => ({ x: x * W, y: y * W }));
-  hopAlong(k => [slot(a, k), ...mids, slot(b, k)], done);
+  hopAlong(k => [slot(a, k), ...mids, slot(b, k)], done, a);
 }
-function hopAlong(ptsFor, done) {
-  const SPEED = 70, HOP = 24, LIFT = 9, LAG = 420;
+// The day's "Úton a térképen" setting: on foot every head moves in its own rhythm,
+// together (e.g. in Agnes's carriage) they bob in step.
+function together(d) { const x = window.dayStore && d && dayStore.day(d); return !!(x && x.travel === 'together'); }
+function syncWaddle(d) {
+  const tog = together(d);
+  partyEls.forEach((el, k) => {
+    el.style.animationDuration = tog ? '.62s' : (.62 + k * .11).toFixed(2) + 's';
+    el.style.animationDelay = tog ? '0s' : (-k * .23).toFixed(2) + 's';
+  });
+}
+function hopAlong(ptsFor, done, day) {
+  const tog = together(day);
+  const SPEED = 70, LIFT = 9;
   let left = partyEls.length;
   let camY = window.scrollY;
   partyEls.forEach((el, k) => {
@@ -1190,6 +1202,8 @@ function hopAlong(ptsFor, done) {
     const acc = [0];
     for (let i = 1; i < pts.length; i++) acc.push(acc[i - 1] + Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y));
     const total = acc[acc.length - 1] || 1;
+    // On foot each head has its own step length and sets off a little later; together they bounce in step.
+    const HOP = tog ? 24 : 24 + k * 7, LAG = tog ? 0 : 330;
     const hops = Math.max(3, Math.round(total / HOP));
     const t0 = performance.now() + k * LAG;
     const at = dist => {
@@ -1973,7 +1987,7 @@ function startWalk(st, idx, steps, onEnd) {
   setTimeout(() => {
     scrollToParty();
     if (bubbles.length) sayBubble(bubbles);
-    hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); });
+    hopAlong(k => partialPath(d, fromT, toT, k), () => { placeAvatar(); setTimeout(() => resumeStory(d, idx, steps), 700); }, d);
   }, 1400 + wait);
   return true;
 }
@@ -1994,7 +2008,7 @@ function showWalk(d, idx, steps, fromT, toT, bubbles, onEnd) {
       storyDay = d;
       if (idx + 1 >= steps.length) { back(); return; }
       vn.play(steps, back, idx + 1, (dayStore.day(d) || {}).music);
-    }, 700));
+    }, 700), d);
   }, parted ? 1400 + CLOUD_MS : 1400);
 }
 function resumeStory(d, idx, steps, replay) {
@@ -2053,6 +2067,7 @@ function walkTick() {
     rest = { name: s ? s.name : 'pihenő', until: k >= 0 ? w.plan[k][0] : w.arrive };
   }
   if (w.day === today) {
+    syncWaddle(w.day);
     partyEls.forEach((el, k) => {
       if (el.dataset.hop) return;
       const s = roadSlot(w.day, at.t, k);
@@ -3412,6 +3427,7 @@ const editor = (() => {
     comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
     $('edTitle').value = data.title || '';
     $('edBtnText').value = data.button || '';
+    $('edTravel').value = data.travel === 'together' ? 'together' : '';
     $('edSeenTitle').value = data.seenTitle || '';
     $('edSeenDesc').value = data.seenText || '';
     $('edSeenBtn').value = data.seenButton || '';
@@ -4063,7 +4079,7 @@ const editor = (() => {
     const seen = meta.querySelector('details.ed-seen:not([id])');
     seen.querySelector('summary').textContent = 'Ha már látta a napot';
     pDay.append(
-      card('Megjelenés a térképen', [$('edTitle'), $('edDesc'), picRow]),
+      card('Megjelenés a térképen', [$('edTitle'), $('edDesc'), picRow, $('edTravel').closest('.ed-row')]),
       asCard(seen),
       card('A nap zenéje', [$('edDayMusic').closest('.ed-row')]),
       asCard($('edTipsBox')));
@@ -4179,6 +4195,7 @@ const editor = (() => {
       persist(); }, 700); };
     ['edSeenTitle', 'edSeenDesc', 'edSeenBtn'].forEach(id => $(id).addEventListener('input', meta));
     $('edBtnText').addEventListener('input', meta);
+    $('edTravel').addEventListener('change', () => { if ($('edTravel').value) data.travel = $('edTravel').value; else delete data.travel; persist(); });
     $('edTitle').addEventListener('input', meta);
     $('edDesc').addEventListener('input', meta);
     $('edPlay').addEventListener('click', () => {
