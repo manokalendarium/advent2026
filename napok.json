@@ -4158,6 +4158,1127 @@
     "arrive": "18:00",
     "bubbles": [],
     "label": "Almásvölgy városa"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_19_almasvolgy_kapu",
+    "move": "in",
+    "text": "Kicsit megkésve, de sikerült megérkezniük Almásvölgybe.",
+    "music": "zene_fahejvaros_foter"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_20_jiggles_beugrik",
+    "move": "right",
+    "text": "Meg sem álltak, de Jiggles már be is ugrott az ablakon, annyira örült Dórinak.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_22_lepakolas",
+    "move": "left",
+    "text": "A kastélynál leálltak, és lepakoltak az egész napos út után. Jiggles segített leadogatni a bőröndöket.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n2_23_manok_borondok",
+    "move": "in",
+    "text": "A téli manók pedig segítették azokat bevinni.",
+    "music": ""
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "zene_almasvolgy_tronterem",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó újra itt lenni!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye? Rég jártál erre."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Utoljára ősszel."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is örülök, hogy itt vagy, Tésztakirálynő!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hiányoztál, Jiggles."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy vagy?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem ragadok most, be van fagyva a fenekem egész télen!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cúszok, mint egy jégkocka!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Haha!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na és..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit keresel itt?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is tudni akarom!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dumpling?!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "jiggles",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dumpling?!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Dumpling?!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi van? Itt vagyok már 3 órája, bezártam magam véletlenül."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval, mit keresel itt?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudjátok..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye volt az őszi sikerszezon..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "... és hát, karácsonykor is kombinált süti fog készülni!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Komolyan?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez fantasztikus!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bizony!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És milyen sütemény lesz? Mézeskalács?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem-nem. Kombinált bejgli!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Milyen, almás - fahéjas?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem, Mákos - Diós főleg, plusz a mi összes összetevőnk!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi az?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mákos - diós?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az... az hogy lehet?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen! Nem hallottad?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem hallottál Mákvölgy és Diódomb kapcsolatáról?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, tudom, hogy fasírtban vannak. De ezt ősszel is megoldottuk."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De... de..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ők ennyire vannak fasírtban! Mint én most!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, ennyire!!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugyan már, srácok, ne már!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha eaz őszit megoldottuk, ez piskóta lesz!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hjaj, Dóri, nem tudom... majd meglátjátok..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ők mások."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem lesz gond!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bizony! Megoldunk mindent, nem egyedül megy ezúttal Dóri."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmpf.. na jó..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kedvesek vagytok, hogy eljöttetek, de nekem muszáj ledőlnöm kicsit. Holnap korán indulunk tovább Casimirhez."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "dumpling",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még találkozunk!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "jiggles",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó éjszakát, Dóri!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sziasztok!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A szobád a 3. emeleten lesz. Reggel indulunk tovább, ne késs el!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó éjszakát!"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó éjt!"
+   },
+   {
+    "bg": "",
+    "music": "zene_fahejvaros_tronterem",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir! Szia!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne haragudj, hogy ilyen későn zavarlak. Holnap megyünk hozzád, tudsz róla?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, tudok róla. Már készültem nektek egy - egy szobával."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szuper! Sietünk, amint tudunk. Majd hívunk, hogy mi a helyzet!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, vigyázzatok magatokra."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kint elég zord az idő."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meglesz."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó éjszakát!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó éjszakát!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": ""
    }
   ],
   "calls": [],
@@ -4311,7 +5432,7 @@
       0.7515,
       10.8208
      ],
-     "t": 0.0958
+     "t": 0.0918
     },
     {
      "id": "smx5suj8p",
@@ -4320,7 +5441,7 @@
       0.5265,
       10.4733
      ],
-     "t": 0.2563
+     "t": 0.2455
     },
     {
      "id": "smx5u90qw",
@@ -4329,7 +5450,7 @@
       0.6494,
       9.9417
      ],
-     "t": 0.545
+     "t": 0.5219
     },
     {
      "id": "smx60g6pn",
@@ -4338,7 +5459,7 @@
       0.5295,
       9.3405
      ],
-     "t": 0.8608
+     "t": 0.8244
     }
    ]
   },
@@ -4348,8 +5469,12 @@
     10.5723
    ],
    "3": [
-    0.7189,
-    9.033
+    0.522,
+    8.8648
+   ],
+   "4": [
+    0.4735,
+    8.6254
    ]
   }
  }
