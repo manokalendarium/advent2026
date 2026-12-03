@@ -807,13 +807,14 @@ body.intromode #snow { display: none; }
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edWalkSave">Mentés</button><button type="button" class="ed-btn" id="edWalkCancel">Kész / Mégse</button></div>
       </div>
       <div class="ed-cardform ed-narrform" id="edNarrForm">
-        <b>Narráció · Mr. Barkley</b>
+        <b>Narráció képpel</b>
         <button type="button" class="ed-narrprev" id="edNarrPrev"><span>Kép választása</span></button>
         <label for="edNarrMove">Mozgás</label><select id="edNarrMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kép</option></select>
-        <label for="edNarrText">Mr. Barkley szövege (soronként egy felirat, koppintásra jön a következő)</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
+        <label for="edNarrVoice">Ki beszél? (ennek a hangján íródnak ki a sorok)</label><select id="edNarrVoice"></select>
+        <label for="edNarrText">Szöveg (soronként egy felirat, koppintásra jön a következő). Ha egy sor így kezdődik: „Agnes: …", azt a sort Agnes hangja írja ki.</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
         <label for="edNarrWait">Mennyi idő után menjen tovább? (másodperc, minden felirat kiírása után; üresen: mint az intróban, a szöveg hosszától függ)</label><input id="edNarrWait" type="number" min="0" max="60" step="0.5" inputmode="decimal" placeholder="mint az intróban">
         <div class="ed-row"><label for="edNarrMusic">Zene</label><select id="edNarrMusic"></select></div>
-        <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, Mr. Barkley felirata magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
+        <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, a felirat magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
       <div class="ed-stage" id="edStage">
@@ -833,7 +834,7 @@ body.intromode #snow { display: none; }
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (Mr. Barkley, képpel)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (képpel, bárki hangján)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -915,7 +916,9 @@ let today = REAL_DAY;
 // `from`: the first day a member travels with the party (Agnes picks Dóri up on day 2).
 const PARTY = [
   { img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' },
-  { img: 'img/agnes_teli_neutral.png', size: '80px 110px', pos: '-12px -14px', from: 2 }
+  { img: 'img/agnes_teli_neutral.png', size: '80px 110px', pos: '-12px -14px', from: 2 },
+  // Casimir travels with them from day 3 (the user's call: on the map with the others from now on)
+  { img: 'img/casimir_teli_neutral.png', size: '84px 115px', pos: '-14px 0px', from: 3 }
 ];
 const inParty = k => today >= ((PARTY[k] && PARTY[k].from) || 1);
 let partyEls = [];
@@ -2475,7 +2478,7 @@ const intro = (() => {
   }
 
   let running = false, clock = 0, last = 0, endStart = -1, endAlpha = 0, panelAlpha = 0;
-  let shownLine = -2, shownShot = -1, lineAt = 0, text = '', typed = 0, blipCount = 0, wordPitch = 1;
+  let shownLine = -2, shownShot = -1, lineAt = 0, text = '', typed = 0, blipCount = 0, wordPitch = 1, lineVoice = 'barkley';
 
   function setPanel(a) { panelAlpha = Math.max(0, Math.min(1, a)); panel.style.opacity = panelAlpha; }
 
@@ -2484,7 +2487,10 @@ const intro = (() => {
       shownLine = p.line; shownShot = p.shot; lineAt = clock;
       if (shownLine >= 0) {
         text = shots[shownShot].lines[shownLine].split('{name}').join(PLAYER_NAME);
-        whoEl.textContent = (shots[shownShot].speaker || INTRO.speaker) + ':';
+        const sh = shots[shownShot];
+        whoEl.textContent = ((sh.who && sh.who[shownLine]) || sh.speaker || INTRO.speaker) + ':';
+        lineVoice = (sh.voices && sh.voices[shownLine]) || 'barkley';
+        if (lineVoice !== 'barkley') voice(lineVoice);
         typedEl.textContent = '';
         restEl.textContent = text;
         typed = 0; blipCount = 0; wordPitch = 1;
@@ -2503,7 +2509,7 @@ const intro = (() => {
         typed = n;
         typedEl.textContent = text.slice(0, n);
         restEl.textContent = text.slice(n);
-        if (play) blip(n / Math.max(1, text.length), wordPitch);
+        if (play) { if (lineVoice !== 'barkley') voiceBlip(lineVoice, n / Math.max(1, text.length), wordPitch); else blip(n / Math.max(1, text.length), wordPitch); }
       }
     }
     setPanel(shownLine >= 0 ? since / C.lineFade : 0);
@@ -2602,6 +2608,7 @@ const intro = (() => {
   // done() runs once it has faded back to black.
   function playSeq(list, done) {
     prepare(list);
+    list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
     seqDone = done || (() => {});
     seqBase = currentTrack;
     const go = () => {
@@ -2993,6 +3000,25 @@ const vn = (() => {
     const w = narrWait(steps[i]);
     if (w > 0) cardTimer = setTimeout(() => advance(true), w * 1000);
   }
+  // Narration lines can be spoken by anyone: a line like "Agnes: Egy mókus?" is typed in Agnes's voice (a character's
+  // name or voice before the colon); the other lines use the step's voice, Mr. Barkley when none is set.
+  let voiceKeys = [];
+  ASSETS.then(a => { voiceKeys = a.voices || []; if (!Object.keys(chars).length) chars = Object.fromEntries(a.chars.map(c => [c.id, c])); });
+  const normName = x => String(x).split('{name}').join(PLAYER_NAME).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s*\(.*\)\s*$/, '').trim();
+  function voiceWho(v) { const c = Object.values(chars).find(x => x.voice === v && x.name); return c ? c.name.split('{name}').join(PLAYER_NAME) : v === 'barkley' ? 'Mr. Barkley' : v; }
+  // -> { voice, who, text }: who is shown above the subtitle, text without the "Name:" prefix
+  function lineSpeaker(line, st) {
+    const m = /^([^:]{1,24}):\s*(.*)$/.exec(line || '');
+    if (m) {
+      const k = normName(m[1]);
+      let v = null;
+      for (const c of Object.values(chars)) if (c.voice && [c.name, c.label, c.voice].filter(Boolean).some(n => normName(n) === k)) { v = c.voice; break; }
+      if (!v && voiceKeys.includes(k)) v = k;
+      if (v) return { voice: v, who: m[1].trim(), text: m[2] };
+    }
+    const v = (st && st.voice) || 'barkley';
+    return { voice: v, who: voiceWho(v), text: line || '' };
+  }
   function startNarrLine(n) {
     clearTimeout(cardTimer);
     narrLine = n;
@@ -3001,8 +3027,13 @@ const vn = (() => {
     narrSub.hidden = !text;
     // The subtitle box fades in on the picture's first line (later lines just change its text).
     if (text && !narrSub.classList.contains('on')) { void narrSub.offsetWidth; narrSub.classList.add('on'); }
-    voiceKey = 'barkley';
-    kit.voice('barkley');
+    const sp = lineSpeaker(text, steps[i]);
+    text = sp.text;
+    narrSub.hidden = !text;
+    voiceKey = sp.voice;
+    kit.voice(voiceKey);
+    const nextLine = narrLines(steps[i])[n + 1];
+    if (nextLine) kit.voice(lineSpeaker(nextLine, steps[i]).voice);   // load the next speaker's voice in time
     typed = 0; blipCount = 0; pitch = 1; typing = !!text;
     lineAt = performance.now() / 1000 + (n === 0 ? .55 : 0);
     narrTyped.textContent = ''; narrRest.textContent = text;
@@ -3038,7 +3069,8 @@ const vn = (() => {
   // Narration steps in a row are one intro-style sequence (Mr. Barkley, crossfading pictures with slow moves,
   // subtitles, music), played by the intro's own player. The dialogue fades to black first and comes back from black.
   function narrShot(st) {
-    const s = { image: st.img || 'fekete', move: st.move || 'in', lines: narrLines(st).filter(Boolean) };
+    const sp = narrLines(st).filter(Boolean).map(l => lineSpeaker(l, st));
+    const s = { image: st.img || 'fekete', move: st.move || 'in', lines: sp.map(x => x.text), who: sp.map(x => x.who), voices: sp.map(x => x.voice) };
     if (st.music === 'csend') s.music = null; else if (st.music) s.music = st.music;
     if (st.wait != null && st.wait !== '' && +st.wait > 0) s.wait = +st.wait;
     return s;
@@ -3517,11 +3549,13 @@ const editor = (() => {
   const clone = o => JSON.parse(JSON.stringify(o));
   const blank = () => ({ bg: '', music: '', left: { c: 'cornelia-teli', e: 'neutral' }, right: null, sp: 'left', name: '', voice: '', vo: '', anim: 'auto', loop: 'auto', text: '' });
   const charName = id => { const c = chars[id]; return c ? c.label : id; };
+  // The name to show for a voice: the first character who speaks with it ("Dóri" for cornelia, "Mr. Barkley" for barkley).
+  const voiceName = v => { const c = Object.values(chars).find(x => x.voice === v && x.name); return c ? c.name.split('{name}').join(PLAYER_NAME) : v; };
   function speakerLabel(st) {
     if (st.type === 'card') return 'Címkártya';
     if (st.type === 'walk') return 'Séta a térképen';
     if (st.type === 'klip') return 'Zeneklip';
-    if (st.type === 'narr') return 'Narráció · Mr. Barkley';
+    if (st.type === 'narr') return 'Narráció · ' + voiceName(st.voice || 'barkley');
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
     const p = st[st.sp];
@@ -3828,6 +3862,8 @@ const editor = (() => {
   function addNarr() {
     const st = { type: 'narr', img: '', move: 'in', text: '', music: '' };
     const at = sel >= 0 ? sel + 1 : S().length;
+    // a new narration keeps the voice of the narration before it (a long story by Milton needs it set only once)
+    for (let j = at - 1; j >= 0; j--) if (S()[j] && S()[j].type === 'narr') { if (S()[j].voice) st.voice = S()[j].voice; break; }
     S().splice(at, 0, st);
     persist();
     editNarr(at);
@@ -3845,6 +3881,7 @@ const editor = (() => {
     $('edNarrText').value = st.text || '';
     $('edNarrWait').value = st.wait != null && st.wait !== '' && +st.wait > 0 ? st.wait : '';
     $('edNarrMusic').value = st.music || '';
+    $('edNarrVoice').value = st.voice || 'barkley';
     paintNarrPrev();
     render();
     $('edNarrText').focus();
@@ -3858,6 +3895,8 @@ const editor = (() => {
     const w = parseFloat(String($('edNarrWait').value).replace(',', '.'));
     if (isFinite(w) && w > 0) st.wait = Math.min(60, w); else delete st.wait;
     st.music = $('edNarrMusic').value;
+    const v = $('edNarrVoice').value;
+    if (v && v !== 'barkley') st.voice = v; else delete st.voice;
     persist();
     cancelEdit();
   }
@@ -4330,6 +4369,8 @@ const editor = (() => {
     $('edNarrCancel').addEventListener('click', cancelEdit);
     $('edNarrPrev').addEventListener('click', openNarrPicker);
     $('edNarrMusic').innerHTML = $('edMusic').innerHTML;
+    const nv = $('edNarrVoice');
+    ['barkley'].concat(assets.voices.filter(v => v !== 'barkley')).forEach(v => nv.add(new Option(voiceName(v), v)));
     $('edSave').addEventListener('click', saveEdit);
     $('edCancel').addEventListener('click', cancelEdit);
     $('edPickClose').addEventListener('click', closePick);

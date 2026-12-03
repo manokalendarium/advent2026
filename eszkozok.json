@@ -1129,6 +1129,7 @@
   "zene_narr_sutes",
   "zene_narr_takaritas",
   "zene_narr_tesztafalu",
+  "zene_narr_tortenet",
   "zene_narr_vegyesz",
   "zene_narr_zsak",
   "zene_sutotok_fahaz",
@@ -1472,8 +1473,112 @@
    "label": "nap 3: vacsora a kastély éttermében"
   },
   {
+   "id": "cut/n3_mese_01_pipacs_ket_arca",
+   "label": "mese: a pipacs két arca (nyár, ősz)"
+  },
+  {
+   "id": "cut/n3_mese_02_seedwell_kepcsarnok",
+   "label": "mese: a Seedwellek képcsarnoka"
+  },
+  {
+   "id": "cut/n3_mese_03_regi_karacsony",
+   "label": "mese: karácsony a régi Mákvölgyben"
+  },
+  {
+   "id": "cut/n3_mese_04_makus_kozel",
+   "label": "mese: a fekete mákus közelről"
+  },
+  {
+   "id": "cut/n3_mese_05_felneznek_a_fara",
+   "label": "mese: felnéznek az aranyfára"
+  },
+  {
+   "id": "cut/n3_mese_06_kiserletezes",
+   "label": "mese: kísérletezés a dióval"
+  },
+  {
+   "id": "cut/n3_mese_07_orok_ejjel",
+   "label": "mese: az őrök éjjel megjönnek"
+  },
+  {
+   "id": "cut/n3_mese_08_faklyas_menet",
+   "label": "mese: fáklyás menet (ha ők mennek, megyünk mi is)"
+  },
+  {
+   "id": "cut/n3_mese_09_csemete_hajnal",
+   "label": "mese: hajnal, elültetik a csemetét"
+  },
+  {
+   "id": "cut/n3_mese_10_haboru_kozel",
+   "label": "mese: a háború közelről"
+  },
+  {
+   "id": "cut/n3_mese_11_falepites",
+   "label": "mese: két csapat építi a falat"
+  },
+  {
+   "id": "cut/n3_mese_12_koronazas_vihar",
+   "label": "mese: a koronázás vihara (sziluett)"
+  },
+  {
+   "id": "cut/n3_mese_13_magany_nightmare",
+   "label": "mese: a magányos kislány és Nightmare (sziluett)"
+  },
+  {
+   "id": "cut/n3_mese_14_tron_sziluett",
+   "label": "mese: a trónon, pipa és máktea (sziluett)"
+  },
+  {
+   "id": "cut/n3_mese_15_sutode_tesztagyuras",
+   "label": "mese: tésztagyúrás a Seedwellek sütödéjében"
+  },
+  {
+   "id": "cut/n3_mese_16_dio_elultetese",
+   "label": "mese: elülteti a diót a kunyhó mellett"
+  },
+  {
+   "id": "cut/n3_mese_17_teszta_csempeszes",
+   "label": "mese: tésztát csempész az őr mellett"
+  },
+  {
+   "id": "cut/n3_mese_18_diodomb_unnep",
+   "label": "mese: ünnep Diódombon, mindenki boldog"
+  },
+  {
+   "id": "cut/n3_mese_19_kimerult_katonak",
+   "label": "mese: a háború vége, kimerült katonák"
+  },
+  {
+   "id": "cut/n3_mese_20_gyerekek_elfutnak",
+   "label": "mese: a gyerekek elfutnak a kislány elől (sziluett)"
+  },
+  {
+   "id": "cut/n3_mese_21_nightmare_vedelmez",
+   "label": "mese: Nightmare védelmezi a kislányt (sziluett)"
+  },
+  {
    "id": "cut/n3_poszter_gwibi_doyun",
    "label": "poszter: Gwi-bi és Do-yun sziluett"
+  },
+  {
+   "id": "cut/n3_terkep_1_makvolgy",
+   "label": "térkép 1: a vörös birodalom"
+  },
+  {
+   "id": "cut/n3_terkep_2_diofa",
+   "label": "térkép 2: az első diófa"
+  },
+  {
+   "id": "cut/n3_terkep_3_diodomb_no",
+   "label": "térkép 3: Diódomb terjeszkedik"
+  },
+  {
+   "id": "cut/n3_terkep_4_haboru",
+   "label": "térkép 4: a háború"
+  },
+  {
+   "id": "cut/n3_terkep_5_fal",
+   "label": "térkép 5: a fal"
   },
   {
    "id": "cut/n3_tort_01_seedwell_birodalom",
@@ -1485,7 +1590,7 @@
   },
   {
    "id": "cut/n3_tort_03_makus_dio",
-   "label": "történet 3: a mákus hozza a diót"
+   "label": "történet 3: a fekete mákus hozza a diót"
   },
   {
    "id": "cut/n3_tort_04_diofa",
