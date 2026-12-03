@@ -6945,58 +6945,58 @@
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_1_asztal",
     "move": "in",
-    "text": "Volt ott minden... [kép az asztalról]",
+    "text": "Volt ott minden...",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_2_csokitorta",
     "move": "in",
-    "text": "Csokitorta... [kép az csokitortáról]",
+    "text": "Csokitorta...",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_3_kakaoscsiga",
     "move": "in",
-    "text": "Kakaóscsiga... [kép az kakaóscsigáról]",
+    "text": "Kakaóscsiga...",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_4_csokiszokokut",
     "move": "in",
-    "text": "Csokiszökőkút... [kép az Csokiszökőkútról]",
+    "text": "Csokiszökőkút...",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_5_almas_retes",
     "move": "in",
-    "text": "Agnes tiszteletére Almás réters [kép az almás rétesről]",
+    "text": "Agnes tiszteletére Almás réters",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_6_dori_tesztaszobor",
     "move": "in",
-    "text": "Dóri tiszteletére egy tésztaszobrot faragtak róla a szobrászok [kép a szoborról]",
+    "text": "Dóri tiszteletére egy tésztaszobrot faragtak róla a szobrászok",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_7_aranyporos_csiga",
     "move": "in",
-    "text": "Cinabelle tiszteletére pedig kakaós - fahéjascsigát készítettek, aranyporral megszórva [kép a kakaós-fahéjas csigáról aranyporral a tetején]",
+    "text": "Cinabelle tiszteletére pedig kakaós - fahéjascsigát készítettek, aranyporral megszórva",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_vacsora_8_milton_freddie",
     "move": "in",
-    "text": "Egy pontot megérkezett Milton és Freddie is.\nMilton be is öltözött egy nagyon híres szarvasnak. Még nála is híresebb volt. [kép ahogy belép az ajtón a majestic milton télapókalappal a fején és piros orral, freddie a hátán ül kis béka]",
+    "text": "Egy pontot megérkezett Milton és Freddie is.\nMilton be is öltözött egy nagyon híres szarvasnak. Még nála is híresebb volt.",
     "music": ""
    },
    {
@@ -7795,30 +7795,30 @@
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_cinna_1_erkezes",
     "move": "in",
-    "text": "Ebben a pillanatban belépett a díszes ajtón Cinabelle Királynő, csodálatos téli öltözetében [egy kép, ahogy majestic módon megérkezik Cinabelle]",
+    "text": "Ebben a pillanatban belépett a díszes ajtón Cinabelle Királynő, csodálatos téli öltözetében",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_cinna_2_dori_nyakaba",
     "move": "in",
-    "text": "Dóri nem bírta ki, muszáj volt az ő nyakába is ugrani.\nŐt is nagyon rég látta már. [egy kép, ahogy Dóri ráveti magát Cinabelle-re, a nyakába ugrik, megöleli, Cinabelle pedig ugyanannyira örül]",
+    "text": "Dóri nem bírta ki, muszáj volt az ő nyakába is ugrani.\nŐt is nagyon rég látta már.",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_cinna_3_agnes_olel",
     "move": "in",
-    "text": "Miután Dóri lecuppant róla, a többiek is megölelték. [Kép, ahogy Agnes megöleli őt elegánsan]",
+    "text": "Miután Dóri lecuppant róla, a többiek is megölelték.",
     "music": ""
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n3_cinna_4_casimir_csok",
     "move": "in",
-    "text": "Casimir pedig magához illő módon fogadta. [Casimir megcsókolja őt, miközben fogja a kezét, Dóri a háttérben elérzékenyülve mosolyog]",
+    "text": "Casimir pedig magához illő módon fogadta.",
     "music": ""
    },
    {
