@@ -104,7 +104,7 @@ const IMG = {}; for (const k in SRC) { const im = new Image(); im.src = SRC[k][0
 // over the shot, then she is drawn again on top from these, so the words sit behind her
 const CUTFILES = ['v5_c01_szek_reflektor.png', 'v3_s13.png', 'v3_sA.png', 'v3_s11.png', 'v3_s22.png', 'v3_s05.png', 'v5_c02_kacsint.png', 'v3_s23.png', 'v3_s04.png',
   'v5_c03_terasz_hatul.png', 'v5_c04_terasz_fust.png', 'v5_v01_malmok.png', 'v5_q01_faklya_korona.png', 'v5_q02_hold_torony.png', 'v5_q03_lampasok.png', 'v4_e02_szarny.png',
-  'v5_k02_udvar.png', 'v4_v08_tukorterem.png', 'v5_q04_szerzodes.png', 'v5_q06_mutat_nevet.png', 'v5_v05_drift.png', 'v5_q05_diotoro.png', 'v4_p04_szikla.png', 'v5_f05_gloria.png', 'v5_k06_balterem.png', 'v5_f02_robbanas.png', 'v3_sS1.png'];
+  'v5_k02_udvar.png', 'v4_v08_tukorterem.png', 'v5_q04_szerzodes.png', 'v5_q06_mutat_nevet.png', 'v5_v05_drift.png', 'v5_q05_diotoro.png', 'v4_p04_szikla.png', 'v5_f05_gloria.png', 'v5_k06_balterem.png', 'v5_f02_robbanas.png', 'v3_sS1.png', 'v3_s15.png'];
 const CUT = {}; for (const k in SRC) if (CUTFILES.includes(SRC[k][0])) { const im = new Image(); im.src = 'cut_' + SRC[k][0]; CUT[k] = im; }
 let FG = false;   // true while redrawing only the cut-out foreground
 
@@ -235,10 +235,10 @@ const S = [
   // ---- bridge
   [189.54, 190.8, 'b01', 0, 12, [1.0, 1.25]],
   [190.8, 194.2, 's20', 24, 10, [1.25, 1.45]],
-  // "THIS is how you fucking…": close on her on the hilltop in the dark; on "SHINE" (195.48) she throws the seeds
-  [194.2, 195.48, 'sS1', 0, 0, [2.2, 2.6, 0, 0, 100, 125], { dark: .55 }],
-  [195.48, 196.3, 'sS1', 0, 12, [1.0, 1.06]],
-  [196.3, 198.3, 'sS2', 0, 12, [1.0, 1.7]],
+  // "THIS is how you fucking…": close on her on the hilltop in the dark; on "SHINE" (3:16.2, the user's time) she throws the seeds
+  [194.2, 196.2, 'sS1', 0, 0, [2.2, 2.7, 0, 0, 100, 130], { dark: .55 }],
+  [196.2, 197.0, 'sS1', 0, 12, [1.0, 1.06]],
+  [197.0, 198.3, 'sS2', 0, 12, [1.0, 1.7]],
   // ---- dance break
   [198.3, 200.75, 'd01', 0, 12, [1.0, 1.25, 0, 0, 0, 0, 0, .25]],
   // held through to the final chorus: one continuous shot. Extreme close-up on her face, the hall ignites behind her,
@@ -320,18 +320,12 @@ const WHIP = [25.4, 29.4, 33.2, 44.4, 49.4, 59.9, 75.14, 77.1, 82.9, 187.0, 188.
 const FLASH = [[13.1, .18, '255,255,255'], [71.2, .22, '255,255,255'], [73.17, .18, '255,30,60'], [82.4, .2, '255,30,60'], [86.45, .25, '255,255,255'],
   [129.76, .2, '255,220,150'], [142.3, .14, '255,40,60'], [143.1, .1, '255,40,60'], [146.0, .25, '255,255,255'], [151.0, .15, '255,30,60'],
   [156.38, .2, '255,30,60'], [160.31, .3, '255,200,80'], [162.14, .2, '255,255,255'], [171.39, .3, '255,30,60'],
-  [195.48, .18, '255,255,255'], [195.6, .5, '255,230,180'], [198.3, .25, '255,255,255'],
+  [196.2, .18, '255,255,255'], [196.32, .5, '255,230,180'], [198.3, .25, '255,255,255'],
   [207.76, .2, '255,255,255'], [210.84, .35, '255,255,255'], [211.0, .7, '255,40,60'], [216.98, .2, '255,30,60'], [222.3, .4, '255,220,200'], [225.9, .3, '255,200,80'], [227.44, .25, '255,255,255']];
 const IMPACT = [[71.22, .08], [86.45, .07], [81.6, .06], [146.02, .08], [156.4, .06], [171.41, .07], [210.86, .1], [227.46, .07]];
-const SLAMS = [];
-for (let t = 86.45, k = 0; t < 102; t += BEAT * 2, k++) { if (t > 94.8 && t < 97) continue; SLAMS.push([t, k % 2 ? 'GWI-BI!' : 'NO APPEAL']); }
-for (const t of [163.0, 164.9, 168.2]) SLAMS.push([t, 'GWI-BI!']);
-// no slam at 172.14: keep the nutcracker shot clean
-for (const t of [170.04, 173.88, 203.0]) SLAMS.push([t, 'NO APPEAL']);
-SLAMS.push([204.56, 'GWI-BI!']);
-for (const [t, w] of [[227.88, 'NO APPEAL'], [228.98, 'GWI-BI!'], [230.06, 'NO APPEAL'], [231.58, 'GWI-BI!'], [234.04, 'NO APPEAL'], [234.92, 'GWI-BI!'], [235.84, 'NO APPEAL'], [236.9, 'GWI-BI!']]) SLAMS.push([t, w]);
-// only NO APPEAL gets the big word; the GWI-BI chants stay sound only (user's call)
-for (let i = SLAMS.length - 1; i >= 0; i--) if (SLAMS[i][1] === 'GWI-BI!') SLAMS.splice(i, 1);
+// NO APPEAL as one huge word behind her: only in the final chant, on every "No appeal" (user's call).
+// They fall on the first beat of each bar (beats 461, 465 … 481: 3:47.1 to 3:57.0).
+const SLAMS = [461, 465, 469, 473, 477, 481].map(b => [FIRST + b * BEAT, 'NO APPEAL']);
 
 function capeWipe(T) { for (const t of CAPE) { const k = (T - (t - .22)) / .44; if (k < 0 || k > 1) continue;
   const im = IMG.palast; if (!im.naturalWidth) return; const s = 3.2, w = 256 * s, h = 144 * s, px = lerp(-w * .95, W + 40, ease(k)), py = (H - h) / 2 + Math.sin(k * 3.14) * 14;
@@ -387,7 +381,15 @@ const lyr = document.getElementById('lyr'); let lastLyr = '';
 function lyrics(T) { let t = ''; for (const l of LYR) if (T >= l[0] && T < l[1]) t = l[2]; if (t !== lastLyr) { lyr.textContent = t; lastLyr = t; } }
 
 // the shot (or code-drawn scene) for time T; with FG set, only Gwi-bi's cut-out is drawn
+// On each NO APPEAL the montage stops for one clean medium shot of her (big and easy to cut out), the word behind her.
+const SLAM_SHOTS = [['sA', 0], ['s22', 0], ['s23', 0], ['s13', 0], ['s11', 7], ['s15', 6]];
+function slamShot(T) {
+  const i = SLAMS.findIndex(s => T >= s[0] && T < s[0] + SLAM_DUR); if (i < 0) return false;
+  const [k, f0] = SLAM_SHOTS[i], lt = T - SLAMS[i][0];
+  x.save(); cam(lt / SLAM_DUR, 1.12, 1.0); full(k, Math.min(SRC[k][3] - 1, (f0 + lt * DANCE_FPS) * fmul(k))); x.restore(); return true;
+}
 function scene(T) {
+  if (slamShot(T)) return;
   const sp = SPECIAL.find(s => T >= s[0] && T < s[1]), sh = S.find(s => T >= s[0] && T < s[1]);
   if (sh) { const [t0, t1, k, , , cm, o = {}] = sh; x.save(); cam((T - t0) / (t1 - t0), ...cm); if (o.freeze) x.filter = 'grayscale(1) contrast(1.4)'; else if (o.bright) x.filter = `brightness(${o.bright})`; full(k, shotFrame(sh, T)); x.filter = 'none'; if (o.eyes) eyeGlow(o.eyes, T); if (o.dark) dark(o.dark); if (o.fadeOut) dark(o.fadeOut * ease((T - t0) / (t1 - t0))); x.restore();
     if (o.freeze && !FG) { x.fillStyle = 'rgba(120,0,20,.25)'; x.fillRect(0, 0, W, H); } }
@@ -417,7 +419,7 @@ function render(T) {
   if (slam) { bigWord(slam, T); FG = true; scene(T); FG = false; }   // the word behind her: shot, word, then her cut-out on top
   if ((T > 29.4 && T < 33.2) || (T > 52.4 && T < 56.4) || (lv >= 1 && T < 207.76)) if (Math.random() < .4) emit('petal', 1, Math.random() * W, -4, { vx: 20, vy: 50, max: 4 });
   if (T > 200.75 && T < 237.4 && Math.random() < .6) emit('ember', 1, Math.random() * W, H + 2, { vx: 0, vy: -45, max: 3.5 });
-  if (((T > 195.48 && T < 198.3) || (T > 216.98 && T < 227.44)) && Math.random() < .9) emit('glint', 2, Math.random() * W, Math.random() * H * .6, { vx: 0, vy: 14, max: 2.5 });
+  if (((T > 196.2 && T < 198.3) || (T > 216.98 && T < 227.44)) && Math.random() < .9) emit('glint', 2, Math.random() * W, Math.random() * H * .6, { vx: 0, vy: 14, max: 2.5 });
   drawP(); x.restore(); post(T); lyrics(T);
   document.getElementById('tm').textContent = `${Math.floor(T / 60)}:${(T % 60).toFixed(1).padStart(4, '0')}`;
 }

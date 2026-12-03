@@ -995,6 +995,10 @@
    "label": "kakaoerdo fal"
   },
   {
+   "id": "hatter/kakaoerdo_folyoso",
+   "label": "kakaoerdo folyoso (torony, tel, este)"
+  },
+  {
    "id": "hatter/kakaoerdo_fujtato",
    "label": "kakaoerdo fujtato"
   },
@@ -1450,6 +1454,18 @@
   {
    "id": "cut/n3_6b_dori_casimir_olel",
    "label": "nap 3: Dóri Casimir nyakába ugrik"
+  },
+  {
+   "id": "cut/n3_8_dori_kicsomagol",
+   "label": "nap 3: Dóri kicsomagol a toronyszobában"
+  },
+  {
+   "id": "cut/n3_9_agnes_kicsomagol",
+   "label": "nap 3: Agnes kicsomagol"
+  },
+  {
+   "id": "cut/n3_10_folyoso_haman",
+   "label": "nap 3: hárman találkoznak a folyosón"
   },
   {
    "id": "cut/n3_7_etterem_esznek",
