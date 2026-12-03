@@ -5938,7 +5938,163 @@
    }
   ],
   "calls": [],
-  "incoming": [],
+  "incoming": [
+   {
+    "id": "mx7f5265",
+    "c": "agnes-teli",
+    "at": "11:40",
+    "window": 5,
+    "bg": "hatter/almasvolgy_telikert",
+    "myBg": "hatter/almasvolgy_eloszto",
+    "steps": [
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "nincs",
+      "text": "Szia Dóri! Jókor?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Persze, mondd csak!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Nos, hát az van, hogy egy kicsit csúszunk, mert Dumpling lesérült."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Túl sok tésztát emelt meg, és meghúzódott a dereka. Sajnos csak később fogunk tudni indulni."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Ó, basszus. És hogy van?"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Átvitték az Almásvölgyi kórházba, hogy kivizsgálják. De szerintem egyben marad."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Rendben, nem gond, akkor várok még kicsit."
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phonewait"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "right",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Ne haragudj!"
+     },
+     {
+      "bg": "",
+      "music": "",
+      "left": {
+       "c": "cornelia-teli",
+       "e": "phone"
+      },
+      "right": {
+       "c": "agnes-teli",
+       "e": "phoneworried"
+      },
+      "sp": "left",
+      "anim": "auto",
+      "loop": "auto",
+      "text": "Semmi gond!"
+     }
+    ],
+    "callback": []
+   }
+  ],
   "pic": {
    "c": "casimir-teli",
    "e": "pleased"
