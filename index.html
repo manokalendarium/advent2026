@@ -2160,7 +2160,10 @@ const intro = (() => {
     list.forEach((s, i) => {
       const ld = (s.lines || []).map(l => s.wait > 0 ? l.length / C.cps + s.wait : C.base + l.length * C.perChar);
       lineDurs[i] = ld;
-      durs[i] = Math.max(ld.reduce((a, b) => a + b, 0), C.minShot) + (s.hold || 0);
+      const sum = ld.reduce((a, b) => a + b, 0);
+      // With the editor's own seconds the picture stays exactly that long (only the crossfade needs a moment);
+      // the intro's minimum shot length is for its default timing only.
+      durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, C.crossfade + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
       starts[i] = total;
       total += durs[i];
     });
