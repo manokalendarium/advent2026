@@ -300,7 +300,8 @@
     "phone",
     "phonelaugh",
     "phoneworried",
-    "phoneshock"
+    "phoneshock",
+    "phonesleepy"
    ],
    "voice": "teddy",
    "frame": "teddy"
