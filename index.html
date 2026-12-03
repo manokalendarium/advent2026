@@ -2201,7 +2201,7 @@ const intro = (() => {
     if (!loading[name]) loading[name] = new Promise(res => {
       const im = new Image();
       im.onload = () => { ready[name] = im; res(im); };
-      im.onerror = () => res(null);
+      im.onerror = () => { delete loading[name]; res(null); };   // a picture that failed (e.g. not deployed yet) is tried again next time
       im.src = (name.includes('/') ? name : 'cut/' + name) + '.png';   // editor narrations: 'cut/…' or 'hatter/…'
     });
     return loading[name];
