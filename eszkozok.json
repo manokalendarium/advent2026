@@ -1473,6 +1473,54 @@
    "label": "nap 3: vacsora a kastély éttermében"
   },
   {
+   "id": "cut/n3_vacsora_1_asztal",
+   "label": "nap 3: vacsora: a megterített asztal"
+  },
+  {
+   "id": "cut/n3_vacsora_2_csokitorta",
+   "label": "nap 3: vacsora: csokitorta"
+  },
+  {
+   "id": "cut/n3_vacsora_3_kakaoscsiga",
+   "label": "nap 3: vacsora: kakaós csiga"
+  },
+  {
+   "id": "cut/n3_vacsora_4_csokiszokokut",
+   "label": "nap 3: vacsora: csokiszökőkút"
+  },
+  {
+   "id": "cut/n3_vacsora_5_almas_retes",
+   "label": "nap 3: vacsora: almás rétes Agnes tiszteletére"
+  },
+  {
+   "id": "cut/n3_vacsora_6_dori_tesztaszobor",
+   "label": "nap 3: vacsora: Dóri tésztaszobra"
+  },
+  {
+   "id": "cut/n3_vacsora_7_aranyporos_csiga",
+   "label": "nap 3: vacsora: aranyporos kakaós-fahéjas csiga"
+  },
+  {
+   "id": "cut/n3_vacsora_8_milton_freddie",
+   "label": "nap 3: vacsora: Milton és Freddie megérkezik"
+  },
+  {
+   "id": "cut/n3_cinna_1_erkezes",
+   "label": "nap 3: Cinnabelle megérkezik"
+  },
+  {
+   "id": "cut/n3_cinna_2_dori_nyakaba",
+   "label": "nap 3: Dóri Cinnabelle nyakába ugrik"
+  },
+  {
+   "id": "cut/n3_cinna_3_agnes_olel",
+   "label": "nap 3: Agnes megöleli Cinnabelle-t"
+  },
+  {
+   "id": "cut/n3_cinna_4_casimir_csok",
+   "label": "nap 3: Casimir megcsókolja Cinnabelle-t"
+  },
+  {
    "id": "cut/n3_mese_01_pipacs_ket_arca",
    "label": "mese: a pipacs két arca (nyár, ősz)"
   },
