@@ -5399,6 +5399,12 @@
      0.5295,
      9.3405
     ]
+   ],
+   "3": [
+    [
+     0.5203,
+     8.7629
+    ]
    ]
   },
   "stops": {
@@ -5461,6 +5467,17 @@
      ],
      "t": 0.8244
     }
+   ],
+   "3": [
+    {
+     "id": "smx79mwew",
+     "name": "Indulás Kakaóerdőbe",
+     "p": [
+      0.5203,
+      8.7629
+     ],
+     "t": 0.2273
+    }
    ]
   },
   "nodes": {
@@ -5469,13 +5486,671 @@
     10.5723
    ],
    "3": [
-    0.522,
-    8.8648
+    0.7023,
+    9.042
    ],
    "4": [
-    0.4735,
-    8.6254
+    0.4205,
+    7.6345
+   ],
+   "5": [
+    0.7038,
+    7.2784
+   ],
+   "6": [
+    0.5129,
+    7.1905
    ]
   }
+ },
+ "nap03": {
+  "title": "",
+  "text": "",
+  "steps": [
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "zene_almasvolgy_erkely",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hol van mindenki?"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 0.5
+   },
+   {
+    "bg": "hatter/almasvolgy_erkely_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 0.5
+   },
+   {
+    "bg": "hatter/almasvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 0.5
+   },
+   {
+    "bg": "hatter/almasvolgy_eloszto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 0.5
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "zene_karamelland_konyha",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát ez fura."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Agnes! Merre vagytok? Átnéztem az egészt kastélyt, és senki sehol."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát ezt mondhattad volna még este, akkor nem kelek fel ilyen korán."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mikor indulunk akkor?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Délben? Oda fogunk érni időben Kakaóerdőbe?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké. Legyen dél."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimirt hívtad?"
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/almasvolgy_telikert",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, akkor felhívom. Szia!"
+   },
+   {
+    "bg": "",
+    "music": "zene_fahejvaros_tronterem",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Casimir! Jókor?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Persze, mondd csak!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azért hívlak, mert később indulunk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes elfelejtett szólni, hogy ma reggel el kell intéznie pár dolgot a tésztaelosztóban."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Körülbelül 11:00-kor végeznek, utána még felöltözik, és 12:00-kor indulunk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem gond, mi készen állunk. Szükségetek van valamire? Bármire?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy, köszönjük, hogy fogadtok."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugyan már!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A többiek már várnak titeket. Milton majd szeretne mesélni kicsit."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Már alig várom!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jól van. Szia Casimir! Ott találkozunk!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Dóri!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 0.5
+   },
+   {
+    "type": "walk",
+    "to": "smx79mwew",
+    "arrive": "12:00",
+    "bubbles": [],
+    "label": "Indulás Kakaóerdőbe"
+   }
+  ],
+  "calls": [],
+  "incoming": []
  }
 }
