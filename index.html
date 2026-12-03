@@ -336,6 +336,15 @@ body.intromode #snow { display: none; }
 .demo .again { width: auto; padding: 0 12px; font-size: 13px; }
 
 #intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+/* Phones held upright: a narration turns sideways and fills the whole screen; the player turns the phone to the left. */
+#intro.rot { inset: auto; top: 0; left: 0; width: 100vh; height: 100vw; width: 100dvh; height: 100dvw; transform-origin: 0 0; transform: translateX(100vw) rotate(90deg); }
+/* Before such a narration: "turn your phone" with a 3-second countdown */
+.turn { position: fixed; inset: 0; z-index: 60; display: grid; place-content: center; justify-items: center; gap: 16px; background: #000; color: #f4ead8; font: 600 18px system-ui, sans-serif; text-align: center; }
+.turn[hidden] { display: none; }
+.turn svg { width: 104px; height: 104px; animation: turnPhone 1.6s ease-in-out infinite; }
+.turn b { font-size: 60px; line-height: 1; font-variant-numeric: tabular-nums; }
+@keyframes turnPhone { 0%, 20% { transform: rotate(0deg); } 60%, 100% { transform: rotate(-90deg); } }
+@media (prefers-reduced-motion: reduce) { .turn svg { animation: none; transform: rotate(-90deg); } }
 .subpanel { position: absolute; left: 50%; transform: translateX(-50%); width: min(78vw, 1500px); max-width: calc(100% - 32px); padding: .5em 1em .55em; border-radius: 6px; background: var(--wood); color: var(--cream); font-family: var(--f-sub); font-size: var(--sub-size, 18px); line-height: 1.35; text-align: center; opacity: 0; pointer-events: none; }
 .subpanel .who { color: var(--speaker); }
 .subpanel .rest { visibility: hidden; }
@@ -687,6 +696,7 @@ body.intromode #snow { display: none; }
   <div class="fadeblack" id="fadeBlack"></div>
 </div>
 
+<div class="turn" id="turnPrompt" role="status" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><line x1="29" y1="44" x2="35" y2="44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M52 34a20 20 0 0 1-14 22" fill="none" stroke="#e8b24a" stroke-width="3" stroke-linecap="round"/><path d="M33 52l5 4-3 6" fill="none" stroke="#e8b24a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Fordítsd el a telefont</div><b id="turnCount">3</b></div>
 <div class="overlay" id="intro" hidden>
   <canvas id="introCanvas" aria-hidden="true"></canvas>
   <div class="subpanel" id="subPanel" aria-live="polite"><span class="who" id="subWho">Mr. Barkley:</span> <span id="subTyped"></span><span class="rest" id="subRest"></span></div>
@@ -2148,7 +2158,8 @@ const intro = (() => {
   let shots = INTRO.shots;
   let seqDone = null, seqBase = null;
   // A narration inside a day: same look as the intro, just a shorter lead-in from black.
-  const SEQ = { blackBefore: .4, startFade: 1.8, endFade: 1.8, blackAfter: .4 };
+  // (the end is short: after the last line the picture fades out quickly instead of a long black pause with only music)
+  const SEQ = { blackBefore: .4, startFade: 1.8, endFade: .8, blackAfter: .15 };
   const T = () => seqDone ? SEQ : C;
   const titleEl = document.getElementById('title');
   const root = document.getElementById('intro');
@@ -2266,8 +2277,26 @@ const intro = (() => {
   }
 
   let dpr = 1, W = 0, H = 0, area = { x: 0, y: 0, w: 0, h: 0 };
+  // Phones held upright: narrations play sideways, filling the whole screen (#intro.rot).
+  function isPhone() { return matchMedia('(pointer: coarse)').matches && Math.min(innerWidth, innerHeight) < 600; }
+  function upright() { return isPhone() && innerHeight > innerWidth; }
+  // Before a narration on an upright phone: "turn your phone" and a 3-second countdown, then it starts.
+  function turnFirst(go) {
+    if (!upright()) { go(); return; }
+    const el = document.getElementById('turnPrompt'), num = document.getElementById('turnCount');
+    let n = 3;
+    num.textContent = n;
+    el.hidden = false;
+    const iv = setInterval(() => {
+      if (--n > 0) { num.textContent = n; return; }
+      clearInterval(iv);
+      el.hidden = true;
+      go();
+    }, 1000);
+  }
   function measure() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
+    root.classList.toggle('rot', upright());
     W = root.clientWidth; H = root.clientHeight;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     if (W / H >= 1.2) {
@@ -2623,7 +2652,7 @@ const intro = (() => {
     };
     const a = audioContext();
     if (a && a.state === 'suspended') a.resume();
-    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, 3000))]).then(go);
+    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, 3000))]).then(() => turnFirst(go));
   }
   function endSeq() {
     running = false;
@@ -2656,7 +2685,7 @@ const intro = (() => {
     preload();
     const fade = document.getElementById('fadeBlack');
     fade.classList.add('on');
-    setTimeout(() => { titleEl.hidden = true; fade.classList.remove('on'); start(); }, 1500);
+    setTimeout(() => { titleEl.hidden = true; fade.classList.remove('on'); turnFirst(start); }, 1500);
   }
 
   function showCalendar() {
@@ -3004,6 +3033,9 @@ const vn = (() => {
   }
   // Narration lines can be spoken by anyone: a line like "Agnes: Egy mókus?" is typed in Agnes's voice (a character's
   // name or voice before the colon); the other lines use the step's voice, Mr. Barkley when none is set.
+  // Every character's typing voice is loaded at the first tap (and again when a scene starts), so nobody's first line is silent.
+  const preloadVoices = () => ASSETS.then(a => (a.voices || []).forEach(v => kit.voice(v)));
+  document.addEventListener('pointerdown', preloadVoices, { once: true, capture: true });
   let voiceKeys = [];
   ASSETS.then(a => { voiceKeys = a.voices || []; if (!Object.keys(chars).length) chars = Object.fromEntries(a.chars.map(c => [c.id, c])); });
   const normName = x => String(x).split('{name}').join(PLAYER_NAME).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s*\(.*\)\s*$/, '').trim();
@@ -3335,6 +3367,7 @@ const vn = (() => {
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
     if (list.some(s => s && s.type === 'klip')) loadCrash();
+    preloadVoices();
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     clearTimeout(cardFade); clearTimeout(cardTimer);
     resetNarr();
