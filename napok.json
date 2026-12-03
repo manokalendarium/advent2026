@@ -5935,6 +5935,992 @@
     "arrive": "14:00",
     "bubbles": [],
     "label": "Indulás Kakaóerdőbe"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_1_indulas_kakaoerdo_fele",
+    "move": "in",
+    "text": "Miután Agnes VÉGRE elkészült, elindultak kakaóerdő felé.",
+    "music": "zene_fahejvaros_foter"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_2_havas_kakaoerdo",
+    "move": "right",
+    "text": "Kakaóerdőt is ellepte a hó, a kakaófolyóból fagyos csokoládé lett.\nAz erdő lakosai pedig visszavonultak meleg otthonukba, amik a fákban rejtőztek.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_3_kakaoerdo_varos_telen",
+    "move": "in",
+    "text": "Kakaóerdő városa csendes volt, csendesebb a megszokottnál.\nAz üzletekre kakaó alakú lampionokat helyeztek,\na múzeum pedig ideiglenesen bezárt.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_4_kastely_bejarat",
+    "move": "right",
+    "text": "A hintó egyenesen Casimir tornyához ment, mielőtt besötétedett volna.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_5_kopogas_kapun",
+    "move": "in",
+    "text": "Miután kiszálltak, Agnes elkezdte püfölni a kaput a sodrófájával,\nnagyon jól tudta, hogy Casimir egy mukkot sem hall, ha csak simán kopog.\nErre viszont felfigyelt.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_6_casimir_fogad",
+    "move": "left",
+    "text": "Casimir nagy szeretettel fogadta őket, és rá se hederített arra, hogy késtek majdnem 3 órát.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_6b_dori_casimir_olel",
+    "move": "in",
+    "text": "Dóri pedig annyira megörült neki, hogy egyből a nyakába ugrott.",
+    "music": ""
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocsi! Rég láttalak!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugyan már, jó látni téged! Hogy vagy?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyszerűen!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész hamar ideértünk, nem?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az túlzás, de legalább ideértetek!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne nekem köszönd!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a helyzet?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Örülök, hogy te vagy az egyetlen Almás most a városomban"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hah!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viccet félretéve, jó látni."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden rendben otthon?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dumplingot érte egy kis baleset, ezért késtünk."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De az ápolók gondját viselik, már menne vissza dolgozni"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Örülök, hogy semmi komoly."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, 1-1 szobát rendeztünk be nektek, az emeleten találjátok őket."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Amennyiben szükségetek van valamire, szóljatok!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekem van egy kis dolgom most. De este szerintem sok mindenről kell beszéljünk"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Abban biztos vagyok, hős szerelmes."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Eheh, igen. Van mit mesélni."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj már alíg várom!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megvolt már?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi van? Ez normális, nem?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meg."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudtam!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó volt?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "wipe"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Okéééé, azt hiszem, hogy ideje felcuccolni!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "wipe"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Naaa, ne már, én hallani akarom."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudod, drámai volt..."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az egész olyan volt, mint egy tökéletesen megírt vers..."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Érzelmes, mint egy romantikus balla...."
+   },
+   {
+    "bg": "hatter/kakaoerdo_eloter",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "OKÉ, OKÉ! MEHETÜNK!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_8_dori_kicsomagol",
+    "move": "right",
+    "text": "Felmentek hát a szobájukba, hogy kicsomagoljanak,",
+    "music": "zene_kakaoerdo_erdo"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_9_agnes_kicsomagol",
+    "move": "left",
+    "text": "Agnes átöltözött az otthoni szettjébe, kényelmesebb volt, mint a téli.",
+    "music": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_10_folyoso_haman",
+    "move": "in",
+    "text": "A berendezkedés után pedig a folyosón találkoztak.",
+    "music": ""
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Remélem, hogy elégedettek vagytok a szállással."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igyekeztünk a legjobb szobákat kiválasztani nektek."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teljesen rendben van az enyém. Köszönöm."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ennek örülök."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "offended"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, az én szőnyegem foltos, szakadt."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De megteszi."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönjük a vendéglátást!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "agnes",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon sajnálom, szólok a többieknek, hogy cseréljék ki."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a program mára, Casimir?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, egy különleges vacsorával készültünk mára."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elhívtuk Miltont és Fredddie-t is, akik elfogadták a meghívásunkat."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Spike viszont nem szeretett volna az odújából kijönni, hideg van neki."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt tiszteletben tartottuk, és kellemes pihenést kívántunk neki."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az este folyamán pedig érkezik Cinabelle is, a gépével. Azzal megyünk tovább holnap Karamellandre, majd Sütőtökmezőre is, ha marad idő."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szuper! Nagyon várom!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fantasztikus lesz."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha nem bánjátok, akkor nekem most mennem kell készülni. Este 20:00-kor találkozunk lent, az ebédlőben."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ott tali!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kiváncsi vagyok, mitől lesz ez különleges."
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem csak attól, hogy összegyűlünk végre egy helyen!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_folyoso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "agnes",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm, valóban, jó gondolat."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "Dóri és Agnes elkezdtek készülődni az estére. A vacsora 20:00-kor kezdődik.",
+    "music": ""
    }
   ],
   "calls": [],
