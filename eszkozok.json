@@ -25,7 +25,9 @@
     "phonewait",
     "phonebored",
     "breathless",
-    "coffee"
+    "coffee",
+    "popcorn",
+    "phoneshock"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
@@ -236,7 +238,8 @@
     "shout",
     "phone",
     "phonelaugh",
-    "phoneworried"
+    "phoneworried",
+    "phoneshock"
    ],
    "voice": "caroline",
    "frame": "caroline"
@@ -296,7 +299,8 @@
     "shout",
     "phone",
     "phonelaugh",
-    "phoneworried"
+    "phoneworried",
+    "phoneshock"
    ],
    "voice": "teddy",
    "frame": "teddy"
