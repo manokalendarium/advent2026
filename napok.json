@@ -6975,7 +6975,7 @@
     "type": "narr",
     "img": "cut/n3_vacsora_5_almas_retes",
     "move": "in",
-    "text": "Agnes tiszteletére almás rétes",
+    "text": "Agnes tiszteletére Almás réters",
     "music": ""
    },
    {
@@ -9112,12 +9112,136 @@
     "voice": "milton"
    },
    {
-    "type": "narr",
-    "img": "hatter/kakaoerdo_etterem",
-    "move": "out",
-    "text": "Casimir: …Ki kér még egy kis kakaót?",
+    "bg": "hatter/kakaoerdo_etterem",
     "music": "",
-    "voice": "milton"
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "milton-mikulas",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, igen."
+   },
+   {
+    "bg": "hatter/kakaoerdo_etterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "milton-mikulas",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt... ezt most ugye nem mondod komolyan?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_etterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "milton-mikulas",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Basszus, ez most tényleg úgy tűnik, hogy lehetetlen."
+   },
+   {
+    "bg": "hatter/kakaoerdo_etterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "milton-mikulas",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, Teddy, hallottátok ti is?!"
+   },
+   {
+    "bg": "hatter/karamelland_tronterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha."
+   },
+   {
+    "bg": "hatter/karamelland_tronterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Baszki..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_utca",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_utca",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez kemény lesz..."
+   },
+   {
+    "bg": "hatter/kakaoerdo_etterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "milton-mikulas",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Srácok, nem tudom..."
    }
   ],
   "calls": [],
