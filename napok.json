@@ -5291,8 +5291,8 @@
   "travel": "together"
  },
  "nap03": {
-  "title": "",
-  "text": "",
+  "title": "Irány az erdő!",
+  "text": "Agnes és Dóri elindulnak Kakaóerdő felé, hogy összeszedjék Casimir herceget.",
   "steps": [
    {
     "bg": "hatter/almasvolgy_telikert",
@@ -5938,7 +5938,12 @@
    }
   ],
   "calls": [],
-  "incoming": []
+  "incoming": [],
+  "pic": {
+   "c": "casimir-teli",
+   "e": "pleased"
+  },
+  "travel": "together"
  },
  "utvonal": {
   "routes": {
