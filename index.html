@@ -2698,11 +2698,13 @@ const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', move
 let CHARS = {};
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); });
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
+// The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
+const porUrl = id => 'por/' + id + '.png' + (typeof CHARS !== 'undefined' && CHARS[id] ? '?n=' + CHARS[id].emotions.length : '');
 function paintPortrait(el, p) {
   const c = p && CHARS[p.c];
   if (!c) { el.style.backgroundImage = 'none'; return; }
   const n = c.emotions.length, i = Math.max(0, c.emotions.indexOf(p.e || 'neutral'));
-  el.style.backgroundImage = 'url("por/' + c.id + '.png")';
+  el.style.backgroundImage = 'url("' + porUrl(c.id) + '")';
   el.style.backgroundSize = (n * 100) + '% 100%';
   el.style.backgroundPosition = (n > 1 ? i / (n - 1) * 100 : 0) + '% 0';
 }
@@ -3346,7 +3348,7 @@ const vn = (() => {
       for (const s of Object.values(sides)) { s.key = ''; s.mood = null; s.fx = null; s.loop = 'lelegzik'; s.ox = s.oy = s.tilt = 0; s.sc = 1; s.el.classList.add('gone'); }
     }
     plate.textContent = ''; typedEl.textContent = ''; restEl.textContent = '';
-    list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = 'por/' + p.c + '.png'; }); if (s.bg) new Image().src = s.bg + '.png'; if (s.img) new Image().src = s.img + '.png'; });
+    list.forEach(s => { [s.left, s.right].forEach(p => { if (p && p.c) new Image().src = porUrl(p.c); }); if (s.bg) new Image().src = s.bg + '.png'; if (s.img) new Image().src = s.img + '.png'; });
     ASSETS.then(a => {
       chars = Object.fromEntries(a.chars.map(c => [c.id, c]));
       measure();
