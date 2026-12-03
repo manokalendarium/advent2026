@@ -98,6 +98,7 @@ for (const k of ['i01_lepcso', 'i02_tusarok', 'p00_mennyezet', 'c01_szek_reflekt
   'f01_fenysugar', 'f02_robbanas', 'f03_zuhanas', 'f04_lebeg', 'f05_gloria', 'f07_vihar_megall', 'o02_tron_ragyujt', 'o03_fust_kamera', 'o04_parazs'])
   SRC[k.slice(0, 3)] = KEEP13.includes(k) ? ['v4_' + k + '.png', 256, 144, 13] : ['v5_' + k + '.png', 256, 144, 25, 2];
 SRC.e02 = ['v4_e02_szarny.png', 256, 144, 25];   // dance break: one long shot, her cape becomes giant wings
+SRC.k09 = ['v5_k09_pecset.png', 256, 144, 13];   // "the empress has spoken": the seal
 const IMG = {}; for (const k in SRC) { const im = new Image(); im.src = SRC[k][0]; IMG[k] = im; }
 // cut-outs of Gwi-bi (transparent background) for the frames under the NO APPEAL / GWI-BI text: the text is drawn
 // over the shot, then she is drawn again on top from these, so the words sit behind her
@@ -221,7 +222,9 @@ const S = [
   [156.38, 157.26, 'k06', 8, 8, [1.1, 1.12], { freeze: 1 }],
   [157.26, 157.62, 'k06', 8, 12, [1.12, 1.18]],
   [157.62, 160.0, 'k07', 0, 12, [1.05, 1.15]],
-  [160.0, 162.14, 'k08', 0, 12, [1.0, 1.1]],
+  // "the empress has spoken": she slams her poppy seal into red wax on the decree (replaces the pipe shot, whose body melted)
+  [160.0, 160.31, 'k09', 0, 2, [1.0, 1.04]],
+  [160.31, 162.14, 'k09', 2, 12, [1.04, 1.14]],
   // ---- call and response: all of Poppy Vale
   [162.14, 163.64, 'q01', 0, 12, [1.0, 1.15, 0, 0, 0, 0, 0, .05]],
   [163.64, 165.36, 'q02', 0, 12, [1.2, 1.0, 0, 0, 0, 15]],
