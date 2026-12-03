@@ -8774,6 +8774,350 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Ezer örömmel."
+   },
+   {
+    "type": "narr",
+    "img": "hatter/kakaoerdo_etterem",
+    "move": "in",
+    "text": "Ez egy régi történet. És nem mindig szép.\nKezdjük az elején.",
+    "music": "zene_narr_tortenet",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_1_makvolgy",
+    "move": "right",
+    "text": "Réges-régen, amikor még a nagyszüleink nagyszülei sem éltek, Bejglibérc egyetlen birodalom volt.\nÚgy hívták: Mákvölgy.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_01_pipacs_ket_arca",
+    "move": "out",
+    "text": "Ameddig a szem ellátott, pipacs mindenütt. Nyáron vörös tenger, ősszel fekete mák.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_02_seedwell_kepcsarnok",
+    "move": "left",
+    "text": "Agnes: És mindez egyetlen családé volt?\nEgyetlen családé. A Seedwelleké. Nemzedékről nemzedékre.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_01_seedwell_birodalom",
+    "move": "in",
+    "text": "A fekete tornyos kastélyból uralkodtak.\nÖvék volt minden szem mák a völgyben. Minden mező, minden malom, minden zsák.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_03_regi_karacsony",
+    "move": "right",
+    "text": "És minden karácsony. Abban az időben a bejgli csak mákos lehetett. Más nem is létezett.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_02_malom_munkasok",
+    "move": "out",
+    "text": "A malmok éjjel-nappal őröltek. A munkások porban és fáradtan dolgoztak, más mákját őrölve, más karácsonyáért.\nKöztük élt egy szegény család. Nem volt nevük, csak a munkájuk.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_15_sutode_tesztagyuras",
+    "move": "left",
+    "text": "Egyesek a malmokban őröltek, mások a sütödékben gyúrták a tésztát.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_03_makus_dio",
+    "move": "in",
+    "text": "Egy este az egyik férfi hazafelé tartott a pipacsok között, amikor egy mókus szaladt elé.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_04_makus_kozel",
+    "move": "right",
+    "text": "Nem akármilyen mókus. Koromfekete bundájú mákus, fekete, mint maga a mák.\nA mancsában egyetlen diót tartott. És csak állt ott, és nézte őt. Perceken át.\nCasimir: Egy mókus, aki ajándékot hoz…",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_16_dio_elultetese",
+    "move": "out",
+    "text": "A férfi elvette a diót, és elültette a kunyhója melletti réten. Senki nem tudja, miért. Talán ő maga sem.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_04_diofa",
+    "move": "left",
+    "text": "Évek teltek el. A kis dióból hatalmas fa lett.\nAranyló lombja magasan a pipacsok fölé nőtt, és messziről is látszott.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_05_felneznek_a_fara",
+    "move": "in",
+    "text": "A völgy szegényei esténként megálltak, és felnéztek rá.\nAz volt az első dolog Mákvölgyben, ami nem a Seedwelleké volt.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_2_diofa",
+    "move": "right",
+    "text": "És ha valaki felülről nézte volna a völgyet… egy aranyszínű pontot látott volna a vörös tenger szélén.\nEgy kis reményt.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_06_kiserletezes",
+    "move": "out",
+    "text": "A család hónapokig kísérletezett a dióval. Törték, pirították, mézzel keverték.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_17_teszta_csempeszes",
+    "move": "left",
+    "text": "Akik a sütödékben dolgoztak, titokban hazacsempésztek egy-egy maréknyi tésztát.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_05_elso_bejgli",
+    "move": "in",
+    "text": "Egy éjjel, egy kis tábortűz mellett, összesodorták az első bejglit, amiben nem mák volt.\nA világ első diós bejglijét.\nDóri: És milyen volt?\nAzt mondják, a család egész éjjel nevetett.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_06_titkos_kostolo",
+    "move": "right",
+    "text": "Titokban megkóstoltatták a szomszédokkal. Aztán a szomszédok szomszédjaival.\nCsűrökben, lámpásfénynél. Mindig éjjel, mindig suttogva.\nÉs az emberek… mindig visszajöttek még egy szeletért.\nAgnes: Na, ezt a Seedwellek biztos nem nézték jó szemmel.\nNem. Egyáltalán nem.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_07_orok_ejjel",
+    "move": "out",
+    "text": "Egy éjjel megjöttek az őrök. Fekete-bordó páncélban, a kastély nevében.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_07_szamuzes",
+    "move": "left",
+    "text": "A családot száműzték. Mert diót csempésztek a karácsonyba.\nDe amikor elindultak, valami történt.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_08_faklyas_menet",
+    "move": "in",
+    "text": "Az emberek kijöttek a házaikból. Egy, tíz, száz.\nCinnabelle: Hadd találjam ki. Velük mentek.\n„Ha ők mennek, megyünk mi is.\" Így kiáltották.\nA Seedwelleket nem érdekelte. Mindenkit elküldtek, aki kiállt mellettük.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_08_vandorlas",
+    "move": "right",
+    "text": "Egész éjjel gyalogoltak. Kocsik, batyuk, álmos gyerekek.\nA család elöl ment, és a karjában vitte a diófa egyik csemetéjét.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_09_csemete_hajnal",
+    "move": "out",
+    "text": "A völgy szélén egy szeles, üres dombra értek. Ott álltak meg, és ott elültették a csemetét.\nOtt a család nevet is választott magának: Crackwell.\nCasimir: Crackwell… mint Seedwell?\nPontosan. Hogy mindenki tudja: annyit érnek, mint akik elüldözték őket.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_09_diodomb_no",
+    "move": "left",
+    "text": "A dombon falu lett, a faluból város.\nMinden száműzöttet befogadtak, akit Mákvölgy kitaszított. Mindenkinek jutott ágy, kenyér és egy szelet bejgli.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_18_diodomb_unnep",
+    "move": "in",
+    "text": "Így született meg Diódomb. Ahol, azt mondják, mindenki egyenlő, és mindenki boldog.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_3_diodomb_no",
+    "move": "right",
+    "text": "És Diódomb nőtt. Évről évre, nemzedékről nemzedékre.\nDiófaerdők nőttek ott, ahol régen pipacs virágzott.\nMákvölgy pedig nézte, ahogy a saját földjén kinő valami, ami nem az övé.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_4_haboru",
+    "move": "out",
+    "text": "Ebből háború lett. Hosszú, keserű háború, évtizedekig.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_10_haboru_kozel",
+    "move": "left",
+    "text": "Égtek a mákmezők, kidőltek a diófák. Mindkét oldalon sírtak az anyák.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_19_kimerult_katonak",
+    "move": "in",
+    "text": "Dóri: És ki nyert?\nSenki. Egyszer csak mindenki elfáradt.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_11_falepites",
+    "move": "right",
+    "text": "A háború végén mindkét oldal falat kezdett építeni. Egymásnak háttal.\nKőről kőre, amíg a két fal össze nem ért.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_5_fal",
+    "move": "out",
+    "text": "És ketté nem vágta a völgyet. Azóta így van. Vörös az egyik oldalon, arany a másikon.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_10_a_fal",
+    "move": "left",
+    "text": "Hatalmas fal. Magasabb a fáknál, hosszabb, mint ameddig a szem ellát.\nNincs rajta kapu. Nincs rajta ablak.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_tort_11_viszaly",
+    "move": "in",
+    "text": "A háború már rég véget ért, de a gyűlölet megmaradt.\nMákvölgy és Diódomb a mai napig nem tárgyal egymással.\nMr. Barkleynak elküldik a bejglijüket, de vele is csak a diplomatáik beszélnek. Az uralkodók soha.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "hatter/kakaoerdo_etterem",
+    "move": "right",
+    "text": "Dóri: És mi most pont oda megyünk, hogy együtt süssenek egy bejglit…\nPontosan. Sok sikert.\nÉs hogy ki ül ma Mákvölgy trónján… Cinnabelle, a legendát te hallottad. Mondd el nekik.\nCinnabelle: Rendben.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_12_koronazas_vihar",
+    "move": "out",
+    "text": "Cinnabelle: Azt mondják, a koronázása napján hatalmas vihar csapott le a völgyre. Villámok, jégeső, a tömeg menekült.\nCinnabelle: Ő nem ment be. Kiállt a kastély lépcsőjére a szakadó esőbe, és ott, egyedül tette fel a fejére a koronát.\nCinnabelle: Aztán rágyújtott a pipájára… és a vihar elcsendesedett.\nAgnes: Na, ez kicsit ijesztő.\nCinnabelle: Én csak ennyit tudok. Milton, te ismered a többit.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_02_seedwell_kepcsarnok",
+    "move": "left",
+    "text": "Gwi-bi Seedwell. A Seedwelleket mindig is a szigorukról és a kemény nevelésükről ismerték.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_20_gyerekek_elfutnak",
+    "move": "in",
+    "text": "Gyerekként senki nem mert hozzá szólni. Nem voltak barátai, senki nem mert vele játszani.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_13_magany_nightmare",
+    "move": "right",
+    "text": "A gyerekkorát tanulással töltötte. Nyelvekkel, tudással.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_21_nightmare_vedelmez",
+    "move": "out",
+    "text": "Csak egyvalaki volt mindig mellette: Nightmare. Egy fekete árny, vérvörös szemekkel.\nGyerekkora óta védelmezi. Ma ő az első számú embere, a jobbkeze.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_mese_14_tron_sziluett",
+    "move": "left",
+    "text": "Ma Gwi-bi a leghatalmasabb Seedwell, akit a völgy valaha látott. És a legjobban rettegett is.\nEgész nap mákteát iszik. Az ópiumpipáját sosem hagyja el, állandóan nála van.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_terkep_5_fal",
+    "move": "in",
+    "text": "Diódombot szánalmasnak tartja. Lisztföldével nem foglalkozik. Nincs rá szüksége.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n3_poszter_gwibi_doyun",
+    "move": "right",
+    "text": "A fal másik oldalán pedig ott van Do-yun Crackwell, Diódomb ifjú császára.\nKét uralkodó. Egy fal. És évszázadnyi gyűlölet.\nHozzájuk mentek.",
+    "music": "",
+    "voice": "milton"
+   },
+   {
+    "type": "narr",
+    "img": "hatter/kakaoerdo_etterem",
+    "move": "out",
+    "text": "Casimir: …Ki kér még egy kis kakaót?",
+    "music": "",
+    "voice": "milton"
    }
   ],
   "calls": [],
