@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>No Appeal klip</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=Anton&family=Noto+Sans+KR:wght@700&display=swap">
+<style>
+/* One dark look on purpose: a screening room for the clip. Stage first, controls under it. */
+:root {
+  --ink: #0a0607; --panel: #170e11; --line: #3d1d26; --text: #f2e6e8; --muted: #a8919a; --blood: #d02a45;
+  --pixel: "Pixelify Sans", "Noto Sans KR", "Courier New", monospace;
+  color-scheme: dark;
+}
+html, body { background: var(--ink); color: var(--text); }
+body { font-family: var(--pixel); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 16px 28px; }
+.wrap { max-width: 1000px; margin: 0 auto; display: grid; gap: 12px; }
+h1 { margin: 0; font-size: clamp(20px, 3.4vw, 28px); font-weight: 700; }
+h1 span { color: var(--blood); }
+.stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.lyr { position: absolute; left: 0; right: 0; bottom: 2.2%; text-align: center; font-weight: 700; font-size: clamp(12px, 2.6vw, 24px); padding: 0 6%;
+  color: #fff; text-shadow: 0 0 2px #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+.play { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); border: 0; cursor: pointer; color: var(--text); font-family: var(--pixel); font-size: clamp(18px, 4vw, 34px); }
+.play span { border: 2px solid var(--blood); padding: 12px 26px; background: rgba(20,6,10,.8); }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+button.b { font-family: var(--pixel); font-size: 16px; color: var(--text); background: var(--panel); border: 1px solid var(--line); padding: 7px 14px; cursor: pointer; }
+button.b:hover { border-color: var(--blood); }
+button:focus-visible { outline: 2px solid var(--blood); outline-offset: 2px; }
+.time { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.note { color: var(--muted); font-size: 14px; line-height: 1.55; max-width: 70ch; margin: 0; }
+
+/* In the game (?jatek): only the picture, full screen, letterboxed in black; it starts by itself and tells the game when it ends. */
+body.jatek { padding: 0; margin: 0; height: 100vh; height: 100dvh; overflow: hidden; background: #000; }
+.jatek .wrap { max-width: none; height: 100%; display: grid; place-items: center; }
+.jatek h1, .jatek .bar, .jatek .note { display: none; }
+.jatek .stage { width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); border: 0; }
+</style>
+
+<div class="wrap">
+  <h1>No Appeal <span>·</span> teljes klip</h1>
+  <div class="stage">
+    <canvas id="c" width="1152" height="648"></canvas>
+    <div class="lyr" id="lyr"></div>
+    <button class="play" id="play" type="button"><span>▶ Lejátszás</span></button>
+  </div>
+  <div class="bar">
+    <button class="b" id="pp" type="button">Szünet</button>
+    <button class="b" id="re" type="button">Elölről</button>
+    <button class="b" id="vs" type="button">2. versszak</button>
+    <button class="b" id="drop" type="button">2. refrén</button>
+    <button class="b" id="chant" type="button">Kérdezz-felelek</button>
+    <button class="b" id="bridge" type="button">Híd</button>
+    <button class="b" id="fin" type="button">Finálé</button>
+    <button class="b" id="out" type="button">Befejezés</button>
+    <span class="time" id="tm">0:00.0</span>
+  </div>
+  <p class="note">A teljes dal, 4:19. Minden sornak saját animációja van, ami egyszer fut le. Ahogy halad a dal, úgy nő a tét: a kastélytól a völgyön és az autókon át a mákviharig.</p>
+</div>
+
+<script>
+const W = 384, H = 216, BPM = 122, FIRST = 0.39, BEAT = 60 / BPM, DANCE_FPS = 12 / (2 * BEAT);
+const c = document.getElementById('c'), x = c.getContext('2d'); x.imageSmoothingEnabled = false;
+// the canvas is 3x the 384x216 scene: pixel art is drawn with nearest scaling, so it stays crisp, and text comes out smooth
+const SC = 3;
+const off = document.createElement('canvas'); off.width = W * SC; off.height = H * SC; const ox = off.getContext('2d');
+const audio = new Audio('zene_teljes.mp3'); audio.preload = 'auto';
+
+// the full song: clip time is song time
+const songT = T => T;
+// how hard the clip hits: 0 calm, 1 first chorus, up to 2.2 in the final chorus
+// beat effects vary by section instead of stacking up:
+// [from, to, zoom punch amount, punch every N beats, ghost alpha, ghost every N beats]
+const FXS = [[71.2, 102.15, .035, 1, .26, 1],      // chorus 1 + first chant: the look that worked
+  [144, 162.14, .03, 4, 0, 1],                        // chorus 2: one punch a bar, plus a red pulse
+  [162.14, 177.98, 0, 1, .22, 2],                     // call and response: ghost only, every other beat
+  [207.76, 227.44, .02, 4, 0, 1],                     // final chorus: a light leak sweeps across, gentle bar punch
+  [227.44, 237.4, .03, 2, .2, 2]];                    // final NO APPEAL
+const fxAt = T => FXS.find(f => T >= f[0] && T < f[1]);
+const beatPh = (T, n) => ((beatF(T) / n) % 1 + 1) % 1;
+const LV = T => T < 71.2 ? 0 : T < 102.15 ? 1 : T < 144 ? .6 : T < 177.98 ? 1.4 : T < 197.3 ? 0 : T < 207.76 ? 1.6 : T < 239.2 ? 2.2 : 0;
+const beatF = T => (songT(T) - FIRST) / BEAT;
+
+// ---------- assets: [file, frame w, frame h, frames]
+const SRC = { terem: ['terem.png', 528, 224, 1], dori: ['dori.png', 128, 176, 1], cinna: ['cinna.png', 128, 176, 1], palast: ['palast.png', 256, 144, 1],
+  al: ['al.png', 256, 144, 13], szin: ['szin.png', 256, 144, 13], foly: ['foly.png', 256, 144, 13] };
+for (const k of ['s01', 's03', 's04', 's05', 's06', 'tea', 's08', 'fel', 's10', 's11', 's12', 's13', 'mut', 's15', 's16', 's17', 's18', 's20', 's21', 's22', 's23', 'sA', 's24', 's25', 'sS1', 'sS2'])
+  SRC[k] = ['v3_' + k + '.png', 256, 144, ['s03', 's18', 'sS1', 'sS2'].includes(k) ? 13 : k === 's01' ? 27 : 25];
+// new shots for the full clip: still + 24 animated frames (two chained animations), so they play twice as smooth.
+// The timeline keeps the old 0-12 frame numbers; the 5th SRC field doubles them. These four keep their 13-frame take
+// because the continuation broke (ember relit, dress changed color, glitches):
+const KEEP13 = ['o04_parazs', 'p04_szikla', 'v03_auto', 'v08_tukorterem'];
+const fmul = k => SRC[k][4] || 1;
+for (const k of ['i01_lepcso', 'i02_tusarok', 'p00_mennyezet', 'c01_szek_reflektor', 'c02_kacsint', 'c03_terasz_hatul', 'c04_terasz_fust',
+  'v01_malmok', 'v02_zsakok', 'v03_auto', 'v04_nightmare_auto', 'v05_drift', 'v06_dio', 'v07_kandallo', 'v08_tukorterem', 'v09_marvany', 'v10_sakk', 'v11_macska',
+  'p01_revolver', 'p02_folyoso', 'p03_kad', 'p04_szikla', 'k01_hovihar', 'k02_udvar', 'k03_tukor_csok', 'k04_torony', 'k05_makrengeteg', 'k06_balterem', 'k07_orok', 'k08_pipa_szikra',
+  'q01_faklya_korona', 'q02_hold_torony', 'q03_lampasok', 'q04_szerzodes', 'q05_diotoro', 'q06_mutat_nevet', 'b01_kamera', 'd01_pipacs_formacio',
+  'f01_fenysugar', 'f02_robbanas', 'f03_zuhanas', 'f04_lebeg', 'f05_gloria', 'f07_vihar_megall', 'o02_tron_ragyujt', 'o03_fust_kamera', 'o04_parazs'])
+  SRC[k.slice(0, 3)] = KEEP13.includes(k) ? ['v4_' + k + '.png', 256, 144, 13] : ['v5_' + k + '.png', 256, 144, 25, 2];
+SRC.e02 = ['v4_e02_szarny.png', 256, 144, 25];   // dance break: one long shot, her cape becomes giant wings
+const IMG = {}; for (const k in SRC) { const im = new Image(); im.src = SRC[k][0]; IMG[k] = im; }
+// cut-outs of Gwi-bi (transparent background) for the frames under the NO APPEAL / GWI-BI text: the text is drawn
+// over the shot, then she is drawn again on top from these, so the words sit behind her
+const CUTFILES = ['v5_c01_szek_reflektor.png', 'v3_s13.png', 'v3_sA.png', 'v3_s11.png', 'v3_s22.png', 'v3_s05.png', 'v5_c02_kacsint.png', 'v3_s23.png', 'v3_s04.png',
+  'v5_c03_terasz_hatul.png', 'v5_c04_terasz_fust.png', 'v5_v01_malmok.png', 'v5_q01_faklya_korona.png', 'v5_q02_hold_torony.png', 'v5_q03_lampasok.png', 'v4_e02_szarny.png',
+  'v5_k02_udvar.png', 'v4_v08_tukorterem.png', 'v5_q04_szerzodes.png', 'v5_q06_mutat_nevet.png', 'v5_v05_drift.png', 'v5_q05_diotoro.png', 'v4_p04_szikla.png', 'v5_f05_gloria.png', 'v5_k06_balterem.png', 'v5_f02_robbanas.png', 'v3_sS1.png'];
+const CUT = {}; for (const k in SRC) if (CUTFILES.includes(SRC[k][0])) { const im = new Image(); im.src = 'cut_' + SRC[k][0]; CUT[k] = im; }
+let FG = false;   // true while redrawing only the cut-out foreground
+
+function raw(k, i, dx, dy, s, flip = false, alpha = 1) {
+  const [, fw, fh, n] = SRC[k]; const im = FG ? CUT[k] : IMG[k]; if (!im || !im.complete || !im.naturalWidth) return;
+  i = Math.max(0, Math.min(n - 1, i | 0)); x.save(); x.globalAlpha *= alpha; x.translate(dx, dy);
+  if (flip) { x.translate(fw * s, 0); x.scale(-1, 1); }
+  x.drawImage(im, i * fw, 0, fw, fh, 0, 0, fw * s, fh * s); x.restore();
+}
+function full(k, f, flip = false) { // a 16:9 shot filling the frame; fractional f cross-fades between frames when played slowly
+  const s = W / 256, i = Math.floor(f), a = f - i; raw(k, i, 0, 0, s, flip);
+  if (a > .05 && i + 1 < SRC[k][3]) raw(k, i + 1, 0, 0, s, flip, a);
+}
+const ease = k => k <= 0 ? 0 : k >= 1 ? 1 : k * k * (3 - 2 * k);
+const lerp = (a, b, k) => a + (b - a) * k;
+function eyeGlow(eyes, T) { if (FG) return; // glowing eyes with light streaking out sideways (eye coords in strip pixels)
+  const s = W / 256, a = .75 + .25 * Math.sin(T * 9);
+  for (const [ex, ey, dir] of eyes) { const px = ex * s, py = ey * s; glow(px, py, 9, '255,30,40', a);
+    const g = x.createLinearGradient(px, 0, px + dir * 70, 0); g.addColorStop(0, `rgba(255,40,50,${.8 * a})`); g.addColorStop(1, 'rgba(255,40,50,0)');
+    x.globalCompositeOperation = 'lighter'; x.fillStyle = g; x.fillRect(Math.min(px, px + dir * 70), py - 1, 70, 2); x.globalCompositeOperation = 'source-over'; } }
+function cam(k, z0, z1, x0 = 0, x1 = 0, y0 = 0, y1 = 0, r0 = 0, r1 = 0) { const e = ease(k); x.translate(W / 2 + lerp(x0, x1, e), H / 2 + lerp(y0, y1, e)); x.rotate(lerp(r0, r1, e)); const z = lerp(z0, z1, e); x.scale(z, z); x.translate(-W / 2, -H / 2); }
+function dark(a) { if (FG) return; x.fillStyle = `rgba(0,0,0,${a})`; x.fillRect(-W, -H, W * 3, H * 3); }
+function glow(gx, gy, r, rgb, a) { if (FG) return; const g = x.createRadialGradient(gx, gy, 0, gx, gy, r); g.addColorStop(0, `rgba(${rgb},${a})`); g.addColorStop(1, `rgba(${rgb},0)`); x.globalCompositeOperation = 'lighter'; x.fillStyle = g; x.fillRect(gx - r, gy - r, r * 2, r * 2); x.globalCompositeOperation = 'source-over'; }
+
+// ---------- particles
+const P = [];
+function emit(kind, n, ax, ay, o = {}) { for (let i = 0; i < n; i++) P.push({ kind, x: ax + (Math.random() - .5) * (o.sx || 0), y: ay + (Math.random() - .5) * (o.sy || 0), vx: (o.vx || 0) + (Math.random() - .5) * 12, vy: (o.vy || 0) + (Math.random() - .5) * 12, life: 0, max: o.max || 2, r: o.r || 2 }); }
+function stepP(dt) { for (let i = P.length - 1; i >= 0; i--) { const p = P[i]; p.life += dt; if (p.life > p.max) { P.splice(i, 1); continue; } p.x += p.vx * dt; p.y += p.vy * dt; if (p.kind === 'petal') p.x += Math.sin(p.life * 4 + p.r) * 14 * dt; } }
+function drawP() { for (const p of P) { const k = p.life / p.max;
+  if (p.kind === 'petal') { x.fillStyle = `rgba(210,30,55,${1 - k * .5})`; x.fillRect(p.x | 0, p.y | 0, 3, 2); }
+  else if (p.kind === 'glint') { const a = (1 - k) * (.5 + .5 * Math.sin(p.life * 20 + p.r)); x.fillStyle = `rgba(255,240,200,${a})`; x.fillRect(p.x | 0, p.y | 0, 1, 1); x.fillRect((p.x | 0) - 1, p.y | 0, 3, 1); x.fillRect(p.x | 0, (p.y | 0) - 1, 1, 3); }
+  else { x.fillStyle = `rgba(255,${130 + 100 * (1 - k) | 0},60,${1 - k})`; x.fillRect(p.x | 0, p.y | 0, 2, 2); } } }
+
+// ---------- the timeline: one shot per line, every animation plays once
+// [start, end, strip, firstFrame, lastFrame, camera [z0,z1,x0,x1,y0,y1,r0,r1], options]
+// options.beat: play at dance speed (12 frames = 2 beats) instead of stretching to the line
+const S = [
+  [2.4, 6.6, 's01', 0, 10, [1.0, 1.12]],
+  [6.6, 10.8, 's01', 10, 26, [1.12, 1.2, 0, -8]],
+  [10.8, 13.6, 's03', 0, 12, [1.0, 1.1, 6, 0]],
+  // she rises and walks down the stairs, torches catch fire behind her
+  [13.6, 17.5, 'i01', 0, 12, [1.0, 1.4, 0, 0, 0, 14]],
+  [17.5, 20.0, 'i02', 0, 12, [1.08, 1.0]],
+  [22.0, 25.4, 's06', 0, 24, [1.0, 1.1]],
+  [25.4, 28.0, 'tea', 0, 24, [1.1, 1.2, -12, 10]],
+  [28.0, 29.4, 's08', 0, 12, [1.0, 1.08]],
+  [29.4, 33.2, 'fel', 0, 24, [1.05, 1.3, 0, 0, 0, 0, -.05, .04]],
+  [33.2, 37.2, 's10', 0, 24, [1.2, 1.0, 0, 0, -10, 6]],
+  [37.2, 39.17, 's11', 0, 24, [1.0, 1.06], { beat: 1 }],
+  [39.17, 40.3, 's08', 12, 24, [1.06, 1.0]],
+  [40.3, 43.2, 's12', 0, 12, [1.0, 1.12]],
+  [43.2, 44.4, 's12', 12, 24, [1.12, 1.16]],
+  [44.4, 46.37, 's13', 0, 24, [1.08, 1.0], { beat: 1 }],
+  [46.37, 48.2, 'foly', 0, 12, [1.0, 1.4, 0, 0, 6, -8]],
+  [49.4, 52.4, 'mut', 0, 24, [1.1, 1.2, 0, 0, 0, 0, -.07, -.04]],
+  [52.4, 56.4, 's15', 0, 12, [1.0, 1.12]],
+  [56.4, 59.9, 's16', 0, 24, [1.15, 1.0, 10, 0]],
+  [59.9, 62.5, 'p00', 0, 12, [1.5, 1.65, 0, 0, -8, -14], { bright: 1.6 }],   // walking on the ceiling, candles bow and die
+  [62.5, 64.5, 's18', 0, 12, [1.0, 1.12]],
+  [64.5, 69.6, 's20', 0, 24, [1.0, 1.25]],
+  [69.6, 71.2, 's21', 0, 24, [1.25, 1.05, 0, 0, 12, 0]],
+  [71.2, 72.18, 'szin', 0, 12, [1.25, 1.05], { beat: 1 }],
+  [72.18, 73.17, 'al', 0, 12, [1.4, 1.15, 0, 0, 30, 0], { beat: 1 }],
+  [73.17, 75.14, 's22', 0, 24, [1.0, 1.06], { beat: 1 }],
+  [75.14, 77.1, 's23', 0, 24, [1.08, 1.0], { beat: 1 }],
+  [77.1, 79.07, 'sA', 0, 24, [1.0, 1.08], { beat: 1 }],
+  [79.07, 80.05, 's05', 12, 24, [1.05, 1.0], { beat: 1 }],
+  [80.05, 81.6, 's24', 0, 11, [1.0, 1.08]],
+  [81.6, 82.4, 's24', 11, 11, [1.08, 1.1], { freeze: 1 }],
+  [82.4, 82.9, 's24', 11, 24, [1.1, 1.18]],
+  [82.9, 84.7, 's25', 0, 12, [1.1, 1.0, 0, 0, 0, 0, .05, 0]],
+  [84.7, 86.4, 's03', 6, 12, [1.12, 1.0]],
+  // ---- first NO APPEAL chant (gaps between these are beat-cut dance montage)
+  [86.45, 88.4, 'c01', 0, 6, [1.0, 1.15]],
+  [90.4, 92.4, 'c02', 0, 12, [1.12, 1.0]],
+  [94.9, 97.0, 's04', 12, 24, [1.0, 1.2]],
+  [97.0, 99.5, 'c03', 0, 12, [1.0, 1.12, 0, 0, 0, 6]],
+  [99.5, 102.15, 'c04', 0, 12, [1.0, 1.1]],
+  // ---- verse 2: the world opens up, speed
+  [102.15, 104.4, 'v01', 0, 12, [1.0, 1.15, 0, 0, 8, -4]],
+  [104.4, 106.3, 'v02', 0, 12, [1.15, 1.0]],
+  [106.3, 108.3, 'v03', 0, 11, [1.1, 1.2, 0, 0, 0, 0, -.06, -.03]],
+  [108.3, 110.3, 'v04', 0, 12, [1.0, 1.12]],
+  // "Matte black paint and a burgundy seat": quick detail cuts
+  [110.3, 110.8, 'v03', 3, 5, [2.2, 2.4, 40, 30, -30, -30]],
+  [110.8, 111.3, 'v04', 4, 6, [2.0, 2.2, 120, 110, 20, 20]],
+  [111.3, 111.8, 'v05', 0, 2, [1.9, 2.1, -40, -30, -60, -60]],
+  [111.8, 112.3, 'v03', 8, 10, [2.3, 2.1, -40, -30, 10, 10]],
+  [112.3, 114.2, 'v05', 0, 12, [1.0, 1.08, 0, -10]],
+  [114.2, 118.0, 'v06', 0, 12, [1.0, 1.18, 0, -10]],
+  [118.0, 119.82, 'v07', 0, 12, [1.1, 1.0]],
+  [119.82, 122.06, 'v08', 0, 12, [1.0, 1.3]],
+  [122.06, 123.74, 'v09', 0, 12, [1.4, 1.2, 0, 0, 0, 0, .1, .02]],
+  [123.74, 127.14, 'v10', 0, 12, [1.0, 1.1]],
+  [127.14, 129.34, 'v11', 0, 12, [1.6, 1.45, 0, 0, 75, 65]],
+  // ---- pre-chorus 2
+  [129.34, 132.7, 'p01', 0, 10, [1.0, 1.12]],   // the end of the take has a stray smoke squiggle, so it stops at 20 of 24
+  [132.7, 132.98, 'p01', 10, 10, [1.12, 1.14]],
+  [132.98, 137.96, 'p02', 0, 12, [1.0, 1.15, 0, 20]],
+  [137.96, 140.12, 'p03', 0, 12, [1.15, 1.0]],
+  [140.12, 142.3, 'p04', 0, 12, [1.0, 1.12]],
+  // ---- chorus 2: bigger than the first
+  // on the four hard drum hits under "DARK" (on the beats 2:24.0, 2:24.49, 2:24.98, 2:25.47; the chorus opens on the eyes): split-second close-ups of her eyes,
+  // each a little closer and a little more open, fully open on the fourth; back to the blizzard in between
+  [144.0, 144.24, 's20', 4, 5, [1.3, 1.35]],     // eyes closed
+  [144.49, 144.73, 's20', 8, 9, [1.45, 1.5]],     // half open
+  [144.98, 145.24, 's20', 12, 14, [1.6, 1.7]],    // opening, red creeping in
+  [145.47, 145.8, 's20', 20, 24, [1.8, 1.95]],   // wide open, glowing red
+  [144.0, 146.0, 'k01', 0, 12, [1.2, 1.0]],
+  [146.0, 148.72, 'k02', 0, 12, [1.0, 1.12, 0, 0, 10, -6]],
+  [148.72, 151.0, 'k03', 0, 12, [1.0, 1.1]],
+  [151.0, 153.0, 'k04', 0, 12, [1.0, 1.25, 0, 0, 0, 0, 0, .12], { bright: 1.35 }],
+  [153.0, 154.42, 'k05', 0, 12, [1.35, 1.0]],
+  [154.42, 156.38, 'k06', 0, 8, [1.0, 1.1]],
+  [156.38, 157.26, 'k06', 8, 8, [1.1, 1.12], { freeze: 1 }],
+  [157.26, 157.62, 'k06', 8, 12, [1.12, 1.18]],
+  [157.62, 160.0, 'k07', 0, 12, [1.05, 1.15]],
+  [160.0, 162.14, 'k08', 0, 12, [1.0, 1.1]],
+  // ---- call and response: all of Poppy Vale
+  [162.14, 163.64, 'q01', 0, 12, [1.0, 1.15, 0, 0, 0, 0, 0, .05]],
+  [163.64, 165.36, 'q02', 0, 12, [1.2, 1.0, 0, 0, 0, 15]],
+  [165.36, 169.22, 'q03', 0, 12, [1.0, 1.15]],
+  [169.22, 171.0, 'q04', 0, 12, [1.0, 1.08]],
+  [171.0, 173.08, 'q05', 0, 12, [1.0, 1.1], { eyes: [[118, 50, -1], [137, 50, 1]] }],   // her red eyes bleed light left and right
+  [173.08, 175.5, 'q06', 0, 12, [1.0, 1.12, 0, 0, 0, 0, -.05, .03]],
+  // ---- bridge
+  [189.54, 190.8, 'b01', 0, 12, [1.0, 1.25]],
+  [190.8, 194.2, 's20', 24, 10, [1.25, 1.45]],
+  // "THIS is how you fucking…": close on her on the hilltop in the dark; on "SHINE" (195.48) she throws the seeds
+  [194.2, 195.48, 'sS1', 0, 0, [2.2, 2.6, 0, 0, 100, 125], { dark: .55 }],
+  [195.48, 196.3, 'sS1', 0, 12, [1.0, 1.06]],
+  [196.3, 198.3, 'sS2', 0, 12, [1.0, 1.7]],
+  // ---- dance break
+  [198.3, 200.75, 'd01', 0, 12, [1.0, 1.25, 0, 0, 0, 0, 0, .25]],
+  // held through to the final chorus: one continuous shot. Extreme close-up on her face, the hall ignites behind her,
+  // the crowd kneels, and the camera pulls back until her giant wings fill the frame
+  [200.75, 207.76, 'e02', 0, 24, [2.3, 1.0, 0, 0, 76, 0]],
+  // ---- final chorus: the peak
+  [207.76, 210.84, 'f01', 0, 12, [1.5, 1.05]],
+  [210.84, 213.4, 'f02', 0, 12, [1.0, 1.15]],
+  [213.4, 216.98, 'f03', 0, 12, [1.0, 1.2, 0, 0, 0, 0, -.1, .05]],
+  [216.98, 220.32, 'f04', 0, 12, [1.0, 1.15, 0, 0, 10, -10]],
+  [220.32, 223.48, 'f05', 0, 12, [1.6, 1.0]],
+  [223.48, 225.56, 'c03', 6, 12, [1.0, 1.12]],
+  [225.56, 227.44, 'f07', 0, 12, [1.0, 1.06]],
+  [237.4, 239.2, 's04', 12, 24, [1.0, 1.25], { fadeOut: .9 }],
+  // ---- outro
+  [239.2, 242.08, 's06', 0, 7, [1.0, 1.08]],
+  [242.08, 247.18, 'o02', 0, 12, [1.0, 1.12]],
+  [247.18, 251.4, 'o03', 0, 12, [1.0, 1.15], { fadeOut: .7 }],
+  [251.4, 256.0, 'o04', 0, 12, [1.0, 1.1], { fadeOut: 1 }],
+];
+function shotFrame(s, T) { const [t0, t1, k, a0, a1, , o = {}] = s, lt = T - t0, f0 = a0 * fmul(k), f1 = a1 * fmul(k);
+  if (o.beat) return Math.min(f1, f0 + lt * DANCE_FPS);
+  const f = lerp(f0, f1, Math.min(1, lt / (t1 - t0))); const fps = Math.abs(f1 - f0) / (t1 - t0);
+  return fps < 7 ? f : Math.floor(f); }   // slow shots blend between frames, fast ones snap
+
+// special scenes in code
+// a beat-cut montage: a new cut every `every` beats, alternating mirror and face crop; dance takes start on fresh frames
+const DANCE = [['s22', 0], ['s11', 0], ['sA', 0], ['s13', 0], ['s23', 0], ['s05', 0]];
+const MIX2 = [['s22', 0], ['q06', 6], ['s11', 0], ['q05', 6], ['sA', 0], ['k02', 4]];
+const DBRK = [['s22', 0], ['k02', 4], ['sA', 0], ['f04', 4], ['s13', 0], ['p04', 4], ['s23', 0], ['v01', 6], ['s05', 0], ['k01', 6]];
+const BEST = [['k02', 2], ['q05', 6], ['v05', 3], ['f02', 2], ['s22', 0], ['v08', 6], ['p04', 4], ['k03', 8], ['sS1', 6], ['s25', 4],
+  ['c01', 4], ['f05', 4], ['q02', 6], ['s05', 0], ['f04', 6], ['v01', 6], ['k06', 2], ['s23', 0]];
+function mont(T, t0, pool, every, salt = 0) {
+  const rel = (beatF(T) - beatF(t0)) / every, n = Math.floor(rel) + salt, ph = rel - Math.floor(rel);
+  const L = pool.length, st = L % 5 ? 5 : 3;   // the step must share no factor with the pool size, or only a few shots repeat
+  let [k, f0] = pool[((n * st) % L + L) % L]; const dance = SRC[k][3] === 25 && !SRC[k][4];
+  if (dance) f0 = (f0 + Math.floor(n / pool.length) * 6) % 13;
+  const crop = n % 3 === 2, flip = dance && n % 2 === 1;
+  x.save(); if (crop) { x.translate(W / 2, H * .3); x.scale(1.45, 1.45); x.translate(-W / 2, -H * .3); }
+  cam(ph, 1.08, 1.0, (n % 3 - 1) * 6, 0, 0, 0, flip ? .03 : -.03, 0);
+  full(k, dance ? f0 + Math.min(12, ph * every * BEAT * DANCE_FPS) : Math.min(12, f0 + ph * 6) * fmul(k), flip); x.restore();
+  if (ph < .12 && n % 2 === 0 && !FG) { x.fillStyle = `rgba(255,255,255,${.14 * (1 - ph / .12)})`; x.fillRect(0, 0, W, H); }
+}
+// final NO APPEAL: the best moments, cutting faster and faster
+function finalMont(T) {
+  const secs = [[227.44, 231.58, 2], [231.58, 237.4, 1]];
+  const i = secs.findIndex(s => T < s[1]), [t0, , ev] = secs[i < 0 ? 2 : i]; mont(T, t0, BEST, ev, i * 7);
+}
+function vnScene() { // the "old game": a still visual-novel screen
+  const s = H / 224; raw('terem', 0, -70, 0, s); dark(.35);
+  raw('dori', 0, 40, H - 176, 1); raw('cinna', 0, W - 168, H - 176, 1);
+  x.fillStyle = 'rgba(250,246,240,.95)'; x.fillRect(20, H - 62, W - 40, 44); x.strokeStyle = '#7a5a40'; x.lineWidth = 2; x.strokeRect(20, H - 62, W - 40, 44);
+  x.fillStyle = '#5a3a28'; x.font = '700 9px "Pixelify Sans", monospace'; x.textAlign = 'left'; x.fillText('Cinnabelle', 30, H - 50);
+  x.fillStyle = '#2a1a14'; x.font = '400 9px "Pixelify Sans", monospace'; x.fillText('Felség, Lisztfölde leghatalmasabb uralkodójaként…', 30, H - 36);
+}
+const SPECIAL = [
+  [0, 2.4, () => { glow(W / 2, H / 2, 40, '255,90,40', .25); }],
+  [20.0, 22.0, (lt) => { glow(W / 2, H / 2, 60 + Math.sin(lt * 6) * 10, '200,20,40', .35); }],
+  [48.2, 49.4, () => { x.fillStyle = '#1a070d'; x.fillRect(0, 0, W, H); glow(W / 2, H / 2, 160, '255,80,120', .3); raw('dori', 0, W / 2 - 64, H - 176, 1); }],
+  [86.45, 102.15, (lt, T) => mont(T, 86.45, DANCE, 1)],
+  [142.3, 144.0, (lt) => { glow(W / 2, H / 2, 70 + Math.sin(lt * 7) * 12, '200,20,40', .3 + lt * .15); }],   // silence before chorus 2
+  [175.5, 177.98, (lt, T) => mont(T, 175.5, MIX2, 1)],
+  [177.98, 183.0, () => { vnScene(); }],                                    // "You came with your speeches, standing so still"
+  [183.0, 187.0, (lt) => { // "little boxes, little pictures… God, what a thrill." the old game shrinks to a tiny box
+    full('s15', 12 + Math.min(12, lt * 3)); const k = ease(lt / 1.4), w = lerp(W, 96, k), h = lerp(H, 54, k), bx = W / 2 - w / 2 + k * 90, by = H / 2 - h / 2 + k * 50;
+    x.save(); x.translate(bx, by); x.scale(w / W, h / H); vnScene(); x.restore(); x.strokeStyle = '#fff'; x.lineWidth = 1; x.strokeRect(bx, by, w, h); }],
+  [187.0, 189.54, (lt) => { // "Here we move. Here we dance." two hard cuts, then she grabs the camera
+    const parts = [['s05', 12], ['s22', 12]], i = Math.min(1, Math.floor(lt / 1.27)), pl = lt - i * 1.27;
+    x.save(); cam(pl / 1.27, 1.15, 1.0); full(parts[i][0], parts[i][1] + Math.min(12, pl * DANCE_FPS), i === 1); x.restore(); }],
+  [227.44, 237.4, (lt, T) => finalMont(T)],
+  [256.0, 260, (lt) => { x.globalAlpha = Math.min(1, lt * .8); x.fillStyle = '#d02a45'; x.font = '700 28px "Pixelify Sans", monospace'; x.textAlign = 'center'; x.fillText('GWI-BI', W / 2, H / 2 - 4); x.globalAlpha = 1; }],
+];
+
+// ---------- transitions and hits
+const CAPE = [21.85, 71.2, 102.15, 162.14, 177.98, 207.76];
+const WHIP = [25.4, 29.4, 33.2, 44.4, 49.4, 59.9, 75.14, 77.1, 82.9, 187.0, 188.27, 189.54,
+  104.4, 106.3, 108.3, 110.3, 110.8, 111.3, 111.8, 112.3, 114.2, 118.0, 119.82, 122.06, 123.74, 127.14, 137.96,
+  148.72, 151.0, 153.0, 157.62, 163.64, 165.36, 169.22, 171.0, 173.08, 213.4, 216.98, 223.48, 225.56];
+const FLASH = [[13.1, .18, '255,255,255'], [71.2, .22, '255,255,255'], [73.17, .18, '255,30,60'], [82.4, .2, '255,30,60'], [86.45, .25, '255,255,255'],
+  [129.76, .2, '255,220,150'], [142.3, .14, '255,40,60'], [143.1, .1, '255,40,60'], [146.0, .25, '255,255,255'], [151.0, .15, '255,30,60'],
+  [156.38, .2, '255,30,60'], [160.31, .3, '255,200,80'], [162.14, .2, '255,255,255'], [171.39, .3, '255,30,60'],
+  [195.48, .18, '255,255,255'], [195.6, .5, '255,230,180'], [198.3, .25, '255,255,255'],
+  [207.76, .2, '255,255,255'], [210.84, .35, '255,255,255'], [211.0, .7, '255,40,60'], [216.98, .2, '255,30,60'], [222.3, .4, '255,220,200'], [225.9, .3, '255,200,80'], [227.44, .25, '255,255,255']];
+const IMPACT = [[71.22, .08], [86.45, .07], [81.6, .06], [146.02, .08], [156.4, .06], [171.41, .07], [210.86, .1], [227.46, .07]];
+const SLAMS = [];
+for (let t = 86.45, k = 0; t < 102; t += BEAT * 2, k++) { if (t > 94.8 && t < 97) continue; SLAMS.push([t, k % 2 ? 'GWI-BI!' : 'NO APPEAL']); }
+for (const t of [163.0, 164.9, 168.2]) SLAMS.push([t, 'GWI-BI!']);
+// no slam at 172.14: keep the nutcracker shot clean
+for (const t of [170.04, 173.88, 203.0]) SLAMS.push([t, 'NO APPEAL']);
+SLAMS.push([204.56, 'GWI-BI!']);
+for (const [t, w] of [[227.88, 'NO APPEAL'], [228.98, 'GWI-BI!'], [230.06, 'NO APPEAL'], [231.58, 'GWI-BI!'], [234.04, 'NO APPEAL'], [234.92, 'GWI-BI!'], [235.84, 'NO APPEAL'], [236.9, 'GWI-BI!']]) SLAMS.push([t, w]);
+// only NO APPEAL gets the big word; the GWI-BI chants stay sound only (user's call)
+for (let i = SLAMS.length - 1; i >= 0; i--) if (SLAMS[i][1] === 'GWI-BI!') SLAMS.splice(i, 1);
+
+function capeWipe(T) { for (const t of CAPE) { const k = (T - (t - .22)) / .44; if (k < 0 || k > 1) continue;
+  const im = IMG.palast; if (!im.naturalWidth) return; const s = 3.2, w = 256 * s, h = 144 * s, px = lerp(-w * .95, W + 40, ease(k)), py = (H - h) / 2 + Math.sin(k * 3.14) * 14;
+  x.save(); x.translate(px + w / 2, py + h / 2); x.rotate(-.12 + k * .2); x.drawImage(im, -w / 2, -h / 2, w, h); x.restore();
+  x.fillStyle = `rgba(10,2,5,${Math.sin(k * 3.14) * .5})`; x.fillRect(0, 0, W, H); } }
+function whip(T) { for (const t of WHIP) { const k = Math.abs(T - t); if (k > .09) continue; ox.clearRect(0, 0, W, H); ox.drawImage(c, 0, 0); const a = 1 - k / .09; x.globalAlpha = .45 * a; for (let i = 1; i <= 4; i++) x.drawImage(off, i * 9 * a, 0, W, H); x.globalAlpha = 1; } }
+function post(T) {
+  whip(T); capeWipe(T);
+  for (const [t, d, col] of FLASH) if (T >= t && T < t + d) { x.fillStyle = `rgba(${col},${.9 * (1 - (T - t) / d)})`; x.fillRect(0, 0, W, H); }
+  for (const [t, d] of IMPACT) if (T >= t && T < t + d) { x.globalCompositeOperation = 'difference'; x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.globalCompositeOperation = 'source-over'; }
+  const fx = fxAt(T);
+  if (fx && fx[4]) { const ph = beatPh(T, fx[5]) * fx[5]; if (ph < .09) { ox.clearRect(0, 0, W, H); ox.drawImage(c, 0, 0); x.globalCompositeOperation = 'lighter'; x.globalAlpha = fx[4]; x.drawImage(off, 3, 0, W, H); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; } }
+  if (T >= 144 && T < 162.14) { const ph = beatPh(T, 4) * 4; if (ph < .25) { x.fillStyle = `rgba(150,0,30,${.22 * (1 - ph / .25)})`; x.fillRect(0, 0, W, H); } }   // chorus 2: a red pulse once a bar
+  if (T >= 207.76 && T < 227.44) { const ph = beatPh(T, 8); glow(lerp(-60, W + 60, ph), H * .4, 150, '255,120,60', .1); }    // final chorus: a slow warm light leak instead of beat hits
+  const v = x.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, W * .62); v.addColorStop(0, 'rgba(15,0,5,0)'); v.addColorStop(1, 'rgba(15,0,5,.6)'); x.fillStyle = v; x.fillRect(0, 0, W, H);
+  x.fillStyle = '#000'; x.fillRect(0, 0, W, 14); x.fillRect(0, H - 14, W, 14);
+}
+
+// ---------- lyrics in clip time
+const LYR = [
+  [6.6, 10.4, 'Hm. Empty.'], [10.8, 13.6, '…Nightmare. Refill this shit.'], [22.0, 25.4, 'Hush now, darlings, let the candles talk.'], [25.4, 29.3, "Poppy tea at noon and the pipe when it's dark."],
+  [29.4, 33.1, 'Seven centuries of Seedwell running through my veins,'], [33.2, 37.1, "I was born on this throne and I'm holding all the reins."],
+  [37.2, 40.2, "I don't need to shout, sweetheart, I don't need to try,"], [40.3, 44.3, 'I just raise one eyebrow and the candles say goodbye.'],
+  [44.4, 48.1, 'You can call it danger, you can call it grace,'], [48.2, 52.3, "either way you're blushing, darling. Look at your face."],
+  [52.4, 56.3, '눈을 떼지 마, 내가 지나갈 때'], [56.5, 59.8, '이 밤은 내 거야, 처음부터 끝까지'],
+  [59.9, 62.4, 'Every candle bows when I walk past,'], [62.6, 64.4, 'every crown in the room feels second-class.'],
+  [64.5, 66.4, 'Every heartbeat stops, every whisper dies…'], [67.0, 69.6, 'Now look me in the eyes. 내 눈을 봐.'],
+  [69.7, 71.2, "I'm the DARK in your December,"], [73.3, 75.6, "I'm the name your man remembers,"], [76.2, 79.1, 'no matter what, I never fall,'],
+  [79.6, 82.7, 'when the empress walks in, silence in the hall!'], [82.8, 84.6, '모두 고개 숙여, 여왕 앞에서'], [84.7, 86.3, 'the empress has spoken.'],
+  [86.4, 90.4, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [90.4, 94.8, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [94.9, 97.0, '다들 무릎 꿇어, 여왕이 왔어'], [97.0, 102.0, 'NO APPEAL! (GWI-BI!)'],
+  [102.2, 104.3, 'Fields to the horizon, mills that never sleep,'], [104.4, 106.2, 'half of every Christmas comes out of my keep. (Seedwell!)'],
+  [106.3, 108.2, 'Black cars down the valley, screaming through the night,'], [108.3, 110.2, 'Nightmare in the passenger seat, eyes burning bright.'],
+  [110.3, 112.2, 'Matte black paint and a burgundy seat,'], [112.3, 114.1, "I don't brake for curves, honey, curves brake for me. (Ooh!)"],
+  [114.2, 116.0, 'Walnut Hill? How cute. Took my recipe and ran,'], [116.0, 117.9, 'swapped the seed for a tree and called it a plan.'],
+  [118.0, 119.7, '가져가 봐, 그래도 난 여왕이야'], [119.82, 122.0, "Copy the crown, but you'll never copy the core,"],
+  [122.06, 123.7, "Crackwell's great-grandpa used to sweep my fucking floor. (Ha!)"], [123.74, 125.6, 'Now they call him emperor, a hill and a hat?'],
+  [125.64, 127.1, "I've got hills in my garden."], [127.14, 129.2, 'My cat sleeps on that.'],
+  [129.34, 132.9, "I don't take meetings, darling, I don't return calls,"], [132.98, 136.4, 'kings wait in my hallway and they pace in my halls.'],
+  [137.96, 140.0, "(…and I'm richer. Did I mention richer?)"], [140.12, 142.3, 'Poppy never breaks. 나는 절대 꺾이지 않아.'],
+  [144.0, 146.4, "I'm the DARK in your December,"], [148.72, 150.9, "I'm the name your man remembers,"], [151.0, 154.3, 'no matter what, I never fall,'],
+  [154.42, 157.5, 'when the empress walks in, silence in the hall! (GWI-BI!)'], [157.62, 159.9, '모두 고개 숙여, 여왕 앞에서'], [160.0, 162.0, 'the empress has spoken. (NO APPEAL!)'],
+  [162.14, 163.6, 'Who runs the valley? (GWI-BI!)'], [163.64, 165.3, 'Who owns the night? (GWI-BI!)'], [165.36, 169.1, '이 밤의 여왕은 누구야? (GWI-BI!)'],
+  [169.22, 170.9, 'Any questions? (NO APPEAL!)'], [171.0, 173.0, 'Any deals? (NO APPEAL!)'], [173.08, 175.5, 'Walnut Hill? (NO APPEAL!)'],
+  [177.98, 182.7, 'You came with your speeches, standing so still,'], [182.78, 187.0, 'little boxes, little pictures… God, what a thrill.'],
+  [187.3, 190.7, "Here we move. Here we dance. Here the camera's mine."], [190.8, 193.6, '나만 봐, 다른 건 보지 마…'], [194.2, 197.2, 'THIS is how you fucking shine!'],
+  [203.0, 205.6, 'NO APPEAL! GWI-BI!'],
+  [207.76, 212.0, "I'm the DARK in your December,"], [212.08, 216.9, "I'm the name your man remembers,"], [216.98, 220.2, 'no matter what, I never fall,'],
+  [220.32, 223.4, 'when the empress walks in, silence in the hall! (GWI-BI!)'], [223.48, 225.5, '모두 고개 숙여, 여왕 앞에서'], [225.56, 227.4, 'the empress has spoken. (NO APPEAL!)'],
+  [227.44, 232.0, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [232.0, 237.4, 'NO APPEAL! (GWI-BI! GWI-BI!)'],
+  [239.2, 241.5, 'Shh.'], [242.08, 245.5, "So. That's me. You're welcome."], [247.18, 250.5, '…And the answer is still no.'], [251.4, 256.0, '대답은 여전히 안 돼.'],
+];
+const lyr = document.getElementById('lyr'); let lastLyr = '';
+function lyrics(T) { let t = ''; for (const l of LYR) if (T >= l[0] && T < l[1]) t = l[2]; if (t !== lastLyr) { lyr.textContent = t; lastLyr = t; } }
+
+// the shot (or code-drawn scene) for time T; with FG set, only Gwi-bi's cut-out is drawn
+function scene(T) {
+  const sp = SPECIAL.find(s => T >= s[0] && T < s[1]), sh = S.find(s => T >= s[0] && T < s[1]);
+  if (sh) { const [t0, t1, k, , , cm, o = {}] = sh; x.save(); cam((T - t0) / (t1 - t0), ...cm); if (o.freeze) x.filter = 'grayscale(1) contrast(1.4)'; else if (o.bright) x.filter = `brightness(${o.bright})`; full(k, shotFrame(sh, T)); x.filter = 'none'; if (o.eyes) eyeGlow(o.eyes, T); if (o.dark) dark(o.dark); if (o.fadeOut) dark(o.fadeOut * ease((T - t0) / (t1 - t0))); x.restore();
+    if (o.freeze && !FG) { x.fillStyle = 'rgba(120,0,20,.25)'; x.fillRect(0, 0, W, H); } }
+  else if (sp) sp[2](T - sp[0], T);
+}
+// NO APPEAL / GWI-BI: one huge word stretched to fill the frame, half see-through, sitting behind her
+const SLAM_DUR = .75;
+function bigWord(s, T) {
+  const k = (T - s[0]) / SLAM_DUR, word = s[1].replace('!', ''), red = word !== 'GWI-BI';
+  const a = (k < .1 ? k / .1 : k > .7 ? (1 - k) / .3 : 1) * .62, z = k < .1 ? 1.25 - .25 * k / .1 : 1 + .05 * (k - .1);
+  x.save(); x.font = '400 40px "Anton", "Pixelify Sans", sans-serif'; x.textAlign = 'left'; x.textBaseline = 'alphabetic';
+  const m = x.measureText(word), asc = m.actualBoundingBoxAscent, th = asc + m.actualBoundingBoxDescent, tw = m.width;
+  x.translate(W / 2, H / 2); x.scale(W * .97 / tw * z, H * .98 / th * z); x.translate(-tw / 2, asc - th / 2);
+  x.globalAlpha = a * .8; x.fillStyle = red ? '#3a0008' : '#2a1018'; x.fillText(word, 1.2, .6);        // depth layer
+  x.globalAlpha = a; x.fillStyle = red ? '#ff2a4a' : '#f4e8ec'; x.fillText(word, 0, 0);
+  x.restore(); x.globalAlpha = 1;
+}
+
+// ---------- main loop
+let lastNow = 0;
+function render(T) {
+  x.setTransform(SC, 0, 0, SC, 0, 0); x.globalAlpha = 1; x.filter = 'none'; x.fillStyle = '#000'; x.fillRect(0, 0, W, H);
+  const lv = LV(T), fx = fxAt(T), punch = fx && fx[2] ? 1 + fx[2] * Math.exp(-beatPh(T, fx[3]) * fx[3] * 7) : 1;
+  x.save(); x.translate(W / 2, H / 2); x.scale(punch, punch); x.translate(-W / 2, -H / 2);
+  scene(T);
+  const slam = SLAMS.find(s => T >= s[0] && T < s[0] + SLAM_DUR);
+  if (slam) { bigWord(slam, T); FG = true; scene(T); FG = false; }   // the word behind her: shot, word, then her cut-out on top
+  if ((T > 29.4 && T < 33.2) || (T > 52.4 && T < 56.4) || (lv >= 1 && T < 207.76)) if (Math.random() < .4) emit('petal', 1, Math.random() * W, -4, { vx: 20, vy: 50, max: 4 });
+  if (T > 200.75 && T < 237.4 && Math.random() < .6) emit('ember', 1, Math.random() * W, H + 2, { vx: 0, vy: -45, max: 3.5 });
+  if (((T > 195.48 && T < 198.3) || (T > 216.98 && T < 227.44)) && Math.random() < .9) emit('glint', 2, Math.random() * W, Math.random() * H * .6, { vx: 0, vy: 14, max: 2.5 });
+  drawP(); x.restore(); post(T); lyrics(T);
+  document.getElementById('tm').textContent = `${Math.floor(T / 60)}:${(T % 60).toFixed(1).padStart(4, '0')}`;
+}
+function tick(now) { const dt = lastNow ? Math.min(.05, (now - lastNow) / 1000) : 0; lastNow = now; if (!audio.paused) stepP(dt); render(audio.currentTime); requestAnimationFrame(tick); }
+requestAnimationFrame(tick);
+
+const playBtn = document.getElementById('play'), ppb = document.getElementById('pp');
+let stopAt = null;   // set by "Csak a refrén": play the chorus and the NO APPEAL chant, then stop
+async function start(at, until = null) { try { await Promise.all([document.fonts.load('700 40px "Pixelify Sans"'), document.fonts.load('400 40px "Anton"')]); } catch (e) {}
+  stopAt = until;
+  if (at !== undefined) { audio.currentTime = at; P.length = 0; } playBtn.hidden = true; audio.play().catch(() => { playBtn.hidden = false; }); ppb.textContent = 'Szünet'; }
+audio.addEventListener('timeupdate', () => { if (stopAt !== null && audio.currentTime >= stopAt) { audio.pause(); stopAt = null; ppb.textContent = 'Folytatás'; } });
+playBtn.onclick = () => start();
+ppb.onclick = () => { if (audio.paused) start(); else { audio.pause(); ppb.textContent = 'Folytatás'; } };
+document.getElementById('re').onclick = () => start(0);
+document.getElementById('vs').onclick = () => start(101.5);
+document.getElementById('drop').onclick = () => start(143.0);
+document.getElementById('bridge').onclick = () => start(177.5);
+document.getElementById('chant').onclick = () => start(161.5);
+document.getElementById('fin').onclick = () => start(197.0);
+document.getElementById('out').onclick = () => start(238.5);
+audio.onended = () => { ppb.textContent = 'Folytatás'; };
+// In the game: start at once (the tap that led here counts), and tell the game when the song is over.
+if (new URLSearchParams(location.search).has('jatek')) {
+  document.body.classList.add('jatek');
+  const bye = () => { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} };
+  audio.addEventListener('ended', bye);
+  // Wait for every picture (and enough of the song) first, so no shot comes up empty; the black screen shows how far it is.
+  const pics = Object.values(IMG).concat(Object.values(CUT)), label = playBtn.querySelector('span'), t0 = performance.now();
+  playBtn.disabled = true;
+  (function wait() {
+    const done = pics.filter(im => im.complete).length;
+    if ((done === pics.length && audio.readyState >= 3) || performance.now() - t0 > 40000) { playBtn.disabled = false; label.textContent = '▶ Lejátszás'; start(0); return; }
+    label.textContent = 'Betöltés… ' + Math.round(100 * done / pics.length) + '%';
+    setTimeout(wait, 200);
+  })();
+}
+</script>

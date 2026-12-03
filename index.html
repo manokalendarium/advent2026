@@ -345,6 +345,12 @@ body.intromode #snow { display: none; }
 .card.show { opacity: 1; }
 .vn-card { z-index: 5; pointer-events: none; opacity: 1; background: rgba(0, 0, 0, 0); transition: background-color .9s ease; }
 .vn-card.black { background: #000; }
+.vn-card.cut { transition: none; }
+/* A music video inside the story: full screen over everything, black around the picture. */
+.vn-klip { position: absolute; inset: 0; z-index: 30; background: #000; }
+.vn-klip iframe { display: block; width: 100%; height: 100%; border: 0; }
+.vn-klip button { position: absolute; right: max(12px, env(safe-area-inset-right, 0px)); top: max(12px, env(safe-area-inset-top, 0px)); padding: 8px 14px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 8px; background: rgba(0, 0, 0, .55); color: #fff; font: 600 14px system-ui, sans-serif; cursor: pointer; opacity: .55; }
+.vn-klip button:hover, .vn-klip button:focus-visible { opacity: 1; }
 .vn-card > * { opacity: 0; transition: opacity 1s ease; }
 .vn-card.text > * { opacity: 1; }
 .vn-card span:empty { display: none; }
@@ -464,6 +470,7 @@ body.intromode #snow { display: none; }
 .ed-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .ed-row label { font-size: 12px; font-weight: 700; color: var(--muted); }
 .ed-row select, .ed-row input { border: 1px solid #cdb994; border-radius: 8px; padding: 7px 8px; background: #fffaf1; min-width: 0; }
+#edVo { flex: 1 1 140px; width: 0; text-overflow: ellipsis; }
 /* Wide screens: lines on the left, the composer on the right, each scrolling on its own. */
 @media (min-width: 900px) {
   .ed { display: grid; grid-template-columns: minmax(0, 1fr) minmax(440px, 1fr); grid-template-rows: auto minmax(0, 1fr); }
@@ -819,13 +826,14 @@ body.intromode #snow { display: none; }
       </div>
       <div class="ed-row" id="edOffRow" hidden><input id="edOffName" placeholder="Név, pl. Mr. Barkley (telefonon)" aria-label="A beszélő neve"><select id="edOffVoice" aria-label="Hang"></select></div>
       <details class="ed-adv" id="edAdv"><summary>További beállítások <span id="edAdvNote"></span></summary>
+      <div class="ed-row"><label for="edVo">Szinkronhang</label><select id="edVo"></select><button type="button" class="ed-mini" id="edVoPlay" aria-label="Szinkronhang meghallgatása">▶</button></div>
       <div class="ed-row"><label for="edMusic">Zene</label><select id="edMusic"></select><button type="button" class="ed-mini" id="edMusicPlay" aria-label="Zene meghallgatása">▶</button></div>
       <div class="ed-row"><label for="edAnim">Belépő mozdulat</label><select id="edAnim"><option value="auto">az érzelemből</option><option value="hop">ugrás</option><option value="shake">rázás</option><option value="none">nincs</option></select><button type="button" class="ed-mini" id="edAnimPlay" aria-label="Mozdulat lejátszása">▶</button></div>
       <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="liheg">lihegés</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (Mr. Barkley, képpel)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (Mr. Barkley, képpel)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -2418,6 +2426,29 @@ const intro = (() => {
     src.connect(g).connect(ac.destination);
     src.start();
   }
+  // Voiced lines (hang/vo/<id>.mp3, listed in eszkozok.json "vo"): Mákvölgy speaks for real, no typing blips.
+  const voBufs = {};
+  let voSrc = null;
+  function voLoad(id) {
+    const a = audioContext();
+    if (!a || !id) return Promise.reject();
+    if (!voBufs[id]) voBufs[id] = fetch('hang/vo/' + id + '.mp3').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).catch(e => { delete voBufs[id]; throw e; });
+    return voBufs[id];
+  }
+  function voPlay(buf, delay) {
+    voStop();
+    if (!ac) return;
+    const src = ac.createBufferSource();
+    src.buffer = buf;
+    const g = ac.createGain();
+    g.gain.value = 1;
+    src.connect(g).connect(ac.destination);
+    src.start(ac.currentTime + Math.max(0, delay || 0));
+    voSrc = src;
+  }
+  function voStop() {
+    if (voSrc) { try { voSrc.stop(); } catch (e) {} voSrc = null; }
+  }
   // Unlocks HTML audio elements for iOS: must run inside a tap.
   function prime(names) {
     const a = audioContext();
@@ -2649,7 +2680,7 @@ const intro = (() => {
   }
   preload();
   function replay() { unlockAudio(); preload(); start(); }
-  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
+  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
   return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
 })();
 
@@ -2834,7 +2865,9 @@ const vn = (() => {
   const sides = { left: mk('vnL'), right: mk('vnR') };
   let chars = {}, steps = [], i = -1, onEnd = null, raf = 0, lastT = 0, bgIndex = 0, curBg = null;
   let typing = false, text = '', typed = 0, lineAt = 0, blipCount = 0, pitch = 1, voiceKey = '';
+  let voCps = 0;   // typing speed of a voiced line: the text keeps pace with the clip
   let k = 1, lineDelay = 0;
+  let klipEl = null, crashBuf = null;
 
   function measure() {
     const W = root.clientWidth, H = root.clientHeight;
@@ -3032,7 +3065,9 @@ const vn = (() => {
   function show(idx) {
     const st = steps[idx];
     clearTimeout(cardTimer);
+    kit.voStop();
     if (st.type === 'narr') { setRing(false); playNarration(idx); return; }
+    if (st.type === 'klip') { setRing(false); playKlip(st); return; }
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
     // A walk: on today's first watch the story pauses and the party walks on the map; elsewhere a short card.
     if (st.type === 'walk') {
@@ -3083,6 +3118,20 @@ const vn = (() => {
     typed = 0; blipCount = 0; pitch = 1; typing = true;
     lineAt = performance.now() / 1000 + lineDelay;
     lineDelay = 0;
+    voCps = 0;
+    kit.voStop();
+    if (st.vo) {
+      // A voiced line: typing waits for the clip, then runs alongside it.
+      const at = lineAt;
+      lineAt = Infinity;
+      kit.voLoad(st.vo).then(buf => {
+        if (steps[i] !== st) return;
+        const now = performance.now() / 1000;
+        kit.voPlay(buf, at - now);
+        voCps = text.length / Math.max(.4, buf.duration - .2);
+        lineAt = Math.max(at, now);
+      }).catch(() => { if (steps[i] === st) lineAt = Math.max(at, performance.now() / 1000); });
+    }
     typedEl.textContent = '';
     restEl.textContent = text;
     arrow.classList.remove('on');
@@ -3091,7 +3140,7 @@ const vn = (() => {
 
   function typeTick(t) {
     if (!typing) return;
-    const n = Math.min(text.length, Math.floor((t - lineAt) * CPS));
+    const n = Math.min(text.length, Math.floor((t - lineAt) * (voCps || CPS)));
     if (n > typed) {
       let play = false;
       for (let j = typed; j < n; j++) {
@@ -3102,7 +3151,7 @@ const vn = (() => {
       typed = n;
       typedEl.textContent = text.slice(0, n);
       restEl.textContent = text.slice(n);
-      if (play) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch);
+      if (play && !voCps) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch);
     }
     if (typed >= text.length) { typing = false; arrow.classList.add('on'); if (typedEl === narrTyped) narrDone(); }
   }
@@ -3134,7 +3183,7 @@ const vn = (() => {
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
     if (auto !== true && fading) return;
-    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk')) return;
+    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk' || steps[i].type === 'klip')) return;
     if (typing) {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
@@ -3150,7 +3199,64 @@ const vn = (() => {
   }
 
   // Out of the story for a walk: like finish(), but the day isn't over, so the end callback doesn't run.
+  // A music video (klip/<id>/): a huge crash, the screen cuts to black, then the clip plays full screen.
+  // The story goes on when the song ends (the clip page says so) or on "Kihagyás".
+  function loadCrash() {
+    const a = kit.audioContext();
+    if (!a || crashBuf) return;
+    crashBuf = fetch('audio/sfx_csattanas.mp3').then(r => r.arrayBuffer()).then(b => new Promise((res, rej) => a.decodeAudioData(b, res, rej))).then(b => { crashBuf = b; }).catch(() => { crashBuf = null; });
+  }
+  function crash() {
+    const a = kit.audioContext();
+    if (!a || !crashBuf || crashBuf.then) return;
+    const src = a.createBufferSource();
+    src.buffer = crashBuf;
+    src.connect(a.destination);
+    src.start();
+  }
+  function playKlip(st) {
+    fading = true;
+    kit.stopMusic(.15);
+    crash();
+    root.animate([{ transform: 'translate(0,0)' }, { transform: 'translate(-14px,9px)' }, { transform: 'translate(12px,-10px)' }, { transform: 'translate(-8px,5px)' }, { transform: 'translate(4px,-3px)' }, { transform: 'translate(0,0)' }], { duration: 420, easing: 'ease-out' });
+    vnCard.classList.remove('text');
+    vnCard.classList.add('cut', 'black');
+    void vnCard.offsetWidth;
+    vnCard.classList.remove('cut');
+    box.style.visibility = 'hidden';
+    cardTimer = setTimeout(() => {
+      klipEl = document.createElement('div');
+      klipEl.className = 'vn-klip';
+      const f = document.createElement('iframe');
+      f.src = 'klip/' + (st.klip || 'no_appeal') + '/?jatek';
+      f.allow = 'autoplay; fullscreen';
+      f.title = 'Zeneklip';
+      const skip = document.createElement('button');
+      skip.type = 'button';
+      skip.textContent = 'Kihagyás ▸▸';
+      skip.addEventListener('click', endKlip);
+      klipEl.append(f, skip);
+      root.appendChild(klipEl);
+    }, 1800);
+  }
+  function closeKlip() {
+    if (!klipEl) return false;
+    klipEl.remove();
+    klipEl = null;
+    return true;
+  }
+  function endKlip() {
+    if (!closeKlip()) return;
+    fading = false;
+    advance(true);
+  }
+  window.addEventListener('message', e => {
+    if (klipEl && e.data && e.data.klip === 'vege' && e.source === klipEl.querySelector('iframe').contentWindow) endKlip();
+  });
+
   function resetNarr() {
+    kit.voStop();
+    closeKlip();
     fading = false;
     root.classList.remove('narr');
     typedEl = dlgTyped; restEl = dlgRest;
@@ -3194,6 +3300,7 @@ const vn = (() => {
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
+    if (list.some(s => s && s.type === 'klip')) loadCrash();
     steps = list; onEnd = done || null; i = (from || 0) - 1;
     clearTimeout(cardFade); clearTimeout(cardTimer);
     resetNarr();
@@ -3408,11 +3515,12 @@ const editor = (() => {
   let assets = null, chars = {}, day = 1, data = null, sel = -1, comp = null, pickState = null;
 
   const clone = o => JSON.parse(JSON.stringify(o));
-  const blank = () => ({ bg: '', music: '', left: { c: 'cornelia-teli', e: 'neutral' }, right: null, sp: 'left', name: '', voice: '', anim: 'auto', loop: 'auto', text: '' });
+  const blank = () => ({ bg: '', music: '', left: { c: 'cornelia-teli', e: 'neutral' }, right: null, sp: 'left', name: '', voice: '', vo: '', anim: 'auto', loop: 'auto', text: '' });
   const charName = id => { const c = chars[id]; return c ? c.label : id; };
   function speakerLabel(st) {
     if (st.type === 'card') return 'Címkártya';
     if (st.type === 'walk') return 'Séta a térképen';
+    if (st.type === 'klip') return 'Zeneklip';
     if (st.type === 'narr') return 'Narráció · Mr. Barkley';
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
@@ -3432,7 +3540,7 @@ const editor = (() => {
     sel = -1;
     root.classList.remove('calling');
     if ($('edCallBar')) $('edCallBar').hidden = true;
-    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '', vo: '' }) : blank();
     $('edTitle').value = data.title || '';
     $('edBtnText').value = data.button || '';
     $('edTravel').value = data.travel === 'together' ? 'together' : '';
@@ -3484,6 +3592,7 @@ const editor = (() => {
       if (st.bg && !st.type) th.style.backgroundImage = 'url("' + st.bg + '.png")';
       if (st.type === 'card') { th.style.background = '#000'; th.innerHTML = '<span class="cardmark">Cím</span>'; }
       if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
+      if (st.type === 'klip') { th.style.background = '#5a0f1e'; th.innerHTML = '<span class="cardmark">Klip</span>'; }
       if (st.type === 'narr') { th.style.background = st.img ? '#000 center / cover url("' + st.img + '.png")' : '#000'; th.innerHTML = '<span class="narrmark">Narráció</span>'; }
       const p = !st.type && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
@@ -3491,6 +3600,7 @@ const editor = (() => {
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
+        : st.type === 'klip' ? klipLabel(st.klip) + ' · csattanás, elsötétül, indul a klip'
         : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '')
         : st.text;
       mid.append(who, txt);
@@ -3501,7 +3611,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : editStep(idx));
+      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : st.type === 'klip' ? null : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -3522,15 +3632,17 @@ const editor = (() => {
     $('edOffName').value = comp.name || '';
     $('edOffVoice').value = comp.voice || '';
     $('edMusic').value = comp.music || '';
+    $('edVo').value = comp.vo || '';
     $('edAnim').value = comp.anim || 'auto';
     $('edLoop').value = comp.loop || 'auto';
-    const adv = [comp.music && 'zene', comp.anim && comp.anim !== 'auto' && 'belépő', comp.loop && comp.loop !== 'auto' && 'mozgás'].filter(Boolean);
+    const adv = [comp.vo && 'szinkron', comp.music && 'zene', comp.anim && comp.anim !== 'auto' && 'belépő', comp.loop && comp.loop !== 'auto' && 'mozgás'].filter(Boolean);
     $('edAdvNote').textContent = adv.length ? '· ' + adv.join(', ') : '';
     $('edText').value = comp.text || '';
     $('edComp').classList.toggle('cardmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'card');
     $('edComp').classList.toggle('walkmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'walk');
     $('edComp').classList.toggle('narrmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'narr');
     $('edWalk').hidden = !!curCall();
+    $('edKlip').hidden = !!curCall();
     $('edNarr').hidden = !!curCall();
     $('edNewActs').hidden = sel >= 0;
     $('edEditActs').hidden = sel < 0;
@@ -3628,6 +3740,7 @@ const editor = (() => {
   function snapshot() {
     const st = { bg: comp.bg || '', music: comp.music || '', left: comp.left ? clone(comp.left) : null, right: comp.right ? clone(comp.right) : null, sp: comp.sp, anim: comp.anim || 'auto', loop: comp.loop || 'auto', text: comp.text.trim() };
     if (comp.sp === 'off') { st.name = comp.name || ''; st.voice = comp.voice || ''; }
+    if (comp.vo) st.vo = comp.vo;
     return st;
   }
 
@@ -3644,7 +3757,7 @@ const editor = (() => {
     if (needText()) return false;
     S().push(snapshot());
     persist();
-    comp.text = ''; comp.music = ''; comp.anim = 'auto'; comp.loop = 'auto';
+    comp.text = ''; comp.music = ''; comp.vo = ''; comp.anim = 'auto'; comp.loop = 'auto';
     renderList();
     renderComp();
     list.lastElementChild && list.lastElementChild.scrollIntoView({ block: 'nearest' });
@@ -3661,6 +3774,17 @@ const editor = (() => {
 
   function lastLine() { for (let j = S().length - 1; j >= 0; j--) if (!S()[j].type) return S()[j]; return null; }
   // Walks: the story pauses here and the party walks on the map to a stop (see startWalk).
+  // Music videos: after the step before it, a crash, black, and the clip full screen (klip/<id>/).
+  const klipLabel = id => { const k = (assets.klipek || []).find(x => x.id === id); return k ? k.label : id; };
+  function addKlip() {
+    const k = (assets.klipek || [])[0];
+    if (!k) return;
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, { type: 'klip', klip: k.id });
+    persist();
+    sel = -1;
+    render();
+  }
   function addWalk() {
     const st = { type: 'walk', to: 'next', arrive: '', bubbles: [], label: '' };
     const at = sel >= 0 ? sel + 1 : S().length;
@@ -3783,7 +3907,7 @@ const editor = (() => {
   }
   function cancelEdit() {
     sel = -1;
-    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '', vo: '' }) : blank();
     render();
   }
   function move(idx, dir) {
@@ -3940,7 +4064,7 @@ const editor = (() => {
   }
   function callComp(cl) {
     const last = S().filter(x => !x.type).slice(-1)[0];
-    if (last) return Object.assign(clone(last), { text: '', anim: 'auto', loop: 'auto', music: '' });
+    if (last) return Object.assign(clone(last), { text: '', anim: 'auto', loop: 'auto', music: '', vo: '' });
     return Object.assign(blank(), { left: { c: 'cornelia-teli', e: 'phone' }, right: { c: cl.c, e: CHARS[cl.c] && CHARS[cl.c].emotions.includes('phone') ? 'phone' : 'neutral' }, sp: 'right' });
   }
   function openCall(i, kind) {
@@ -3962,7 +4086,7 @@ const editor = (() => {
     sel = -1;
     root.classList.remove('calling');
     $('edCallBar').hidden = true;
-    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '' }) : blank();
+    comp = lastLine() ? Object.assign(clone(lastLine()), { text: '', anim: 'auto', loop: 'auto', music: '', vo: '' }) : blank();
     render();
   }
   function setPart(part) {
@@ -4168,6 +4292,19 @@ const editor = (() => {
     const vo = $('edOffVoice');
     [['', 'hang nélkül']].concat(assets.voices.map(v => [v, v + ' hangja'])).forEach(([v, l]) => { const o = document.createElement('option'); o.value = v; o.textContent = l; vo.appendChild(o); });
     vo.addEventListener('change', () => { comp.voice = vo.value; });
+    // Voiced lines: picking one fills in its text when the box is empty (the text can still be changed).
+    const vl = $('edVo');
+    [{ id: '', label: 'nincs (pittyegés)' }].concat(assets.vo || []).forEach(v => { const o = document.createElement('option'); o.value = v.id; o.textContent = v.id ? (v.who ? v.who + ': ' : '') + v.label : v.label; vl.appendChild(o); });
+    let voPreview = null;
+    const playVo = () => { if (voPreview) voPreview.pause(); voPreview = comp.vo ? new Audio('hang/vo/' + comp.vo + '.mp3') : null; if (voPreview) voPreview.play().catch(() => {}); };
+    vl.addEventListener('change', () => {
+      comp.vo = vl.value;
+      const v = (assets.vo || []).find(x => x.id === comp.vo);
+      if (v && !$('edText').value.trim()) { $('edText').value = v.label; comp.text = v.label; }
+      renderComp();
+      playVo();
+    });
+    $('edVoPlay').addEventListener('click', playVo);
     $('edOffName').addEventListener('input', e => { comp.name = e.target.value; });
     $('edAnim').addEventListener('change', e => { comp.anim = e.target.value; fireAnim(); });
     $('edAnimPlay').addEventListener('click', fireAnim);
@@ -4183,6 +4320,7 @@ const editor = (() => {
     $('edCardSave').addEventListener('click', saveCard);
     $('edCardCancel').addEventListener('click', cancelEdit);
     $('edWalk').addEventListener('click', addWalk);
+    $('edKlip').addEventListener('click', addKlip);
     $('edWalkSave').addEventListener('click', saveWalk);
     $('edWalkMode').addEventListener('change', syncWalkMode);
     $('edWalkCancel').addEventListener('click', cancelEdit);

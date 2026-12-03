@@ -493,6 +493,21 @@
    "frame": "dumpling"
   },
   {
+   "id": "milton-mikulas",
+   "name": "Milton",
+   "label": "Milton (Rudolf)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "thinking",
+    "sad"
+   ],
+   "voice": "milton",
+   "frame": "milton"
+  },
+  {
    "id": "milton",
    "name": "Milton",
    "label": "Milton",
@@ -912,6 +927,10 @@
    "label": "almasvolgy foutca"
   },
   {
+   "id": "hatter/almasvolgy_hid_telen",
+   "label": "almasvolgy hid telen (Kakaoerdo fele)"
+  },
+  {
    "id": "hatter/almasvolgy_kastely_este",
    "label": "almasvolgy kastely este"
   },
@@ -962,6 +981,10 @@
   {
    "id": "hatter/kakaoerdo_erdo",
    "label": "kakaoerdo erdo"
+  },
+  {
+   "id": "hatter/kakaoerdo_etterem",
+   "label": "kakaoerdo etterem (kastely, tel)"
   },
   {
    "id": "hatter/kakaoerdo_fal",
@@ -1395,6 +1418,216 @@
   {
    "id": "cut/zsakba",
    "label": "zsakba"
+  },
+  {
+   "id": "cut/n3_1_indulas_kakaoerdo_fele",
+   "label": "nap 3: indulás Kakaóerdő felé"
+  },
+  {
+   "id": "cut/n3_2_havas_kakaoerdo",
+   "label": "nap 3: a havas Kakaóerdőn át"
+  },
+  {
+   "id": "cut/n3_3_kakaoerdo_varos_telen",
+   "label": "nap 3: Kakaóerdő városa télen"
+  },
+  {
+   "id": "cut/n3_4_kastely_bejarat",
+   "label": "nap 3: megáll a hintó a kastélynál"
+  },
+  {
+   "id": "cut/n3_5_kopogas_kapun",
+   "label": "nap 3: kopogás a nagy kapun"
+  },
+  {
+   "id": "cut/n3_6_casimir_fogad",
+   "label": "nap 3: Casimir fogadja őket"
+  },
+  {
+   "id": "cut/n3_7_etterem_esznek",
+   "label": "nap 3: vacsora a kastély éttermében"
+  },
+  {
+   "id": "cut/n3_poszter_gwibi_doyun",
+   "label": "poszter: Gwi-bi és Do-yun sziluett"
+  },
+  {
+   "id": "cut/n3_tort_01_seedwell_birodalom",
+   "label": "történet 1: a Seedwellek mákbirodalma"
+  },
+  {
+   "id": "cut/n3_tort_02_malom_munkasok",
+   "label": "történet 2: munkások a mákmalomban"
+  },
+  {
+   "id": "cut/n3_tort_03_makus_dio",
+   "label": "történet 3: a mákus hozza a diót"
+  },
+  {
+   "id": "cut/n3_tort_04_diofa",
+   "label": "történet 4: a diófa a mák fölött"
+  },
+  {
+   "id": "cut/n3_tort_05_elso_bejgli",
+   "label": "történet 5: az első diós bejgli"
+  },
+  {
+   "id": "cut/n3_tort_06_titkos_kostolo",
+   "label": "történet 6: titkos kóstoló"
+  },
+  {
+   "id": "cut/n3_tort_07_szamuzes",
+   "label": "történet 7: száműzés és tiltakozás"
+  },
+  {
+   "id": "cut/n3_tort_08_vandorlas",
+   "label": "történet 8: vándorlás a völgy szélére"
+  },
+  {
+   "id": "cut/n3_tort_09_diodomb_no",
+   "label": "történet 9: Diódomb növekszik"
+  },
+  {
+   "id": "cut/n3_tort_10_a_fal",
+   "label": "történet 10: a nagy fal"
+  },
+  {
+   "id": "cut/n3_tort_11_viszaly",
+   "label": "történet 11: évszázados viszály"
+  }
+ ],
+ "vo": [
+  {
+   "id": "gwibi_01",
+   "label": "Először is! Ti még komolyan itt tartotok?",
+   "dur": 2.6,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_02",
+   "label": "Narráció!",
+   "dur": 1.11,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_03",
+   "label": "Egy helyben álltok, miközben beszéltek!",
+   "dur": 2.29,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_04",
+   "label": "Egy kis doboz, benne a szöveg, és kattintgatni kell!",
+   "dur": 3.32,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_05",
+   "label": "Bassza meg, ez komoly?!",
+   "dur": 1.56,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_06",
+   "label": "Másodszor!",
+   "dur": 0.91,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_07",
+   "label": "Senki nem hívott titeket!",
+   "dur": 1.68,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_08",
+   "label": "Harmadszor!",
+   "dur": 0.94,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_09",
+   "label": "Tudjátok egyáltalán, ki vagyok én?",
+   "dur": 2.12,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_10",
+   "label": "Tudjátok, mit művel Diódomb?",
+   "dur": 2.08,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_11",
+   "label": "Tudjátok, kik vagyunk mi?",
+   "dur": 1.79,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_12",
+   "label": "Ha! Nem?",
+   "dur": 1.21,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_13",
+   "label": "Gondoltam!",
+   "dur": 0.94,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_14",
+   "label": "Ti azt hiszitek, hogy a világ ott ér véget, ahol a fahéj elfogy?",
+   "dur": 3.69,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_15",
+   "label": "Mákvölgy nagyobb, mint az összes tartományotok együtt!",
+   "dur": 3.6,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_16",
+   "label": "Hogy van képetek még arra kérni minket, hogy Diódombbal működjünk együtt?",
+   "dur": 4.28,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_17",
+   "label": "Na jó… talán elvetettem a sulykot.",
+   "dur": 3.53,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_18",
+   "label": "Hadd mutatkozzam be.",
+   "dur": 1.46,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_19",
+   "label": "Ja, és nem.",
+   "dur": 1.53,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_20",
+   "label": "Nem fogunk együttműködni Diódombbal.",
+   "dur": 2.48,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_21",
+   "label": "Nightmare! Lámpa le!",
+   "dur": 1.9,
+   "who": "Gwi-bi"
+  }
+ ],
+ "klipek": [
+  {
+   "id": "no_appeal",
+   "label": "Gwi-bi: No Appeal"
   }
  ]
 }
