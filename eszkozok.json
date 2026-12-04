@@ -968,6 +968,10 @@
    "label": "fahejvaros foter"
   },
   {
+   "id": "hatter/fahejvaros_repulo_belso",
+   "label": "fahejvaros repulo belso (Cinnabelle magángépe)"
+  },
+  {
    "id": "hatter/fahejvaros_tronterem",
    "label": "fahejvaros tronterem"
   },
@@ -1676,6 +1680,18 @@
   {
    "id": "cut/n3_tort_11_viszaly",
    "label": "történet 11: évszázados viszály"
+  },
+  {
+   "id": "cut/n4_1_borondok_folyoso",
+   "label": "nap 4: bőröndökkel a folyosón"
+  },
+  {
+   "id": "cut/n4_2_magangep_bepakolas",
+   "label": "nap 4: bepakolás Cinnabelle magángépébe"
+  },
+  {
+   "id": "cut/n4_3_repulo_beszelgetes",
+   "label": "nap 4: beszélgetés a repülőn"
   }
  ],
  "vo": [

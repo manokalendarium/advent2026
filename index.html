@@ -478,6 +478,12 @@ body.intromode #snow { display: none; }
 .ed-stage .bgbtn { position: absolute; top: 6px; left: 50%; transform: translateX(-50%); border: 0; border-radius: 999px; padding: 5px 10px; background: rgba(27, 39, 66, .8); color: var(--icing); font-weight: 700; font-size: 12px; cursor: pointer; }
 .ed-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .ed-row label { font-size: 12px; font-weight: 700; color: var(--muted); }
+.ed-party { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; max-height: 220px; overflow-y: auto; }
+.ed-party button { display: flex; align-items: center; gap: 6px; border: 1px solid #cdb994; border-radius: 999px; padding: 3px 10px 3px 3px; background: #fffaf1; font: inherit; font-size: 12px; color: inherit; cursor: pointer; }
+.ed-party button i { width: 26px; height: 26px; flex: none; border-radius: 50%; background: #e9dcc4 no-repeat; background-size: auto 59px; background-position: -8px -3px; image-rendering: pixelated; }
+.ed-party button[aria-pressed="true"] { background: #f3d9a6; border-color: #b5823a; font-weight: 700; }
+.ed-party-note { font-size: 12px; color: var(--muted); }
+.ed-party-reset { border: 0; background: none; color: #8a5a1c; font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; padding: 0; }
 .ed-row select, .ed-row input { border: 1px solid #cdb994; border-radius: 8px; padding: 7px 8px; background: #fffaf1; min-width: 0; }
 #edVo { flex: 1 1 140px; width: 0; text-overflow: ellipsis; }
 /* Wide screens: lines on the left, the composer on the right, each scrolling on its own. */
@@ -746,6 +752,7 @@ body.intromode #snow { display: none; }
         <textarea id="edDesc" rows="2" placeholder="Rövid leírás a térképre" aria-label="Leírás"></textarea>
         <div class="ed-row"><label>Kép a térképen</label><button type="button" class="ed-picbtn" id="edPicBtn" aria-label="A nap képe a térképen"></button><label for="edBtnText">Gomb szövege</label><input id="edBtnText" class="ed-btntext" placeholder="Indul a mai rész"></div>
         <div class="ed-row"><label for="edTravel">Úton a térképen</label><select id="edTravel"><option value="">gyalog: mindenki a maga ritmusában lépked</option><option value="together">járművel (pl. hintóval): együtt döccennek</option></select></div>
+        <div class="ed-row ed-party-row"><label>Kik vannak a térképen?</label><span id="edPartyNote" class="ed-party-note"></span><button type="button" id="edPartyReset" class="ed-party-reset" hidden>↺ mint az előző napon</button><div id="edParty" class="ed-party"></div></div>
         <details class="ed-seen"><summary>Ha már látta a napot (cím, leírás, gomb)</summary>
           <input id="edSeenTitle" placeholder="Cím, ha már látta (üresen: ugyanaz)" aria-label="Cím, ha már látta">
           <textarea id="edSeenDesc" rows="2" placeholder="Leírás, ha már látta (üresen: ugyanaz)" aria-label="Leírás, ha már látta"></textarea>
@@ -934,16 +941,48 @@ function realDay() {
 }
 const REAL_DAY = realDay();
 let today = REAL_DAY;
-// The travelling party shown beside today's node. Add more characters here later: { img: 'img/<file>.png' }.
-// `from`: the first day a member travels with the party (Agnes picks Dóri up on day 2).
-const PARTY = [
-  { img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' },
-  { img: 'img/agnes_teli_neutral.png', size: '80px 110px', pos: '-12px -14px', from: 2 },
-  // Casimir travels with them from day 3 (the user's call: on the map with the others from now on)
-  { img: 'img/casimir_teli_neutral.png', size: '84px 115px', pos: '-14px 0px', from: 3 }
-];
-const inParty = k => today >= ((PARTY[k] && PARTY[k].from) || 1);
+// Who is on the map: the owner ticks them per day in the editor ("Kik vannak a térképen?", day doc `party: [charId, ...]`,
+// user's request 2026-12-04). A day without its own list keeps the last list set before it; before any list, the defaults below.
+const PARTY_LOOK = {   // hand-tuned crops for the first three; anyone else shows the first (neutral) frame of their portrait strip
+  'cornelia-teli': { img: 'img/cornelia_teli_neutral.png', size: '92px 126px', pos: '-18px -6px' },
+  'agnes-teli': { img: 'img/agnes_teli_neutral.png', size: '80px 110px', pos: '-12px -14px' },
+  'casimir-teli': { img: 'img/casimir_teli_neutral.png', size: '84px 115px', pos: '-14px 0px' }
+};
+// Agnes picks Dóri up on day 2, Casimir travels with them from day 3, Cinnabelle from day 4 (user, 2026-12-04).
+const PARTY_DEFAULT = d => ['cornelia-teli'].concat(d >= 2 ? ['agnes-teli'] : [], d >= 3 ? ['casimir-teli'] : [], d >= 4 ? ['cinnabelle-teli'] : []);
+function partyFor(d) {
+  for (let x = d; x >= 1; x--) {
+    const day = window.dayStore && dayStore.day && dayStore.day(x);
+    if (day && Array.isArray(day.party)) return day.party;
+  }
+  return PARTY_DEFAULT(d);
+}
 let partyEls = [];
+const inParty = k => k < partyEls.length;
+const partyById = {};
+let partyKey = '';
+function avatarFor(id) {
+  if (partyById[id]) return partyById[id];
+  const el = document.createElement('div');
+  el.className = 'avatar';
+  el.setAttribute('aria-hidden', 'true');
+  const look = PARTY_LOOK[id];
+  el.style.backgroundImage = 'url("' + (look ? look.img : 'por/' + id + '.png') + '")';
+  el.style.backgroundSize = look ? look.size : 'auto 126px';
+  el.style.backgroundPosition = look ? look.pos : '-18px -6px';
+  world.appendChild(el);
+  partyById[id] = el;
+  return el;
+}
+// Today's party: shows the ones on today's list, hides the rest (their elements stay for later days).
+function syncParty() {
+  const ids = partyFor(today).filter(Boolean);
+  const key = ids.join(',');
+  if (key === partyKey) return;
+  partyKey = key;
+  Object.keys(partyById).forEach(id => { if (!ids.includes(id)) partyById[id].hidden = true; });
+  partyEls = ids.map(avatarFor);
+}
 const clouds = {};
 let nodeDrag = null;   // the day node being dragged in the route tool: {d, p: [x/W, y/W]}
 
@@ -1035,16 +1074,7 @@ function build() {
   const rs = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   rs.id = 'routeSvg';
   world.appendChild(rs);
-  partyEls = PARTY.map(m => {
-    const el = document.createElement('div');
-    el.className = 'avatar';
-    el.setAttribute('aria-hidden', 'true');
-    el.style.backgroundImage = 'url("' + m.img + '")';
-    if (m.size) el.style.backgroundSize = m.size;
-    if (m.pos) el.style.backgroundPosition = m.pos;
-    world.appendChild(el);
-    return el;
-  });
+  syncParty();
 }
 
 function layout() {
@@ -1102,6 +1132,7 @@ function partySpot(k) {
   return slot(today, k);
 }
 function placeAvatar() {
+  syncParty();
   partyEls.forEach((el, k) => {
     el.hidden = !inParty(k);
     if (el.dataset.hop) return;
@@ -3652,11 +3683,41 @@ const editor = (() => {
     $('edDayMusic').value = data.music || '';
     renderPicBtn();
     renderTips();
+    renderParty();
     $('edDesc').value = data.text || '';
     render();
   }
 
   function persist() { dayStore.save(day, clone(data)); }
+  // "Kik vannak a térképen?": tick who stands on the map from this day on (until a later day sets its own list).
+  const PARTY_SKIP = ['barkley-telefon', 'mobil', 'guards'];
+  function renderParty() {
+    const box = $('edParty');
+    box.textContent = '';
+    const own = Array.isArray(data.party);
+    let before = PARTY_DEFAULT(day);
+    for (let x = day - 1; x >= 1; x--) { const d = dayStore.day(x); if (d && Array.isArray(d.party)) { before = d.party; break; } }
+    const cur = own ? data.party : before;
+    $('edPartyNote').textContent = own ? '(ettől a naptól így)' : '(mint az előző napon)';
+    $('edPartyReset').hidden = !own;
+    Object.values(CHARS).filter(c => !PARTY_SKIP.includes(c.id)).forEach(c => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(cur.includes(c.id)));
+      const face = document.createElement('i');
+      face.style.backgroundImage = 'url("por/' + c.id + '.png")';
+      b.append(face, String(c.label || c.name).split('{name}').join('Dóri'));
+      b.addEventListener('click', () => {
+        const list = (Array.isArray(data.party) ? data.party : cur).slice();
+        const at = list.indexOf(c.id);
+        if (at >= 0) list.splice(at, 1); else list.push(c.id);
+        data.party = list;
+        persist();
+        renderParty();
+      });
+      box.appendChild(b);
+    });
+  }
 
   // The lines being edited: the day's own, or (while editing a call) that call's.
   let callIdx = -1;
@@ -4345,7 +4406,7 @@ const editor = (() => {
     const seen = meta.querySelector('details.ed-seen:not([id])');
     seen.querySelector('summary').textContent = 'Ha már látta a napot';
     pDay.append(
-      card('Megjelenés a térképen', [$('edTitle'), $('edDesc'), picRow, $('edTravel').closest('.ed-row')]),
+      card('Megjelenés a térképen', [$('edTitle'), $('edDesc'), picRow, $('edTravel').closest('.ed-row'), $('edParty').closest('.ed-row')]),
       asCard(seen),
       card('A nap zenéje', [$('edDayMusic').closest('.ed-row')]),
       asCard($('edTipsBox')));
@@ -4478,6 +4539,7 @@ const editor = (() => {
     ['edSeenTitle', 'edSeenDesc', 'edSeenBtn'].forEach(id => $(id).addEventListener('input', meta));
     $('edBtnText').addEventListener('input', meta);
     $('edTravel').addEventListener('change', () => { if ($('edTravel').value) data.travel = $('edTravel').value; else delete data.travel; persist(); });
+    $('edPartyReset').addEventListener('click', () => { delete data.party; persist(); renderParty(); });
     $('edTitle').addEventListener('input', meta);
     $('edDesc').addEventListener('input', meta);
     $('edPlay').addEventListener('click', () => {
