@@ -27,7 +27,8 @@
     "breathless",
     "coffee",
     "popcorn",
-    "phoneshock"
+    "phoneshock",
+    "hungover"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
@@ -121,7 +122,8 @@
     "phone",
     "phonelaugh",
     "phoneworried",
-    "coffee"
+    "coffee",
+    "hungover"
    ],
    "voice": "agnes",
    "frame": "agnes"
@@ -178,7 +180,8 @@
     "shout",
     "phone",
     "phonelaugh",
-    "phoneworried"
+    "phoneworried",
+    "hungover"
    ],
    "voice": "casimir",
    "frame": "casimir"
@@ -239,7 +242,8 @@
     "phone",
     "phonelaugh",
     "phoneworried",
-    "phoneshock"
+    "phoneshock",
+    "hungover"
    ],
    "voice": "caroline",
    "frame": "caroline"
@@ -301,7 +305,8 @@
     "phonelaugh",
     "phoneworried",
     "phoneshock",
-    "phonesleepy"
+    "phonesleepy",
+    "hungover"
    ],
    "voice": "teddy",
    "frame": "teddy"
@@ -354,7 +359,8 @@
     "phone",
     "phonelaugh",
     "phoneworried",
-    "yawn"
+    "yawn",
+    "hungover"
    ],
    "voice": "cinnabelle",
    "frame": "cinnabelle"
@@ -1909,6 +1915,12 @@
    "label": "Sütőtökmező buli – Sticky spices of tomorrow (2:28)",
    "crash": false,
    "audio": "klip/sutotok/zene_klip.mp3"
+  },
+  {
+   "id": "zuhanas",
+   "label": "Dóri vezet: zuhanás és felrántás (Cinnabelle csúszik)",
+   "crash": false,
+   "kind": "animacio"
   }
  ]
 }

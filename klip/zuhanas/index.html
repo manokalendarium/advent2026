@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dóri vezet</title>
+<style>
+/* Day 5 (user, 2026-12-04): Dóri pushes Ceylon off the yoke, the jet dives and Cinnabelle slides to the front,
+   Dóri pulls up and Cinnabelle slides to the back. No sound of its own: the music chosen in the editor plays under it. */
+:root { --ink: #050407; --text: #eee7ea; color-scheme: dark; }
+html, body { margin: 0; background: var(--ink); color: var(--text); font: 600 16px system-ui, sans-serif; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 16px; box-sizing: border-box; }
+.stage { position: relative; width: min(100%, 960px); aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+body.jatek { padding: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+.jatek .stage { width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); }
+</style>
+<div class="stage">
+  <canvas id="cv" width="916" height="512"></canvas>
+</div>
+<script>
+const cv = document.getElementById('cv'), x = cv.getContext('2d');
+const W = 458, H = 256, SC = 2;
+x.imageSmoothingEnabled = false;
+const load = src => { const im = new Image(); im.src = src; return im; };
+const IM = [load('z1_dori_ellok.png'), load('z2_cinnabelle_lecsuszik.png'), load('z3_dori_visszaranto.png'), load('z4_cinnabelle_visszacsuszik.png')];
+// [start, end, picture, zoom from, zoom to, tilt from (deg), tilt to, focus x, focus y, shake]
+const SHOTS = [
+  [0.0, 3.2, 0, 1.0, 1.18, 0, -9, .62, .5, 2],    // Dóri shoves Ceylon away and pushes the yoke: the nose goes down
+  [3.2, 6.4, 1, 1.0, 1.4, -7, -10, .5, .5, 4],    // Cinnabelle slides toward us, screaming
+  [6.4, 9.4, 2, 1.25, 1.05, -9, 9, .35, .55, 5],  // Dóri yanks the yoke back: the nose comes up
+  [9.4, 12.6, 3, 1.4, 1.0, 9, 6, .5, .5, 3],      // Cinnabelle slides away to the back, shouting
+];
+const T_END = 13.2;
+const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+const lerp = (a, b, k) => a + (b - a) * k;
+function frame(t) {
+  x.setTransform(SC, 0, 0, SC, 0, 0);
+  x.fillStyle = '#000';
+  x.fillRect(0, 0, W, H);
+  const sh = SHOTS.find(s => t >= s[0] && t < s[1]);
+  if (sh) {
+    const [t0, t1, i, z0, z1, r0, r1, fx, fy, shake] = sh, k = ease((t - t0) / (t1 - t0));
+    const z = lerp(z0, z1, k) + Math.abs(lerp(r0, r1, k)) * .012;   // zoom a bit more when tilted so no corner shows
+    const r = lerp(r0, r1, k) * Math.PI / 180;
+    const sx = Math.sin(t * 43) * shake + Math.sin(t * 71) * shake * .5, sy = Math.cos(t * 37) * shake * .6;
+    x.save();
+    x.translate(W / 2 + sx, H / 2 + sy);
+    x.rotate(r);
+    x.scale(z, z);
+    x.translate(-W * fx, -H * fy);
+    x.drawImage(IM[i], 0, 0, W, H);
+    x.restore();
+    // a white flash on each cut
+    const d = t - t0;
+    if (d < .12 && t0 > 0) { x.fillStyle = 'rgba(255,250,240,' + (1 - d / .12) * .7 + ')'; x.fillRect(0, 0, W, H); }
+  }
+  if (t < .5) { x.fillStyle = 'rgba(0,0,0,' + (1 - t / .5) + ')'; x.fillRect(0, 0, W, H); }
+  if (t > 12.6) { x.fillStyle = 'rgba(0,0,0,' + Math.min(1, (t - 12.6) / .5) + ')'; x.fillRect(0, 0, W, H); }
+}
+const JATEK = new URLSearchParams(location.search).has('jatek');
+if (JATEK) document.body.classList.add('jatek');
+let t0 = null, over = false;
+const now = () => t0 === null ? 0 : (performance.now() - t0) / 1000;
+function finish() {
+  if (over) return;
+  over = true;
+  frame(99);
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+function loop() { const t = now(); frame(t); if (t < T_END) requestAnimationFrame(loop); else finish(); }
+function begin() {
+  if (t0 !== null) return;
+  t0 = performance.now();
+  loop();
+  setTimeout(finish, T_END * 1000 + 200);   // ends even if the picture stalls (hidden tab, locked screen)
+}
+frame(0);
+const tWait = performance.now();
+(function ready() {
+  if (!IM.every(im => im.complete) && performance.now() - tWait < 20000) { setTimeout(ready, 120); return; }
+  if (!JATEK) { begin(); return; }
+  // In the game: say the pictures are in; the game answers 'indul' (this animation has no sound of its own).
+  addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(); });
+  try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+  setTimeout(begin, 2500);
+})();
+</script>
