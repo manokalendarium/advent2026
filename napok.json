@@ -12109,7 +12109,7 @@
     "type": "narr",
     "img": "cut/n4_2_magangep_bepakolas",
     "move": "left",
-    "text": "Ceylon teletankolta Cinebelle gépét, amit én most láttam először.\nGyönyörű volt. Az őszi siker után sikerült \"összekuporgatnia\" egy kis pénzt erre a csodára.",
+    "text": "Ceylon teletankolta Cinnabelle gépét, amit én most láttam először.\nGyönyörű volt. Az őszi siker után sikerült \"összekuporgatnia\" egy kis pénzt erre a csodára.",
     "music": "csend",
     "voice": "cornelia"
    },
@@ -12123,7 +12123,7 @@
    },
    {
     "bg": "hatter/fahejvaros_repulo_belso",
-    "music": "",
+    "music": "zene_repulo_kabin",
     "left": {
      "c": "cornelia-teli",
      "e": "offended"
@@ -12136,22 +12136,6 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Cinnabelle, irigy vagyok erre a gépre."
-   },
-   {
-    "bg": "hatter/fahejvaros_repulo_belso",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "offended"
-    },
-    "right": {
-     "c": "cinnabelle-teli",
-     "e": "pleased"
-    },
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Mennyit kóstál?"
    },
    {
     "bg": "hatter/fahejvaros_repulo_belso",
@@ -12251,7 +12235,7 @@
    },
    {
     "bg": "",
-    "music": "",
+    "music": "csend",
     "left": {
      "c": "cornelia-teli",
      "e": "phonewait"
@@ -12415,7 +12399,7 @@
    },
    {
     "bg": "hatter/fahejvaros_repulo_belso",
-    "music": "",
+    "music": "zene_repulo_kabin",
     "left": {
      "c": "cornelia-teli",
      "e": "pleased"
@@ -12696,7 +12680,124 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Próbáljuk ki. Itt is most."
+    "text": "Próbáljuk ki. Itt és most."
+   },
+   {
+    "type": "klip",
+    "klip": "zuhanas",
+    "music": "zene_narr_fujtatok"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "zene_repulo_kabin",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez meg mi volt?!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gráh...!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De. Az volt."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ilyet máskor ne csinálj. Megijedtem."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden rendben van kedvesem. Tudod, a szórakozá..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj el ne kezdd. Kérlek."
    },
    {
     "type": "narr",
@@ -12752,7 +12853,7 @@
     "img": "cut/n4_11_kastelyban_beszelgetes",
     "move": "left",
     "text": "Egy rövid séta után megérkeztünk Caroline palotájába, ahol fogadott minket.\nCeylon addig odébbállt a géppel, és teletankolta ismét.",
-    "music": "csend",
+    "music": "zene_karamelland_tronterem",
     "voice": "cornelia"
    },
    {
@@ -12765,7 +12866,7 @@
    },
    {
     "bg": "hatter/karamelland_ebedlo",
-    "music": "zene_karamelland_tronterem",
+    "music": "",
     "left": {
      "c": "cornelia-teli",
      "e": "pleased"
@@ -13681,13 +13782,11 @@
     "wait": 2
    },
    {
-    "type": "narr",
-    "img": "",
-    "move": "in",
-    "text": "Nekem viszont rémálmom volt.",
-    "music": "",
-    "voice": "cornelia",
-    "wait": 2
+    "type": "walk",
+    "to": "smx995ijo",
+    "arrive": "23:59",
+    "bubbles": [],
+    "label": "Sütőtökmező"
    }
   ],
   "calls": [],
@@ -14245,6 +14344,10 @@
     [
      0.6906,
      0.3312
+    ],
+    [
+     0.5906,
+     0.2083
     ]
    ]
   },
@@ -14346,7 +14449,7 @@
       0.1719,
       7.6271
      ],
-     "t": 0.0209
+     "t": 0.0203
     },
     {
      "id": "smx8p1epi",
@@ -14355,7 +14458,7 @@
       0.449,
       7.3333
      ],
-     "t": 0.0602
+     "t": 0.0586
     },
     {
      "id": "smx994xmy",
@@ -14364,7 +14467,7 @@
       0.6552,
       3.6791
      ],
-     "t": 0.5369
+     "t": 0.5233
     },
     {
      "id": "smx995ijo",
@@ -14373,7 +14476,7 @@
       0.6906,
       0.3312
      ],
-     "t": 0.9754
+     "t": 0.9506
     }
    ]
   },
@@ -14391,8 +14494,8 @@
     7.5766
    ],
    "5": [
-    0.4698,
-    0.2078
+    0.2448,
+    0.3161
    ]
   }
  }
