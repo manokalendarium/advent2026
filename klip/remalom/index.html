@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rémálom a gépen</title>
+<style>
+/* Day 4 nightmare (user, 2026-12-04): a slow push-in on Dóri asleep on Cinnabelle's jet, deep bass under it,
+   and now and then Gwi-bi's silhouette flashes in with a crash. Played by the game's klip step (?jatek). */
+:root { --ink: #050407; --text: #eee7ea; --blood: #b3203a; color-scheme: dark; }
+html, body { margin: 0; background: var(--ink); color: var(--text); font: 600 16px system-ui, sans-serif; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 16px; box-sizing: border-box; }
+.stage { position: relative; width: min(100%, 960px); aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+body.jatek { padding: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+.jatek .stage { width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); }
+</style>
+<div class="stage">
+  <canvas id="cv" width="916" height="512"></canvas>
+</div>
+<script>
+const cv = document.getElementById('cv'), x = cv.getContext('2d');
+const W = 458, H = 256, SC = 2;
+x.imageSmoothingEnabled = false;
+const load = src => { const im = new Image(); im.src = src; return im; };
+const IM = { dori: load('../../cut/n4_4_dori_alszik_remalom.png'), f: load('../../cut/n4_5_remalom_folyoso.png'), l: load('../../cut/n4_6_remalom_lepcso.png') };
+const audio = new Audio('remalom.mp3');
+audio.preload = 'auto';
+// The flashes: [start s, length s, picture]; the crash in remalom.mp3 hits at each start.
+const FL = [[4.0, .22, 'f'], [7.2, .30, 'l'], [9.8, .20, 'f'], [11.6, .28, 'l'], [13.0, .14, 'f'], [13.45, .14, 'l'], [14.6, .6, 'f']];
+const PUSH_END = 14.6, BLACK = 15.2;
+const FACE = [167, 97];   // Dóri's face in the picture: the push-in heads there
+const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+function drawDori(t) {
+  const k = ease(clamp(t / PUSH_END, 0, 1));
+  const z = 1 + .8 * k;
+  // the last hit's shake, decaying
+  let sx = 0, sy = 0;
+  for (const [s] of FL) { const d = t - s; if (d >= 0 && d < .5) { const a = (1 - d / .5) * 6; sx += Math.sin(d * 90) * a; sy += Math.cos(d * 77) * a * .7; } }
+  const breath = Math.sin(t * 1.3) * .006;
+  const cx = W / 2 + (FACE[0] - W / 2) * k, cy = H / 2 + (FACE[1] - H / 2) * k;
+  x.save();
+  x.translate(W / 2 + sx, H / 2 + sy);
+  x.scale(z + breath, z + breath);
+  x.translate(-cx, -cy);
+  x.drawImage(IM.dori, 0, 0, W, H);
+  x.restore();
+  // colder and darker toward the end, a closing vignette
+  x.fillStyle = 'rgba(10,14,40,' + (.12 + .25 * k) + ')';
+  x.fillRect(0, 0, W, H);
+  const g = x.createRadialGradient(W / 2, H / 2, H * (.55 - .25 * k), W / 2, H / 2, H * .95);
+  g.addColorStop(0, 'rgba(0,0,0,0)');
+  g.addColorStop(1, 'rgba(0,0,0,' + (.55 + .35 * k) + ')');
+  x.fillStyle = g;
+  x.fillRect(0, 0, W, H);
+}
+function drawFlash(t, [s, len, which]) {
+  const d = t - s;
+  const z = 1.1 - .1 * clamp(d / len, 0, 1);
+  x.save();
+  x.translate(W / 2, H / 2);
+  x.scale(z, z);
+  x.translate(-W / 2, -H / 2);
+  x.drawImage(IM[which], 0, 0, W, H);
+  x.restore();
+  // a white-red burst on the first frames of each flash
+  if (d < .07) { x.fillStyle = 'rgba(255,235,235,' + (1 - d / .07) * .85 + ')'; x.fillRect(0, 0, W, H); }
+  x.fillStyle = 'rgba(120,0,20,.18)';
+  x.fillRect(0, 0, W, H);
+}
+function frame(t) {
+  x.setTransform(SC, 0, 0, SC, 0, 0);
+  x.fillStyle = '#000';
+  x.fillRect(0, 0, W, H);
+  if (t >= BLACK) return;
+  const fl = FL.find(([s, len]) => t >= s && t < s + len);
+  if (fl) drawFlash(t, fl); else drawDori(t);
+  // fade in from black at the start
+  if (t < 1.8) { x.fillStyle = 'rgba(0,0,0,' + (1 - t / 1.8) + ')'; x.fillRect(0, 0, W, H); }
+  // a red afterglow right after each flash
+  for (const [s, len] of FL) { const d = t - s - len; if (d >= 0 && d < .35) { x.fillStyle = 'rgba(150,0,25,' + (1 - d / .35) * .3 + ')'; x.fillRect(0, 0, W, H); } }
+}
+const T_END = 17.5;
+const JATEK = new URLSearchParams(location.search).has('jatek');
+// The picture runs on its own clock; while the page's own sound plays, the sound is the clock (they stay in sync).
+let t0 = null, ownSound = false, over = false;
+const now = () => ownSound && !audio.paused ? audio.currentTime : t0 === null ? 0 : (performance.now() - t0) / 1000;
+function finish() {
+  if (over) return;
+  over = true;
+  frame(99);
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+function loop() {
+  const t = now();
+  frame(t);
+  if (t < T_END) requestAnimationFrame(loop); else finish();
+}
+// Its own sound: if the browser blocks it (no tap yet), the first tap or key starts it at the right moment.
+function playOwnSound() {
+  ownSound = true;
+  const go = () => { audio.currentTime = Math.min(now(), T_END); audio.play().catch(() => {}); };
+  audio.play().catch(() => {
+    const once = () => { removeEventListener('pointerdown', once); removeEventListener('keydown', once); go(); };
+    addEventListener('pointerdown', once);
+    addEventListener('keydown', once);
+  });
+}
+function begin(withOwnSound) {
+  if (t0 !== null) return;
+  t0 = performance.now();
+  if (withOwnSound) playOwnSound();
+  loop();
+  setTimeout(finish, T_END * 1000 + 200);   // ends even if the picture stalls (hidden tab, locked screen)
+}
+frame(0);
+const pics = Object.values(IM), tWait = performance.now();
+(function ready() {
+  if (!pics.every(im => im.complete) && performance.now() - tWait < 20000) { setTimeout(ready, 120); return; }
+  if (!JATEK) { begin(true); return; }
+  // In the game: say the pictures are in; the game plays the sound and answers 'indul' (hang: true = it plays it).
+  addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(!e.data.hang); });
+  try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+  setTimeout(() => begin(true), 2500);   // no answer: start anyway with its own sound
+})();
+</script>
