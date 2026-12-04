@@ -883,26 +883,38 @@ const DAYS = {
   23: ['A nagy közös sütés', 'Fahéjváros főterén minden tartomány íze belekerül a bejglibe.', 'dumpling_laughing'],
   24: ['Szenteste', 'Egy tepsi, két rúd: elkészül Lisztfölde első közös bejglije.', 'cornelia_moved']
 };
-const NEWCAST = { 12: 'Do-yun Crackwell', 13: 'Gwi-bi Seedwell', 16: 'Pip' };
-const PLACE = { 1: 'Tésztasziget', 2: 'Tésztasziget', 3: 'Almásvölgy', 4: 'Kakaóerdő', 5: 'Kakaóerdő városa', 6: 'Kakaóerdő', 7: 'Sütőtökmező', 8: 'Fahéjváros', 9: 'A hófal', 10: 'A hófal', 12: 'Diódomb', 13: 'Mákvölgy', 16: 'Mákvölgy', 17: 'Diódomb', 19: 'Mákvölgy', 20: 'Diódomb', 22: 'Szenteste', 23: 'Szenteste', 24: 'Szenteste' };
+const NEWCAST = { 6: 'Gwi-bi Seedwell', 12: 'Do-yun Crackwell', 16: 'Pip' };
+const PLACE = { 1: 'Tésztasziget', 2: 'Tésztasziget', 3: 'Almásvölgy', 4: 'Kakaóerdő városa', 5: 'Fahéjváros', 6: 'Mákvölgy', 7: 'Mákvölgy', 8: 'Mákvölgy', 9: 'Mákvölgy', 10: 'Mákvölgy', 11: 'Mákvölgy', 12: 'Mákvölgy', 13: 'Diódomb', 14: 'Diódomb', 15: 'Diódomb', 16: 'Diódomb', 17: 'Diódomb', 18: 'Diódomb', 19: 'Diódomb', 20: 'Diódomb', 21: 'Diódomb', 22: 'Szenteste', 23: 'Szenteste', 24: 'Szenteste' };
+// The world map, bottom to top (rebuilt 2026-12-04 after Kakaóerdő): map1-2 are the original sheets, m03-m17 the new ones
+// (m03 = the old map3 with a cocoa road on top). Diódomb is the end of the map.
 const SEGMENTS = [
   { img: 'map1', signs: [['Tésztasziget', 'l', .92]] },
   { img: 'map2', signs: [['Almásvölgy', 'r', .9], ['Kakaóerdő', 'l', .3]] },
-  { img: 'map3', signs: [['Kakaóerdő városa', 'l', .8], ['Sütőtökmező', 'l', .45]] },
-  { img: 'map4', signs: [['Fahéjváros', 'l', .9], ['A hófal', 'r', .36]] },
-  { img: 'map5', signs: [['Bejglibérc', 'r', .95]] },
-  { img: 'map6', signs: [] },
-  { img: 'map7', signs: [['Szenteste', 'l', .9]] }
+  { img: 'm03', signs: [['Kakaóerdő városa', 'l', .8]] },
+  { img: 'm04', signs: [] },
+  { img: 'm05', signs: [['Karamelland', 'l', .35]] },
+  { img: 'm06', signs: [] },
+  { img: 'm07', signs: [['Sütőtökmező', 'l', .45]] },
+  { img: 'm08', signs: [] },
+  { img: 'm09', signs: [['Fahéjváros', 'l', .6]] },
+  { img: 'm10', signs: [] },
+  { img: 'm11', signs: [['Bejglibérc', 'r', .75]] },
+  { img: 'm12', signs: [['Mákvölgy', 'l', .6]] },
+  { img: 'm13', signs: [] },
+  { img: 'm14', signs: [] },
+  { img: 'm15', signs: [['A fal', 'r', .5]] },
+  { img: 'm16', signs: [['Diódomb', 'l', .7]] },
+  { img: 'm17', signs: [] }
 ];
+// Day 6 is Gwi-bi (fast trip: day 5 crosses Karamelland, Sütőtökmező and Fahéjváros, then the sea).
+// Days 7-24 are placeholders over Mákvölgy and Diódomb until the zoomed-in city maps exist.
 const POS = {
   1: [0, .5, .84], 2: [0, .4, .6], 3: [0, .47, .3],
-  // Almásvölgy → the cocoa forest (day 4, map2 repainted) → Kakaóerdő városa, the chocolate castle (day 5) (user, 2026-12-02).
-  4: [1, .47, .41], 5: [2, .3, .7],
-  6: [2, .62, .5], 7: [2, .42, .3],
-  8: [3, .4, .72], 9: [3, .38, .42], 10: [3, .55, .17],
-  11: [4, .5, .86], 12: [4, .74, .62], 13: [4, .24, .5], 14: [4, .45, .25],
-  15: [5, .5, .77], 16: [5, .25, .62], 17: [5, .72, .55], 18: [5, .42, .42], 19: [5, .25, .3], 20: [5, .7, .3], 21: [5, .48, .1],
-  22: [6, .47, .85], 23: [6, .42, .6], 24: [6, .55, .4]
+  4: [1, .47, .41], 5: [8, .47, .5],
+  6: [12, .5, .57], 7: [12, .25, .32], 8: [12, .72, .13],
+  9: [13, .45, .82], 10: [13, .62, .55], 11: [13, .4, .3], 12: [14, .35, .78],
+  13: [14, .6, .22], 14: [15, .45, .85], 15: [15, .6, .6], 16: [15, .35, .4], 17: [15, .6, .15],
+  18: [16, .5, .92], 19: [16, .3, .78], 20: [16, .65, .64], 21: [16, .4, .5], 22: [16, .58, .38], 23: [16, .38, .27], 24: [16, .45, .13]
 };
 const SEG_RATIO = 1376 / 768;
 const SEG_OVERLAP = .12;
@@ -990,7 +1002,7 @@ function build() {
   SEGMENTS.forEach(s => {
     const el = document.createElement('div');
     el.className = 'seg';
-    el.innerHTML = '<img alt="" src="map/' + s.img + '.jpg">';
+    el.innerHTML = '<img alt="" loading="lazy" decoding="async" src="map/' + s.img + '.jpg">';
     s.signEls = s.signs.map(([name]) => {
       const sg = document.createElement('span');
       sg.className = 'sign';
@@ -1142,7 +1154,27 @@ const DEFAULT_ROUTES = {
   // day 4: on up the path through the forest, over the river bridge to the chocolate castle
   4: [[1, .375, .39], [1, .36, .31], [1, .42, .21], [1, .4, .14], [2, .48, .97], [2, .49, .88], [2, .42, .8], [2, .35, .75]]
 };
-function routeDoc() { return (window.dayStore && dayStore.doc && dayStore.doc('utvonal')) || {}; }
+// Stored coordinates ([x/W, y/W] from the top of the world) were measured when the map had 7 sheets.
+// Sheets added on top push everything down by Y_OFF, so reads add it and saves take it off again
+// (the owner's saved roads, stops and moved days keep their place without touching napok.json).
+const STORED_SHEETS = 7;
+function yOff() { return SEG_RATIO * (1 - SEG_OVERLAP) * (SEGMENTS.length - STORED_SHEETS); }
+function shiftDoc(raw, dy) {
+  if (!dy) return raw;
+  const doc = JSON.parse(JSON.stringify(raw));
+  const mv = p => Array.isArray(p) && p.length >= 2 ? [p[0], +(p[1] + dy).toFixed(4)] : p;
+  if (doc.routes) for (const k in doc.routes) if (Array.isArray(doc.routes[k])) doc.routes[k] = doc.routes[k].map(mv);
+  if (doc.nodes) for (const k in doc.nodes) doc.nodes[k] = mv(doc.nodes[k]);
+  if (doc.stops) for (const k in doc.stops) if (Array.isArray(doc.stops[k])) doc.stops[k].forEach(st => { if (st && st.p) st.p = mv(st.p); });
+  return doc;
+}
+let routeRaw = null, routeShifted = {};
+function routeDoc() {
+  const raw = (window.dayStore && dayStore.doc && dayStore.doc('utvonal')) || {};
+  if (raw !== routeRaw) { routeRaw = raw; routeShifted = shiftDoc(raw, yOff()); }
+  return routeShifted;
+}
+function saveRouteDoc(doc) { dayStore.saveKey('utvonal', shiftDoc(doc, -yOff())); }
 function routeOf(a) {
   const r = routeDoc().routes && routeDoc().routes[a];
   if (Array.isArray(r)) return r;
@@ -1287,7 +1319,7 @@ function setupRouteTool() {
     const doc = JSON.parse(JSON.stringify(routeDoc()));
     doc.nodes = doc.nodes || {};
     if (p) doc.nodes[d] = [+p[0].toFixed(4), +p[1].toFixed(4)]; else delete doc.nodes[d];
-    dayStore.saveKey('utvonal', doc);
+    saveRouteDoc(doc);
     layout();
     draw();
   }
@@ -1426,7 +1458,7 @@ function setupRouteTool() {
       if (s.from && s.to) { o.from = s.from; o.to = s.to; } else if (+s.stay > 0) o.stay = +s.stay;
       return o;
     }).sort((p, q) => p.t - q.t);
-    dayStore.saveKey('utvonal', doc);
+    saveRouteDoc(doc);
     const b = document.getElementById('rtSave');
     b.textContent = 'Mentve ✓';
     setTimeout(() => { b.textContent = 'Mentés'; }, 1400);
@@ -1574,19 +1606,19 @@ function paintNodes() {
     b.classList.toggle('watched', seen);
     b.querySelector('.badge').innerHTML = seen ? CHECK : st === 'locked' ? LOCK : '';
     const word = seen ? 'megnézve' : st === 'done' ? 'még nem nézted meg' : st === 'today' ? 'mai nap' : 'zárva';
-    b.setAttribute('aria-label', d + '. nap, ' + (d < 11 || today >= 11 ? placeOf(d) : 'rejtett tartomány') + ', ' + word);
+    b.setAttribute('aria-label', d + '. nap, ' + (d < 6 || today >= 6 ? placeOf(d) : 'rejtett tartomány') + ', ' + word);
   }
 }
 function setToday(t, smooth) {
   today = Math.max(1, Math.min(24, t));
   paintNodes();
-  const hidden = today < 11;
+  const hidden = today < 6;
   if (!smooth) {
     world.classList.add('still');
     requestAnimationFrame(() => requestAnimationFrame(() => world.classList.remove('still')));
   }
   paintClouds();
-  SEGMENTS[4].signEls[0].textContent = hidden ? '???' : 'Bejglibérc';
+  SEGMENTS.forEach(sg => sg.signs.forEach(([name], k) => { if (name === 'Bejglibérc') sg.signEls[k].textContent = hidden ? '???' : name; }));
   document.getElementById('countNum').textContent = today;
   document.getElementById('dayOut').textContent = today;
   document.getElementById('sub').textContent = 'december ' + today + '., ' + weekday(today) + ' · ' + sleeps(24 - today);
@@ -1668,7 +1700,7 @@ function openSheet(d) {
   if (watched && custom && custom.seenTitle) title = custom.seenTitle;
   if (watched && custom && custom.seenText) text = custom.seenText;
   const secret = st === 'locked';
-  const place = d >= 11 && today < 11 ? 'Rejtett tartomány' : placeOf(d);
+  const place = d >= 6 && today < 6 ? 'Rejtett tartomány' : placeOf(d);
   document.getElementById('sKicker').textContent = d + '. nap · ' + place;
   document.getElementById('sDate').textContent = 'december ' + d + '., ' + weekday(d);
   document.getElementById('sTitle').textContent = secret ? 'Még titok' : title;
