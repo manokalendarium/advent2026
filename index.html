@@ -3410,7 +3410,13 @@ const vn = (() => {
     if (!klipEl || !e.data || e.source !== klipEl.querySelector('iframe').contentWindow) return;
     if (e.data.klip === 'vege') endKlip();
     // the clip's pictures are in: start its sound here and tell it to go (hang: false = it plays its own sound)
-    if (e.data.klip === 'kesz') e.source.postMessage({ klip: 'indul', hang: startKlipAudio() }, '*');
+    // A long song may still be decoding: wait for it (at most 5 s, the clip's own fallback waits 8 s).
+    if (e.data.klip === 'kesz') {
+      const src = e.source, buf = klipBufs[klipId];
+      let sent = false;
+      const go = () => { if (sent || !klipEl) return; sent = true; src.postMessage({ klip: 'indul', hang: startKlipAudio() }, '*'); };
+      if (buf && buf.then) { buf.then(go, go); setTimeout(go, 5000); } else go();
+    }
   });
 
   function resetNarr() {

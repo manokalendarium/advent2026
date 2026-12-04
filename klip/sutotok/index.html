@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sütőtökmező buliklip</title>
+<style>
+/* A full-screen party clip player: one 16:9 canvas, a play button, nothing else. */
+:root{color-scheme:dark;--bg:#070404;--ink:#f6e8dc;--hot:#ff5a1f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+body{display:grid;place-items:center;padding:16px}
+.wrap{width:min(100%,1152px,calc((100vh - 70px) * 16 / 9));display:grid;gap:10px}
+.stage{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:4px}
+canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
+.play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:rgba(0,0,0,.55);color:#fff;font:700 clamp(16px,2.6vw,24px) system-ui,sans-serif;cursor:pointer}
+.play[hidden]{display:none}
+.play span{border:2px solid var(--hot);padding:10px 24px;border-radius:4px;background:rgba(20,6,2,.85)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#b8a597;font-size:13px}
+.bar button{border:1px solid #4a2a1c;background:#1a0c08;color:var(--ink);padding:8px 16px;border-radius:6px;font:inherit;cursor:pointer}
+body.jatek{padding:0}
+body.jatek .wrap{width:min(100vw,calc(100vh * 16 / 9))}
+body.jatek .bar{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="stage">
+    <canvas id="cv" width="1152" height="648"></canvas>
+    <button class="play" id="play" type="button"><span>▶ Sticky spices of tomorrow</span></button>
+  </div>
+  <div class="bar"><span id="info">Sütőtökmező · 베이글암 베이스 · 2:28</span><button id="again" type="button">↺ Újra</button></div>
+</div>
+<audio id="au" src="zene_klip.mp3" preload="auto"></audio>
+<script>
+{
+const SC = 3, W = 384, H = 216;
+const BPM = 130, BEAT = 60 / BPM, B0 = 0.122;
+const END = 148.0;
+const cv = document.getElementById('cv'), x = cv.getContext('2d'), au = document.getElementById('au');
+x.imageSmoothingEnabled = false;
+
+// shots: [t0, t1, kind, ...]
+// full: {img, z:[z0,z1], f:[fx0,fy0,fx1,fy1]}  (focus point in image fractions)
+// para: {bg, fg, dir, fh (fg height in px of the 216 frame), fx (fg centre x), z (bg zoom)}
+const S = [
+  [0.00, 7.38, {img:'n5_1_kapu_zarva', z:[1.0,1.22], f:[.5,.5,.5,.42], rings:1, dim:.15}],
+  [7.38, 9.23, {img:'n5_2_kapu_molino', z:[1.0,1.35], f:[.5,.45,.5,.3], flash:'#fff'}],
+  [9.23, 10.15, {img:'n5_3_osszenez_meglepve', r:[-3,0], whip:1, z:[1.08,1.14], f:[.45,.55,.55,.55]}],
+  [10.15, 11.08, {img:'n5_4_menon_mosolyognak', r:[0,3], whip:-1, z:[1.14,1.08], f:[.55,.55,.45,.55]}],
+  [11.08, 12.00, {img:'n5_5_tokka_elvesz', r:[4,2], whip:1, z:[1.05,1.15], f:[.5,.6,.5,.62]}],
+  [12.00, 12.92, {img:'n5_6_tokka_lehuzzak', r:[-5,-2], whip:-1, z:[1.15,1.05], f:[.5,.5,.5,.5]}],
+  [12.92, 13.84, {img:'n5_7_caroline_like', r:[3,0], whip:1, z:[1.04,1.14], f:[.3,.55,.25,.5]}],
+  [13.84, 14.89, {img:'n5_8_teddy_like', r:[0,-3], z:[1.0,1.18], f:[.5,.4,.5,.3]}],
+  [14.89, 18.58, {img:'k_jack_casimir', r:[-4,4], z:[1.25,1.08], f:[.5,.5,.5,.5], flash:'#ffb070'}],
+  [18.58, 22.27, {img:'k_lumberjack_agnes', r:[5,0], whip:1, z:[1.06,1.22], f:[.5,.5,.5,.4]}],
+  [22.27, 25.96, {img:'k_frothy_olel', r:[0,-4], whip:-1, z:[1.22,1.06], f:[.45,.5,.55,.5]}],
+  [25.96, 29.65, {img:'k_hayden_cinnabelle', r:[-3,3], whip:1, z:[1.06,1.2], f:[.55,.5,.45,.5]}],
+  [29.65, 31.50, {bg:'k_tomeg_narancs', fg:'c_dori', dir:1, whip:1}],
+  [31.50, 33.34, {bg:'bg_klub', fg:'c_caroline', dir:-1, whip:-1}],
+  [33.34, 35.19, {bg:'k_tomeg_narancs', fg:'c_casimir', dir:1, whip:1}],
+  [35.19, 37.04, {bg:'bg_klub', fg:'c_cinnabelle', dir:-1, whip:-1}],
+  [37.04, 38.88, {bg:'k_tomeg_narancs', fg:'c_teddy', dir:1, whip:1}],
+  [38.88, 40.73, {img:'k_tomeg_narancs', z:[1.35,1.0], f:[.5,.55,.5,.5]}],
+  // the throne: a jump closer on every violin stroke
+  [40.73, 43.01, {img:'k_tron', steps:[41.64,42.09,42.55], zs:[1.0,1.3,1.7,2.2], f:[.5,.5,.5,.42], flash:'#a00'}],
+  [43.01, 43.38, {img:'k_szem_normal', z:[1.0,1.04], f:[.5,.5,.5,.5]}],
+  [43.38, 44.42, {img:'k_szem_gonosz', z:[1.04,1.14], f:[.5,.5,.5,.48], flash:'#f00'}],
+  [44.42, 45.34, {img:'k_tomeg_narancs', z:[1.0,1.06], f:[.5,.5,.5,.5], flash:'#ffb070'}],
+  [45.34, 45.80, {img:'k_tomeg_narancs', z:[1.06,1.08], f:[.5,.5,.5,.5], blackout:1}],
+  [45.80, 48.11, {img:'k_tomeg_voros', z:[1.0,1.2], f:[.5,.5,.5,.45], flash:'#f00'}],
+  [48.11, 49.96, {img:'k_dori_caroline_koccint', r:[-6,-2], z:[1.1,1.25], f:[.5,.55,.5,.6]}],
+  [49.96, 51.80, {img:'k_dori_caroline_huu', r:[4,8], whip:1, z:[1.25,1.05], f:[.5,.4,.5,.5]}],
+  [51.80, 53.65, {bg:'bg_klub', fg:'c_frothy', dir:1, fh:200}],
+  [53.65, 55.49, {img:'k_djjack', r:[-5,0], whip:-1, z:[1.0,1.25], f:[.5,.6,.5,.4]}],
+  [55.49, 56.42, {bg:'bg_klub', fg:'c_agnes_robot', dir:-1, fh:210}],
+  [56.42, 57.34, {bg:'bg_klub', fg:'c_agnes_szemuveg', dir:1, fh:230, z:1.3}],
+  [57.34, 59.19, {img:'k_casimir_cinnabelle_szoba', r:[3,-2], whip:1, z:[1.05,1.2], f:[.5,.5,.55,.45]}],
+  // the partying city, artsy (1:00-1:11)
+  [59.19, 62.00, {img:'e_felulnezet_tokarc', z:[1.0,1.2], f:[.5,.5,.5,.5], r:[0,10]}],
+  [62.00, 62.42, {black:1}],
+  [62.42, 64.27, {img:'e_pohar_tukor', z:[1.05,1.3], f:[.5,.5,.5,.55], flash:'#ffb070'}],
+  [64.27, 65.15, {img:'e_tokfej_makro', z:[1.25,1.1], f:[.6,.5,.55,.5], r:[-4,0]}],
+  [65.15, 66.00, {img:'e_padlo_bekanezet', z:[1.1,1.2], f:[.5,.6,.5,.5], r:[3,6], whip:1}],
+  [66.00, 66.42, {black:1}],
+  [66.42, 70.26, {img:'e_sziluett_lezer', z:[1.0,1.35], f:[.5,.5,.5,.55], flash:'#f00'}],
+  // Teddy's castle and the map (1:11-1:43)
+  [70.26, 73.95, {img:'f_folyoso_hajlongas', z:[1.0,1.22], f:[.5,.5,.5,.5]}],
+  [73.95, 77.65, {img:'f_folyoso_hajlongas', z:[1.3,1.6], f:[.5,.45,.5,.42]}],
+  [77.65, 81.34, {img:'f_terkep_szakadt', z:[1.0,1.18], f:[.45,.5,.6,.5], r:[0,-3]}],
+  [81.34, 85.03, {img:'f_terkep_ora', z:[1.25,1.0], f:[.6,.5,.5,.5], flash:'#fff'}],
+  [85.03, 88.72, {img:'f_aggodik_dori_caroline', z:[1.05,1.2], f:[.5,.45,.5,.4], r:[-3,-1]}],
+  [88.72, 92.42, {img:'f_aggodik_harmak', z:[1.2,1.05], f:[.5,.4,.5,.45], r:[2,0]}],
+  [92.42, 96.11, {img:'f_teddy_gyertya', z:[1.0,1.25], f:[.5,.5,.5,.45]}],
+  [96.11, 99.80, {img:'f_terkep_ora', z:[1.0,1.8], f:[.5,.5,.62,.5]}],
+  [99.80, 103.49, {img:'f_vallvonas', z:[1.1,1.15], f:[.5,.45,.5,.45]}],
+  // all together now (1:43-1:58)
+  [103.49, 105.34, {img:'g_koccintas_felul', z:[1.0,1.25], f:[.5,.5,.5,.5], r:[0,12], flash:'#ffb070'}],
+  [105.34, 107.18, {img:'g_lehuzzak_alulrol', z:[1.2,1.05], f:[.5,.5,.5,.5], r:[-3,2], whip:1}],
+  [107.18, 110.88, {img:'g_caroline_teddy_onti', z:[1.05,1.25], f:[.5,.5,.55,.45]}],
+  [110.88, 114.57, {img:'g_dori_french', z:[1.0,1.18], f:[.5,.5,.45,.45]}],
+  [114.57, 116.42, {img:'g_teddy_lombfuvo', z:[1.2,1.0], f:[.45,.5,.5,.5], whip:-1}],
+  [116.42, 118.26, {img:'g_porzapor', z:[1.0,1.3], f:[.5,.5,.5,.4], r:[0,6], flash:'#ffb070'}],
+  // passed out (1:58-end)
+  [118.26, 121.95, {img:'h_agnes_hangfal', z:[1.05,1.15], f:[.5,.5,.5,.5], cut:1}],
+  [121.95, 125.65, {img:'h_dori_tok', z:[1.15,1.05], f:[.5,.5,.5,.5]}],
+  [125.65, 129.34, {img:'h_caroline_teddy_tron', z:[1.05,1.15], f:[.5,.5,.5,.45]}],
+  [129.34, 133.03, {img:'h_casimir_cinnabelle', z:[1.15,1.05], f:[.5,.5,.5,.5]}],
+  [133.03, 136.72, {img:'h_djjack', z:[1.05,1.15], f:[.5,.5,.5,.5]}],
+  [136.72, 140.42, {img:'h_frothy', z:[1.15,1.05], f:[.5,.55,.5,.5]}],
+  [140.42, 144.11, {img:'h_lumberjack_hayden', z:[1.05,1.15], f:[.5,.5,.5,.5]}],
+  [144.11, 148.00, {img:'h_utca_hajnal', z:[1.4,1.0], f:[.5,.5,.5,.5], fadeOut:1}],
+];
+
+// beat effects per section: which beats punch and how hard
+const FX = [
+  [0, 7.38, {ring:1}],
+  [7.38, 14.89, {every:2, amp:.03}],
+  [14.89, 29.65, {every:8, amp:.09, every2:2, amp2:.02}],
+  [29.65, 40.73, {every:1, amp:.035}],
+  [40.73, 44.42, {}],
+  [44.42, 70.26, {every:2, amp:.05, every2:8, amp2:.1}],
+  [70.26, 99.80, {every:4, amp:.03}],
+  [99.80, 103.49, {}],
+  [103.49, 118.26, {every:1, amp:.04, every2:8, amp2:.1}],
+  [118.26, 148, {}],
+];
+
+const IM = {};
+const names = new Set();
+S.forEach(s => { const o = s[2]; ['img','bg','fg'].forEach(k => o[k] && names.add(o[k])); });
+let loaded = 0;
+names.forEach(n => { const im = new Image(); im.onload = im.onerror = () => { loaded++; }; im.src = 'img/' + n + '.png'; IM[n] = im; });
+
+const ease = u => u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
+const lerp = (a, b, u) => a + (b - a) * u;
+
+function punchAt(T) {
+  const sec = FX.find(f => T >= f[0] && T < f[1]); if (!sec) return 0;
+  const o = sec[2]; let p = 0;
+  const k = Math.floor((T - B0) / BEAT), d = T - (B0 + k * BEAT);
+  if (o.every && k % o.every === 0) p = Math.max(p, o.amp * Math.exp(-d / .12));
+  if (o.every2 && k % o.every2 === 0) p = Math.max(p, o.amp2 * Math.exp(-d / .12));
+  return p;
+}
+
+// draw an image covering the frame, zoomed z around focus (fx, fy), shifted by ox px
+function cover(im, z, fx, fy, ox = 0, oy = 0) {
+  if (!im || !im.naturalWidth) return;
+  const s = Math.max(W / im.naturalWidth, H / im.naturalHeight) * z;
+  const w = im.naturalWidth * s, h = im.naturalHeight * s;
+  let px = W / 2 - fx * w + ox, py = H / 2 - fy * h + oy;
+  px = Math.min(0, Math.max(W - w, px)); py = Math.min(0, Math.max(H - h, py));
+  x.drawImage(im, px * SC, py * SC, w * SC, h * SC);
+}
+
+const sparks = Array.from({length: 60}, (_, i) => ({x: (i * 97) % W, y: (i * 53) % H, v: 6 + (i * 7) % 14, r: (i % 3) + 1}));
+
+function frame(T) {
+  x.setTransform(1, 0, 0, 1, 0, 0);
+  x.fillStyle = '#000'; x.fillRect(0, 0, cv.width, cv.height);
+  const sh = S.find(s => T >= s[0] && T < s[1]);
+  if (!sh) return;
+  const [t0, t1, o] = sh, u = (T - t0) / (t1 - t0);
+  const p = punchAt(T);
+  x.save();
+  // camera: beat punch, dutch tilt (r, or a lean for parallax shots), whip pan into the cut
+  const rot = (o.r ? lerp(o.r[0], o.r[1], ease(u)) : (o.fg ? (o.dir || 1) * lerp(-3, 3, u) : 0)) * Math.PI / 180;
+  const wd = T - t0, whip = o.whip ? o.whip * 90 * Math.pow(Math.max(0, 1 - wd / .16), 2) : 0;
+  const zr = 1 + p + Math.abs(rot) * .9;
+  x.translate(cv.width / 2 + whip * SC, cv.height / 2); x.rotate(rot); x.scale(zr, zr); x.translate(-cv.width / 2, -cv.height / 2);
+  if (o.black) { x.restore(); return; }
+  if (o.img) {
+    let z;
+    if (o.steps) { let i = 0; while (i < o.steps.length && T >= o.steps[i]) i++; const prev = i ? o.steps[i - 1] : t0; const kick = Math.min(1, (T - prev) / .08); z = lerp(o.zs[Math.max(0, i - 1)], o.zs[i], i ? kick : 0) + (T - t0) * .02; }
+    else z = lerp(o.z[0], o.z[1], ease(u));
+    cover(IM[o.img], z, lerp(o.f[0], o.f[2], u), lerp(o.f[1], o.f[3], u));
+  } else {
+    // parallax: background drifts one way, the cut-out the other
+    const d = o.dir || 1, bz = o.z || 1.18;
+    cover(IM[o.bg], bz, .5, .5, -d * lerp(-14, 14, u));
+    x.fillStyle = 'rgba(10,0,0,.35)'; x.fillRect(0, 0, cv.width, cv.height);
+    const fg = IM[o.fg];
+    if (fg && fg.naturalWidth) {
+      const fh = (o.fh || 236) * (1 + .05 * u), fw = fh * fg.naturalWidth / fg.naturalHeight;
+      const cx = W / 2 + d * lerp(-22, 22, u);
+      x.drawImage(fg, (cx - fw / 2) * SC, (H - fh + 18) * SC, fw * SC, fh * SC);
+    }
+  }
+  x.restore();
+  if (o.whip && T - t0 < .16) { x.globalAlpha = .35; x.drawImage(cv, -o.whip * 40 * SC, 0); x.drawImage(cv, -o.whip * 80 * SC, 0); x.globalAlpha = 1; }
+  // bass rings over the closed gate (muffled bass from inside)
+  if (o.rings) {
+    const k = Math.floor((T - B0) / (BEAT * 2)), d = T - (B0 + k * BEAT * 2);
+    for (let i = 0; i < 3; i++) { const r = (d + i * .3) * 140; x.strokeStyle = 'rgba(255,120,40,' + Math.max(0, .35 - r / 400) + ')'; x.lineWidth = 2 * SC; x.beginPath(); x.ellipse(W / 2 * SC, 120 * SC, r * SC, r * .35 * SC, 0, 0, 7); x.stroke(); }
+  }
+  if (o.dim) { x.fillStyle = 'rgba(0,0,0,' + o.dim * (1 - u) + ')'; x.fillRect(0, 0, cv.width, cv.height); }
+  // lights going out: flicker to black
+  if (o.blackout) { const fl = Math.sin(T * 90) > 0 ? .55 : .95; x.fillStyle = 'rgba(0,0,0,' + Math.min(1, u * 1.4 * fl + .3) + ')'; x.fillRect(0, 0, cv.width, cv.height); }
+  // drifting embers in the party
+  if (T > 14.89 && T < 118.26) {
+    const red = T > 45.8;
+    x.fillStyle = red ? 'rgba(255,40,30,.8)' : 'rgba(255,170,60,.8)';
+    sparks.forEach(s => { const yy = (s.y - T * s.v) % H; const py = yy < 0 ? yy + H : yy; x.fillRect(((s.x + Math.sin(T + s.y) * 6) % W) * SC, py * SC, s.r * SC, s.r * SC); });
+  }
+  // flash on the cut
+  if (o.flash) { const d = T - t0; if (d < .18) { x.globalAlpha = (1 - d / .18) * .7; x.fillStyle = o.flash; x.fillRect(0, 0, cv.width, cv.height); x.globalAlpha = 1; } }
+  // vignette
+  const g = x.createRadialGradient(cv.width / 2, cv.height / 2, cv.height * .35, cv.width / 2, cv.height / 2, cv.height * .95);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.55)');
+  x.fillStyle = g; x.fillRect(0, 0, cv.width, cv.height);
+  if (o.fadeOut) { x.fillStyle = 'rgba(0,0,0,' + Math.min(1, u * 1.1) + ')'; x.fillRect(0, 0, cv.width, cv.height); }
+}
+window.__frame = frame;
+window.__loaded = () => [loaded, names.size];
+
+const playBtn = document.getElementById('play');
+const JATEK = new URLSearchParams(location.search).has('jatek');
+if (JATEK) { document.body.classList.add('jatek'); playBtn.hidden = true; }
+// Clock: the audio element when this page plays the song itself, else its own timer (the game plays the song).
+let t0 = null, ownSound = true, over = false;
+const now = () => ownSound ? au.currentTime : (performance.now() - t0) / 1000;
+function finish() {
+  if (over) return; over = true; au.pause(); frame(END - .01);
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+function loop() { const T = now(); frame(T); if (T >= END) { finish(); return; } if (!over) requestAnimationFrame(loop); }
+function start() { over = false; ownSound = true; playBtn.hidden = true; au.currentTime = 0; au.play().then(loop).catch(() => { playBtn.hidden = false; }); }
+playBtn.addEventListener('click', start);
+document.getElementById('again').addEventListener('click', start);
+function begin(withOwnSound) {
+  if (t0 !== null) return;
+  t0 = performance.now(); ownSound = withOwnSound;
+  if (withOwnSound) {
+    au.currentTime = 0;
+    au.play().catch(() => {   // sound blocked: the clock falls back to the timer, the first tap starts the sound in sync
+      ownSound = false;
+      const once = () => { removeEventListener('pointerdown', once); au.currentTime = now(); au.play().then(() => { ownSound = true; }).catch(() => {}); };
+      addEventListener('pointerdown', once);
+    });
+  }
+  loop();
+  setTimeout(finish, END * 1000 + 400);   // ends even if the picture stalls (hidden tab, locked screen)
+}
+frame(0);
+if (JATEK) {
+  // In the game: wait for the pictures, say 'kesz'; the game starts the song and answers 'indul' (hang: true = it plays it).
+  const tWait = performance.now();
+  (function ready() {
+    if (loaded < names.size && performance.now() - tWait < 20000) { setTimeout(ready, 120); return; }
+    addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(!e.data.hang); });
+    try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+    setTimeout(() => begin(true), 8000);   // no answer: start anyway with its own sound (the game waits up to 5 s for a long song to decode)
+  })();
+} else {
+  const firstIm = IM['n5_1_kapu_zarva']; if (firstIm) firstIm.addEventListener('load', () => frame(3));
+}
+}
+</script>
+</body>
+</html>

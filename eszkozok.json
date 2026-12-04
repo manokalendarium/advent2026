@@ -972,6 +972,10 @@
    "label": "fahejvaros repulo belso (Cinnabelle magángépe)"
   },
   {
+   "id": "hatter/fahejvaros_repulo_ejjel",
+   "label": "fahejvaros repulo ejjel (Cinnabelle magángépe éjszaka)"
+  },
+  {
    "id": "hatter/fahejvaros_tronterem",
    "label": "fahejvaros tronterem"
   },
@@ -1042,6 +1046,10 @@
   {
    "id": "hatter/kakaoerdo_varos",
    "label": "kakaoerdo varos"
+  },
+  {
+   "id": "hatter/karamelland_ebedlo",
+   "label": "karamelland ebedlo (kastély ebédlője)"
   },
   {
    "id": "hatter/karamelland_brown",
@@ -1704,6 +1712,46 @@
   {
    "id": "cut/n4_6_remalom_lepcso",
    "label": "nap 4: rémálom: Gwi-bi a lépcső tetején, pipacsszirom-vér (sziluett)"
+  },
+  {
+   "id": "cut/n4_6b_karamelland_a_gepbol",
+   "label": "nap 4: Karamelland a gép ablakából, leszállás előtt"
+  },
+  {
+   "id": "cut/n4_7_leszallas_karamelland",
+   "label": "nap 4: a gép leszáll a befagyott, csillogó Karamellandon, a kastély előtt"
+  },
+  {
+   "id": "cut/n4_8_caroline_fogad",
+   "label": "nap 4: kiszállnak, Caroline téli ruhában integetve fogadja őket"
+  },
+  {
+   "id": "cut/n4_9_dori_caroline_nyakaba",
+   "label": "nap 4: Dóri Caroline nyakába ugrik"
+  },
+  {
+   "id": "cut/n4_10_csoportos_oleles",
+   "label": "nap 4: a többiek is megölelik Caroline-t"
+  },
+  {
+   "id": "cut/n4_11_kastelyban_beszelgetes",
+   "label": "nap 4: beszélgetés a karamellandi kastélyban (szemből)"
+  },
+  {
+   "id": "cut/n4_12_kave_ebedlo",
+   "label": "nap 4: kávé a kastély ebédlőjében"
+  },
+  {
+   "id": "cut/n4_13_beszallas",
+   "label": "nap 4: beszállás a gépbe Karamellandon"
+  },
+  {
+   "id": "cut/n4_14_felszallas",
+   "label": "nap 4: a gép felszáll Karamellandról"
+  },
+  {
+   "id": "cut/n4_15_mindenki_alszik",
+   "label": "nap 4: éjszaka a gépen, mindenki alszik"
   }
  ],
  "vo": [
@@ -1845,6 +1893,12 @@
    "crash": false,
    "audio": "klip/remalom/remalom.mp3",
    "kind": "animacio"
+  },
+  {
+   "id": "sutotok",
+   "label": "Sütőtökmező buli – Sticky spices of tomorrow (2:28)",
+   "crash": false,
+   "audio": "klip/sutotok/zene_klip.mp3"
   }
  ]
 }
