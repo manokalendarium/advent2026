@@ -10120,6 +10120,1234 @@
   },
   "travel": "together"
  },
+ "nap04": {
+  "title": "",
+  "text": "",
+  "steps": [
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline Grófnő szolgálatára jelentkezik!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt, Caroline! Hogy aludtál?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Hát.."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Őszintén, nem a legjobban."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész éjjel azon gondolkoztam, hogyan lehetne megugrani ezt a feladatot"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja, tudom... Én se aludtam valami jól miatta."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit gondolsz, lehetne valamivel hatni rájuk?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom... itassuk le őket?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viccelek!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De a karamellkoktélből viszek mindenképp!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A császárnő el fog olvadni tőle."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gondolod?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát hogyne!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenki imádja! És jó erős!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, a nő ópiumpipát szív egész nap."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem egy kis alkohol nem fog ki rajta."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na majd meglátjuk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mikor indultok?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom még. A többiek alszanak, én felkeltem inni egy kávét."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudtam már aludni."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól tetted."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézd, én már kész vagyok. Jöhettek bármikor."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy-vel beszéltem még este, Ő még Jack-el beült egy tökkát meginni."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De egyben lesz, ne aggódj"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, semmi gáz, remélem, jól érezte magát."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem igen! Még 3-kor írt éjszaka, hogy \"Zsia Carolnie, gyó a bui, nem össz?\""
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor felhívom."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Caroline."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "M.. Mi van?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Haló?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én vagyok."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Haló?!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonesleepy"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri vagyok. Hallom megittál EGY tökkát tegnap."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneshock"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "(Ó baszki...)"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "Öhm, igen, szia, Dóri!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, egyet, egyet megittunk. De minden oké."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen - igen!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondjad neki, hogy kaptál egy öltáncot!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneshock"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "(De fogd már be! Te nem vagy itt!)"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneshock"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ki volt ez?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Senki! Az utca zaja."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Beszari vagy öcskös? Titkolod, hogy szétperegtél éjszaka, mi?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneshock"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "nincs",
+    "text": "(Kuss legyen!)"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneshock"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jó, fiúk, oké."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, ugye tudod, hogy ma megyünk értetek repülővel? Gyorsan ott leszünk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Persze! Kutya bajom!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Milyen kutya bajod, üvöltve hánytál éjszaka, kutya bajod?!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "pfffHAHH!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jól van, srácok, csak kérlek, legyetek készen, mire odaérünk, nem igazán van időnk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Dóri! Rácsatlakoztam a telefonjára, most csak engem hallasz!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Készen van, teljesen, csutak másnapos."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem így értettem."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy lehet máshogy érteni?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, hogy mondjuk pakoljon be, zuhanyozzon le..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "... öltözzön fel, ilyenek."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát de fel van öltözve."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na.. na jó."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oldjátok meg. Majd megyünk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonebored"
+    },
+    "right": {
+     "c": "djjack",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké! Pacsesz!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "walk",
+    "to": "smx8p09xd",
+    "arrive": "10:30",
+    "bubbles": [],
+    "label": "Reggeli"
+   }
+  ],
+  "calls": [],
+  "incoming": []
+ },
  "utvonal": {
   "routes": {
    "1": [
@@ -10331,6 +11559,16 @@
      0.1635,
      7.6479
     ]
+   ],
+   "4": [
+    [
+     0.1719,
+     7.6271
+    ],
+    [
+     0.449,
+     7.3333
+    ]
    ]
   },
   "stops": {
@@ -10422,6 +11660,26 @@
      ],
      "t": 0.7885
     }
+   ],
+   "4": [
+    {
+     "id": "smx8p09xd",
+     "name": "Reggeli",
+     "p": [
+      0.1719,
+      7.6271
+     ],
+     "t": 0.1367
+    },
+    {
+     "id": "smx8p1epi",
+     "name": "Repülő",
+     "p": [
+      0.449,
+      7.3333
+     ],
+     "t": 0.3941
+    }
    ]
   },
   "nodes": {
@@ -10434,8 +11692,8 @@
     9.042
    ],
    "4": [
-    0.5583,
-    7.2345
+    0.3802,
+    7.5766
    ],
    "5": [
     0.5902,
