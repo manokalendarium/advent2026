@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sütőtökmező buliklip</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700&display=swap">
 <style>
 /* A full-screen party clip player: one 16:9 canvas, a play button, nothing else. */
 :root{color-scheme:dark;--bg:#070404;--ink:#f6e8dc;--hot:#ff5a1f}
@@ -15,6 +16,10 @@ body{display:grid;place-items:center;padding:16px}
 canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:rgba(0,0,0,.55);color:#fff;font:700 clamp(16px,2.6vw,24px) system-ui,sans-serif;cursor:pointer}
 .play[hidden]{display:none}
+.stage{container-type:inline-size}
+.lyr{position:absolute;left:3%;right:3%;bottom:4.5%;text-align:center;pointer-events:none;transition:opacity .15s;color:#fff;text-shadow:0 0 3px #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000}
+.lyr .ko{font:700 clamp(14px,2.6vw,30px)/1.25 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:3.4cqw}
+.lyr .en{font:500 clamp(11px,1.8vw,20px)/1.3 system-ui,sans-serif;font-size:2.2cqw;color:#ffd9b8;margin-top:.2em}
 .play span{border:2px solid var(--hot);padding:10px 24px;border-radius:4px;background:rgba(20,6,2,.85)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#b8a597;font-size:13px}
 .bar button{border:1px solid #4a2a1c;background:#1a0c08;color:var(--ink);padding:8px 16px;border-radius:6px;font:inherit;cursor:pointer}
@@ -27,6 +32,7 @@ body.jatek .bar{display:none}
 <div class="wrap">
   <div class="stage">
     <canvas id="cv" width="1152" height="648"></canvas>
+    <div class="lyr" id="lyr"><div class="ko" id="lyrKo"></div><div class="en" id="lyrEn"></div></div>
     <button class="play" id="play" type="button"><span>▶ Sticky spices of tomorrow</span></button>
   </div>
   <div class="bar"><span id="info">Sütőtökmező · 베이글암 베이스 · 2:28</span><button id="again" type="button">↺ Újra</button></div>
@@ -156,7 +162,49 @@ function cover(im, z, fx, fy, ox = 0, oy = 0) {
 
 const sparks = Array.from({length: 60}, (_, i) => ({x: (i * 97) % W, y: (i * 53) % H, v: 6 + (i * 7) % 14, r: (i % 3) + 1}));
 
+
+// lyrics: [start, end, Korean, English]
+const LYR = [
+  [5.10, 8.00, '어둠이 내려앉아', 'Darkness settles in'],
+  [8.12, 12.30, '숨조차 가라앉아', 'Even my breath sinks low'],
+  [12.64, 15.60, '차가운 공기 속에', 'In the cold air'],
+  [15.80, 19.70, '발자국 소리만 남아', 'Only the sound of footsteps remains'],
+  [20.00, 23.60, '누구도 부르지 않은 밤', 'A night no one called for'],
+  [23.76, 27.60, '난 내 그림자만 따라가', 'I just follow my own shadow'],
+  [27.88, 30.60, '빛은 필요 없어', "I don't need the light"],
+  [30.80, 34.50, '이 어둠이 내 자리야', 'This darkness is where I belong'],
+  [34.76, 38.70, '심장이 느리게 뛰어도', 'Even if my heart beats slowly'],
+  [38.88, 41.80, '흔들리지 않아', "I don't waver"],
+  [42.72, 46.60, '내 이름만 남아, 이 밤 끝에', 'Only my name remains, at the end of this night'],
+  [46.76, 50.20, '차가운 눈빛으로 널 내려다봐', 'I look down on you with cold eyes'],
+  [50.34, 54.00, '숨길 것도 없어, 무서울 것도 없어', 'Nothing to hide, nothing to fear'],
+  [54.14, 58.80, '끝까지 가라앉아도 난 여기 서 있어', "Even if I sink to the very bottom, I'm still standing here"],
+  [71.98, 74.80, '거짓된 웃음들은', 'All the fake smiles'],
+  [74.92, 78.40, '모두 연기처럼 사라져', 'vanish like smoke'],
+  [78.60, 81.50, '가장 깊은 바닥에서', 'At the very deepest bottom'],
+  [81.68, 85.50, '비로소 내가 선명해져', 'I finally come into focus'],
+  [85.68, 89.40, '잡으려 하지 마', "Don't try to hold on to me"],
+  [89.58, 93.20, '이미 늦었으니까', "because it's already too late"],
+  [93.42, 97.50, '어둠 속에서 더 강해지는 소리', 'A sound that grows stronger in the dark'],
+  [97.68, 101.40, '들어봐, 지금 이 순간', 'Listen, right now, this moment'],
+  [101.68, 105.60, '내 이름만 남아, 이 밤 끝에', 'Only my name remains, at the end of this night'],
+  [105.72, 109.10, '차가운 눈빛으로 널 내려다봐', 'I look down on you with cold eyes'],
+  [109.32, 113.10, '숨길 것도 없어, 무서울 것도 없어', 'Nothing to hide, nothing to fear'],
+  [113.30, 117.10, '끝까지 가라앉아도 난 여기 서 있어', "Even if I sink to the very bottom, I'm still standing here"],
+  [117.30, 122.60, '이 밤의 끝에서', 'At the end of this night'],
+  [127.18, 131.00, '난 여전히 차가워', "I'm still cold"],
+];
+const lyrEl = document.getElementById('lyr'), lyrKo = document.getElementById('lyrKo'), lyrEn = document.getElementById('lyrEn');
+let lyrCur = -1;
+function setLyr(T) {
+  const i = LYR.findIndex(l => T >= l[0] && T < l[1]);
+  if (i === lyrCur) return;
+  lyrCur = i;
+  if (i < 0) { lyrEl.style.opacity = 0; return; }
+  lyrKo.textContent = LYR[i][2]; lyrEn.textContent = '(' + LYR[i][3] + ')'; lyrEl.style.opacity = 1;
+}
 function frame(T) {
+  setLyr(T);
   x.setTransform(1, 0, 0, 1, 0, 0);
   x.fillStyle = '#000'; x.fillRect(0, 0, cv.width, cv.height);
   const sh = S.find(s => T >= s[0] && T < s[1]);
