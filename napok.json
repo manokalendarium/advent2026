@@ -11343,6 +11343,744 @@
     "arrive": "11:00",
     "bubbles": [],
     "label": "Reggeli"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt, álomszuszékok!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy aludtatok?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kellemesen."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár tudtam volna még aludni."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész jól!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kényelmes ez az ágy, Casimir. Honnan van?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kakaóerdei tölgyből van a kerete,"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "a matrac pedig speciális rugókkal van ellátva."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lehet, hogy majd rendelek tőletek. Nagyon jó volt."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "yawn"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hwhaaaahhj…"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól aludtál?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir egész éjszaka horkolt."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Muszáj volt a gépben aludnom."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocsánat."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pff…"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hagyjuk."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Királynőm, nem akarok goromba lenni, de…"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…Őfelsége sem volt semmi."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Muszáj volt kint egy fán aludnom."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem is horkoltam!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor lehet, hogy egy medve szökött fel a gépre."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megyek, megnézem, mielőtt indulunk."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "PfffHAHH!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit nevetsz?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmit, semmit, Medvemama!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, elég nagy lett a szád, mióta nemes lettél."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak csipkelődöm, Jégkirálynő!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jó, néha belefér."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit esztek?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy szelet fahéjas csigát kérek."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én megkóstolom az almás rétest."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tegnap lemaradtam róla."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor én megkóstolom a kakaós csigát."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem fogod megbánni."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te sem!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én maradok a csokis epernél. Az nagyon jó volt."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, ez nagyon finom volt!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem is!"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit gondoltok, mehetünk lassan?"
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ceylon most tankolja a gépet."
+   },
+   {
+    "bg": "hatter/kakaoerdo_reggeli",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pár perc, és mehetünk."
    }
   ],
   "calls": [],
