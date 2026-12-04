@@ -11346,7 +11346,7 @@
    },
    {
     "bg": "hatter/kakaoerdo_reggeli",
-    "music": "",
+    "music": "zene_karamelland_konyha",
     "left": {
      "c": "cornelia-teli",
      "e": "pleased"
@@ -12093,8 +12093,1601 @@
     "type": "narr",
     "img": "",
     "move": "in",
+    "text": "Khhmm..\nÁtveszem.\nMr. Barkley most pihen.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_1_borondok_folyoso",
+    "move": "in",
+    "text": "Szóóóóóval, a finom reggeli után egész hamar sikerült mindenkinek bepakolnia,\núgyhogy indulhattunk is Karamellandre.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_2_magangep_bepakolas",
+    "move": "left",
+    "text": "Ceylon teletankolta Cinebelle gépét, amit én most láttam először.\nGyönyörű volt. Az őszi siker után sikerült \"összekuporgatnia\" egy kis pénzt erre a csodára.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_3_repulo_beszelgetes",
+    "move": "left",
+    "text": "A gépen a legjobb minőségű fahéjascsigákat szolgálták fel.\nÉs nagyon finom fahéjas kávét! Hihetetlen volt!",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle, irigy vagyok erre a gépre."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mennyit kóstál?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mennyit kóstál?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Titok!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogyne..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit gondoltok, Caroline vár már minket?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztosan. Már rég láttuk."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fel is hívom."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mizu?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úton vagyunk!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyorsan ott leszünk, repülővel nincs messze!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vársz már minket?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogyne várnálak titeket! Siessetek!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phonewait"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És vigyázzatok magatokra!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te is!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "speaker"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vár minket!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondtam én!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Karamellanden megszállunk ma?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak gyorsan megpihenünk, felvesszük Caroline-t, és megyünk tovább."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sütőtökmezőre?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagy te meg akarsz szállni most?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak lemaradtam az infóról."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj már úgy várom, Teddy-t is rég láttam!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még lóg nekem egy szánkózással!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "yawn"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne legyél már ilyen gyerekes, Dóri."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "yawn"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szánkózás?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért, mi bajod a szánkózással?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, érted, seggen lecsúszol a havon, összekoszolod magad, visszamászol, megint lecsúszol."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na várjál csak."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_belso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Próbáljuk ki. Itt is most."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_6b_karamelland_a_gepbol",
+    "move": "in",
+    "text": "Szerencsére Karamelland nem volt annyira messze egy repülőgéppel. Hintóval azért más lett volna a helyzet.\nAz egész tartomány be volt fagyva, olyan volt, mint egy gyönyörű arany jégtakaró.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_7_leszallas_karamelland",
+    "move": "right",
+    "text": "Bár a landolás emiatt egy kicsit necces volt.\nBorzasztóan csúszott a leszállópálya, de Ceylon természetesen megoldotta.\nVér profi.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_8_caroline_fogad",
+    "move": "left",
+    "text": "Miután leszálltunk, Caroline már nagy mosollyal várt minket.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_9_dori_caroline_nyakaba",
+    "move": "in",
+    "text": "És hát hogy is maradhatott volna el a kötelező mutatványom, ugye?",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_10_csoportos_oleles",
+    "move": "out",
+    "text": "A többiek is odarohantak, és mindenkni egyszerre ölelte át a másikat.\nMajdnem teljes volt a nagy csapat!",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "out",
     "text": "",
-    "music": ""
+    "music": "csend",
+    "voice": "cornelia",
+    "wait": 1
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_11_kastelyban_beszelgetes",
+    "move": "left",
+    "text": "Egy rövid séta után megérkeztünk Caroline palotájába, ahol fogadott minket.\nCeylon addig odébbállt a géppel, és teletankolta ismét.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_12_kave_ebedlo",
+    "move": "in",
+    "text": "Úgy voltunk vele, hogy mindenkire ráfért még egy kávé az út előtt,\nmert ma bizony még el kell jutnunk Sütőtökmezőre is.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "zene_karamelland_tronterem",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Olyan jó, hogy itt vagy, Caroline!"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Már annyira hiányoztál!"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hehe, ti is nekem."
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ízlett mindenkinek a kávé?"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon!"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csodálatos volt, köszönjük!"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pompás volt."
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még az enyémnél is finomabb!"
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy pillanat és jövök. Felhívom Teddy-t, hogy indulunk."
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pusziljuk!"
+   },
+   {
+    "bg": "",
+    "music": "csend",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Asszonyom?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden készen áll?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De még mennyire!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyszerű. Pár perc és indulunk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyorsan fogunk odaérni, repülővel megyünk."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tényleg minden álljon készen, rendben?"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne aggódj már Carrie."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondom, minden készen áll!"
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó utat. Itt tali."
+   },
+   {
+    "bg": "",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/karamelland_ebedlo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Puszil mindenkit!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_13_beszallas",
+    "move": "in",
+    "text": "A gyors kávé után már szálltunk is be a gépbe.\nIrány Sütőtökmező!",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_13_beszallas",
+    "move": "left",
+    "text": "A gyors kávé után már szálltunk is be a gépbe.\nIrány Sütőtökmező!",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_14_felszallas",
+    "move": "right",
+    "text": "Mire elindultunk, már kezdett besötétedni, és mire elértük a repülő magasságot, már sötét is lett.",
+    "music": "",
+    "voice": "cornelia",
+    "wait": 1
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "zene_repulo_kabin",
+    "left": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Figyeljetek csak..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ébren vagytok még?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Persze!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szuper!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy hív. Szerete mondani nektek valamit."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hellóóó hellóóóó!! Itt a Kapitány beszél, a pontos időőő..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mittudomén!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sziasztok!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úton vagytok már?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Teddy! Igen!!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon helyes! Mindenki ott van?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hallgatunk!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Teddy!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szevasz te Latin Lover!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia Teddy!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ms. LeghatalmasabbEgészLisztföldénŐfelségeCinnabelleSwirlKirálynő!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, mint tudjátok..."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pár nap, és Mákvölgyben leszünk mindannyian."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És hát, az a hely elég para. Ugye?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha, egy kicsit."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phoneworried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóóóóóval.."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Arra gondoltunk, hogy kicsit készüljünk rá."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mákvölgyi bemelegítés nálunk, ma este, csakis itt, csakis egyszer."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phonelaugh"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenkit várunk a legnagyobb szeretettel!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "phone"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na puszi!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mákvölgyi bemelegítés?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mákvölgyi bemelegítés."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Emlékszel, mit mondtam reggel?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmmm.."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Iszunk?"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Iszunk."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "voice": "cornelia",
+    "wait": 1
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_15_mindenki_alszik",
+    "move": "in",
+    "text": "Mielőtt elértük volna Sütőtökmezőt, mindenki úgy döntött, hogy alszik egyet.",
+    "music": "",
+    "voice": "cornelia",
+    "wait": 3
+   },
+   {
+    "type": "klip",
+    "klip": "remalom"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "Nekem viszont rémálmom volt.",
+    "music": "",
+    "voice": "cornelia",
+    "wait": 2
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "Nekem viszont rémálmom volt.",
+    "music": "",
+    "voice": "cornelia",
+    "wait": 2
    }
   ],
   "calls": [],
