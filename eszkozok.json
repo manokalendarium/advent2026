@@ -1004,6 +1004,10 @@
    "label": "kakaoerdo etterem (kastely, tel)"
   },
   {
+   "id": "hatter/kakaoerdo_reggeli",
+   "label": "kakaoerdo reggeli (kastély ebédlője reggel, megterítve)"
+  },
+  {
    "id": "hatter/kakaoerdo_fal",
    "label": "kakaoerdo fal"
   },
