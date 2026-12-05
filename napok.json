@@ -14963,15 +14963,15 @@
     "type": "narr",
     "img": "cut/n4_4_dori_alszik_remalom",
     "move": "in",
-    "text": "Nekem viszont rémálmom volt.\nCinnabelle: Szegény, mit álmodtál?",
+    "text": "Nekem viszont rémálmom volt.\nCinnabelle: Szegény, mit álmodtál?\nGwi-bi Császárnőt láttam.",
     "music": "",
     "voice": "cornelia"
    },
    {
     "type": "narr",
-    "img": "cut/n4_4_dori_alszik_remalom",
-    "move": "in",
-    "text": "Nekem viszont rémálmom volt.",
+    "img": "cut/n4_6_remalom_lepcso",
+    "move": "out",
+    "text": "Egy hatalmas, hosszú lépcsősoron tetején állt, két oldalán pedig pipacsok folytak le a lépcsőről.\nOlyan volt, mint a vér, ami patakokban folyik le.",
     "music": "",
     "voice": "cornelia"
    }
