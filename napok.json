@@ -14982,6 +14982,134 @@
     "text": "A következő képen pedig már egy folyosó végén állt.\nA folyosó két oldalán vérvörös szemek figyelték őt.\nVagy engem. Nem tudom.\nCsak a pipáját láttam izzani nála, semmi mást.",
     "music": "",
     "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_4_dori_alszik_remalom",
+    "move": "in",
+    "text": "Rettenetesen nyugtalanító volt.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "csend",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja, azt hallottam, hogy nagyon mozgolódtál."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pont akkor mentem ki inni egy pohár vizet."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen. Nagyon szar volt."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elhiszem."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, nekem most kezdenek előjönni az emlékek."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Folytathatom?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyugodtan. Addig beveszem a gyógyszert."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_0a_sutotok_a_gepbol",
+    "move": "in",
+    "text": "Amikor közel kerültünk Sütőtökmezőhöz, a gépet elég erős basszus kezdte el rázni.\nDe hát ez fesztiválváros, mit is vártunk, nem?",
+    "music": "",
+    "voice": "cornelia"
    }
   ],
   "calls": [],
