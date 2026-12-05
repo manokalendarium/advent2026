@@ -14971,7 +14971,15 @@
     "type": "narr",
     "img": "cut/n4_6_remalom_lepcso",
     "move": "out",
-    "text": "Egy hatalmas, hosszú lépcsősoron tetején állt, két oldalán pedig pipacsok folytak le a lépcsőről.\nOlyan volt, mint a vér, ami patakokban folyik le.",
+    "text": "Egy hatalmas, hosszú lépcsősoron tetején állt, két oldalán pedig pipacsok folytak le a lépcsőről.\nOlyan volt, mint a vér.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_5_remalom_folyoso",
+    "move": "in",
+    "text": "A következő képen pedig már egy folyosó végén állt.\nA folyosó két oldalán vérvörös szemek figyelték őt.\nVagy engem. Nem tudom.\nCsak a pipáját láttam izzani nála, semmi mást.",
     "music": "",
     "voice": "cornelia"
    }
