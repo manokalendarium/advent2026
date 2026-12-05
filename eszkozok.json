@@ -1789,6 +1789,10 @@
   {
    "id": "cut/n5_1_felszallas_kapu",
    "label": "nap 5: felszállnak a gépre, a tökfejek integetnek a kapuban"
+  },
+  {
+   "id": "cut/n5_2_repulo_viz",
+   "label": "nap 5: a gépen ülnek, fáradtan vizet isznak"
   }
  ],
  "vo": [
