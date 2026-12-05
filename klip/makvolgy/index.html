@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mákvölgy</title>
+<style>
+/* End of day 5 (user, 2026-12-05): night in Mákvölgy. An old monk-like diplomat climbs to the throne room and
+   announces that guests arrive tomorrow; Gwi-bi only hums. Her face is never shown, Nightmare only from behind.
+   Sound: music, the monk's two lines and her hum are one file, makvolgy_zene.mp3 (built locally by build_audio.sh). */
+:root { --ink: #050407; --text: #eee7ea; color-scheme: dark; }
+html, body { margin: 0; background: var(--ink); color: var(--text); font: 600 16px system-ui, sans-serif; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 16px; box-sizing: border-box; }
+.stage { position: relative; width: min(100%, 960px); aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.sub { position: absolute; left: 6%; right: 6%; bottom: 6%; text-align: center; font: italic 500 clamp(12px, 2.6vw, 22px)/1.35 Georgia, serif;
+  color: #f3e6e6; text-shadow: 0 2px 6px #000, 0 0 2px #000; opacity: 0; transition: opacity .35s; pointer-events: none; }
+.sub.on { opacity: 1; }
+body.jatek { padding: 0; height: 100vh; height: 100dvh; overflow: hidden; }
+.jatek .stage { width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); }
+</style>
+<div class="stage">
+  <canvas id="cv" width="1024" height="576"></canvas>
+  <div class="sub" id="sub"></div>
+</div>
+<script>
+const cv = document.getElementById('cv'), x = cv.getContext('2d'), subEl = document.getElementById('sub');
+const W = 256, H = 144, SC = 4;
+x.imageSmoothingEnabled = false;
+const load = src => { const im = new Image(); im.src = src; return im; };
+const IM = {
+  kastely: load('m1_kastely.png'), lepcso: load('m2_lepcso.png'), folyoso: load('m3_folyoso.png'),
+  bejon: load('m4_bejon.png'), terdel: load('m5_terdel.png'), szaj: load('m6_szaj.png'),
+};
+// Shots: [t0, t1, strip, first frame, last frame, anim start, anim end (seconds into the shot), camera {z0,z1,x0,x1,y0,y1}, extras]
+// Between anim start and end the frames run from first to last, cross-faded; before and after they hold.
+// Extras: fin / fout = seconds of fade from / to black at the shot's ends (the user wants long black gaps between
+// scenes, 2026-12-05). The two throne room shots are one continuous scene, so no fade between them.
+const SHOTS = [
+  [0.0, 5.0, 'kastely', 0, 0, 0, 0, { z0: 1.0, z1: 1.2, x0: .5, x1: .5, y0: .45, y1: .38 }, { fog: 1, fin: 1.6, fout: .8 }],     // the castle, slow push-in
+  [6.4, 10.4, 'lepcso', 0, 10, .2, 3.9, { z0: 1.12, z1: 1.18, x0: .34, x1: .52, y0: .62, y1: .48 }, { fin: .8, fout: .8 }],      // he climbs the stairs, the camera follows a little
+  [11.8, 15.8, 'folyoso', 0, 12, .2, 3.8, { z0: 1.0, z1: 1.12, x0: .5, x1: .5, y0: .55, y1: .45 }, { fin: .8, fout: .8 }],       // down the corridor toward the doors
+  [17.2, 23.7, 'bejon', 0, 8, 1.4, 5.4, { z0: 1.0, z1: 1.04, x0: .5, x1: .5, y0: .5, y1: .5 }, { fin: .8 }],                    // behind the throne: the doors open, he stops at the steps (frames 9-12 crouch early, so they are skipped)
+  [23.7, 36.8, 'terdel', 0, 4, 0, 2.2, { z0: 1.04, z1: 1.1, x0: .5, x1: .5, y0: .5, y1: .54 }, { fout: .8, xfrom: ['bejon', 8, .6] }], // same scene: he kneels in the light and speaks (melts in from the last walk frame, no jump)
+  [38.2, 43.7, 'szaj', 0, 12, .1, 4.6, { z0: 1.06, z1: 1.12, x0: .55, x1: .55, y0: .58, y1: .6 }, { fin: .8, fout: 2.0 }],                  // her lips and the pipe: "Hmm.", then a slow fade to black
+];
+const SUBS = [];   // no subtitles: the voices carry the lines (user, 2026-12-05)
+const T_END = 44.7;          // slow fade to black ends at 43.7, then a short black hold
+const ease = k => k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+const lerp = (a, b, k) => a + (b - a) * k;
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+
+function drawStrip(im, p) {
+  const i = Math.floor(p), f = p - i;
+  x.drawImage(im, i * W, 0, W, H, 0, 0, W, H);
+  if (f > .01) { x.globalAlpha = f; x.drawImage(im, (i + 1) * W, 0, W, H, 0, 0, W, H); x.globalAlpha = 1; }
+}
+function fog(t) {          // slow drifting mist bands over the poppy field
+  for (let n = 0; n < 5; n++) {
+    const y = 88 + n * 9 + Math.sin(t * .4 + n) * 2, cx = ((n * 71 + t * (6 + n * 2)) % 360) - 52;
+    const g = x.createRadialGradient(cx, y, 2, cx, y, 70);
+    g.addColorStop(0, 'rgba(120,70,80,.20)'); g.addColorStop(1, 'rgba(120,70,80,0)');
+    x.fillStyle = g; x.fillRect(cx - 80, y - 30, 160, 60);
+  }
+}
+function frame(t) {
+  x.setTransform(SC, 0, 0, SC, 0, 0);
+  x.fillStyle = '#000'; x.fillRect(0, 0, W, H);
+  const sh = SHOTS.find(s => t >= s[0] && t < s[1]);
+  if (sh) {
+    const [t0, t1, key, f0, f1, a0, a1, c, o] = sh, d = t - t0, k = ease(clamp(d / (t1 - t0), 0, 1));
+    const p = a1 > a0 ? lerp(f0, f1, clamp((d - a0) / (a1 - a0), 0, 1)) : f0;
+    const z = lerp(c.z0, c.z1, k), cx = lerp(c.x0, c.x1, k), cy = lerp(c.y0, c.y1, k);
+    x.save();
+    // zoom around (cx, cy) but never show past the picture's edges
+    const ox = clamp(W / 2 - cx * W * z, W - W * z, 0), oy = clamp(H / 2 - cy * H * z, H - H * z, 0);
+    x.translate(ox, oy); x.scale(z, z);
+    drawStrip(IM[key], p);
+    if (o.xfrom && d < o.xfrom[2]) { x.globalAlpha = 1 - d / o.xfrom[2]; drawStrip(IM[o.xfrom[0]], o.xfrom[1]); x.globalAlpha = 1; }
+    if (o.fog) fog(t);
+    x.restore();
+    const dark = Math.max(o.fin ? 1 - d / o.fin : 0, o.fout ? 1 - (t1 - t) / o.fout : 0);
+    if (dark > 0) { x.fillStyle = 'rgba(0,0,0,' + Math.min(1, dark) + ')'; x.fillRect(0, 0, W, H); }
+  }
+  const s = SUBS.find(q => t >= q[0] && t < q[1]);
+  if (s) { if (subEl.textContent !== s[2]) subEl.textContent = s[2]; subEl.classList.add('on'); } else subEl.classList.remove('on');
+}
+const JATEK = new URLSearchParams(location.search).has('jatek');
+if (JATEK) document.body.classList.add('jatek');
+// Music: the user's Suno track "Creeping Shadows" uncut, starting over when it ends, at half volume; voices with a hall echo (build_audio.sh).
+const audio = new Audio('makvolgy_zene.mp3');
+audio.preload = 'auto';
+// The picture runs on its own clock; while the page's own sound plays, the sound is the clock (they stay in sync).
+let t0 = null, ownSound = false, over = false;
+const now = () => ownSound && !audio.paused ? audio.currentTime : t0 === null ? 0 : (performance.now() - t0) / 1000;
+function finish() {
+  if (over) return;
+  over = true;
+  frame(99);
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+function loop() { const t = now(); frame(t); if (t < T_END) requestAnimationFrame(loop); else finish(); }
+// Its own sound: if the browser blocks it (no tap yet), the first tap or key starts it at the right moment.
+function playOwnSound() {
+  ownSound = true;
+  const go = () => { audio.currentTime = Math.min(now(), T_END); audio.play().catch(() => {}); };
+  audio.play().catch(() => {
+    const once = () => { removeEventListener('pointerdown', once); removeEventListener('keydown', once); go(); };
+    addEventListener('pointerdown', once);
+    addEventListener('keydown', once);
+  });
+}
+function begin(withOwnSound) {
+  if (t0 !== null) return;
+  t0 = performance.now();
+  if (withOwnSound) playOwnSound();
+  loop();
+  setTimeout(finish, T_END * 1000 + 200);   // ends even if the picture stalls (hidden tab, locked screen)
+}
+// For checking single moments: ?t=12.5 shows that frame and stops.
+const T_ONLY = parseFloat(new URLSearchParams(location.search).get('t'));
+frame(0);
+const tWait = performance.now();
+(function ready() {
+  if (!Object.values(IM).every(im => im.complete) && performance.now() - tWait < 20000) { setTimeout(ready, 120); return; }
+  if (!isNaN(T_ONLY)) { frame(T_ONLY); return; }
+  if (!JATEK) { begin(true); return; }
+  // In the game: say the pictures are in; the game plays the sound and answers 'indul' (hang: true = it plays it).
+  addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(!e.data.hang); });
+  try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+  setTimeout(() => begin(true), 2500);   // no answer: start anyway with its own sound
+})();
+</script>

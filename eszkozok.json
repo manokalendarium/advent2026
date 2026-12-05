@@ -2006,6 +2006,13 @@
    "label": "Dóri vezet: zuhanás és felrántás (Cinnabelle csúszik)",
    "crash": false,
    "kind": "animacio"
+  },
+  {
+   "id": "makvolgy",
+   "label": "Mákvölgy éjjel: a diplomata bejelenti a vendégeket (Gwi-bi hümmög)",
+   "crash": false,
+   "audio": "klip/makvolgy/makvolgy_zene.mp3",
+   "kind": "animacio"
   }
  ]
 }
