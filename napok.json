@@ -14955,7 +14955,23 @@
     "type": "narr",
     "img": "cut/n4_15_mindenki_alszik",
     "move": "in",
-    "text": "Későn indultunk már el Karamellandről, így úgy döntöttünk, hogy alszunk egyet.",
+    "text": "Későn indultunk már el Karamellandről, így úgy döntöttünk, hogy alszunk egyet.\nDe mint a bunda, úgy aludtatok.",
+    "music": "zene_repulo_kabin",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_4_dori_alszik_remalom",
+    "move": "in",
+    "text": "Nekem viszont rémálmom volt.\nCinnabelle: Szegény, mit álmodtál?",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_4_dori_alszik_remalom",
+    "move": "in",
+    "text": "Nekem viszont rémálmom volt.",
     "music": "",
     "voice": "cornelia"
    }
