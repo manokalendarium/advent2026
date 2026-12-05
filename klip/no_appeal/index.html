@@ -22,6 +22,7 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-renderin
 .lyr { position: absolute; left: 0; right: 0; bottom: 2.2%; text-align: center; font-weight: 700; font-size: clamp(12px, 2.6vw, 24px); padding: 0 6%;
   color: #fff; text-shadow: 0 0 2px #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
 .play { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); border: 0; cursor: pointer; color: var(--text); font-family: var(--pixel); font-size: clamp(18px, 4vw, 34px); }
+.play[hidden] { display: none; }   /* display: grid above would otherwise keep the button over the clip while it plays */
 .play span { border: 2px solid var(--blood); padding: 12px 26px; background: rgba(20,6,10,.8); }
 .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 button.b { font-family: var(--pixel); font-size: 16px; color: var(--text); background: var(--panel); border: 1px solid var(--line); padding: 7px 14px; cursor: pointer; }
@@ -99,6 +100,7 @@ for (const k of ['i01_lepcso', 'i02_tusarok', 'p00_mennyezet', 'c01_szek_reflekt
   SRC[k.slice(0, 3)] = KEEP13.includes(k) ? ['v4_' + k + '.png', 256, 144, 13] : ['v5_' + k + '.png', 256, 144, 25, 2];
 SRC.e02 = ['v4_e02_szarny.png', 256, 144, 25];   // dance break: one long shot, her cape becomes giant wings
 SRC.k09 = ['v5_k09_pecset.png', 256, 144, 13];   // "the empress has spoken": the seal
+SRC.gy = ['v5_p00_gyertyak.png', 256, 144, 13];   // "Every candle bows": she walks the candle aisle, the flames bow and die (replaces the ceiling take)
 const IMG = {}; for (const k in SRC) { const im = new Image(); im.src = SRC[k][0]; IMG[k] = im; }
 // cut-outs of Gwi-bi (transparent background) for the frames under the NO APPEAL / GWI-BI text: the text is drawn
 // over the shot, then she is drawn again on top from these, so the words sit behind her
@@ -162,7 +164,7 @@ const S = [
   [49.4, 52.4, 'mut', 0, 24, [1.1, 1.2, 0, 0, 0, 0, -.07, -.04]],
   [52.4, 56.4, 's15', 0, 12, [1.0, 1.12]],
   [56.4, 59.9, 's16', 0, 24, [1.15, 1.0, 10, 0]],
-  [59.9, 62.5, 'p00', 0, 12, [1.5, 1.65, 0, 0, -8, -14], { bright: 1.6 }],   // walking on the ceiling, candles bow and die
+  [59.9, 62.5, 'gy', 0, 12, [1.0, 1.08], { snap: 1 }],   // down the candle aisle: the flames bow to her and die
   [62.5, 64.5, 's18', 0, 12, [1.0, 1.12]],
   [64.5, 69.6, 's20', 0, 24, [1.0, 1.25]],
   [69.6, 71.2, 's21', 0, 24, [1.25, 1.05, 0, 0, 12, 0]],
@@ -262,7 +264,7 @@ const S = [
 function shotFrame(s, T) { const [t0, t1, k, a0, a1, , o = {}] = s, lt = T - t0, f0 = a0 * fmul(k), f1 = a1 * fmul(k);
   if (o.beat) return Math.min(f1, f0 + lt * DANCE_FPS);
   const f = lerp(f0, f1, Math.min(1, lt / (t1 - t0))); const fps = Math.abs(f1 - f0) / (t1 - t0);
-  return fps < 7 ? f : Math.floor(f); }   // slow shots blend between frames, fast ones snap
+  return fps < 7 && !o.snap ? f : Math.floor(f); }   // slow shots blend between frames, fast ones (and snap: 1) snap
 
 // special scenes in code
 // a beat-cut montage: a new cut every `every` beats, alternating mirror and face crop; dance takes start on fresh frames
