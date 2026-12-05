@@ -1768,6 +1768,18 @@
   {
    "id": "cut/n4_15_mindenki_alszik",
    "label": "nap 4: éjszaka a gépen, mindenki alszik"
+  },
+  {
+   "id": "cut/n5_0a_sutotok_a_gepbol",
+   "label": "nap 5: Sütőtökmező este a gép ablakából, narancs neonfények az égbe"
+  },
+  {
+   "id": "cut/n5_0b_leszallas_kapu_elott",
+   "label": "nap 5: a gép landol Sütőtökmező kapuja előtt"
+  },
+  {
+   "id": "cut/n5_0c_kiszallnak_kapu_elott",
+   "label": "nap 5: kiszállnak a gépből a kapu előtt"
   }
  ],
  "vo": [

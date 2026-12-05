@@ -3339,7 +3339,7 @@ const vn = (() => {
 
   // Out of the story for a walk: like finish(), but the day isn't over, so the end callback doesn't run.
   // A music video (klip/<id>/): a huge crash, the screen cuts to black, then the clip plays full screen.
-  // The story goes on when the song ends (the clip page says so) or on "Kihagyás".
+  // The story goes on when the song ends (the clip page says so) (there is no skip button).
   function loadCrash() {
     const a = kit.audioContext();
     if (!a || crashBuf) return;
@@ -3399,11 +3399,7 @@ const vn = (() => {
       f.src = 'klip/' + (st.klip || 'no_appeal') + '/?jatek';
       f.allow = 'autoplay; fullscreen';
       f.title = 'Zeneklip';
-      const skip = document.createElement('button');
-      skip.type = 'button';
-      skip.textContent = 'Kihagyás ▸▸';
-      skip.addEventListener('click', endKlip);
-      klipEl.append(f, skip);
+      klipEl.append(f);   // no skip button (user, 2026-12-05): clips and animations always play to the end
       root.appendChild(klipEl);
     }, soft ? 900 : 1800);
   }
