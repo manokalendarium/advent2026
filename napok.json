@@ -15551,6 +15551,998 @@
     "arrive": "",
     "bubbles": [],
     "label": "Reggeli"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_1_felszallas_kapu",
+    "move": "in",
+    "text": "Egy kis felfrissülés és jó pár pohár víz után felszálltunk Cinnabelle gépére.\nAz egész város kijött elbúcsúzni.\nHayden a megafonjába kiabálta, hogy jövőre is várnak.\nIrány Fahéjváros!",
+    "music": "zene_narr_fahejgep",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_2_repulo_viz",
+    "move": "out",
+    "text": "A felszállás sikeres volt.\nA gépen megittunk még 2-3 liter vizet, hogy felfrissüljünk,\nmert előző este kicsit rottyra tettük magunkat.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_3_repulo_alszanak",
+    "move": "in",
+    "text": "Aztán lassan mindenki elcsendesedett.\nÁgnes már az első felhőnél horkolt.\nUtoljára arra emlékszem, hogy Ceylon halkan bemondja: kellemes pihenést.\nHát, pihentünk.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_4_fahejvaros_a_gepbol",
+    "move": "in",
+    "text": "Arra ébredtem, hogy Cinnabelle finoman megbök.\nOdalent már ott ragyogott Fahéjváros.\nLisztfölde fővárosa. Akárhányszor látom, mindig eláll a lélegzetem.\nMintha valaki egy tál frissen sült fahéjas csigát szórt volna szét a dombokon.",
+    "music": "zene_narr_fahejvaros",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_5_leszallas_palota",
+    "move": "out",
+    "text": "Ceylon egyenesen Cinnabelle palotája elé tette le a gépet.\nVér profi. Megint.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_6_kiszallnak_faradtan",
+    "move": "in",
+    "text": "A kiszállás már kevésbé ment elegánsan.\nÚgy vánszorogtunk le a lépcsőn, mint egy csapat zombi.\nDe itt voltunk.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "zene_fahejvaros_foter",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyébként… tudjuk, miért szálltunk le Fahéjvárosban?"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mármint Cinnabelle is, Ceylon is velünk van. Itt nincs kit felvennünk."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazából csak azért akartam itt megállni, mert…"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Olyan kedvesek voltatok velem az elmúlt napokban."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vacsorák, szállás, almabor…"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most rajtam a sor, hogy vendégül lássalak titeket."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Már olyan rég jártatok itt."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az embereim hatalmas lakomával készülnek. Köszönetképpen."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És őszintén, babám… ránk fér egy kis pihenés."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tegnap este rendesen gatyára vágtuk magunkat."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Így nem állhatunk Gwi-bi Császárnő elé."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazad van, kedvesem."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon kedves tőled, Cinnabelle. Nagyra értékeljük."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várj. Azt mondtad, lakoma?"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, egy órája még azt mondtad, soha többé nem eszel."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az egy órája volt."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És azt is mondtam, hogy soha többé nem iszok."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle, ugye lesz valami igazán fahéjas is?"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Annyira kíváncsi vagyok, mit esztek ti itt! Almás rétest úgyis eszek eleget otthon."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Babám, Fahéjvárosban vagy. Itt még a levegő is fahéjas."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A szakácsom háromemeletes fahéjascsiga-tortát sütött. Neked az első szelet."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, ezért megérte leszállni!"
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úrnőm, a csomagokat felviszem a vendégszobákba."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hölgyeim és uraim, Fahéjváros üdvözli önöket."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönjük a fuvart, Ceylon! Megint király voltál."
+   },
+   {
+    "bg": "hatter/fahejvaros_palota_elott",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kötelességem, Királynő."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_7_vendegszarny_folyoso",
+    "move": "in",
+    "text": "Cinnabelle: Ez a vendégszárny. Mindenkinek saját szobája van.\nCinnabelle: Pihenjetek le egy kicsit, frissüljetek fel.\nCinnabelle: Két óra múlva vacsora. Aki elkésik, annak nem jut a tortából.",
+    "music": "zene_fahejvaros_tronterem",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_8_cinnabelle_lepcso",
+    "move": "out",
+    "text": "Cinnabelle: Amíg ők pihentek, lementem megnézni, hogy áll a lakoma.\nCinnabelle: Szeretem ilyenkor egyedül végigjárni a palotát. Csend van, és mindenhol fahéjillat.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_9_cinnabelle_ebedlo",
+    "move": "in",
+    "text": "Cinnabelle: A szakácsaim kitettek magukért.\nCinnabelle: Fahéjas csigák, fahéjas kekszek, középen a háromemeletes torta.\nCinnabelle: Tökéletes.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úrnőm. Minden elkészült, ahogy kérte."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm, Ceylon. Gyönyörű lett."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudod… egész úton Mákvölgyön járt az eszem."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi Császárnő nem éppen a világ legkedvesebb teremtése."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem szereti a látogatókat. És most, hogy ismerem a történetüket, már azt is értem, miért."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Őszintén? Nem sok esélyt látok rá, hogy egyáltalán szóba álljon a diódombiakkal."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És van egy olyan érzésem, hogy velünk sem fog."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teljesen megértem, Úrnőm."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha őszinte akarok lenni, én is izgulok egy kicsit."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Arrafelé még sosem repültem. Egészen más vidék, más szokásokkal."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De valahogy megoldjuk."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom. Mégis izgulok."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fogalmam sincs, hogyan kellene felkészülni erre az egészre."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, erre nem lehet igazán felkészülni. Majd a helyzet adja."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy dolog viszont biztos. Tisztelettel kell elé állni."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ismerve őt, ezt meg is követeli."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És bocsásson meg, Úrnőm, de… nem szabad annyira viccesre venni a figurát, mint ahogy Önök itt egymás között szokták."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazad van."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Arra gondoltam, hogy először csak felvetjük neki az ötletet. Hogy fontolja meg."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha utasítani próbáljuk, abból biztosan nem lesz semmi."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elmeséljük, mekkora sikerünk volt belőle ősszel."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És hogy neki is remek lehetőség lenne egy sikeres karácsonyi szezont zárni."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem parancs. Egy fantasztikus ötlet, amit a saját sikerünkkel tudunk alátámasztani."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez jó ötlet, Úrnőm."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viszont Do-yun Császárt nem hagyhatjuk ki az egyenletből."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A bejglihez az ő diós töltelékére is szükség van. A mák egymagában nem elég."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagyis minden kettejükön múlik."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Évtizedek óta semmilyen kapcsolat nincs köztük. Csak a feszültség."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Valahogy el kell érnünk, hogy leüljenek tárgyalni egymással."
+   },
+   {
+    "bg": "hatter/fahejvaros_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "El is fogjuk érni."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_10_bejonnek_ebedlo",
+    "move": "in",
+    "text": "Pihenés után mi is lementünk.\nCinnabelle és Ceylon már vártak minket az ebédlőben.\nÁgnes egyenesen a tortához ment.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_11_lakoma",
+    "move": "out",
+    "text": "Az asztal roskadozott a fahéjas finomságoktól.\nTegnap este még azt hittem, soha többé nem eszem.\nTévedtem.",
+    "music": "",
+    "voice": "cornelia"
    }
   ],
   "calls": [],

@@ -1129,6 +1129,14 @@
   {
    "id": "hatter/tesztasziget_hid_hinto",
    "label": "tesztasziget hid hinto"
+  },
+  {
+   "id": "hatter/fahejvaros_palota_elott",
+   "label": "fahejvaros palota elott (Cinnabelle palotája, leszállópálya a géppel)"
+  },
+  {
+   "id": "hatter/fahejvaros_ebedlo",
+   "label": "fahejvaros ebedlo (palota ebédlője, fahéjas lakoma)"
   }
  ],
  "music": [
@@ -1793,6 +1801,42 @@
   {
    "id": "cut/n5_2_repulo_viz",
    "label": "nap 5: a gépen ülnek, fáradtan vizet isznak"
+  },
+  {
+   "id": "cut/n5_3_repulo_alszanak",
+   "label": "nap 5: a gépen mindenki alszik"
+  },
+  {
+   "id": "cut/n5_4_fahejvaros_a_gepbol",
+   "label": "nap 5: Fahéjváros ragyog a gép ablakából"
+  },
+  {
+   "id": "cut/n5_5_leszallas_palota",
+   "label": "nap 5: a gép landol Cinnabelle palotája előtt"
+  },
+  {
+   "id": "cut/n5_6_kiszallnak_faradtan",
+   "label": "nap 5: fáradtan kiszállnak a gépből a palota előtt"
+  },
+  {
+   "id": "cut/n5_7_vendegszarny_folyoso",
+   "label": "nap 5: a vendégszárny folyosóján mindenki integetve bemegy a szobájába"
+  },
+  {
+   "id": "cut/n5_8_cinnabelle_lepcso",
+   "label": "nap 5: Cinnabelle lemegy a palota lépcsőjén"
+  },
+  {
+   "id": "cut/n5_9_cinnabelle_ebedlo",
+   "label": "nap 5: Cinnabelle belép az ebédlőbe, kész a lakoma"
+  },
+  {
+   "id": "cut/n5_10_bejonnek_ebedlo",
+   "label": "nap 5: a többiek integetve bejönnek az ebédlőbe"
+  },
+  {
+   "id": "cut/n5_11_lakoma",
+   "label": "nap 5: lakoma a fahéjas sütikkel teli asztalnál"
   }
  ],
  "vo": [
