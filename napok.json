@@ -16543,6 +16543,30 @@
     "text": "Az asztal roskadozott a fahéjas finomságoktól.\nTegnap este még azt hittem, soha többé nem eszem.\nTévedtem.",
     "music": "",
     "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_12_iroda_benyitnak",
+    "move": "in",
+    "text": "Vacsora után Cinnabelle felvezetett minket a dolgozószobájába.\nIde még soha senkit nem engedett be. Ceylont kivéve.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_13_asztal_felulrol",
+    "move": "out",
+    "text": "Középen egy hatalmas, kerek asztal, rajta a Swirl-örvény, ugyanaz, mint a gép farkán.\nTeddy szerint egy fahéjas csiga. Cinnabelle szerint nem.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_14_tervezes_asztalnal",
+    "move": "in",
+    "text": "Hat szék, hat uralkodó. Ma este itt ült egész Lisztfölde.\nCeylon Cinnabelle mögött állt, mint mindig.\nHolnap Mákvölgy. És még mindig fogalmunk sem volt, mit mondunk majd Gwi-bi Császárnőnek.",
+    "music": "",
+    "voice": "cornelia"
    }
   ],
   "calls": [],

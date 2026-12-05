@@ -1137,6 +1137,10 @@
   {
    "id": "hatter/fahejvaros_ebedlo",
    "label": "fahejvaros ebedlo (palota ebédlője, fahéjas lakoma)"
+  },
+  {
+   "id": "hatter/fahejvaros_iroda",
+   "label": "fahejvaros iroda (Cinnabelle dolgozószobája, kerek asztal Swirl-logóval)"
   }
  ],
  "music": [
@@ -1837,6 +1841,18 @@
   {
    "id": "cut/n5_11_lakoma",
    "label": "nap 5: lakoma a fahéjas sütikkel teli asztalnál"
+  },
+  {
+   "id": "cut/n5_12_iroda_benyitnak",
+   "label": "nap 5: Cinnabelle benyit a dolgozószobájába, a többiek mögötte"
+  },
+  {
+   "id": "cut/n5_13_asztal_felulrol",
+   "label": "nap 5: a kerek tárgyalóasztal felülről, közepén a Swirl-örvény"
+  },
+  {
+   "id": "cut/n5_14_tervezes_asztalnal",
+   "label": "nap 5: hatan ülnek a kerek asztalnál, Ceylon Cinnabelle mögött áll"
   }
  ],
  "vo": [
