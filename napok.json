@@ -15557,7 +15557,7 @@
     "img": "cut/n5_1_felszallas_kapu",
     "move": "in",
     "text": "Egy kis felfrissülés és jó pár pohár víz után felszálltunk Cinnabelle gépére.\nAz egész város kijött elbúcsúzni.\nHayden a megafonjába kiabálta, hogy jövőre is várnak.\nIrány Fahéjváros!",
-    "music": "zene_narr_fahejgep",
+    "music": "csend",
     "voice": "cornelia"
    },
    {
@@ -15565,14 +15565,14 @@
     "img": "cut/n5_2_repulo_viz",
     "move": "out",
     "text": "A felszállás sikeres volt.\nA gépen megittunk még 2-3 liter vizet, hogy felfrissüljünk,\nmert előző este kicsit rottyra tettük magunkat.",
-    "music": "",
+    "music": "zene_repulo_kabin",
     "voice": "cornelia"
    },
    {
     "type": "narr",
     "img": "cut/n5_3_repulo_alszanak",
     "move": "in",
-    "text": "Aztán lassan mindenki elcsendesedett.\nÁgnes már az első felhőnél horkolt.\nUtoljára arra emlékszem, hogy Ceylon halkan kellemes pihenést kíván mindenkinek.\nHát, pihentünk.",
+    "text": "Aztán lassan mindenki elcsendesedett.\nAgnes már az első felhőnél horkolt.\nUtoljára arra emlékszem, hogy Ceylon halkan kellemes pihenést kíván mindenkinek.\nHát, pihentünk.",
     "music": "",
     "voice": "cornelia"
    },
@@ -15589,7 +15589,7 @@
     "img": "cut/n5_4_fahejvaros_a_gepbol",
     "move": "in",
     "text": "Arra ébredtem, hogy Cinnabelle finoman megbök.\nOdalent már ott ragyogott Fahéjváros.\nLisztfölde fővárosa. Akárhányszor látom, mindig eláll a lélegzetem.\nMintha valaki egy tál frissen sült fahéjas csigát szórt volna szét a dombokon.",
-    "music": "zene_narr_fahejvaros",
+    "music": "zene_repulo_kabin",
     "voice": "cornelia"
    },
    {
@@ -15597,7 +15597,7 @@
     "img": "cut/n5_5_leszallas_palota",
     "move": "out",
     "text": "Ceylon egyenesen Cinnabelle palotája elé tette le a gépet.\nVér profi. Megint.",
-    "music": "",
+    "music": "csend",
     "voice": "cornelia"
    },
    {
@@ -15750,7 +15750,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "És őszintén, babám… ránk fér egy kis pihenés."
+    "text": "És őszintén… ránk fér egy kis pihenés."
    },
    {
     "bg": "hatter/fahejvaros_palota_elott",
@@ -15837,7 +15837,7 @@
     "music": "",
     "left": {
      "c": "caroline-teli",
-     "e": "smug"
+     "e": "laughing"
     },
     "right": {
      "c": "cinnabelle-teli",
@@ -15878,7 +15878,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "És azt is mondtam, hogy soha többé nem iszok."
+    "text": "És azt mondtam, hogy soha többé nem iszok."
    },
    {
     "bg": "hatter/fahejvaros_palota_elott",
@@ -15926,7 +15926,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Babám, Fahéjvárosban vagy. Itt még a levegő is fahéjas."
+    "text": "Agnes, Fahéjvárosban vagy. Itt még a levegő is fahéjas."
    },
    {
     "bg": "hatter/fahejvaros_palota_elott",
@@ -15942,7 +15942,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "A szakácsom háromemeletes fahéjascsiga-tortát sütött. Neked az első szelet."
+    "text": "A szakácsom háromemeletes fahéjascsiga tortát sütött. Tied az első szelet."
    },
    {
     "bg": "hatter/fahejvaros_palota_elott",
@@ -15958,7 +15958,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Na, ezért megérte leszállni!"
+    "text": "Na, ezért már megérte leszállni!"
    },
    {
     "bg": "hatter/fahejvaros_palota_elott",
@@ -16382,7 +16382,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Elmeséljük, mekkora sikerünk volt belőle ősszel."
+    "text": "Elmeséljük, mekkora sikerünk volt a csigából ősszel."
    },
    {
     "bg": "hatter/fahejvaros_ebedlo",
@@ -16414,7 +16414,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Nem parancs. Egy fantasztikus ötlet, amit a saját sikerünkkel tudunk alátámasztani."
+    "text": "Nem parancs, hanem egy fantasztikus ötlet, amit a saját sikerünkkel tudunk alátámasztani."
    },
    {
     "bg": "hatter/fahejvaros_ebedlo",
@@ -16556,7 +16556,7 @@
     "type": "narr",
     "img": "cut/n5_13_asztal_felulrol",
     "move": "out",
-    "text": "Középen egy hatalmas, kerek asztal, rajta a Swirl-örvény, ugyanaz, mint a gép farkán.\nTeddy szerint egy fahéjas csiga. Cinnabelle szerint nem.",
+    "text": "Középen egy hatalmas, kerek asztal, rajta a Swirl örvény.\nTeddy szerint egy fahéjas csiga. Cinnabelle szerint nem.",
     "music": "",
     "voice": "cornelia"
    },
@@ -16570,7 +16570,7 @@
    },
    {
     "bg": "hatter/fahejvaros_iroda",
-    "music": "",
+    "music": "csend",
     "left": {
      "c": "cinnabelle-teli",
      "e": "neutral"
@@ -16966,7 +16966,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hát, akkor írjunk egy rövid levelet."
+    "text": "Hm. Igaz."
    },
    {
     "bg": "hatter/fahejvaros_iroda",
@@ -17046,7 +17046,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Na ugye, hogy nem tudjátok."
+    "text": "Egy próbát megérhet!"
    },
    {
     "bg": "hatter/fahejvaros_iroda",
@@ -17274,7 +17274,7 @@
    },
    {
     "bg": "",
-    "music": "",
+    "music": "csend",
     "left": {
      "c": "cornelia-teli",
      "e": "speaker"
@@ -17720,6 +17720,94 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Na ja."
+   },
+   {
+    "bg": "hatter/fahejvaros_iroda",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké. Szerintem holnap a gépen még ötleteljünk, és aludjunk rá egyet."
+   },
+   {
+    "bg": "hatter/fahejvaros_iroda",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyetértek."
+   },
+   {
+    "bg": "hatter/fahejvaros_iroda",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem menjünk aludni. Holnap hosszú nap lesz."
+   },
+   {
+    "bg": "hatter/fahejvaros_iroda",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyetértek."
+   },
+   {
+    "bg": "hatter/fahejvaros_iroda",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor jó éjszakát mindenkinek!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "voice": "cornelia"
    },
    {
     "type": "klip",
