@@ -1785,6 +1785,10 @@
   {
    "id": "cut/n5_0c_kiszallnak_kapu_elott",
    "label": "nap 5: kiszállnak a gépből a kapu előtt"
+  },
+  {
+   "id": "cut/n5_1_felszallas_kapu",
+   "label": "nap 5: felszállnak a gépre, a tökfejek integetnek a kapuban"
   }
  ],
  "vo": [
