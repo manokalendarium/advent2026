@@ -15107,9 +15107,450 @@
     "type": "narr",
     "img": "cut/n5_0a_sutotok_a_gepbol",
     "move": "in",
-    "text": "Amikor közel kerültünk Sütőtökmezőhöz, a gépet elég erős basszus kezdte el rázni.\nDe hát ez fesztiválváros, mit is vártunk, nem?",
-    "music": "",
+    "text": "Caroline: Amikor közel kerültünk Sütőtökmezőhöz, a gépet elég erős basszus kezdte el rázni.\nCaroline: De hát ez fesztiválváros, mit is vártunk, nem?",
+    "music": "zene_808_basszus",
     "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_0b_leszallas_kapu_elott",
+    "move": "in",
+    "text": "Caroline: Leszálltunk a város előtt, ahol hirtelen néma csend lett.\nCaroline: Nagyon jól tudták, hogy megérkeztünk.\nHát, végülis egy repülővel jöttünk. Elég egyértelmű.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n5_0c_kiszallnak_kapu_elott",
+    "move": "in",
+    "text": "Caroline: Leszálltunk, hogy körülnézzünk, mi történt.\nCaroline: És akkor...\nCinnabelle: Jézusom, én már emlékszem...\nCinnabelle: Úristen, de jó volt...\nAgnes: Ritkán vár minket valaki így...\nCasimir: Én azért számítottam sok mindenre, de erre nem...\nTeddy...\nBrutál jó voltál.\nTeddy: Tudom. Ez így megy Sütőtökmezőn.",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "klip",
+    "klip": "sutotok"
+   },
+   {
+    "type": "card",
+    "sub": "December 5",
+    "text": "Másnap",
+    "music": "csend"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na? Mindenki be van melegítve Mákvölgyhöz?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, igen."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De előtte együnk valamit. És kapjuk össze magunkat."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma még el kell mennünk Fahéjvárosba."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Már készítjük is a reggelit!"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szezon utáni Pumpkin Spice Latte-t valaki?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "2-t kérek."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én 3-at, karamellöntettel."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van még abból, amit a múltkor hoztam?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az egyik bulidon bekevertük, nem emlékszel?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tényleg..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem baj, hoztam, majd teszek rá."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fahéj mehet a habra?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Neked bármi, Királynő!"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Basszus, ne szólíts így, amikor így nézek ki."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Olyan vagyok mint egy szakadt hajléktalan."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, tudtok keverni hozzá egy fél kanál kakaóport?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az most nagyon jól esne."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogyne!"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, te kérsz bele egy kis élesztőt?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kurva vicces."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ha feléleszt, hát legyen."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Élesztős kávé. Nyami."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem fogsz csalódni!"
+   },
+   {
+    "type": "walk",
+    "to": "smxa2teqk",
+    "arrive": "",
+    "bubbles": [],
+    "label": "Reggeli"
    }
   ],
   "calls": [],
@@ -15683,6 +16124,172 @@
      0.5906,
      0.2083
     ]
+   ],
+   "5": [
+    [
+     0.7031,
+     0.2875
+    ],
+    [
+     0.626,
+     0.1916
+    ],
+    [
+     0.4698,
+     0.2
+    ],
+    [
+     0.424,
+     0.1708
+    ],
+    [
+     0.5281,
+     0.1062
+    ],
+    [
+     0.626,
+     0.0396
+    ],
+    [
+     0.6719,
+     -0.0479
+    ],
+    [
+     0.6802,
+     -0.1271
+    ],
+    [
+     0.6073,
+     -0.1542
+    ],
+    [
+     0.451,
+     -0.2354
+    ],
+    [
+     0.3573,
+     -0.2729
+    ],
+    [
+     0.3177,
+     -0.3063
+    ],
+    [
+     0.349,
+     -0.3875
+    ],
+    [
+     0.4677,
+     -0.5271
+    ],
+    [
+     0.5406,
+     -0.5938
+    ],
+    [
+     0.5677,
+     -0.6771
+    ],
+    [
+     0.4969,
+     -0.7313
+    ],
+    [
+     0.426,
+     -0.7813
+    ],
+    [
+     0.3635,
+     -0.8438
+    ],
+    [
+     0.3635,
+     -0.9271
+    ],
+    [
+     0.4531,
+     -0.9938
+    ],
+    [
+     0.599,
+     -1.0521
+    ],
+    [
+     0.6365,
+     -1.1605
+    ],
+    [
+     0.5906,
+     -1.1625
+    ],
+    [
+     0.5031,
+     -1.223
+    ],
+    [
+     0.4531,
+     -1.2542
+    ],
+    [
+     0.4115,
+     -1.3209
+    ],
+    [
+     0.4385,
+     -1.4063
+    ],
+    [
+     0.4927,
+     -1.425
+    ],
+    [
+     0.574,
+     -1.5105
+    ],
+    [
+     0.6385,
+     -1.5667
+    ],
+    [
+     0.6635,
+     -1.6667
+    ],
+    [
+     0.6219,
+     -1.7209
+    ],
+    [
+     0.526,
+     -1.7667
+    ],
+    [
+     0.4531,
+     -1.8042
+    ],
+    [
+     0.3615,
+     -1.8584
+    ],
+    [
+     0.3344,
+     -1.9313
+    ],
+    [
+     0.4448,
+     -2.0318
+    ],
+    [
+     0.4906,
+     -2.0375
+    ],
+    [
+     0.5156,
+     -2.073
+    ],
+    [
+     0.6135,
+     -2.1313
+    ]
    ]
   },
   "stops": {
@@ -15811,6 +16418,19 @@
       0.3312
      ],
      "t": 0.9506
+    }
+   ],
+   "5": [
+    {
+     "id": "smxa2teqk",
+     "name": "Reggeli",
+     "p": [
+      0.7031,
+      0.2875
+     ],
+     "t": 0.0431,
+     "from": "08:00",
+     "to": "14:30"
     }
    ]
   },
