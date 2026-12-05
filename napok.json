@@ -14190,7 +14190,71 @@
     "bg": "hatter/sutotokmezo_tronterem_hajnal",
     "music": "",
     "left": {
-     "c": "caroline-teli",
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hehh, Cinnabelle-nek bemutattam egy igazi Sütőtökmezei verőembert."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kellene neki munka, magasabb szint, a fővárosban."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De a csaj elküldött, majd ledugta a nyelvét Casimir torkán."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem félreértett engem egy kicsit."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
      "e": "hungover"
     },
     "right": {
@@ -14200,7 +14264,700 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Nem tudom, gondolom Casimirrel."
+    "text": "Bweh..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, nem hívod fel őket?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De, azonnal."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyerekek..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem nekem maradnom kell az almabornál."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És legközelebb nem hozok zöldet."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mármint zöld... almát."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kit akarsz becsapni, mindenki látta éjszaka a szemed."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hiába a napszemüveg."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Eh.."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fasza..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almapirint?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jöhet."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle és Casimir jönnek nemsoká, most keltek fel."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A főtér közepén."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almapirint?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kettőt kérek."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Reggelt."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy vagy?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Babám, ezt most ugye nem komolyan kérdezed?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jön mindjárt."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy vagytok?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almapirint?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Légy oly kedves."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Reggelt, srácok."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Reggelt."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Élsz még?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondjuk."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ti?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megmaradunk..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almapirint?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha, az jó lenne. Szétszakad a fejem."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Emlékeztek még valamire?"
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha. Én mindenre."
+   },
+   {
+    "bg": "hatter/sutotokmezo_tronterem_hajnal",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval az úgy volt, hogy..."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_15_mindenki_alszik",
+    "move": "in",
+    "text": "Későn indultunk már el Karamellandről, így úgy döntöttünk, hogy alszunk egyet.",
+    "music": "",
+    "voice": "cornelia"
    }
   ],
   "calls": [],
