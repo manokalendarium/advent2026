@@ -3197,6 +3197,9 @@ const vn = (() => {
         if (root.hidden) return;   // the story was closed meanwhile
         fading = false;
         i = j - 1;
+        // The narration's lines were all shown by the intro player: without this, advance() would type the last
+        // narration step's remaining lines again in the hidden old narration layer (blips in the black, user 2026-12-05).
+        narrLine = Infinity;
         advance(true);
       });
     }, hadText ? 1100 : wasBlack ? 60 : 950);
@@ -3476,7 +3479,7 @@ const vn = (() => {
     if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
     if (list.some(s => s && s.type === 'klip')) { loadCrash(); list.forEach(s => { if (s && s.type === 'klip') loadKlipAudio(s.klip || 'no_appeal'); }); }
     preloadVoices();
-    steps = list; onEnd = done || null; i = (from || 0) - 1;
+    steps = list; onEnd = done || null; i = (from || 0) - 1; narrLine = Infinity;   // starting mid-day: the step before isn't ours to finish
     clearTimeout(cardFade); clearTimeout(cardTimer);
     resetNarr();
     vnCard.classList.remove('black', 'text');
