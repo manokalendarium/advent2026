@@ -2926,7 +2926,7 @@ const ANIMSHOT = (() => {
     let bg;
     if (h.fekete) { const k = document.createElement('canvas'); k.width = W; k.height = H; k.getContext('2d').fillRect(0, 0, W, H); bg = [k]; }
     else bg = await strip(h.img, h.w || W, null);
-    const P = { place: h, char: c, bg, s: {}, full: new Set() };
+    const P = { place: h, char: c, bg, s: {}, full: new Set(), fx: makeFx(h) };
     const names = new Map();
     for (const e of c.erzelmek) { [e.be, e.ki].concat(e.loops || []).filter(Boolean).forEach(n => names.set(n, !!e.teljes)); }
     await Promise.all([...names].map(async ([n, full]) => {
@@ -2934,6 +2934,59 @@ const ANIMSHOT = (() => {
       if (full) P.full.add(n);
     }));
     return P;
+  }
+  // ---- code-drawn ambience for a place (fx: { kod, szirmok, lampak:[[x,y],...] }) ----
+  function mistTexture(seed) {
+    const k = document.createElement('canvas'); k.width = 512; k.height = 64;
+    const x = k.getContext('2d');
+    let s = seed;
+    const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 70; i++) {
+      const cx = rnd() * 512, cy = 20 + rnd() * 30, r = 10 + rnd() * 26, a = .05 + rnd() * .08;
+      for (const dx of [-512, 0, 512]) {   // drawn three times so the strip tiles left to right
+        const g = x.createRadialGradient(cx + dx, cy, 0, cx + dx, cy, r);
+        g.addColorStop(0, 'rgba(235,215,220,' + a + ')'); g.addColorStop(1, 'rgba(235,215,220,0)');
+        x.fillStyle = g; x.fillRect(cx + dx - r, cy - r, r * 2, r * 2);
+      }
+    }
+    return k;
+  }
+  function makeFx(h) {
+    const f = h.fx; if (!f) return null;
+    const out = { lampak: f.lampak || [] };
+    if (f.kod) out.mist = [mistTexture(7), mistTexture(131)];
+    if (f.szirmok) {
+      let s = 99; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+      out.petals = Array.from({ length: f.szirmok === true ? 16 : f.szirmok }, () => ({ x: rnd() * W, y: rnd() * H, vx: 6 + rnd() * 10, vy: 3 + rnd() * 6, w: rnd() * 6.28, c: rnd() < .5 ? '#b81d33' : '#e0475a', big: rnd() < .3 }));
+    }
+    return out;
+  }
+  function drawFxBack(fx, t) {
+    if (!fx) return;
+    // lamp glows: soft red halos that breathe, each a little out of step
+    bx.globalCompositeOperation = 'lighter';
+    fx.lampak.forEach(([lx, ly], i) => {
+      const a = .16 + .1 * Math.sin(t * (1.3 + i * .37) + i * 2.1) + .04 * Math.sin(t * 7.1 + i);
+      const g = bx.createRadialGradient(lx * UP, ly * UP, 0, lx * UP, ly * UP, 9 * UP);
+      g.addColorStop(0, 'rgba(255,70,60,' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,70,60,0)');
+      bx.fillStyle = g; bx.fillRect((lx - 9) * UP, (ly - 9) * UP, 18 * UP, 18 * UP);
+    });
+    bx.globalCompositeOperation = 'source-over';
+    if (fx.mist) mistLayer(fx.mist[0], t * 5, H * .52, .9);
+  }
+  function drawFxFront(fx, t) {
+    if (!fx) return;
+    if (fx.mist) mistLayer(fx.mist[1], t * 9, H * .74, .7);
+    (fx.petals || []).forEach(q => {
+      const x = ((q.x + q.vx * t) % (W + 20) + W + 20) % (W + 20) - 10, y = ((q.y + q.vy * t + Math.sin(t * 1.7 + q.w) * 3) % (H + 10) + H + 10) % (H + 10) - 5;
+      bx.fillStyle = q.c; bx.fillRect(Math.round(x * UP), Math.round(y * UP), (q.big ? 2 : 1) * UP, UP);
+    });
+  }
+  function mistLayer(tex, off, y, a) {
+    const w = tex.width * UP * .5, h = tex.height * UP * .5, o = -((off * UP) % w);
+    bx.globalAlpha = a;
+    for (let x = o; x < W * UP; x += w) bx.drawImage(tex, x, y * UP - h / 2, w, h);
+    bx.globalAlpha = 1;
   }
   // ---- voice: through a space (synthesised impulse responses) ----
   const irs = {};
@@ -3071,12 +3124,14 @@ const ANIMSHOT = (() => {
     if (cur.voiceOnly) {
       // 'csakHang': only the voice and the subtitle over the place (or plain black); the character keeps its mood unseen
       bx.drawImage(cur.bg[Math.floor(t * (P.fps || 8)) % cur.bg.length], 0, 0, W * UP, H * UP);
+      drawFxBack(cur.fx, t); drawFxFront(cur.fx, t);
     } else if (full) {
       // a full-frame close-up of its own: no place, no stamping
       bx.drawImage(fr, 0, 0, W * UP, H * UP);
       G.last = null;
     } else {
       bx.drawImage(cur.bg[Math.floor(t * (P.fps || 8)) % cur.bg.length], 0, 0, W * UP, H * UP);
+      drawFxBack(cur.fx, t);
       const sx = (c.x || 0) * UP, gx = sx + c.w * UP * .45;
       const g = bx.createRadialGradient(gx, 120 * UP, 5 * UP, gx, 120 * UP, 70 * UP); g.addColorStop(0, 'rgba(0,0,0,.45)'); g.addColorStop(1, 'rgba(0,0,0,0)');
       bx.fillStyle = g; bx.fillRect(0, 40 * UP, big.width, big.height);
@@ -3088,6 +3143,7 @@ const ANIMSHOT = (() => {
         bx.globalAlpha = G.mix.f; bx.drawImage(G.mix.nx, sx, by, c.w * UP, (c.h || H) * UP); bx.globalAlpha = 1;
       }
       G.last = fr;
+      drawFxFront(cur.fx, t);
     }
     // camera: a slow push toward the face over the line; 'punch' snaps in hard (an outburst; a close-up only jolts)
     const e = Math.min(1, (t - cur.t0) / Math.max(2, cur.dur + 1));

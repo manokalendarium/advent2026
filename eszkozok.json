@@ -1145,6 +1145,10 @@
   {
    "id": "hatter/makvolgy_tronterem",
    "label": "mákvölgy trónterem (a bejárat felől)"
+  },
+  {
+   "id": "hatter/makvolgy_leszallohely",
+   "label": "mákvölgy leszállóhely, pipacsmező (alkonyat)"
   }
  ],
  "music": [
@@ -1887,6 +1891,18 @@
   {
    "id": "cut/n6_7_kastely_madartavlat",
    "label": "nap 6: a mákvölgyi kastély madártávlatból, alkonyatkor"
+  },
+  {
+   "id": "cut/n6_8_nightmare_a_gepnel",
+   "label": "nap 6: Nightmare a gép előtt várja őket a leszállópályán"
+  },
+  {
+   "id": "cut/n6_9_fel_a_lepcson",
+   "label": "nap 6: Nightmare vezetésével fel a kastély lépcsőjén"
+  },
+  {
+   "id": "cut/n6_10_a_kapu_elott",
+   "label": "nap 6: megállnak a trónterem kapuja előtt"
   }
  ],
  "vo": [
@@ -2407,6 +2423,44 @@
     0.93,
     0.86
    ]
+  },
+  {
+   "id": "leszallohely",
+   "label": "leszállóhely a pipacsmezőn (alkonyat)",
+   "img": "anim/hely/leszallohely.png",
+   "kep": "anim/hely/leszallohely_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szabad",
+   "fenyBal": "#ff9a7a",
+   "fenyJobb": "#ff5a6a",
+   "arnyalat": [
+    1.03,
+    0.94,
+    0.93
+   ],
+   "fx": {
+    "kod": true,
+    "szirmok": true,
+    "lampak": [
+     [
+      33,
+      39
+     ],
+     [
+      112,
+      46
+     ],
+     [
+      150,
+      50
+     ],
+     [
+      205,
+      57
+     ]
+    ]
+   }
   }
  ]
 }
