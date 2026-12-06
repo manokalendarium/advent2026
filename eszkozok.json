@@ -2228,6 +2228,13 @@
    "dur": 5.32,
    "who": "Gwi-bi",
    "start": 0.16
+  },
+  {
+   "id": "gwi_bi_tudom_hogy_hallasz_engem",
+   "label": "Tudom, hogy hallasz engem.",
+   "dur": 2.31,
+   "who": "Gwi-bi",
+   "start": 0.12
   }
  ],
  "klipek": [
