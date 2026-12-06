@@ -2193,6 +2193,13 @@
    "dur": 1.54,
    "who": "Gwi-bi",
    "start": 0.18
+  },
+  {
+   "id": "gwi_bi_igen_te",
+   "label": "Dóri, te maradj itt!\nTe maradhatsz.\nA többiek, hess! Viszlát!",
+   "dur": 1.74,
+   "who": "Gwi-bi",
+   "start": 0.15
   }
  ],
  "klipek": [
