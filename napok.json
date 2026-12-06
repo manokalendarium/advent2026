@@ -17059,8 +17059,33 @@
     "text": "Nightmare, lekapcsolnád a lámpát, kérlek?"
    },
    {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "tronterem",
+    "vo": "nightmare_azonnal_urnom",
+    "text": "Azonnal, úrnőm."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "nightmare_elevenlabs_2026_12_06t06_14_26_gwi_bi_2_",
+    "text": "...",
+    "ter": "nincs"
+   },
+   {
     "type": "klip",
     "klip": "no_appeal"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "voice": "cornelia"
    }
   ],
   "calls": [],
