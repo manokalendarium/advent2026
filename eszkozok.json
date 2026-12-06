@@ -2172,6 +2172,13 @@
    "dur": 1.52,
    "who": "Gwi-bi",
    "start": 0.12
+  },
+  {
+   "id": "gwi_bi_dori_te_maradj",
+   "label": "Jaj várjatok!",
+   "dur": 5.77,
+   "who": "Gwi-bi",
+   "start": 0.03
   }
  ],
  "klipek": [
