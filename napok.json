@@ -17349,7 +17349,7 @@
     "music": "",
     "left": {
      "c": "teddy-teli",
-     "e": "shocked"
+     "e": "sad"
     },
     "right": {
      "c": "cinnabelle-teli",
@@ -17358,7 +17358,42 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "..."
+    "text": "Menjünk, srácok."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "fekete",
+    "vo": "gwi_bi_he_dori",
+    "text": "Hé Dóri!\nÚgy értem, az igazi Dóri, aki a telefont fogja.",
+    "move": "none"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "fekete",
+    "vo": "gwi_bi_tudom_hogy_hallasz_engem",
+    "text": "Tudom, hogy hallasz engem.",
+    "move": "none"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "fekete",
+    "vo": "gwi_bi_majd_folytatjuk_puszi",
+    "text": "Majd folytatjuk.\nPuszi!",
+    "move": "none"
    },
    {
     "type": "narr",
