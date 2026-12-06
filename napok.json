@@ -17375,7 +17375,8 @@
     "hely": "fekete",
     "vo": "gwi_bi_he_dori",
     "text": "Hé Dóri!\nÚgy értem, az igazi Dóri, aki a telefont fogja.",
-    "move": "none"
+    "move": "none",
+    "csakHang": true
    },
    {
     "type": "anim",
@@ -17384,7 +17385,8 @@
     "hely": "fekete",
     "vo": "gwi_bi_tudom_hogy_hallasz_engem",
     "text": "Tudom, hogy hallasz engem.",
-    "move": "none"
+    "move": "none",
+    "csakHang": true
    },
    {
     "type": "anim",
@@ -17393,7 +17395,18 @@
     "hely": "fekete",
     "vo": "gwi_bi_majd_folytatjuk_puszi",
     "text": "Majd folytatjuk.\nPuszi!",
-    "move": "none"
+    "move": "none",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "fekete",
+    "vo": "gwi_bi_elevenlabs_2026_12_06t06_14_26_gwi_bi_2_",
+    "text": "...",
+    "move": "none",
+    "csakHang": true
    },
    {
     "type": "narr",
@@ -18143,6 +18156,12 @@
      0.6135,
      -2.1313
     ]
+   ],
+   "6": [
+    [
+     0.6365,
+     -7.4105
+    ]
    ]
   },
   "stops": {
@@ -18285,6 +18304,17 @@
      "from": "08:00",
      "to": "14:30"
     }
+   ],
+   "6": [
+    {
+     "id": "smxbq0o3o",
+     "name": "Mákvölgy leszállópálya",
+     "p": [
+      0.6365,
+      -7.4105
+     ],
+     "t": 0.7549
+    }
    ]
   },
   "nodes": {
@@ -18307,6 +18337,14 @@
    "6": [
     0.524,
     -2.711
+   ],
+   "7": [
+    0.4844,
+    -8.3714
+   ],
+   "8": [
+    0.72,
+    -9.2271
    ]
   }
  }
