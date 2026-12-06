@@ -2179,6 +2179,13 @@
    "dur": 5.77,
    "who": "Gwi-bi",
    "start": 0.03
+  },
+  {
+   "id": "gwi_bi_de",
+   "label": "Na, mehettek. Köszönjük a látogatást!",
+   "dur": 1.1,
+   "who": "Gwi-bi",
+   "start": 0.21
   }
  ],
  "klipek": [
