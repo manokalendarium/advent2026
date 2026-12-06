@@ -19,8 +19,12 @@ h1 { margin: 0; font-size: clamp(20px, 3.4vw, 28px); font-weight: 700; }
 h1 span { color: var(--blood); }
 .stage { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); overflow: hidden; }
 canvas { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
-.lyr { position: absolute; left: 0; right: 0; bottom: 2.2%; text-align: center; font-weight: 700; font-size: clamp(12px, 2.6vw, 24px); padding: 0 6%;
-  color: #fff; text-shadow: 0 0 2px #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+/* Lyrics like the Sütőtökmező clip (user, 2026-12-06): a plain font, and under a Korean line its English translation. */
+.lyr { position: absolute; left: 3%; right: 3%; bottom: 3.2%; text-align: center; pointer-events: none; color: #fff;
+  text-shadow: 0 0 3px #000, 2px 2px 0 #000, -2px 2px 0 #000, 2px -2px 0 #000, -2px -2px 0 #000; }
+.lyr .ln { font: 700 clamp(12px, 2.4vw, 24px)/1.25 system-ui, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+.lyr .en { font: 500 clamp(10px, 1.7vw, 18px)/1.3 system-ui, sans-serif; color: #ffc9d2; margin-top: .15em; }
+.lyr .en:empty { display: none; }
 .play { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(0,0,0,.55); border: 0; cursor: pointer; color: var(--text); font-family: var(--pixel); font-size: clamp(18px, 4vw, 34px); }
 .play[hidden] { display: none; }   /* display: grid above would otherwise keep the button over the clip while it plays */
 .play span { border: 2px solid var(--blood); padding: 12px 26px; background: rgba(20,6,10,.8); }
@@ -42,7 +46,7 @@ body.jatek { padding: 0; margin: 0; height: 100vh; height: 100dvh; overflow: hid
   <h1>No Appeal <span>·</span> teljes klip</h1>
   <div class="stage">
     <canvas id="c" width="1152" height="648"></canvas>
-    <div class="lyr" id="lyr"></div>
+    <div class="lyr" id="lyr"><div class="ln" id="lyrLn"></div><div class="en" id="lyrEn"></div></div>
     <button class="play" id="play" type="button"><span>▶ Lejátszás</span></button>
   </div>
   <div class="bar">
@@ -101,6 +105,14 @@ for (const k of ['i01_lepcso', 'i02_tusarok', 'p00_mennyezet', 'c01_szek_reflekt
 SRC.e02 = ['v4_e02_szarny.png', 256, 144, 25];   // dance break: one long shot, her cape becomes giant wings
 SRC.k09 = ['v5_k09_pecset.png', 256, 144, 13];   // "the empress has spoken": the seal
 SRC.gy = ['v5_p00_gyertyak.png', 256, 144, 13];   // "Every candle bows": she walks the candle aisle, the flames bow and die (replaces the ceiling take)
+// user, 2026-12-06: the chess shot keeps the little walnut-hat figure (the old take turned it into a knight): the first 13
+// frames are the old take, then a new take from frame 12 where she tips it over. The timeline's 0-12 map onto all 21 frames.
+SRC.v10 = ['v6_v10_sakk.png', 256, 144, 21, 20 / 12];
+// "kings wait in my hallway": the whole team peeks in at the door instead of Dóri, Ágnes and Jiggles. Gwi-bi's half
+// (right of the door) is the original take frame by frame; only the left strip is a new 25-frame animation of the team.
+SRC.p02 = ['v6_p02_folyoso.png', 256, 144, 25, 2];
+// the hill before SHINE: the last frame of the throw take with the leftover seeds cleaned off, so nothing is thrown yet (user's pick)
+SRC.sS0 = ['v6_sS0_domb.png', 256, 144, 1];
 const IMG = {}; for (const k in SRC) { const im = new Image(); im.src = SRC[k][0]; IMG[k] = im; }
 // cut-outs of Gwi-bi (transparent background) for the frames under the NO APPEAL / GWI-BI text: the text is drawn
 // over the shot, then she is drawn again on top from these, so the words sit behind her
@@ -127,7 +139,10 @@ function eyeGlow(eyes, T) { if (FG) return; // glowing eyes with light streaking
   for (const [ex, ey, dir] of eyes) { const px = ex * s, py = ey * s; glow(px, py, 9, '255,30,40', a);
     const g = x.createLinearGradient(px, 0, px + dir * 70, 0); g.addColorStop(0, `rgba(255,40,50,${.8 * a})`); g.addColorStop(1, 'rgba(255,40,50,0)');
     x.globalCompositeOperation = 'lighter'; x.fillStyle = g; x.fillRect(Math.min(px, px + dir * 70), py - 1, 70, 2); x.globalCompositeOperation = 'source-over'; } }
-function cam(k, z0, z1, x0 = 0, x1 = 0, y0 = 0, y1 = 0, r0 = 0, r1 = 0) { const e = ease(k); x.translate(W / 2 + lerp(x0, x1, e), H / 2 + lerp(y0, y1, e)); x.rotate(lerp(r0, r1, e)); const z = lerp(z0, z1, e); x.scale(z, z); x.translate(-W / 2, -H / 2); }
+function cam(k, ...a) { camE(ease(k), ...a); }
+// smootherstep: slow, a bit faster, fast, a bit slower, slow (the hill climb before SHINE)
+const ramp = k => k <= 0 ? 0 : k >= 1 ? 1 : k * k * k * (k * (6 * k - 15) + 10);
+function camE(e, z0, z1, x0 = 0, x1 = 0, y0 = 0, y1 = 0, r0 = 0, r1 = 0) { x.translate(W / 2 + lerp(x0, x1, e), H / 2 + lerp(y0, y1, e)); x.rotate(lerp(r0, r1, e)); const z = lerp(z0, z1, e); x.scale(z, z); x.translate(-W / 2, -H / 2); }
 function dark(a) { if (FG) return; x.fillStyle = `rgba(0,0,0,${a})`; x.fillRect(-W, -H, W * 3, H * 3); }
 function glow(gx, gy, r, rgb, a) { if (FG) return; const g = x.createRadialGradient(gx, gy, 0, gx, gy, r); g.addColorStop(0, `rgba(${rgb},${a})`); g.addColorStop(1, `rgba(${rgb},0)`); x.globalCompositeOperation = 'lighter'; x.fillStyle = g; x.fillRect(gx - r, gy - r, r * 2, r * 2); x.globalCompositeOperation = 'source-over'; }
 
@@ -237,8 +252,9 @@ const S = [
   // ---- bridge
   [189.54, 190.8, 'b01', 0, 12, [1.0, 1.25]],
   [190.8, 194.2, 's20', 24, 10, [1.25, 1.45]],
-  // "THIS is how you fucking…": close on her on the hilltop in the dark; on "SHINE" (3:16.2, the user's time) she throws the seeds
-  [194.2, 196.2, 'sS1', 0, 0, [2.2, 2.7, 0, 0, 100, 130], { dark: .55 }],
+  // "THIS is how you fucking…": the camera climbs the poppy hill from its foot to her, slow - faster - fast - slower - slow
+  // (user, 2026-12-06), and stops exactly on the framing the throw starts from; on "SHINE" (3:16.2) she throws the seeds
+  [194.2, 196.2, 'sS0', 0, 0, [2.6, 1.0, 0, 0, -165, 0], { ramp: 1, dark: .55, darkTo: 0 }],
   [196.2, 197.0, 'sS1', 0, 12, [1.0, 1.06]],
   [197.0, 198.3, 'sS2', 0, 12, [1.0, 1.7]],
   // ---- dance break
@@ -306,12 +322,11 @@ const SPECIAL = [
   [177.98, 183.0, () => { vnScene(); }],                                    // "You came with your speeches, standing so still"
   [183.0, 187.0, (lt) => { // "little boxes, little pictures… God, what a thrill." the old game shrinks to a tiny box
     full('s15', 12 + Math.min(12, lt * 3)); const k = ease(lt / 1.4), w = lerp(W, 96, k), h = lerp(H, 54, k), bx = W / 2 - w / 2 + k * 90, by = H / 2 - h / 2 + k * 50;
-    x.save(); x.translate(bx, by); x.scale(w / W, h / H); vnScene(); x.restore(); x.strokeStyle = '#fff'; x.lineWidth = 1; x.strokeRect(bx, by, w, h); }],
+    x.save(); x.beginPath(); x.rect(bx, by, w, h); x.clip(); x.translate(bx, by); x.scale(w / W, h / H); vnScene(); x.restore(); x.strokeStyle = '#fff'; x.lineWidth = 1; x.strokeRect(bx, by, w, h); }],
   [187.0, 189.54, (lt) => { // "Here we move. Here we dance." two hard cuts, then she grabs the camera
     const parts = [['s05', 12], ['s22', 12]], i = Math.min(1, Math.floor(lt / 1.27)), pl = lt - i * 1.27;
     x.save(); cam(pl / 1.27, 1.15, 1.0); full(parts[i][0], parts[i][1] + Math.min(12, pl * DANCE_FPS), i === 1); x.restore(); }],
   [227.44, 237.4, (lt, T) => finalMont(T)],
-  [256.0, 260, (lt) => { x.globalAlpha = Math.min(1, lt * .8); x.fillStyle = '#d02a45'; x.font = '700 28px "Pixelify Sans", monospace'; x.textAlign = 'center'; x.fillText('GWI-BI', W / 2, H / 2 - 4); x.globalAlpha = 1; }],
 ];
 
 // ---------- transitions and hits
@@ -348,39 +363,49 @@ function post(T) {
 
 // ---------- lyrics in clip time
 const LYR = [
-  [6.6, 10.4, 'Hm. Empty.'], [10.8, 13.6, '…Nightmare. Refill this shit.'], [22.0, 25.4, 'Hush now, darlings, let the candles talk.'], [25.4, 29.3, "Poppy tea at noon and the pipe when it's dark."],
-  [29.4, 33.1, 'Seven centuries of Seedwell running through my veins,'], [33.2, 37.1, "I was born on this throne and I'm holding all the reins."],
-  [37.2, 40.2, "I don't need to shout, sweetheart, I don't need to try,"], [40.3, 44.3, 'I just raise one eyebrow and the candles say goodbye.'],
-  [44.4, 48.1, 'You can call it danger, you can call it grace,'], [48.2, 52.3, "either way you're blushing, darling. Look at your face."],
-  [52.4, 56.3, '눈을 떼지 마, 내가 지나갈 때'], [56.5, 59.8, '이 밤은 내 거야, 처음부터 끝까지'],
-  [59.9, 62.4, 'Every candle bows when I walk past,'], [62.6, 64.4, 'every crown in the room feels second-class.'],
-  [64.5, 66.4, 'Every heartbeat stops, every whisper dies…'], [67.0, 69.6, 'Now look me in the eyes. 내 눈을 봐.'],
-  [69.7, 71.2, "I'm the DARK in your December,"], [73.3, 75.6, "I'm the name your man remembers,"], [76.2, 79.1, 'no matter what, I never fall,'],
-  [79.6, 82.7, 'when the empress walks in, silence in the hall!'], [82.8, 84.6, '모두 고개 숙여, 여왕 앞에서'], [84.7, 86.3, 'the empress has spoken.'],
-  [86.4, 90.4, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [90.4, 94.8, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [94.9, 97.0, '다들 무릎 꿇어, 여왕이 왔어'], [97.0, 102.0, 'NO APPEAL! (GWI-BI!)'],
-  [102.2, 104.3, 'Fields to the horizon, mills that never sleep,'], [104.4, 106.2, 'half of every Christmas comes out of my keep. (Seedwell!)'],
-  [106.3, 108.2, 'Black cars down the valley, screaming through the night,'], [108.3, 110.2, 'Nightmare in the passenger seat, eyes burning bright.'],
-  [110.3, 112.2, 'Matte black paint and a burgundy seat,'], [112.3, 114.1, "I don't brake for curves, honey, curves brake for me. (Ooh!)"],
-  [114.2, 116.0, 'Walnut Hill? How cute. Took my recipe and ran,'], [116.0, 117.9, 'swapped the seed for a tree and called it a plan.'],
-  [118.0, 119.7, '가져가 봐, 그래도 난 여왕이야'], [119.82, 122.0, "Copy the crown, but you'll never copy the core,"],
-  [122.06, 123.7, "Crackwell's great-grandpa used to sweep my fucking floor. (Ha!)"], [123.74, 125.6, 'Now they call him emperor, a hill and a hat?'],
-  [125.64, 127.1, "I've got hills in my garden."], [127.14, 129.2, 'My cat sleeps on that.'],
-  [129.34, 132.9, "I don't take meetings, darling, I don't return calls,"], [132.98, 136.4, 'kings wait in my hallway and they pace in my halls.'],
-  [137.96, 140.0, "(…and I'm richer. Did I mention richer?)"], [140.12, 142.3, 'Poppy never breaks. 나는 절대 꺾이지 않아.'],
-  [144.0, 146.4, "I'm the DARK in your December,"], [148.72, 150.9, "I'm the name your man remembers,"], [151.0, 154.3, 'no matter what, I never fall,'],
-  [154.42, 157.5, 'when the empress walks in, silence in the hall! (GWI-BI!)'], [157.62, 159.9, '모두 고개 숙여, 여왕 앞에서'], [160.0, 162.0, 'the empress has spoken. (NO APPEAL!)'],
-  [162.14, 163.6, 'Who runs the valley? (GWI-BI!)'], [163.64, 165.3, 'Who owns the night? (GWI-BI!)'], [165.36, 169.1, '이 밤의 여왕은 누구야? (GWI-BI!)'],
-  [169.22, 170.9, 'Any questions? (NO APPEAL!)'], [171.0, 173.0, 'Any deals? (NO APPEAL!)'], [173.08, 175.5, 'Walnut Hill? (NO APPEAL!)'],
-  [177.98, 182.7, 'You came with your speeches, standing so still,'], [182.78, 187.0, 'little boxes, little pictures… God, what a thrill.'],
-  [187.3, 190.7, "Here we move. Here we dance. Here the camera's mine."], [190.8, 193.6, '나만 봐, 다른 건 보지 마…'], [194.2, 197.2, 'THIS is how you fucking shine!'],
-  [203.0, 205.6, 'NO APPEAL! GWI-BI!'],
-  [207.76, 212.0, "I'm the DARK in your December,"], [212.08, 216.9, "I'm the name your man remembers,"], [216.98, 220.2, 'no matter what, I never fall,'],
-  [220.32, 223.4, 'when the empress walks in, silence in the hall! (GWI-BI!)'], [223.48, 225.5, '모두 고개 숙여, 여왕 앞에서'], [225.56, 227.4, 'the empress has spoken. (NO APPEAL!)'],
-  [227.44, 232.0, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [232.0, 237.4, 'NO APPEAL! (GWI-BI! GWI-BI!)'],
-  [239.2, 241.5, 'Shh.'], [242.08, 245.5, "So. That's me. You're welcome."], [247.18, 250.5, '…And the answer is still no.'], [251.4, 256.0, '대답은 여전히 안 돼.'],
+  [9.9, 11.27, 'Hm. Empty.'], [11.32, 13.93, '…Nightmare. Refill this shit.'],
+  [21.6, 25.35, 'Hush now, darlings, let the candles talk.'], [25.4, 29.17, "Poppy tea at noon and the pipe when it's dark."],
+  [29.22, 33.31, 'Seven centuries of Seedwell running through my veins,'], [33.36, 37.37, "I was born on this throne and I'm holding all the reins."],
+  [37.42, 40.19, "I don't need to shout, sweetheart, I don't need to try,"], [40.24, 44.07, 'I just raise one eyebrow and the candles say goodbye.'],
+  [44.68, 48.41, 'You can call it danger, you can call it grace,'], [48.46, 52.65, "either way you're blushing, darling. Look at your face."],
+  [52.94, 56.25, "눈을 떼지 마, 내가 지나갈 때", "Don't take your eyes off me as I pass by"], [56.3, 60.85, '이 밤은 내 거야, 처음부터 끝까지', 'This night is mine, from beginning to end'],
+  [60.92, 62.65, 'Every candle bows when I walk past,'], [62.7, 64.63, 'every crown in the room feels second-class.'],
+  [64.68, 66.99, 'Every heartbeat stops, every whisper dies…'], [67.04, 68.89, 'Now look me in the eyes. 내 눈을 봐.', 'Look into my eyes.'],
+  [69.62, 72.11, "I'm the DARK in your December,"], [72.34, 76.07, "I'm the name your man remembers,"],
+  [76.22, 79.59, 'no matter what, I never fall,'], [79.64, 82.91, 'when the empress walks in, silence in the hall!'],
+  [82.96, 84.7, '모두 고개 숙여, 여왕 앞에서', 'Everyone, bow your heads before the queen'], [84.78, 86.3, 'the empress has spoken.'],
+  [86.35, 90.35, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [90.4, 94.9, 'NO APPEAL! (GWI-BI! GWI-BI!)'],
+  [94.95, 96.15, '다들 무릎 꿇어, 여왕이 왔어', 'Everyone, kneel, the queen is here'], [96.2, 102.1, 'NO APPEAL! (GWI-BI!)'],
+  [102.26, 104.4, 'Fields to the horizon, mills that never sleep,'], [104.56, 106.27, 'half of every Christmas comes out of my keep. (Seedwell!)'],
+  [106.32, 108.37, 'Black cars down the valley, screaming through the night,'], [108.42, 110.23, 'Nightmare in the passenger seat, eyes burning bright.'],
+  [110.28, 112.19, 'Matte black paint and a burgundy seat,'], [112.24, 114.13, "I don't brake for curves, honey, curves brake for me. (Ooh!)"],
+  [114.18, 116.13, 'Walnut Hill? How cute. Took my recipe and ran,'], [116.18, 118.23, 'swapped the seed for a tree and called it a plan.'],
+  [118.28, 119.8, "가져가 봐, 그래도 난 여왕이야", "Go on, take it, I'm still the queen"], [119.9, 121.95, "Copy the crown, but you'll never copy the core,"],
+  [122.02, 123.71, "Crackwell's great-grandpa used to sweep my fucking floor. (Ha!)"], [123.76, 125.53, 'Now they call him emperor, a hill and a hat?'],
+  [125.58, 127.05, "I've got hills in my garden."], [127.1, 129.07, 'My cat sleeps on that.'],
+  [129.18, 133.53, "I don't take meetings, darling, I don't return calls,"], [133.82, 137.67, 'kings wait in my hallway and they pace in my halls.'],
+  [137.72, 139.9, "(…and I'm richer. Did I mention richer?)"], [140.0, 142.9, 'Poppy never breaks. 나는 절대 꺾이지 않아.', 'I will never break.'],
+  [144.02, 146.89, "I'm the DARK in your December,"], [148.02, 151.05, "I'm the name your man remembers,"],
+  [151.15, 154.19, 'no matter what, I never fall,'], [154.24, 158.01, 'when the empress walks in, silence in the hall! (GWI-BI!)'],
+  [158.24, 159.31, '모두 고개 숙여, 여왕 앞에서', 'Everyone, bow your heads before the queen'], [159.36, 161.51, 'the empress has spoken. (NO APPEAL!)'],
+  [161.56, 163.6, 'Who runs the valley? (GWI-BI!)'], [164.16, 165.49, 'Who owns the night? (GWI-BI!)'],
+  [165.94, 169.23, '이 밤의 여왕은 누구야? (GWI-BI!)', 'Who is the queen of this night?'], [169.48, 170.79, 'Any questions? (NO APPEAL!)'],
+  [170.84, 172.79, 'Any deals? (NO APPEAL!)'], [172.84, 175.5, 'Walnut Hill? (NO APPEAL!)'],
+  [178.48, 182.85, 'You came with your speeches, standing so still,'], [182.9, 186.55, 'little boxes, little pictures… God, what a thrill.'],
+  [186.6, 190.49, "Here we move. Here we dance. Here the camera's mine."], [190.54, 193.23, "나만 봐, 다른 건 보지 마…", "Look only at me, don't look at anything else…"],
+  [193.28, 198.01, 'THIS is how you fucking shine!'], [202.82, 205.6, 'NO APPEAL! GWI-BI!'],
+  [210.22, 212.73, "I'm the DARK in your December,"], [213.72, 216.45, "I'm the name your man remembers,"],
+  [216.5, 219.99, 'no matter what, I never fall,'], [220.04, 223.87, 'when the empress walks in, silence in the hall! (GWI-BI!)'],
+  [224.16, 225.55, '모두 고개 숙여, 여왕 앞에서', 'Everyone, bow your heads before the queen'], [225.6, 227.39, 'the empress has spoken. (NO APPEAL!)'],
+  [227.44, 231.95, 'NO APPEAL! (GWI-BI! GWI-BI!)'], [232.0, 237.4, 'NO APPEAL! (GWI-BI! GWI-BI!)'],
+  [239.2, 241.5, 'Shh.'], [242.08, 245.5, "So. That's me. You're welcome."],
+  [247.22, 250.05, '…And the answer is still no.'], [250.76, 253.79, '대답은 여전히 안 돼.', 'The answer is still no.'],
 ];
-const lyr = document.getElementById('lyr'); let lastLyr = '';
-function lyrics(T) { let t = ''; for (const l of LYR) if (T >= l[0] && T < l[1]) t = l[2]; if (t !== lastLyr) { lyr.textContent = t; lastLyr = t; } }
+// [start, end, line, English translation of its Korean part (optional)]; times match when each line is sung
+// (faster-whisper word timestamps of the song, 2026-12-06; chants keep their bar windows)
+const lyrLn = document.getElementById('lyrLn'), lyrEn = document.getElementById('lyrEn'); let lastLyr = null;
+function lyrics(T) { let l = null; for (const q of LYR) if (T >= q[0] && T < q[1]) l = q;
+  if (l !== lastLyr) { lyrLn.textContent = l ? l[2] : ''; lyrEn.textContent = l && l[3] ? '(' + l[3] + ')' : ''; lastLyr = l; } }
 
 // the shot (or code-drawn scene) for time T; with FG set, only Gwi-bi's cut-out is drawn
 // On each NO APPEAL the montage stops for one clean medium shot of her (big and easy to cut out), the word behind her.
@@ -393,7 +418,7 @@ function slamShot(T) {
 function scene(T) {
   if (slamShot(T)) return;
   const sp = SPECIAL.find(s => T >= s[0] && T < s[1]), sh = S.find(s => T >= s[0] && T < s[1]);
-  if (sh) { const [t0, t1, k, , , cm, o = {}] = sh; x.save(); cam((T - t0) / (t1 - t0), ...cm); if (o.freeze) x.filter = 'grayscale(1) contrast(1.4)'; else if (o.bright) x.filter = `brightness(${o.bright})`; full(k, shotFrame(sh, T)); x.filter = 'none'; if (o.eyes) eyeGlow(o.eyes, T); if (o.dark) dark(o.dark); if (o.fadeOut) dark(o.fadeOut * ease((T - t0) / (t1 - t0))); x.restore();
+  if (sh) { const [t0, t1, k, , , cm, o = {}] = sh; x.save(); const sk = (T - t0) / (t1 - t0); if (o.ramp) camE(ramp(sk), ...cm); else cam(sk, ...cm); if (o.freeze) x.filter = 'grayscale(1) contrast(1.4)'; else if (o.bright) x.filter = `brightness(${o.bright})`; full(k, shotFrame(sh, T)); x.filter = 'none'; if (o.eyes) eyeGlow(o.eyes, T); if (o.dark) dark(o.darkTo != null ? lerp(o.dark, o.darkTo, ramp(sk)) : o.dark); if (o.fadeOut) dark(o.fadeOut * ease((T - t0) / (t1 - t0))); x.restore();
     if (o.freeze && !FG) { x.fillStyle = 'rgba(120,0,20,.25)'; x.fillRect(0, 0, W, H); } }
   else if (sp) sp[2](T - sp[0], T);
 }
@@ -449,13 +474,18 @@ if (new URLSearchParams(location.search).has('jatek')) {
   document.body.classList.add('jatek');
   const bye = () => { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} };
   audio.addEventListener('ended', bye);
-  // Wait for every picture (and enough of the song) first, so no shot comes up empty; the black screen shows how far it is.
-  const pics = Object.values(IMG).concat(Object.values(CUT)), label = playBtn.querySelector('span'), t0 = performance.now();
-  playBtn.disabled = true;
+  // Wait for every picture (and enough of the song) first, so no shot comes up empty. While it loads the screen stays
+  // black and Gwi-bi's breaths and giggles (betoltes.mp3: her two takes one after the other, user 2026-12-06) loop;
+  // once everything is in, the loop fades out and the clip starts.
+  const pics = Object.values(IMG).concat(Object.values(CUT)), t0 = performance.now();
+  playBtn.hidden = true;
+  const intro = new Audio('betoltes.mp3'); intro.loop = true; intro.play().catch(() => {});
+  const fadeIntro = () => { const f0 = performance.now();
+    const iv = setInterval(() => { const k = (performance.now() - f0) / 400; if (k >= 1) { intro.pause(); clearInterval(iv); } else intro.volume = 1 - k; }, 40); };
   (function wait() {
     const done = pics.filter(im => im.complete).length;
-    if ((done === pics.length && audio.readyState >= 3) || performance.now() - t0 > 40000) { playBtn.disabled = false; label.textContent = '▶ Lejátszás'; start(0); return; }
-    label.textContent = 'Betöltés… ' + Math.round(100 * done / pics.length) + '%';
+    const loaded = done === pics.length && audio.readyState >= 3;
+    if (loaded || performance.now() - t0 > 40000) { fadeIntro(); start(0); return; }
     setTimeout(wait, 200);
   })();
 }

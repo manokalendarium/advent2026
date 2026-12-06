@@ -1853,6 +1853,30 @@
   {
    "id": "cut/n5_14_tervezes_asztalnal",
    "label": "nap 5: hatan ülnek a kerek asztalnál, Ceylon Cinnabelle mögött áll"
+  },
+  {
+   "id": "cut/n6_1_reggeli_hajnalban",
+   "label": "nap 6: hajnali reggeli a fahéjvárosi ebédlőben (cinematic közeli)"
+  },
+  {
+   "id": "cut/n6_2_indulas_folyoso",
+   "label": "nap 6: bőröndökkel a folyosón, indulás Mákvölgybe"
+  },
+  {
+   "id": "cut/n6_3_beszallas_gepre",
+   "label": "nap 6: beszállás a gépbe hajnal előtt, Ceylon az ajtóban"
+  },
+  {
+   "id": "cut/n6_4_felszallas_hold",
+   "label": "nap 6: a gép sziluettje felszállás közben a vörös hold előtt"
+  },
+  {
+   "id": "cut/n6_5_pipacsmezo_felulrol",
+   "label": "nap 6: madártávlat, a gép a végtelen pipacsmező fölött"
+  },
+  {
+   "id": "cut/n6_6_leszallas_makvolgy",
+   "label": "nap 6: a gép leszáll Mákvölgy leszállópályáján"
   }
  ],
  "vo": [
