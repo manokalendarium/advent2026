@@ -2279,6 +2279,13 @@
    "dur": 4.93,
    "who": "Nightmare",
    "start": 0.14
+  },
+  {
+   "id": "nightmare_nightmare_vagyok",
+   "label": "Mákvölgy üdvözli Önöket.\nMinden rendben volt az úton?",
+   "dur": 3.63,
+   "who": "Nightmare",
+   "start": 0.23
   }
  ],
  "klipek": [
