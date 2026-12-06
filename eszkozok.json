@@ -2214,6 +2214,13 @@
    "dur": 4.64,
    "who": "Gwi-bi",
    "start": 0.11
+  },
+  {
+   "id": "gwi_bi_takarodo",
+   "label": "Többiek, nem voltam érthető?\nAkkor hadd mondjam el megint.",
+   "dur": 4.32,
+   "who": "Gwi-bi",
+   "start": 0.12
   }
  ],
  "klipek": [
