@@ -2119,6 +2119,13 @@
    "label": "Nightmare, lekapcsolnád a lámpát, kérlek?",
    "dur": 3.21,
    "who": "Gwi-bi"
+  },
+  {
+   "id": "gwi_bi_nem_fogunk_egyuttmukodni",
+   "label": "nem fogunk együttműködni",
+   "dur": 4.82,
+   "who": "Gwi-bi",
+   "start": 0.17
   }
  ],
  "klipek": [
