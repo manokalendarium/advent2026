@@ -18496,5 +18496,3337 @@
     -9.2271
    ]
   }
+ },
+ "nap07": {
+  "title": "",
+  "text": "",
+  "calls": [],
+  "incoming": [],
+  "steps": [
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Szóóóval. Te lennél Tésztafalu királynője?",
+    "music": "zene_gwibi_cello"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tésztaszigetre neveztük át nemrég, és igen, én lennék."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Jaj, tényleg. El is felejtettem, hogy átneveztétek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Na és, milyen a nemesi lét?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ó, majd megfeledkeztem róla."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Mákteát?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felség, mi nem…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ja, igen."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Az ópium."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ez csak itt szokás."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Akkooooor, hmmmm…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nightmare, van valami mentes italunk itthon?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Fekete kávét tudok hozni egy kis máktejjel. Teljes mértékben ópiummentes, és nagyon finom."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Megkóstolja?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Legyen."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Máris hozom."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Jaj már, mit szomorkodsz?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ennyire bánt, hogy nem lesz mákos-diós bejgli?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem csak…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A többiek…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ja, értük ne aggódj."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Csak a kastélyomba nem jöhetnek be."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Felőlem addig vándorolnak Mákvölgyben, ameddig akarnak."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Te is mehetsz, nem tartalak fel."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De én miért lehetek itt?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A többiek sokkal tapasztaltabbak nálam."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem értem…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ők miért nem maradhattak?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mi lesz, ha én is elmegyek?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Semmi nem lesz, ha elmész."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Kibaszott könnyes búcsút veszünk egymástól, ti visszamentek Lisztföldére még ma, én pedig maradok."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ennyire egyszerű."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De a többiek miért nem maradhattak?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Együtt jöttünk, egy csapat vagyunk…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Szerinted komolyan van bármi szükségem olyan uralkodók kedves kis tisztelettudó szavaira, akiknek semmi, de SEMMI köze nincs a bejglimhez?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ah, picsába, mindig annyira fura kimondani, hogy BEJGLI."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Bejgli így, bejgli úgy, karácsony itt, karácsony most."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tudod te, mennyi mindenre fel lehet használni a mákot?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Csinálhatnánk…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Készítményeket!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Eladhatnánk spirituális megtisztulásnak a teát, vagy berobbanhatnánk vele a gyógyszeriparba!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tudod, hogy mennyi kibaszott pénz van a gyógyszeriparban, Dóri?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Lehetne a neve…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem tudom, mondj már valami jó fájdalomcsillapító-nevet!"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Get… well with Seedwell?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "EZ AZ! LÁTOD?!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "De nem, nekünk a kurva bejglit kell sütnünk minden karácsonyra."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Na mindegy."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Amúgy ezt is élvezem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Van egy kifejezetten családias hangulata."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Na jó. Nézd."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Sajnálom, hogy ennyire agresszív voltam veletek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tegezzük egymást, kérlek. Csak szólíts Gwi-binek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Majd ha közelebb kerülünk, akkor akár szólíthatsz Poppynak is, haha!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Anno így hívott anyám is. A kis Poppy."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Sajnos már meghalt."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon sajnálom."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ja."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Mindegy."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Figyelj, nem akarok tolakodó lenni, de…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én miért maradhattam itt?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tudod, a ti tésztátok nélkül nem lenne bejgli."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tészta nélkül a máktölteléket rákenhetem a hajamra, szart se ér."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Kell hozzá a tészta."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Viszont mostanában akadt egy kis extra problémánk Diódombbal."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n3_tort_10_a_fal",
+    "vo": "",
+    "text": "Bizonyára nagyon jól tudod, hogy Mákvölgy és Diódomb között egy hatalmas fal húzódik."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n3_tort_10_a_fal",
+    "vo": "",
+    "text": "Évtizedek óta áll, érintetlenül, a kutya nem megy a közelébe, nemhogy még átmásszanak rajta."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n7_csuklyasok",
+    "vo": "",
+    "text": "Na, viszont a diódombi patkányok elkezdtek… beszivárogni Mákvölgy területére…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n7_csuklyasok",
+    "vo": "",
+    "text": "Barna csuklyát vesznek fel, hogy rejtve maradjanak, és beolvadjanak közénk. Elvégre nem sokban különbözünk, nekünk fekete a hajunk, nekik aranyszőke."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n7_csuklyasok",
+    "vo": "",
+    "text": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyiek lesznek."
+   },
+   {
+    "bg": "cut/n7_csuklyasok",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És? Minek nekik mák?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "A mák nem kellett nekik."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "A tésztánk már annál inkább."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "Biztos elrepültetek felette, nem tudom, hogy láttátok-e, de Bejglibérc kikötője demilitarizált övezet, gyakorlatilag közös."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "Az elosztás itt történik, a mákvölgyi tészta jön erre, a diódombi megy arra. Pofon egyszerű."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "És bazd meg, nem hiszed el, de…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "A diódombi rohadékok majdnem egy hónapig minden reggel beálltak a mákvölgyi kikötőbe, és átirányították a mi adagunkat magukhoz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "Csak egy keveset engedtek át hozzánk."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És a kikötőben amúgy dolgozó mákvölgyieknek nem tűnt fel, hogy valaki a helyükön áll?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n7_kikoto",
+    "vo": "",
+    "text": "Ja, de. De azt mondták nekik, hogy most átmeneti váltás van, hazamehetnek. És hogy ezt ÉN üzenem."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kirúgtad őket?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Száműztem őket Diódombra. Szenvedjenek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Na és itt jössz TE a képbe."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tudod, hallottam már rólad és a mesteredről, és be kell valljam, le vagyok nyűgözve, kurva finom a tészta, amit kikevertek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Viszont nekünk nem felel meg az import."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem kockáztathatjuk meg, hogy ezek a mocskok ismét kitaláljanak valamit, amibe belebuknánk."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Én nem bukok el. Soha."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Értem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Egy ajánlatom van számodra."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Maradj itt velem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Van egy pár nagyszerű szakácsom."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tanítsd meg őket tésztát gyúrni."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha elfogadom…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van esély rá, hogy egyszer születik egy mákos-diós…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "(öklendezik)"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké. Akkor nincs?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nincs."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "De elintézem, hogy neked és a drága csapatodnak többet ne legyen SEMMILYEN gondja."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Plusz kaptok 10% részesedést minden bejgli után."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Na, mit szólsz?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Áll az alku?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mi lesz, ha nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tényleg csak elmehetünk, és kész?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Természetesen elmehetsz, bármikor."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem akarlak fogva tartani."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Viszont akkor számolj azzal, hogy máshogy fogjuk megoldani a dolgokat."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "És az is lehet, hogy ezt ti is meg fogjátok érezni."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez zsarolás!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Csak egy ajánlat."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Élhetsz vele, de el is mehetsz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Te döntesz, tésztakirálynő!"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha maradok… meddig maradok?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Mennyi idő betanítani pár szakácsot?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom, sosem csináltam még… két hét?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Legyen két hét. Nem ostobák a szakácsok. Higgy nekem."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Beszélhetek a többiekkel?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ez azt jelenti, hogy kezet ráztunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Elkészült a kávé, királynő. Parancsolj."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "felnez"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "coffee"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "csesze"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "csesze"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Finom."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "csesze"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kicsit édes. Olyan furán édes."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "A máktej dobja fel. Sokan süteményhez is hozzá szokták adni."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Mellesleg tele van ásványi anyagokkal. Mi nagyon szeretjük."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Örülünk, hogy ízlik."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nightmare, kérlek, kísérd le Dórit a többiekhez."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tíz percet kap, hogy beszéljen velük."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_lepcso_le",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Ne vedd a szívedre. Bármennyire is annak tűnik, nem vagyunk kegyetlenek."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ebben egyelőre nem vagyok teljesen biztos."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Attól, hogy kapok egy kávét, még nem lesztek kevésbé hidegek."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Megértem."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Nem lesz semmi baj. Nem vagy veszélyben."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Megígérem."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudod, ahhoz képest, hogy Rémálomnak hívnak, és úgy nézel ki, mint egy…"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "szem",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mint egy…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ahogy most… kinézel…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, gonosznak nézel ki. Szerintem ezt nem kell magyaráznom."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "A külső csak egy csomagolása a személynek és a léleknek."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Nem tükrözi minden esetben a belsőt."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "De be kell valljam, nem mindig tudom megtartani a higgadtságom."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Viszont akik velünk vannak, azoknak nem fogok ártani."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "Téged sem foglak bántani."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "lepcso",
+    "vo": "",
+    "text": "És bármikor szólhatsz, ha szükséged van valamire."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sohajt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez kedves tőled."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De sajnos nem tudok hinni nektek."
+   },
+   {
+    "bg": "hatter/makvolgy_lepcso",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak reménykedni tudok, hogy jól döntöttem."
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.5
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teeeeee…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csuklyás kis köcsög…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "CASIMIR, NE!!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_casimir_tamad",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.5
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "horror",
+    "hely": "kapu",
+    "vo": "",
+    "text": "…",
+    "fx": "punch"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miből vagy te?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir! Hagyd!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyugodj meg!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól vagy? Bántottak?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem. Nem bántottak."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De nekem maradnom kell egy kis időre."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A saját érdekünkben."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi az, hogy maradnod kell?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csuklyás! Mi ez az egész?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem megyünk sehova Dóri nélkül!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Engedjétek el!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagy engedjetek be minket is."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Attól tartok, hogy Önöket nem engedhetjük be a kastélyba."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Nagyon sajnáljuk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Áruld el, hogy miért nem?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért tartjátok fogva Dórit?!"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Dóri Dough királynő nincs fogva tartva."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Lehetőséget kapott, hogy maradjon, vagy menjen."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "kapu",
+    "vo": "",
+    "text": "A királynő az előbbit választotta."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit adtak be neked?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyugodjatok meg, semmit!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, hogy vigyázni fognak itt rám."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Két hétig maradok. Utána újra együtt leszünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megígérem."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De… miért?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért kell maradnod?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mi miért nem mehetünk?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Királynő, attól tartok, hogy lejárt az idő."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "kapu",
+    "vo": "",
+    "text": "Ideje mennünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi az, hogy lejárt az idő?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Milyen idő?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hamarosan találkozunk!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sirdogal"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon szeretlek titeket!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cornelia-teli",
+     "e": "sirdogal"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ígérem, nem lesz baj!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_nm_bevezeti",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_caroline_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "uvolt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "DÓRI!!! NEM MEGYÜNK SEHOVA!!!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "uvolt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ITT MARADUNK, AMÍG NEM JÖSSZ!!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "uvolt"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most mi lesz?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt hagyhatjuk egyáltalán a gépet?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ki a FASZT érdekel a kurva géped?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dórit most vitték el, fogva tartják!!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És te a kibaszott géped miatt aggódsz?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vigyázz a szádra, Teddy!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem a kurva gépem miatt aggódok!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azon aggódom, hogy ne bontsák le, és ne basszák ki valami roncstelepre, hogy utána ne tudjunk hazamenni!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Picsába!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shout"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hol van Ceylon?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úrnőm?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vidd vissza a gépet Lisztföldére."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt egy telefon. Tartsd mindig magadnál!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Amint megoldódik itt minden, hívni foglak."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Utána AZONNAL indulj vissza ide. Értetted?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Parancsa világosabb, mint a nap, Úrnőm."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Uralkodók."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A legjobbakat kívánom."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ceylon",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Találkozunk még."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_ceylon_gep",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És most mégis mi a picsa lesz?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Már gépünk sincs. Kurva jó!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, állítsd le magad, oké?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne szólj bele ebbe, művészgyerek!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyere!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elmegyünk!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjünk!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Majd hazajutnak valahogy."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjetek! Menjetek messzire!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt se tudjuk, hol vagyunk!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De menjünk! Jó ötlet!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, Agnes!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjünk, keressünk egy helyet, ahol megszállhatunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt a két bohócot én nem követem."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát. Valahol meg kell szállnunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjünk."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nos, sikerült megbeszélni mindent?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudják, hogy két hétig maradok."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy miért, azt nem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Rendben. Nightmare, minden rendben ment?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "A kócos megtámadott."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "De megoldottam."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Dóri, mondd, ő mindig ilyen?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem. Nyugodt lélek."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, mindenkit felzaklat ez a helyzet."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi csak…"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sirdogal"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi csak szerettünk volna egy történetet mesélni, hátha nektek is megtetszik az ötlet."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "…"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_gwibi_olel",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Hé…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tényleg nem lesz gond."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem fogunk bántani."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Tudom, tudom, kicsit sötétek vagyunk, kicsit bunkók is."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Ezek vagyunk mi."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Rád attól még szükségünk van."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Oké?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nem lesz gond."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sirdogal"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "*szipp, szipp*"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Félek, hogy hazudsz, Gwi-bi."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Én?! Haha!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Nightmare, szoktam én hazudni?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Csak ha nagyon muszáj."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "…Ezt nem így beszéltük meg."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "De most nem muszáj."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Helyes válasz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Csak hogy biztosan tudd. Van számodra valamim."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "",
+    "text": "Mondd, szeretsz feketébe öltözni?"
+   }
+  ]
  }
 }

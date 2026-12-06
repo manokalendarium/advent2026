@@ -28,7 +28,11 @@
     "coffee",
     "popcorn",
     "phoneshock",
-    "hungover"
+    "hungover",
+    "felnez",
+    "csesze",
+    "sohajt",
+    "sirdogal"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
@@ -243,7 +247,8 @@
     "phonelaugh",
     "phoneworried",
     "phoneshock",
-    "hungover"
+    "hungover",
+    "uvolt"
    ],
    "voice": "caroline",
    "frame": "caroline"
@@ -1149,6 +1154,14 @@
   {
    "id": "hatter/makvolgy_leszallohely",
    "label": "mákvölgy leszállóhely, pipacsmező (alkonyat)"
+  },
+  {
+   "id": "hatter/makvolgy_lepcso",
+   "label": "mákvölgy kastély lépcsője"
+  },
+  {
+   "id": "hatter/makvolgy_kapu",
+   "label": "mákvölgy kastély kapuja kívülről (alkonyat)"
   }
  ],
  "music": [
@@ -1903,6 +1916,38 @@
   {
    "id": "cut/n6_10_a_kapu_elott",
    "label": "nap 6: megállnak a trónterem kapuja előtt"
+  },
+  {
+   "id": "cut/n7_csuklyasok",
+   "label": "nap 7: barna csuklyás diódombiak a mákvölgyi utcán (szőke tincs)"
+  },
+  {
+   "id": "cut/n7_kikoto",
+   "label": "nap 7: a közös kikötő, a csuklyások átirányítják a mákos ládákat"
+  },
+  {
+   "id": "cut/n7_lepcso_le",
+   "label": "nap 7: Nightmare és Dóri lefelé a lépcsőn"
+  },
+  {
+   "id": "cut/n7_casimir_tamad",
+   "label": "nap 7: Casimir nekiront Nightmare-nek, Cinnabelle visszarántja"
+  },
+  {
+   "id": "cut/n7_nm_bevezeti",
+   "label": "nap 7: Nightmare bevezeti Dórit a kapun, a többiek döbbenten nézik"
+  },
+  {
+   "id": "cut/n7_caroline_kapu",
+   "label": "nap 7: Caroline sírva dörömböl a bezárt kapun"
+  },
+  {
+   "id": "cut/n7_ceylon_gep",
+   "label": "nap 7: Ceylon a géppel elhagyja Mákvölgyet"
+  },
+  {
+   "id": "cut/n7_gwibi_olel",
+   "label": "nap 7: Gwi-bi megöleli a síró Dórit"
   }
  ],
  "vo": [
@@ -2142,105 +2187,105 @@
   },
   {
    "id": "gwi_bi_nem_fogunk_egyuttmukodni",
-   "label": "nem fogunk együttműködni",
+   "label": "Ja... és nem. Nem fogunk együttműködni Diódombbal.",
    "dur": 4.82,
    "who": "Gwi-bi",
    "start": 0.17
   },
   {
    "id": "nightmare_azonnal_urnom",
-   "label": "Nightmare, lekapcsolnád a lámpát, kérlek?",
+   "label": "Azonnal, úrnőm.",
    "dur": 2.09,
    "who": "Nightmare",
    "start": 0.11
   },
   {
    "id": "gwi_bi_azonnal_urnom",
-   "label": "Nightmare, lekapcsolnád a lámpát, kérlek?",
+   "label": "azonnal urnom",
    "dur": 2.09,
    "who": "Gwi-bi",
    "start": 0.11
   },
   {
    "id": "nightmare_elevenlabs_2026_12_06t06_14_26_gwi_bi_2_",
-   "label": "Azonnal, úrnőm.",
+   "label": "elevenlabs 2026 12 06t06 14 26 gwi bi 2 ",
    "dur": 5.43,
    "who": "Nightmare",
    "start": 0.13
   },
   {
    "id": "gwi_bi_ertheto_voltam",
-   "label": "Azonnal, úrnőm.",
+   "label": "Érthető voltam?",
    "dur": 1.53,
    "who": "Gwi-bi",
    "start": 0.19
   },
   {
    "id": "gwi_bi_mehettek",
-   "label": "Érthető voltam?",
+   "label": "Na, mehettek. Köszönjük a látogatást!",
    "dur": 3.84,
    "who": "Gwi-bi",
    "start": 0.21
   },
   {
    "id": "gwi_bi_jaj_varjatok",
-   "label": "jaj várjatok",
+   "label": "Jaj várjatok!",
    "dur": 1.52,
    "who": "Gwi-bi",
    "start": 0.12
   },
   {
    "id": "gwi_bi_dori_te_maradj",
-   "label": "Jaj várjatok!",
+   "label": "Dóri, te maradj itt! Te maradhatsz. A többiek, hess! Viszlát!",
    "dur": 5.77,
    "who": "Gwi-bi",
    "start": 0.03
   },
   {
    "id": "gwi_bi_de",
-   "label": "Na, mehettek. Köszönjük a látogatást!",
+   "label": "Deee?",
    "dur": 1.1,
    "who": "Gwi-bi",
    "start": 0.21
   },
   {
    "id": "gwi_bi_szerintem_is",
-   "label": "Deee?",
+   "label": "Szerintem is!",
    "dur": 1.54,
    "who": "Gwi-bi",
    "start": 0.18
   },
   {
    "id": "gwi_bi_igen_te",
-   "label": "Dóri, te maradj itt!\nTe maradhatsz.\nA többiek, hess! Viszlát!",
+   "label": "Igen, te",
    "dur": 1.74,
    "who": "Gwi-bi",
    "start": 0.15
   },
   {
    "id": "gwi_bi_nem_voltam_ertheto_tobbiek",
-   "label": "Igen, te",
+   "label": "nem voltam ertheto tobbiek",
    "dur": 4.87,
    "who": "Gwi-bi",
    "start": 0.12
   },
   {
    "id": "gwi_bi_nem_voltam_eleg_ertheto",
-   "label": "Igen, te",
+   "label": "Többiek, nem voltam érthető? Akkor hadd mondjam el megint.",
    "dur": 4.64,
    "who": "Gwi-bi",
    "start": 0.11
   },
   {
    "id": "gwi_bi_takarodo",
-   "label": "Többiek, nem voltam érthető?\nAkkor hadd mondjam el megint.",
+   "label": "Takarodó! Tűnjetek a szemem elől!",
    "dur": 4.32,
    "who": "Gwi-bi",
    "start": 0.12
   },
   {
    "id": "gwi_bi_he_dori",
-   "label": "Hé dóri",
+   "label": "Hé Dóri! Úgy értem, az igazi Dóri, aki a telefont fogja.",
    "dur": 5.32,
    "who": "Gwi-bi",
    "start": 0.16
@@ -2254,56 +2299,56 @@
   },
   {
    "id": "gwi_bi_majd_folytatjuk_puszi",
-   "label": "Majd folytatjuk.\nPuszi!",
+   "label": "Majd folytatjuk. Puszi!",
    "dur": 2.49,
    "who": "Gwi-bi",
    "start": 0.21
   },
   {
    "id": "gwi_bi_elevenlabs_2026_12_06t06_15_11_gwi_bi_2_",
-   "label": "Majd folytatjuk.\nPuszi!",
+   "label": "elevenlabs 2026 12 06t06 15 11 gwi bi 2 ",
    "dur": 4.42,
    "who": "Gwi-bi",
    "start": 0.17
   },
   {
    "id": "gwi_bi_elevenlabs_2026_12_06t06_14_26_gwi_bi_2_",
-   "label": "Majd folytatjuk.\nPuszi!",
+   "label": "...",
    "dur": 5.43,
    "who": "Gwi-bi",
    "start": 0.13
   },
   {
    "id": "nightmare_minden_rendben_volt",
-   "label": "Gwi-bi, látogatóid érkeztek.",
+   "label": "minden rendben volt",
    "dur": 4.93,
    "who": "Nightmare",
    "start": 0.14
   },
   {
    "id": "nightmare_nightmare_vagyok",
-   "label": "Mákvölgy üdvözli Önöket.\nMinden rendben volt az úton?",
+   "label": "Nightmare vagyok. Gwi-bi jobbkeze.",
    "dur": 3.63,
    "who": "Nightmare",
    "start": 0.23
   },
   {
    "id": "nightmare_jojjenek_utanam",
-   "label": "Nightmare vagyok.\nGwi-bi jobbkeze.",
+   "label": "Kiválló! Kérem, jöjjenek utánam.",
    "dur": 3.61,
    "who": "Nightmare",
    "start": 0.18
   },
   {
    "id": "gwi_bi_elevenlabs_2026_12_06t06_15_11_gwi_bi_2__2",
-   "label": "Köszönöm, hogy bekísérted őket, Nightmare.",
+   "label": "elevenlabs 2026 12 06t06 15 11 gwi bi 2  2",
    "dur": 4.42,
    "who": "Gwi-bi",
    "start": 0.17
   },
   {
    "id": "gwi_bi_elevenlabs_2026_12_06t06_14_26_gwi_bi_2__2",
-   "label": "...",
+   "label": "elevenlabs 2026 12 06t06 14 26 gwi bi 2  2",
    "dur": 5.43,
    "who": "Gwi-bi",
    "start": 0.13
@@ -2412,6 +2457,28 @@
      ]
     },
     {
+     "id": "meglepodik",
+     "label": "meglepődik",
+     "be": "meglepodik_be",
+     "loops": [
+      "meglepodik_loop"
+     ]
+    },
+    {
+     "id": "biztato",
+     "label": "biztató, kedves",
+     "be": "biztato_be",
+     "loops": [
+      "biztato_loop"
+     ]
+    },
+    {
+     "id": "szemforgat",
+     "label": "szemet forgat (egyszer, utána unott)",
+     "be": "szemforgat",
+     "egyszeri": true
+    },
+    {
      "id": "eleg",
      "label": "ordít, közeli (pl. ELÉG!!)",
      "teljes": true,
@@ -2456,6 +2523,23 @@
      "be": "fenyeget_be",
      "loops": [
       "fenyeget_loop"
+     ]
+    },
+    {
+     "id": "szem",
+     "label": "szem közelről, dühösre szűkül (teljes kép)",
+     "teljes": true,
+     "be": "szem_be",
+     "loops": [
+      "szem"
+     ]
+    },
+    {
+     "id": "horror",
+     "label": "horror: óriás fej, tűfogak (teljes kép)",
+     "teljes": true,
+     "loops": [
+      "horror"
      ]
     }
    ],
@@ -2515,6 +2599,77 @@
       205,
       57
      ]
+    ]
+   }
+  },
+  {
+   "id": "lepcso",
+   "label": "a kastély lépcsője (fáklyák)",
+   "img": "anim/hely/lepcso.png",
+   "kep": "anim/hely/lepcso_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#ffb070",
+   "fenyJobb": "#ff6050",
+   "arnyalat": [
+    1.04,
+    0.95,
+    0.88
+   ],
+   "fx": {
+    "lampak": [
+     [
+      233,
+      20
+     ],
+     [
+      138,
+      47
+     ],
+     [
+      90,
+      68
+     ]
+    ],
+    "szin": [
+     255,
+     150,
+     60
+    ]
+   }
+  },
+  {
+   "id": "kapu",
+   "label": "a kastély kapuja kívülről (alkonyat)",
+   "img": "anim/hely/kapu.png",
+   "kep": "anim/hely/kapu_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szabad",
+   "fenyBal": "#ff9a7a",
+   "fenyJobb": "#ffb070",
+   "arnyalat": [
+    1.03,
+    0.94,
+    0.92
+   ],
+   "fx": {
+    "kod": true,
+    "lampak": [
+     [
+      89,
+      78
+     ],
+     [
+      168,
+      78
+     ]
+    ],
+    "szin": [
+     255,
+     150,
+     60
     ]
    }
   }

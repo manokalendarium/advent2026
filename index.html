@@ -2860,7 +2860,7 @@ const intro = (() => {
 
 // ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
 const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
-const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel', breathless: 'kifulladt', coffee: 'kávézik', popcorn: 'popcornt eszik (döbbent)', phoneshock: 'telefon: döbbent', phonesleepy: 'telefon: álmos, másnapos', yawn: 'ásít', hungover: 'másnapos' };
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel', breathless: 'kifulladt', coffee: 'kávézik', popcorn: 'popcornt eszik (döbbent)', phoneshock: 'telefon: döbbent', phonesleepy: 'telefon: álmos, másnapos', yawn: 'ásít', hungover: 'másnapos', felnez: 'szomorúan felnéz', csesze: 'nézi a csészét', sohajt: 'sóhajt', sirdogal: 'sírdogál', uvolt: 'üvöltve sír' };
 let CHARS = {};
 let KLIPEK = [];   // eszkozok.json klipek: {id, label, crash}; crash:false = no crash and shake before it (the day 4 nightmare)
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); KLIPEK = a.klipek || []; });
@@ -2893,7 +2893,9 @@ const ANIMSHOT = (() => {
   // 'fekete': no place at all, the character alone in the dark (a faint pale rim keeps them apart from the black).
   const BLACK = { id: 'fekete', label: 'fekete (nincs háttér)', fekete: true, ter: 'nincs', fps: 8, fenyBal: '#d8c8c0', fenyJobb: '#a08080', arnyalat: [1, 1, 1] };
   const places = () => (assets.animHelyek || []).concat([BLACK]);
-  const place = id => places().find(h => h.id === id) || (assets.animHelyek || [])[0] || BLACK;
+  // hely can also be a narration picture ('cut/...'): the voice over that picture, no character (Gwi-bi telling a story)
+  const picture = id => ({ id, label: 'kép: ' + id, img: id + '.png', w: 458, kepre: true, ter: 'nincs', fps: 8, fenyBal: '#ffffff', fenyJobb: '#ffffff', arnyalat: [1, 1, 1] });
+  const place = id => /^cut\//.test(id || '') ? picture(id) : places().find(h => h.id === id) || (assets.animHelyek || [])[0] || BLACK;
   const emo = (c, id) => (c.erzelmek || []).find(e => e.id === id) || c.erzelmek[0];
   const hub = c => c.kozep || c.erzelmek[0].id;
   // A strip cut into frames; character frames get the place's light (warm tint + coloured rim on the edges facing it).
@@ -2953,7 +2955,7 @@ const ANIMSHOT = (() => {
   }
   function makeFx(h) {
     const f = h.fx; if (!f) return null;
-    const out = { lampak: f.lampak || [] };
+    const out = { lampak: f.lampak || [], szin: (f.szin || [255, 70, 60]).join(',') };   // szin: the glow's colour (torches: warm orange)
     if (f.kod) out.mist = [mistTexture(7), mistTexture(131)];
     if (f.szirmok) {
       let s = 99; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
@@ -2968,7 +2970,7 @@ const ANIMSHOT = (() => {
     fx.lampak.forEach(([lx, ly], i) => {
       const a = .16 + .1 * Math.sin(t * (1.3 + i * .37) + i * 2.1) + .04 * Math.sin(t * 7.1 + i);
       const g = bx.createRadialGradient(lx * UP, ly * UP, 0, lx * UP, ly * UP, 9 * UP);
-      g.addColorStop(0, 'rgba(255,70,60,' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(255,70,60,0)');
+      g.addColorStop(0, 'rgba(' + fx.szin + ',' + a.toFixed(3) + ')'); g.addColorStop(1, 'rgba(' + fx.szin + ',0)');
       bx.fillStyle = g; bx.fillRect((lx - 9) * UP, (ly - 9) * UP, 18 * UP, 18 * UP);
     });
     bx.globalCompositeOperation = 'source-over';
@@ -3076,7 +3078,7 @@ const ANIMSHOT = (() => {
     const settle = to.egyszeri ? h : id;   // a one-off gesture ends in the neutral loop
     const cutTo = () => {
       G.seq = [];
-      if (to.egyszeri && to.be) { G.seq.push({ s: to.be, from: 0, to: cur.s[to.be].length - 1, fps: 12 }); G.target = settle; next(now, true); return; }
+      if (to.be && (to.egyszeri || to.teljes)) { G.seq.push({ s: to.be, from: 0, to: cur.s[to.be].length - 1, fps: 12 }); G.target = settle; next(now, true); return; }   // a one-off gesture, or a close-up's own entrance
       G.target = settle; G.seg = loopSeg(c, settle); G.t0 = now; G.fadeAt = now;
     };
     if (G.target === null || to.teljes) { cutTo(); return; }
@@ -3198,7 +3200,7 @@ const ANIMSHOT = (() => {
     const dur = buf ? Math.max(.3, buf.duration - start) : Math.max(2, text.length / 14);
     const now = performance.now() / 1000;
     if (!cur || cur.char !== c || cur.place !== h) { G.target = null; G.seq = []; G.last = null; }
-    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'in', voiceOnly: !!st.csakHang, name: c.name || '', cues: cues(text, buf, start), shown: -1 });
+    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'in', voiceOnly: !!st.csakHang || !!h.kepre, name: c.name || '', cues: cues(text, buf, start), shown: -1 });
     setTarget(emo(c, st.e).id, dur, st.fx === 'punch');
     sub.classList.remove('on');
     const wasHidden = el.hidden;
@@ -4598,6 +4600,7 @@ const editor = (() => {
     const w = $('edAlWho'), pl = $('edAlPlace'), ter = $('edAlTer');
     w.innerHTML = ''; (assets.animSzereplok || []).forEach(c => w.add(new Option(c.label || c.name, c.id)));
     pl.innerHTML = ''; ANIMSHOT.places().forEach(h => pl.add(new Option(h.label, h.id)));
+    if (/^cut\//.test(st.hely || '')) pl.add(new Option('kép: ' + st.hely.replace(/^cut\//, ''), st.hely));
     if (!ter.options.length) { ter.add(new Option('a helyszínéé', '')); Object.entries(VOICE_SPACES).forEach(([k, v]) => ter.add(new Option(v.label, k))); }
     if (st.who) w.value = st.who;
     if (st.hely) pl.value = st.hely;
@@ -4650,7 +4653,9 @@ const editor = (() => {
       const base = id;
       while (ids.has(id)) id = base + '_' + n++;
       await ghPutFile('hang/vo/' + id + '.mp3', bufB64(ab), 'Új szinkronhang a szerkesztőből: ' + id);
-      const entry = { id, label: label || file.name.replace(/\.mp3$/i, ''), dur: +(buf.duration - start).toFixed(2), who: whoName || '' };
+      // the label is the file's own name (the user writes the line into it); the line being edited is only a fallback
+      const fromName = file.name.replace(/\.mp3$/i, '').replace(/[_]+/g, ' ').replace(/\s+/g, ' ').trim();
+      const entry = { id, label: fromName || label || 'hang', dur: +(buf.duration - start).toFixed(2), who: whoName || '' };
       if (start > .02) entry.start = +start.toFixed(2);
       await ghEditAssets(o => { o.vo = o.vo || []; if (!o.vo.some(v => v.id === id)) o.vo.push(entry); }, 'Szinkronhang a listában: ' + id);
       (assets.vo = assets.vo || []).push(entry);
