@@ -16667,7 +16667,8 @@
     "hely": "tronterem",
     "vo": "nightmare_latogatoid",
     "text": "Gwi-bi, látogatóid érkeztek.",
-    "music": "csend"
+    "music": "csend",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -16811,7 +16812,8 @@
     "e": "gunyos",
     "hely": "tronterem",
     "vo": "gwibi_tortenettel",
-    "text": "Történettel... mi?"
+    "text": "Történettel... mi?",
+    "move": "none"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -16884,7 +16886,8 @@
     "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_ezekutan",
-    "text": "És te ezek után mégis képes voltál összeállni ezzel az egész díszes társasággal? Pfff..."
+    "text": "És te ezek után mégis képes voltál összeállni ezzel az egész díszes társasággal? Pfff...",
+    "move": "none"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -17070,7 +17073,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh01",
-    "text": "Először is, ti még KOMOLYAN itt tartotok?! Narráció?! Egy helyben álltok, miközben beszéltek?!"
+    "text": "Először is, ti még KOMOLYAN itt tartotok?! Narráció?! Egy helyben álltok, miközben beszéltek?!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17078,7 +17082,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh02",
-    "text": "Egy kis doboz alattatok, benne a szöveg, és KATTINTGATNI kell?! BASSZA MEG, ez komoly?!"
+    "text": "Egy kis doboz alattatok, benne a szöveg, és KATTINTGATNI kell?! BASSZA MEG, ez komoly?!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17086,7 +17091,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh03",
-    "text": "Másodszor, SENKI nem hívott titeket!"
+    "text": "Másodszor, SENKI nem hívott titeket!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17094,7 +17100,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh04",
-    "text": "Harmadszor, tudjátok egyáltalán, KI vagyok én?! Tudjátok, mit művel DIÓDOMB?! Tudjátok, kik vagyunk MI?!"
+    "text": "Harmadszor, tudjátok egyáltalán, KI vagyok én?! Tudjátok, mit művel DIÓDOMB?! Tudjátok, kik vagyunk MI?!",
+    "move": "none"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -17115,7 +17122,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh05",
-    "text": "NEM?! GONDOLTAM!"
+    "text": "NEM?! GONDOLTAM!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17131,7 +17139,8 @@
     "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_duh07",
-    "text": "Hogy van képetek még arra kérni MINKET, sőt, egyáltalán FELTÉTELEZNI, hogy DIÓDOMBBAL működjünk együtt?!"
+    "text": "Hogy van képetek még arra kérni MINKET, sőt, egyáltalán FELTÉTELEZNI, hogy DIÓDOMBBAL működjünk együtt?!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17139,7 +17148,8 @@
     "e": "unott",
     "hely": "tronterem",
     "vo": "gwibi_duh08",
-    "text": "Na jó... talán elvetettem a sulykot."
+    "text": "Na jó... talán elvetettem a sulykot.",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17147,7 +17157,8 @@
     "e": "unott",
     "hely": "tronterem",
     "vo": "gwibi_duh09",
-    "text": "Köszönöm, hogy ilyen messziről elutaztatok, csak azért, hogy ezt elmeséljétek."
+    "text": "Köszönöm, hogy ilyen messziről elutaztatok, csak azért, hogy ezt elmeséljétek.",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17155,7 +17166,8 @@
     "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_duh10",
-    "text": "Szerintetek nem hallottunk a kibaszott kombinált csigátokról?"
+    "text": "Szerintetek nem hallottunk a kibaszott kombinált csigátokról?",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17163,7 +17175,8 @@
     "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_duh11",
-    "text": "Hogyne hallottunk volna. Barkley abban a szent kurva másodpercben felhívott minket, amikor az első tíz ember beállt a sorba."
+    "text": "Hogyne hallottunk volna. Barkley abban a szent kurva másodpercben felhívott minket, amikor az első tíz ember beállt a sorba.",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17171,7 +17184,8 @@
     "e": "gunyos",
     "hely": "tronterem",
     "vo": "gwibi_duh12",
-    "text": "De milyen goromba vagyok, hát még be sem mutatkoztam."
+    "text": "De milyen goromba vagyok, hát még be sem mutatkoztam.",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17179,7 +17193,8 @@
     "e": "gunyos",
     "hely": "tronterem",
     "vo": "gwi_bi_nem_fogunk_egyuttmukodni",
-    "text": "Ja... és nem. Nem fogunk együttműködni Diódombbal."
+    "text": "Ja... és nem. Nem fogunk együttműködni Diódombbal.",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17195,7 +17210,8 @@
     "e": "hajol",
     "hely": "tronterem",
     "vo": "nightmare_azonnal_urnom",
-    "text": "Azonnal, úrnőm."
+    "text": "Azonnal, úrnőm.",
+    "move": "none"
    },
    {
     "type": "klip",
@@ -17209,11 +17225,11 @@
     "vo": "gwi_bi_ertheto_voltam",
     "text": "Érthető voltam?",
     "move": "out",
-    "music": "zene_gwibi_altato"
+    "music": "csend"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
-    "music": "",
+    "music": "zene_gwibi_altato",
     "left": {
      "c": "cinnabelle-teli",
      "e": "worried"
@@ -17376,7 +17392,8 @@
     "e": "florto",
     "hely": "tronterem",
     "vo": "gwi_bi_jaj_varjatok",
-    "text": "Jaj várjatok!"
+    "text": "Jaj várjatok!",
+    "move": "none"
    },
    {
     "type": "anim",
@@ -17384,7 +17401,8 @@
     "e": "gunyos",
     "hely": "tronterem",
     "vo": "gwi_bi_dori_te_maradj",
-    "text": "Dóri, te maradj itt!\nTe maradhatsz.\nA többiek, hess! Viszlát!"
+    "text": "Dóri, te maradj itt!\nTe maradhatsz.\nA többiek, hess! Viszlát!",
+    "move": "none"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
