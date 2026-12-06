@@ -860,6 +860,7 @@ body.intromode #snow { display: none; }
         <div class="ed-row"><label for="edAlWho">Ki beszél?</label><select id="edAlWho"></select></div>
         <div class="ed-row"><label for="edAlEmo">Érzelem</label><select id="edAlEmo"></select></div>
         <div class="ed-row"><label for="edAlPlace">Helyszín</label><select id="edAlPlace"></select></div>
+        <div class="ed-row"><label for="edAlMove">Kamera</label><select id="edAlMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kamera</option></select></div>
         <div class="ed-row"><label for="edAlVo">Hang</label><select id="edAlVo"></select><button type="button" class="ed-mini" id="edAlVoPlay" aria-label="Hang meghallgatása">▶</button></div>
         <button type="button" class="ed-btn ghost" id="edAlUp">⇪ Új hangfájl feltöltése (vagy húzd ide az mp3-at)</button>
         <div class="ed-upmsg" id="edAlUpMsg"></div>
@@ -2888,7 +2889,10 @@ const ANIMSHOT = (() => {
   const imgs = {}, lit = {};
   const loadImg = src => imgs[src] || (imgs[src] = new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; }));
   const who = id => (assets.animSzereplok || []).find(c => c.id === id) || (assets.animSzereplok || [])[0];
-  const place = id => (assets.animHelyek || []).find(h => h.id === id) || (assets.animHelyek || [])[0];
+  // 'fekete': no place at all, the character alone in the dark (a faint pale rim keeps them apart from the black).
+  const BLACK = { id: 'fekete', label: 'fekete (nincs háttér)', fekete: true, ter: 'nincs', fps: 8, fenyBal: '#d8c8c0', fenyJobb: '#a08080', arnyalat: [1, 1, 1] };
+  const places = () => (assets.animHelyek || []).concat([BLACK]);
+  const place = id => places().find(h => h.id === id) || (assets.animHelyek || [])[0] || BLACK;
   const emo = (c, id) => (c.erzelmek || []).find(e => e.id === id) || c.erzelmek[0];
   const hub = c => c.kozep || c.erzelmek[0].id;
   // A strip cut into frames; character frames get the place's light (warm tint + coloured rim on the edges facing it).
@@ -2918,7 +2922,10 @@ const ANIMSHOT = (() => {
     return (lit[key] = out);
   }
   async function prepare(c, h) {
-    const P = { place: h, char: c, bg: await strip(h.img, h.w || W, null), s: {}, full: new Set() };
+    let bg;
+    if (h.fekete) { const k = document.createElement('canvas'); k.width = W; k.height = H; k.getContext('2d').fillRect(0, 0, W, H); bg = [k]; }
+    else bg = await strip(h.img, h.w || W, null);
+    const P = { place: h, char: c, bg, s: {}, full: new Set() };
     const names = new Map();
     for (const e of c.erzelmek) { [e.be, e.ki].concat(e.loops || []).filter(Boolean).forEach(n => names.set(n, !!e.teljes)); }
     await Promise.all([...names].map(async ([n, full]) => {
@@ -3081,14 +3088,19 @@ const ANIMSHOT = (() => {
     // camera: a slow push toward the face over the line; 'punch' snaps in hard (an outburst; a close-up only jolts)
     const e = Math.min(1, (t - cur.t0) / Math.max(2, cur.dur + 1));
     const [fx, fy] = full ? [W / 2, H * .42] : (c.arc || [128, 56]);
-    let z = 1 + .06 * e;
-    if (cur.punch) { const p = Math.min(1, (t - cur.t0) / .18); z = full ? 1.12 - .1 * (1 - Math.pow(1 - p, 3)) + .04 * e : 1 + .55 * (1 - Math.pow(1 - p, 3)) + .03 * e; }
+    // the line's camera move, as for narration pictures: in (default), out, left, right, none
+    const mv = cur.move || 'in', pan = mv === 'left' || mv === 'right';
+    let z = mv === 'out' ? 1.07 - .07 * e : mv === 'none' ? 1 : pan ? 1.08 : 1 + .06 * e;
+    let tx = mv === 'left' ? .035 - .07 * e : mv === 'right' ? -.035 + .07 * e : 0;
+    if (cur.punch) { const p = Math.min(1, (t - cur.t0) / .18); z = full ? 1.12 - .1 * (1 - Math.pow(1 - p, 3)) + .04 * e : 1 + .55 * (1 - Math.pow(1 - p, 3)) + .03 * e; tx = 0; }
+    const [zx, zy] = pan && !cur.punch ? [W / 2, H / 2] : [fx, fy];
     // cover-fit the 16:9 picture into the screen, then the camera
     const s0 = Math.max(cv.width / W, cv.height / H), ox = (cv.width - W * s0) / 2, oy = (cv.height - H * s0) / 2;
     cx.setTransform(1, 0, 0, 1, 0, 0);
     cx.fillStyle = '#000'; cx.fillRect(0, 0, cv.width, cv.height);
     cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high';
-    cx.translate(ox + fx * s0, oy + fy * s0); cx.scale(z, z); cx.translate(-(ox + fx * s0), -(oy + fy * s0));
+    cx.translate(tx * W * s0, 0);
+    cx.translate(ox + zx * s0, oy + zy * s0); cx.scale(z, z); cx.translate(-(ox + zx * s0), -(oy + zy * s0));
     cx.drawImage(big, ox, oy, W * s0, H * s0);
     cx.setTransform(1, 0, 0, 1, 0, 0);
     const v = cx.createRadialGradient(cv.width / 2, cv.height / 2, Math.min(cv.width, cv.height) * .4, cv.width / 2, cv.height / 2, Math.max(cv.width, cv.height) * .62);
@@ -3126,7 +3138,7 @@ const ANIMSHOT = (() => {
     const dur = buf ? Math.max(.3, buf.duration - start) : Math.max(2, text.length / 14);
     const now = performance.now() / 1000;
     if (!cur || cur.char !== c || cur.place !== h) { G.target = null; G.seq = []; G.last = null; }
-    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', name: c.name || '', cues: cues(text, buf, start), shown: -1 });
+    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'in', name: c.name || '', cues: cues(text, buf, start), shown: -1 });
     setTarget(emo(c, st.e).id, dur, st.fx === 'punch');
     sub.classList.remove('on');
     const wasHidden = el.hidden;
@@ -3155,7 +3167,7 @@ const ANIMSHOT = (() => {
     cancelAnimationFrame(raf); raf = 0;
   }
   const active = () => !!el && !el.hidden;
-  return { line, hide, preload, active, who, place, sentences, voStart: id => +(voDef(id).start || 0) };
+  return { line, hide, preload, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0) };
 })();
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
 // The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
@@ -4234,7 +4246,7 @@ const editor = (() => {
       if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
       if (st.type === 'klip') { const an = isAnim(klipDef(st.klip)); th.style.background = an ? '#1d1830' : '#5a0f1e'; th.innerHTML = '<span class="cardmark">' + (an ? 'Anim.' : 'Klip') + '</span>'; }
       if (st.type === 'narr') { th.style.background = st.img ? '#000 center / cover url("' + st.img + '.png")' : '#000'; th.innerHTML = '<span class="narrmark">Narráció</span>'; }
-      if (st.type === 'anim') { const h = ANIMSHOT.place(st.hely); th.style.background = h ? '#000 center / cover url("' + (h.kep || h.img) + '")' : '#2a0a12'; th.innerHTML = '<span class="narrmark">Szinkron</span>'; }
+      if (st.type === 'anim') { const h = ANIMSHOT.place(st.hely); th.style.background = h && !h.fekete ? '#000 center / cover url("' + (h.kep || h.img) + '")' : '#000'; th.innerHTML = '<span class="narrmark">Szinkron</span>'; }
       const p = !st.type && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
       const mid = document.createElement('div');
@@ -4516,7 +4528,7 @@ const editor = (() => {
     voOptions($('edAlVo'), c && c.name, '(nincs hang: a felirat hosszáig marad)');
     const ter = $('edAlTer');
     if (ter.options.length) ter.options[0].textContent = 'a helyszínéé (' + ((VOICE_SPACES[h && h.ter] || {}).label || 'nincs') + ')';
-    $('edAlPrev').style.backgroundImage = h ? 'url("' + (h.kep || h.img) + '")' : 'none';
+    $('edAlPrev').style.backgroundImage = h && !h.fekete ? 'url("' + (h.kep || h.img) + '")' : 'none';
     const im = $('edAlWhoImg');
     if (c) { im.src = c.dir + (c.alap || c.erzelmek[0].loops[0]) + '.png'; im.style.left = (c.x / 256 * 100) + '%'; im.style.width = (c.w / 256 * 100) + '%'; im.hidden = false; } else im.hidden = true;
   }
@@ -4525,7 +4537,7 @@ const editor = (() => {
     sel = idx;
     const w = $('edAlWho'), pl = $('edAlPlace'), ter = $('edAlTer');
     w.innerHTML = ''; (assets.animSzereplok || []).forEach(c => w.add(new Option(c.label || c.name, c.id)));
-    pl.innerHTML = ''; (assets.animHelyek || []).forEach(h => pl.add(new Option(h.label, h.id)));
+    pl.innerHTML = ''; ANIMSHOT.places().forEach(h => pl.add(new Option(h.label, h.id)));
     if (!ter.options.length) { ter.add(new Option('a helyszínéé', '')); Object.entries(VOICE_SPACES).forEach(([k, v]) => ter.add(new Option(v.label, k))); }
     if (st.who) w.value = st.who;
     if (st.hely) pl.value = st.hely;
@@ -4535,6 +4547,7 @@ const editor = (() => {
     ter.value = st.ter || '';
     $('edAlText').value = st.text || '';
     $('edAlPunch').checked = st.fx === 'punch';
+    $('edAlMove').value = st.move || 'in';
     $('edAlMusic').value = st.music || '';
     $('edAlUpMsg').textContent = '';
     render();
@@ -4546,6 +4559,7 @@ const editor = (() => {
     st.vo = $('edAlVo').value; st.text = $('edAlText').value.trim();
     if ($('edAlTer').value) st.ter = $('edAlTer').value; else delete st.ter;
     if ($('edAlPunch').checked) st.fx = 'punch'; else delete st.fx;
+    if ($('edAlMove').value !== 'in') st.move = $('edAlMove').value; else delete st.move;
     if ($('edAlMusic').value) st.music = $('edAlMusic').value; else delete st.music;
     persist();
     cancelEdit();
