@@ -16463,10 +16463,82 @@
    },
    {
     "type": "narr",
-    "img": "",
+    "img": "cut/n6_1_reggeli_hajnalban",
+    "move": "right",
+    "text": "Mindenki nagyon fáradt volt, hát még 6 óra sem volt.\nMindenki igyekezett ébren maradni, ami bár nehéz volt, de azért sikerült.\nÉs a kávé is nagyon jól esett!",
+    "music": "zene_gwibi_altato",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_2_indulas_folyoso",
+    "move": "left",
+    "text": "Egy kis készülődés után közösen találkoztunk a folyosón.\nElbúcsúztunk a fahéjillattól, és megindultunk Cinnabelle gépe felé.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_3_beszallas_gepre",
+    "move": "out",
+    "text": "Még a nap sem kelt fel.\nDe mi már a gépen ültünk, a jó melegben.\nIzgultunk.\nNagyon izgultunk.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_4_felszallas_hold",
     "move": "in",
-    "text": "",
-    "music": ""
+    "text": "Az úticél:\nMákvölgy.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Helyezzétek magatok kényelembe!"
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mákvölgy innen egy kicsit messzebb van, mint a többi tartomány."
+   },
+   {
+    "bg": "hatter/fahejvaros_repulo_ejjel",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De egyszer elérjük! Ígérem!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n4_15_mindenki_alszik",
+    "move": "in",
+    "text": "Cinnabelle: Mire ezt kimondtam, már szinte mindenki horkolt.\nCinnabelle: Így hát én is így döntöttem.\nCinnabelle: Találkozunk Mákvölgyben!",
+    "music": "",
+    "voice": "cornelia"
    },
    {
     "type": "anim",
