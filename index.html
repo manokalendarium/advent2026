@@ -350,6 +350,13 @@ body.intromode #snow { display: none; }
 .subpanel .rest { visibility: hidden; }
 .skip { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 12px); right: max(12px, env(safe-area-inset-right, 0px)); border: 0; border-radius: 999px; padding: 8px 14px; background: rgba(246, 231, 207, .14); color: var(--cream); font: 600 13px/1 var(--f-body); cursor: pointer; }
 .skip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.mvol { position: absolute; z-index: 40; top: calc(env(safe-area-inset-top, 0px) + 12px); left: max(12px, env(safe-area-inset-left, 0px)); display: flex; align-items: center; gap: 8px; }
+.mvol-btn { width: 36px; height: 32px; border: 0; border-radius: 999px; background: rgba(246, 231, 207, .14); color: var(--cream); font: 600 16px/1 var(--f-body); cursor: pointer; }
+.mvol-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.mvol-pop { display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: rgba(20, 10, 8, .72); color: var(--cream); font: 600 12px/1 var(--f-body); }
+.mvol-pop[hidden] { display: none; }
+.mvol-pop input { width: min(38vw, 160px); accent-color: #e8a15c; }
+.mvol-pop span { min-width: 3.2em; text-align: right; }
 .card { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; text-align: center; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 .card.show { opacity: 1; }
 .vn-card { z-index: 5; pointer-events: none; opacity: 1; background: rgba(0, 0, 0, 0); transition: background-color .9s ease; }
@@ -2467,8 +2474,21 @@ const intro = (() => {
     return ac;
   }
   // All music goes through one bus, so a voiced line can duck it (animated speech: the music steps back under the voice).
-  let bus = null;
-  function musicBus(a) { if (!bus) { bus = a.createGain(); bus.connect(a.destination); } return bus; }
+  let bus = null, volNode = null;
+  let userVol = (() => { try { const v = parseFloat(localStorage.getItem('advent_zene_hangero')); return isFinite(v) ? Math.max(0, Math.min(1, v)) : 1; } catch (e) { return 1; } })();
+  function musicBus(a) {
+    if (!bus) { volNode = a.createGain(); volNode.gain.value = userVol; volNode.connect(a.destination); bus = a.createGain(); bus.connect(volNode); }
+    return bus;
+  }
+  // The player's music volume (0..1): the slider on the story screen. Voices, blips and clips keep their own level.
+  function musicVolume(v) {
+    if (v == null) return userVol;
+    userVol = Math.max(0, Math.min(1, v));
+    try { localStorage.setItem('advent_zene_hangero', String(userVol)); } catch (e) {}
+    if (volNode && ac) { const g = volNode.gain, now = ac.currentTime; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(userVol, now + .08); }
+    Object.values(tracks).forEach(t => { if (!t.gain && t.el && currentTrack && t === tracks[currentTrack]) t.el.volume = C.musicVolume * userVol; });
+    return userVol;
+  }
   function duck(level, seconds) {
     const a = audioContext();
     if (!a || !bus) return;
@@ -2522,7 +2542,7 @@ const intro = (() => {
       t.gain.gain.setValueAtTime(t.gain.gain.value, now);
       t.gain.gain.linearRampToValueAtTime(to, now + seconds);
     } else {
-      t.el.volume = to;
+      t.el.volume = Math.max(0, Math.min(1, to * userVol));   // no Web Audio: the player's volume applies here
     }
     clearTimeout(t.timer);
     if (then) t.timer = setTimeout(then, seconds * 1000 + 50);
@@ -2831,7 +2851,7 @@ const intro = (() => {
   }
   preload();
   function replay() { unlockAudio(); preload(); start(); }
-  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, voSeed, duck, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
+  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, voSeed, duck, musicVolume, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
   return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
 })();
 
@@ -4062,6 +4082,29 @@ setInterval(incomingTick, 20000);
 setTimeout(incomingTick, 3000);
 // iOS keeps audio locked until a tap; the first tap anywhere unlocks it so an incoming call can ring.
 document.addEventListener('pointerdown', () => { try { intro.kit.prime([]); } catch (e) {} }, { once: true });
+
+// Music volume for the player (user, 2026-12-06): a ♫ button top left on the story and intro screens opens a slider.
+(() => {
+  function attach(parent) {
+    if (!parent) return;
+    const wrap = document.createElement('div');
+    wrap.className = 'mvol';
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'mvol-btn'; btn.textContent = '♫'; btn.setAttribute('aria-label', 'Zene hangereje'); btn.title = 'Zene hangereje';
+    const pop = document.createElement('div'); pop.className = 'mvol-pop'; pop.hidden = true;
+    const range = document.createElement('input'); range.type = 'range'; range.min = '0'; range.max = '100'; range.step = '5'; range.setAttribute('aria-label', 'Zene hangereje');
+    const val = document.createElement('span');
+    pop.append(range, val); wrap.append(btn, pop); parent.appendChild(wrap);
+    const show = () => { const v = Math.round(intro.kit.musicVolume() * 100); range.value = v; val.textContent = v + '%'; };
+    // taps on the control never move the story on
+    ['click', 'pointerdown', 'pointerup'].forEach(ev => wrap.addEventListener(ev, e => e.stopPropagation()));
+    btn.addEventListener('click', () => { pop.hidden = !pop.hidden; show(); });
+    range.addEventListener('input', () => { intro.kit.musicVolume(range.value / 100); val.textContent = range.value + '%'; });
+    show();
+  }
+  attach(document.getElementById('vn'));
+  attach(document.getElementById('intro'));
+})();
 
 // Replaying an answered call from Recents: same call, no logging, always picks up.
 function replayCall(en) {

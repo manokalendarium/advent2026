@@ -16469,6 +16469,516 @@
     "music": ""
    },
    {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "tronterem",
+    "vo": "nightmare_latogatoid",
+    "text": "Gwi-bi, látogatóid érkeztek.",
+    "music": "zene_gwibi_cello"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwibi_koszonom",
+    "text": "Köszönöm, hogy bekísérted őket, Nightmare."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ü... Üdvözöljük, Felség."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na... nagyon hálásak vagyunk, hogy fogadott minket."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lisztföldéről érkeztünk. Én Dóri Dough vagyok, Tésztasziget királynője."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi szoktuk Önöknek küldeni a tésztát minden karácsonykor."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az... azzal az üzenettel é... érkeztünk, hogy..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, hagyd, majd én segítek."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi Császárnő! A legmélyebb tisztelettel szeretnénk megköszönni, hogy fogadott minket csodálatos kastélyában."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle Swirl vagyok, Fahéjvárosnak, Lisztfölde fővárosának királynője."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy rövid történettel érkeztünk Őfelsége elé."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwibi_tortenettel",
+    "text": "Történettel... mi?"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztosan jól tudja, hogy az őszi szezon a legfontosabb időszak számunkra."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Idén viszályba keveredtünk, egy megoldhatatlannak látszó konfliktusba."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fahéjváros fahéjas csigája ugyanis minden évben hatalmas sikert aratott, és ezzel elnyomta a többi tartomány süteményét."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A tartományok ezért megtámadták Fahéjvárost, és megpróbálták ellehetetleníteni a fahéjas csiga elkészítését."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez majdnem sikerült is nekik."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "gwibi_ezekutan",
+    "text": "És te ezek után mégis képes voltál összeállni ezzel az egész díszes társasággal? Pfff..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A történet majdnem katasztrófával végződött."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A tartományok egymást is elkezdték támadni, így az egész őszi szezonból majdnem semmi nem lett. Mr. Barkley péksége majdnem csődbe ment emiatt."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viszont csoda történt."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri körbejárta egész Lisztföldét, és az összes uralkodóval beszélt."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenkit meggyőzött arról, hogy amit csinálunk, egyáltalán nem helyes, és az egész világunkat kockára tesszük vele."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egymaga állított le egy háborút."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A végén pedig ahelyett, hogy külön dolgoztunk volna, összeálltunk."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elkészítettük a kombinált csigánkat, amibe minden tartományból beletettünk egy keveset, pont abból, ami a legfontosabb számunkra."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csodálatos barátságokat kötöttünk, és a kombinált csigánk történelmünk legsikeresebb szezonját hozta el."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenki profitált belőle, és ezt a hagyományt innentől meg is tartjuk."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felség, azért szerettem volna elmesélni a történetünket, mert tanulságos."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úgy gondoljuk, hogy ha Mákvölgy és Diódo..."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "eleg",
+    "hely": "tronterem",
+    "vo": "gwibi_eleg",
+    "text": "ELÉG!!",
+    "fx": "punch"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh01",
+    "text": "Először is, ti még KOMOLYAN itt tartotok?! Narráció?! Egy helyben álltok, miközben beszéltek?!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh02",
+    "text": "Egy kis doboz alattatok, benne a szöveg, és KATTINTGATNI kell?! BASSZA MEG, ez komoly?!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh03",
+    "text": "Másodszor, SENKI nem hívott titeket!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh04",
+    "text": "Harmadszor, tudjátok egyáltalán, KI vagyok én?! Tudjátok, mit művel DIÓDOMB?! Tudjátok, kik vagyunk MI?!"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh05",
+    "text": "NEM?! GONDOLTAM!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh06",
+    "text": "Ti azt hiszitek, hogy a világ ott ér véget, ahol a kis fahéjacskátok elfogy! MÁKVÖLGY a jelenlegi formájában IS nagyobb, mint az összes tartományotok együtt!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh07",
+    "text": "Hogy van képetek még arra kérni MINKET, sőt, egyáltalán FELTÉTELEZNI, hogy DIÓDOMBBAL működjünk együtt?!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "gwibi_duh08",
+    "text": "Na jó... talán elvetettem a sulykot."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "gwibi_duh09",
+    "text": "Köszönöm, hogy ilyen messziről elutaztatok, csak azért, hogy ezt elmeséljétek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "gwibi_duh10",
+    "text": "Szerintetek nem hallottunk a kibaszott kombinált csigátokról?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "tronterem",
+    "vo": "gwibi_duh11",
+    "text": "Hogyne hallottunk volna. Barkley abban a szent kurva másodpercben felhívott minket, amikor az első tíz ember beállt a sorba."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwibi_duh12",
+    "text": "De milyen goromba vagyok, hát még be sem mutatkoztam."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "gwibi_duh13",
+    "text": "Nightmare, lekapcsolnád a lámpát, kérlek?"
+   },
+   {
     "type": "klip",
     "klip": "no_appeal"
    }
