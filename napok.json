@@ -15576,8 +15576,8 @@
   ]
  },
  "nap06": {
-  "title": "",
-  "text": "",
+  "title": "A Szomszéd Holdja Mindig Vörösebb",
+  "text": "Úticél: Mákvölgy.",
   "steps": [
    {
     "bg": "hatter/fahejvaros_iroda",
@@ -16427,7 +16427,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Kedves vagy Ceylon, nagyon köszönjük."
+    "text": "Kedves vagy, Ceylon, nagyon köszönjük."
    },
    {
     "bg": "hatter/fahejvaros_iroda",
@@ -16467,10 +16467,27 @@
     "move": "in",
     "text": "",
     "music": ""
+   },
+   {
+    "type": "klip",
+    "klip": "no_appeal"
    }
   ],
   "calls": [],
-  "incoming": []
+  "incoming": [],
+  "pic": {
+   "c": "ceylon",
+   "e": "neutral"
+  },
+  "travel": "together",
+  "party": [
+   "cornelia-teli",
+   "agnes-teli",
+   "casimir-teli",
+   "cinnabelle-teli",
+   "teddy-teli",
+   "ceylon"
+  ]
  },
  "utvonal": {
   "routes": {
