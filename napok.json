@@ -16541,13 +16541,143 @@
     "voice": "cornelia"
    },
    {
+    "type": "walk",
+    "to": "smxbq0o3o",
+    "arrive": "",
+    "bubbles": [],
+    "label": "Mákvölgy leszállópálya"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_5_pipacsmezo_felulrol",
+    "move": "in",
+    "text": "Mire felkeltünk, már egy hatalmas pipacsmező felett repültünk.\nLélegzetállító volt.\nÉs hatalmas.",
+    "music": "zene_gwibi_cello",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_6_leszallas_makvolgy",
+    "move": "right",
+    "text": "Mákvölgynek külön leszállópályája volt, vérvörös gótikus lámpákkal a szélén.\nCeylon ismét, hibátlanul lerakta a gépet.\nMég meg is tapsoltuk!",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_8_nightmare_a_gepnel",
+    "move": "in",
+    "text": "Várt ránk valaki.\nEgy barna csuklyás alak.\nHátulról láttuk csak, de már éreztük, hogy ki ő.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "leszallohely",
+    "vo": "",
+    "text": "Mákvölgy üdvözli Önöket.\nMinden rendben volt az úton?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "leszallohely",
+    "vo": "nightmare_nightmare_vagyok",
+    "text": "Nightmare vagyok.\nGwi-bi jobbkeze.",
+    "move": "none"
+   },
+   {
+    "bg": "hatter/makvolgy_leszallohely",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "(Miért beszél így? És... mozog?)"
+   },
+   {
+    "bg": "hatter/makvolgy_leszallohely",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ü.. üdvözöljük, Mr. Nightmare!"
+   },
+   {
+    "bg": "hatter/makvolgy_leszallohely",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, az út nagyon jó volt, gyorsan ideértünk!"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "fenyeget",
+    "hely": "leszallohely",
+    "vo": "nightmare_jojjenek_utanam",
+    "text": "Kiválló!\nKérem, jöjjenek utánam.",
+    "move": "none"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_9_fel_a_lepcson",
+    "move": "right",
+    "text": "A kastély hatalmas volt, és az első lépésnél el lehetett benne tévedni.\nSzinte teljesen sötét volt bent.\nCsak a vörös fáklyák és a vörös hold világította be.\nNightmare egy hatalmas, hosszú lépcsőn vezetett fel minket.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_10_a_kapu_elott",
+    "move": "in",
+    "text": "Majd egy hatalmas kapuhoz érkeztünk.\nA közepén egy rubintból kirakott pipacs volt.\nA Seedwellek címere.",
+    "music": "",
+    "voice": "cornelia"
+   },
+   {
     "type": "anim",
     "who": "nightmare",
     "e": "hajol",
     "hely": "tronterem",
     "vo": "nightmare_latogatoid",
     "text": "Gwi-bi, látogatóid érkeztek.",
-    "music": "zene_gwibi_cello"
+    "music": "csend"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "fekete",
+    "vo": "gwi_bi_elevenlabs_2026_12_06t06_15_11_gwi_bi_2__3",
+    "text": "...",
+    "music": "zene_gwibi_altato",
+    "csakHang": true
    },
    {
     "type": "anim",
@@ -16555,7 +16685,8 @@
     "e": "gunyos",
     "hely": "tronterem",
     "vo": "gwibi_koszonom",
-    "text": "Köszönöm, hogy bekísérted őket, Nightmare."
+    "text": "Köszönöm, hogy bekísérted őket, Nightmare.",
+    "music": "zene_gwibi_altato"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
