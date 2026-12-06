@@ -17071,9 +17071,299 @@
     "klip": "no_appeal"
    },
    {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "gwi_bi_ertheto_voltam",
+    "text": "Érthető voltam?",
+    "move": "out",
+    "music": "zene_gwibi_altato"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, de..."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwi_bi_de",
+    "text": "Deee?",
+    "move": "none"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmi..."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "gwi_bi_szerintem_is",
+    "text": "Szerintem is!",
+    "move": "none"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwi_bi_mehettek",
+    "text": "Na, mehettek. Köszönjük a látogatást!",
+    "move": "none"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "gwi_bi_jaj_varjatok",
+    "text": "Jaj várjatok!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwi_bi_dori_te_maradj",
+    "text": "Dóri, te maradj itt!\nTe maradhatsz.\nA többiek, hess! Viszlát!"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "É.. én?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "tronterem",
+    "vo": "gwi_bi_igen_te",
+    "text": "Igen, te",
+    "move": "none"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "tronterem",
+    "vo": "gwi_bi_nem_voltam_eleg_ertheto",
+    "text": "Többiek, nem voltam érthető?\nAkkor hadd mondjam el megint.",
+    "move": "none"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "tronterem",
+    "vo": "gwi_bi_takarodo",
+    "text": "Takarodó!\nTűnjetek a szemem elől!",
+    "move": "none",
+    "fx": "punch"
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/makvolgy_tronterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
     "type": "narr",
-    "img": "",
-    "move": "in",
+    "img": "cut/n6_7_kastely_madartavlat",
+    "move": "out",
     "text": "",
     "music": "",
     "voice": "cornelia"
