@@ -16855,7 +16855,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "eleg",
+    "e": "duhos",
     "hely": "tronterem",
     "vo": "gwibi_eleg",
     "text": "ELÉG!!",
@@ -16969,6 +16969,14 @@
     "hely": "tronterem",
     "vo": "gwibi_duh12",
     "text": "De milyen goromba vagyok, hát még be sem mutatkoztam."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "tronterem",
+    "vo": "gwi_bi_nem_fogunk_egyuttmukodni",
+    "text": "Ja... és nem. Nem fogunk együttműködni Diódombbal."
    },
    {
     "type": "anim",
