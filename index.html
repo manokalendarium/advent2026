@@ -357,6 +357,12 @@ body.intromode #snow { display: none; }
 .vn-card.cut { transition: none; }
 /* A music video inside the story: full screen over everything, black around the picture. */
 .vn-klip { position: absolute; inset: 0; z-index: 30; background: #000; }
+.vn-animshot { position: absolute; inset: 0; z-index: 25; background: #000; }
+.vn-animshot[hidden] { display: none; }
+.vn-animshot canvas { display: block; width: 100%; height: 100%; }
+.vn-animshot .as-sub { position: absolute; left: 50%; bottom: calc(5% + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: max-content; max-width: min(86vw, 900px); padding: .45em 1em .5em; border-radius: 6px; background: rgba(10, 4, 6, .62); color: var(--cream); font-family: var(--f-sub); font-size: clamp(15px, 2.3vw, 23px); line-height: 1.35; text-align: center; opacity: 0; transition: opacity .25s ease; }
+.vn-animshot .as-sub.on { opacity: 1; }
+.vn-animshot .as-sub .who { color: #ff9a8a; font-weight: 700; margin-right: .4em; }
 .vn-klip iframe { display: block; width: 100%; height: 100%; border: 0; }
 .vn-klip button { position: absolute; right: max(12px, env(safe-area-inset-right, 0px)); top: max(12px, env(safe-area-inset-top, 0px)); padding: 8px 14px; border: 1px solid rgba(255, 255, 255, .35); border-radius: 8px; background: rgba(0, 0, 0, .55); color: #fff; font: 600 14px system-ui, sans-serif; cursor: pointer; opacity: .55; }
 .vn-klip button:hover, .vn-klip button:focus-visible { opacity: 1; }
@@ -513,6 +519,15 @@ body.intromode #snow { display: none; }
 .ed-comp.walkmode .ed-walkform { display: grid; }
 .ed-comp.klipmode .ed-klipform { display: grid; }
 .ed-comp.klipmode .ed-comp-in > :not(.ed-klipform) { display: none !important; }
+.ed-comp.alinemode .ed-alform { display: grid; }
+.ed-comp.alinemode .ed-comp-in > :not(.ed-alform) { display: none !important; }
+.ed-alprev { position: relative; width: 100%; max-width: 340px; min-width: 0; aspect-ratio: 16 / 9; justify-self: center; background: #000 center / cover no-repeat; image-rendering: pixelated; border-radius: 8px; overflow: hidden; }
+.ed-alprev img { position: absolute; bottom: 0; height: auto; max-width: none; image-rendering: pixelated; }
+.ed-alform.drop, .ed-comp.drop { outline: 3px dashed #e8a15c; outline-offset: -3px; }
+.ed-upmsg { font-size: 13px; min-height: 1.2em; }
+.ed-alform { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.ed-alform select, .ed-alform textarea, #edVo { min-width: 0; max-width: 100%; width: 100%; text-overflow: ellipsis; }
+.ed-alform .ed-row > select { flex: 1 1 0; width: auto; }
 .ed-comp.walkmode .ed-comp-in > :not(.ed-walkform) { display: none !important; }
 .ed-card .th .walkmark { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 12px; }
 .ed-seen { display: grid; gap: 6px; }
@@ -832,6 +847,22 @@ body.intromode #snow { display: none; }
         <div class="ed-hint" id="edKlipHint"></div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edKlipSave">Mentés</button><button type="button" class="ed-btn" id="edKlipCancel">Kész / Mégse</button></div>
       </div>
+      <div class="ed-cardform ed-alform" id="edAlForm">
+        <b>Animált beszéd (szinkronnal)</b>
+        <div class="ed-alprev" id="edAlPrev"><img id="edAlWhoImg" alt=""></div>
+        <div class="ed-row"><label for="edAlWho">Ki beszél?</label><select id="edAlWho"></select></div>
+        <div class="ed-row"><label for="edAlEmo">Érzelem</label><select id="edAlEmo"></select></div>
+        <div class="ed-row"><label for="edAlPlace">Helyszín</label><select id="edAlPlace"></select></div>
+        <div class="ed-row"><label for="edAlVo">Hang</label><select id="edAlVo"></select><button type="button" class="ed-mini" id="edAlVoPlay" aria-label="Hang meghallgatása">▶</button></div>
+        <button type="button" class="ed-btn ghost" id="edAlUp">⇪ Új hangfájl feltöltése (vagy húzd ide az mp3-at)</button>
+        <div class="ed-upmsg" id="edAlUpMsg"></div>
+        <div class="ed-row"><label for="edAlTer">Hangtér</label><select id="edAlTer"></select></div>
+        <label for="edAlText">Felirat (mondatonként vált, a hanghoz igazítva)</label><textarea id="edAlText" rows="3" placeholder="Mit mond?"></textarea>
+        <label class="ed-check"><input type="checkbox" id="edAlPunch"> Kitörés: hirtelen rázoom az arcára (pl. „ELÉG!!”), azonnal vált az érzelem</label>
+        <div class="ed-row"><label for="edAlMusic">Zene</label><select id="edAlMusic"></select></div>
+        <div class="ed-hint">Ennél a sornál a kép átvált a szereplő animált jelenetére: megy a hang, alul a felirat, és magától továbblép, kattintani nem kell. Ha utána lisztföldi sor jön, visszavált a régi párbeszédre. Az érzelmek a semlegesen keresztül, folyamatosan váltanak.</div>
+        <div class="ed-actions"><button type="button" class="ed-btn main" id="edAlSave">Mentés</button><button type="button" class="ed-btn" id="edAlCancel">Kész / Mégse</button></div>
+      </div>
       <div class="ed-cardform ed-narrform" id="edNarrForm">
         <b>Narráció képpel</b>
         <button type="button" class="ed-narrprev" id="edNarrPrev"><span>Kép választása</span></button>
@@ -853,14 +884,15 @@ body.intromode #snow { display: none; }
       </div>
       <div class="ed-row" id="edOffRow" hidden><input id="edOffName" placeholder="Név, pl. Mr. Barkley (telefonon)" aria-label="A beszélő neve"><select id="edOffVoice" aria-label="Hang"></select></div>
       <details class="ed-adv" id="edAdv"><summary>További beállítások <span id="edAdvNote"></span></summary>
-      <div class="ed-row"><label for="edVo">Szinkronhang</label><select id="edVo"></select><button type="button" class="ed-mini" id="edVoPlay" aria-label="Szinkronhang meghallgatása">▶</button></div>
+      <div class="ed-row"><label for="edVo">Szinkronhang</label><select id="edVo"></select><button type="button" class="ed-mini" id="edVoPlay" aria-label="Szinkronhang meghallgatása">▶</button><button type="button" class="ed-mini" id="edVoUp" aria-label="Új hangfájl feltöltése" title="Új hangfájl feltöltése">⇪</button></div>
+      <div class="ed-upmsg" id="edVoUpMsg"></div>
       <div class="ed-row"><label for="edMusic">Zene</label><select id="edMusic"></select><button type="button" class="ed-mini" id="edMusicPlay" aria-label="Zene meghallgatása">▶</button></div>
       <div class="ed-row"><label for="edAnim">Belépő mozdulat</label><select id="edAnim"><option value="auto">az érzelemből</option><option value="hop">ugrás</option><option value="shake">rázás</option><option value="none">nincs</option></select><button type="button" class="ed-mini" id="edAnimPlay" aria-label="Mozdulat lejátszása">▶</button></div>
       <div class="ed-row"><label for="edLoop">Folyamatos mozgás</label><select id="edLoop"><option value="auto">az érzelemből</option><option value="remeg">remegés</option><option value="remeg_eros">erős remegés</option><option value="remeg_halk">halk remegés</option><option value="ugral">ugrálás</option><option value="lebeg">lebegés</option><option value="ring">ringatózás</option><option value="feszeng">fészkelődés</option><option value="sohajt">sóhajtozás</option><option value="liheg">lihegés</option><option value="lelegzik">csak lélegzik</option><option value="nincs">mozdulatlan</option></select></div>
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (képpel, bárki hangján)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button><button type="button" class="ed-btn ghost ed-wide" id="edAnimStep">+ Animáció (pl. rémálom a gépen)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (képpel, bárki hangján)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button><button type="button" class="ed-btn ghost ed-wide" id="edAnimStep">+ Animáció (pl. rémálom a gépen)</button><button type="button" class="ed-btn ghost ed-wide" id="edAlAdd">+ Animált beszéd (Gwi-bi, szinkronnal)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -2434,6 +2466,15 @@ const intro = (() => {
     if (!ac) ac = new AC();
     return ac;
   }
+  // All music goes through one bus, so a voiced line can duck it (animated speech: the music steps back under the voice).
+  let bus = null;
+  function musicBus(a) { if (!bus) { bus = a.createGain(); bus.connect(a.destination); } return bus; }
+  function duck(level, seconds) {
+    const a = audioContext();
+    if (!a || !bus) return;
+    const g = bus.gain, now = a.currentTime;
+    g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(level, now + (seconds || .3));
+  }
   function track(name) {
     if (tracks[name]) return tracks[name];
     const el = new Audio('audio/' + name + '.mp3');
@@ -2446,7 +2487,7 @@ const intro = (() => {
         const src = a.createMediaElementSource(el);
         t.gain = a.createGain();
         t.gain.gain.value = 0;
-        src.connect(t.gain).connect(a.destination);
+        src.connect(t.gain).connect(musicBus(a));
       } catch (e) { t.gain = null; }
     }
     tracks[name] = t;
@@ -2539,7 +2580,7 @@ const intro = (() => {
     if (!voBufs[id]) voBufs[id] = fetch('hang/vo/' + id + '.mp3').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).catch(e => { delete voBufs[id]; throw e; });
     return voBufs[id];
   }
-  function voPlay(buf, delay) {
+  function voPlay(buf, delay, offset) {
     voStop();
     if (!ac) return;
     const src = ac.createBufferSource();
@@ -2547,9 +2588,11 @@ const intro = (() => {
     const g = ac.createGain();
     g.gain.value = 1;
     src.connect(g).connect(ac.destination);
-    src.start(ac.currentTime + Math.max(0, delay || 0));
+    src.start(ac.currentTime + Math.max(0, delay || 0), Math.max(0, offset || 0));   // offset: silence at the file's start, skipped
     voSrc = src;
   }
+  // A voice line just uploaded from the editor plays at once, before GitHub Pages has the file.
+  function voSeed(id, buf) { voBufs[id] = Promise.resolve(buf); }
   function voStop() {
     if (voSrc) { try { voSrc.stop(); } catch (e) {} voSrc = null; }
   }
@@ -2788,7 +2831,7 @@ const intro = (() => {
   }
   preload();
   function replay() { unlockAudio(); preload(); start(); }
-  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
+  const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, voSeed, duck, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
   return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
 })();
 
@@ -2799,6 +2842,301 @@ const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', move
 let CHARS = {};
 let KLIPEK = [];   // eszkozok.json klipek: {id, label, crash}; crash:false = no crash and shake before it (the day 4 nightmare)
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); KLIPEK = a.klipek || []; });
+
+// ---------- Animated, voiced speech (Bejglibérc, user 2026-12-06) ----------
+// Lisztföld keeps the old screen (portraits, box, blips, tap). When a Bejglibérc character speaks, the screen cuts to their
+// animated shot: a looping location (animHelyek) with the character's cut-out stamped on it (animSzereplok), lit to match
+// the place, the voice line played through a chosen space (hall, crypt...), subtitles one sentence at a time, and the story
+// goes on by itself when the voice ends. Emotions go through the neutral one (erzelmek[0]/kozep): its transition played
+// backwards (or its own exit, 'ki'), then the new one's forwards; each emotion then loops (random takes) as long as the line
+// lasts. Never a still. 'egyszeri' emotions are one gesture (a bow) and fall back to neutral; 'teljes' ones are a full-frame
+// close-up of their own (no place behind them) and cut in and out.
+// Step: { type:'anim', who, e, hely, vo, ter, text, fx:'punch' }.
+const VOICE_SPACES = {
+  nincs:   { label: 'nincs (száraz)' },
+  csarnok: { label: 'csarnok', decay: 2.6, wet: .32, pre: .025, lp: 6500 },
+  kripta:  { label: 'kripta', decay: 1.7, wet: .42, pre: .012, lp: 2600, echo: .09 },
+  szoba:   { label: 'kis szoba', decay: .45, wet: .22, pre: .004, lp: 8000 },
+  barlang: { label: 'barlang', decay: 4.2, wet: .45, pre: .06, lp: 3200, echo: .21 },
+  szabad:  { label: 'szabadtér', decay: .9, wet: .08, pre: .03, lp: 5000 },
+  telefon: { label: 'telefon', band: [450, 3000] },
+};
+const ANIMSHOT = (() => {
+  const W = 256, H = 144, UP = 4;
+  let assets = { animSzereplok: [], animHelyek: [], vo: [] };
+  ASSETS.then(a => { assets = a; });
+  const imgs = {}, lit = {};
+  const loadImg = src => imgs[src] || (imgs[src] = new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = src; }));
+  const who = id => (assets.animSzereplok || []).find(c => c.id === id) || (assets.animSzereplok || [])[0];
+  const place = id => (assets.animHelyek || []).find(h => h.id === id) || (assets.animHelyek || [])[0];
+  const emo = (c, id) => (c.erzelmek || []).find(e => e.id === id) || c.erzelmek[0];
+  const hub = c => c.kozep || c.erzelmek[0].id;
+  // A strip cut into frames; character frames get the place's light (warm tint + coloured rim on the edges facing it).
+  async function strip(src, fw, light) {
+    const key = src + '|' + (light ? light.id : '');
+    if (lit[key]) return lit[key];
+    const im = await loadImg(src), n = Math.max(1, Math.round(im.width / fw)), out = [];
+    for (let k = 0; k < n; k++) {
+      const c = document.createElement('canvas'); c.width = fw; c.height = im.height;
+      const x = c.getContext('2d');
+      x.drawImage(im, k * fw, 0, fw, im.height, 0, 0, fw, im.height);
+      if (light) {
+        const d = x.getImageData(0, 0, fw, im.height), p = d.data, h = im.height, A = (xx, yy) => xx < 0 || xx >= fw ? 0 : p[(yy * fw + xx) * 4 + 3];
+        const tint = light.arnyalat || [1, 1, 1], hex = s => [1, 3, 5].map(i => parseInt((s || '#ffffff').slice(i, i + 2), 16));
+        const L = hex(light.fenyBal), R = hex(light.fenyJobb), rim = [];
+        for (let yy = 0; yy < h; yy++) for (let xx = 0; xx < fw; xx++) {
+          const i = (yy * fw + xx) * 4; if (!p[i + 3]) continue;
+          p[i] = Math.min(255, p[i] * tint[0]); p[i + 1] = Math.min(255, p[i + 1] * tint[1]); p[i + 2] = Math.min(255, p[i + 2] * tint[2]);
+          const lum = p[i] * .3 + p[i + 1] * .59 + p[i + 2] * .11;
+          if (lum > 40 && yy < h * .75) { if (!A(xx - 1, yy)) rim.push([i, L, .28]); else if (!A(xx + 1, yy)) rim.push([i, R, .18]); }
+        }
+        for (const [i, c3, s] of rim) for (let j = 0; j < 3; j++) p[i + j] += (c3[j] - p[i + j]) * s;
+        x.putImageData(d, 0, 0);
+      }
+      out.push(c);
+    }
+    return (lit[key] = out);
+  }
+  async function prepare(c, h) {
+    const P = { place: h, char: c, bg: await strip(h.img, h.w || W, null), s: {}, full: new Set() };
+    const names = new Map();
+    for (const e of c.erzelmek) { [e.be, e.ki].concat(e.loops || []).filter(Boolean).forEach(n => names.set(n, !!e.teljes)); }
+    await Promise.all([...names].map(async ([n, full]) => {
+      P.s[n] = await strip(c.dir + n + '.png', full ? W : c.w, full ? null : h);
+      if (full) P.full.add(n);
+    }));
+    return P;
+  }
+  // ---- voice: through a space (synthesised impulse responses) ----
+  const irs = {};
+  function makeIR(a, sp) {
+    const len = Math.ceil(a.sampleRate * sp.decay), b = a.createBuffer(2, len, a.sampleRate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = b.getChannelData(ch);
+      for (let i = 0; i < len; i++) {
+        const t = i / a.sampleRate;
+        let v = (Math.random() * 2 - 1) * Math.pow(1 - t / sp.decay, 3);
+        if (sp.echo && t % sp.echo < .004) v += (Math.random() * 2 - 1) * 1.5 * Math.pow(1 - t / sp.decay, 2);
+        d[i] = t < sp.pre ? 0 : v;
+      }
+    }
+    return b;
+  }
+  function spaceIn(a, name) {
+    const sp = VOICE_SPACES[name] || VOICE_SPACES.nincs, out = a.destination, inp = a.createGain();
+    if (sp.band) {
+      const hp = a.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = sp.band[0];
+      const lp = a.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = sp.band[1];
+      inp.connect(hp).connect(lp).connect(out); return inp;
+    }
+    inp.connect(out);
+    if (sp.decay) {
+      const cv = a.createConvolver(); cv.buffer = irs[name] || (irs[name] = makeIR(a, sp));
+      const lp = a.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = sp.lp;
+      const wet = a.createGain(); wet.gain.value = sp.wet;
+      inp.connect(cv).connect(lp).connect(wet).connect(out);
+    }
+    return inp;
+  }
+  // ---- subtitles one sentence at a time ----
+  function sentences(tx) {
+    const out = (tx.match(/[^.!?…]+(?:\.\.\.|[.!?…])+["”]?\s*|[^.!?…]+$/g) || [tx]).map(s => s.trim()).filter(Boolean), res = [];
+    for (const s of out) {
+      if (res.length && (s.length < 9 || res[res.length - 1].length < 9) && (res[res.length - 1] + ' ' + s).length < 60) res[res.length - 1] += ' ' + s;
+      else res.push(s);
+    }
+    return res.length ? res : [tx];
+  }
+  function pauses(b, from) {
+    const d = b.getChannelData(0), sr = b.sampleRate, win = Math.round(sr * .01), rms = [];
+    for (let i = Math.round(from * sr); i + win < d.length; i += win) { let s = 0; for (let j = i; j < i + win; j++) s += d[j] * d[j]; rms.push(Math.sqrt(s / win)); }
+    const sorted = rms.slice().sort((a, c) => a - c), thr = (sorted[Math.floor(sorted.length * .9)] || 1) * .14, out = [];
+    let q = 0;
+    for (let k = 0; k < rms.length; k++) { if (rms[k] < thr) q++; else { if (q >= 10) out.push({ at: k * .01 - .06, len: q * .01 }); q = 0; } }
+    return out;
+  }
+  function cues(tx, b, from) {
+    const ss = sentences(tx);
+    if (!b || ss.length < 2) return [{ at: 0, text: tx }];
+    const dur = b.duration - from, total = ss.reduce((a, s) => a + s.length, 0), ps = pauses(b, from), out = [{ at: 0, text: ss[0] }];
+    let acc = 0, prev = 0;
+    for (let k = 1; k < ss.length; k++) {
+      acc += ss[k - 1].length;
+      let at = dur * acc / total, best = null, score = -1e9;
+      for (const p of ps) { if (p.at <= prev + .5 || Math.abs(p.at - at) > 1.4) continue; const sc = p.len - .25 * Math.abs(p.at - at); if (sc > score) { score = sc; best = p.at; } }
+      if (best !== null) at = best;
+      at = Math.max(at, prev + .5);
+      out.push({ at, text: ss[k] }); prev = at;
+    }
+    return out;
+  }
+  // ---- the player ----
+  let el = null, cv = null, cx = null, sub = null, big = null, bx = null, raf = 0, cur = null, voSrc = null, endTimer = 0;
+  const G = { emo: null, target: null, seq: [], seg: null, t0: 0, fadeAt: -1, last: null, lastLoop: '' };
+  function build(parent) {
+    if (el && el.parentNode === parent) return;
+    el = document.createElement('div'); el.className = 'vn-animshot'; el.hidden = true;
+    cv = document.createElement('canvas'); sub = document.createElement('div'); sub.className = 'as-sub';
+    el.append(cv, sub); parent.appendChild(el);
+    cx = cv.getContext('2d');
+    big = document.createElement('canvas'); big.width = W * UP; big.height = H * UP; bx = big.getContext('2d');
+  }
+  function loopSeg(c, id) {
+    let e = emo(c, id);
+    if (!(e.loops || []).length) e = emo(c, hub(c));
+    const ls = (e.loops || []).filter(n => cur.s[n]);
+    let n = ls[0];
+    if (ls.length > 1) { do { n = ls[Math.floor(Math.random() * ls.length)]; } while (n === G.lastLoop); }
+    G.lastLoop = n;
+    return { s: n, from: 0, to: cur.s[n].length - 1, fps: c.fps || 9 };
+  }
+  function setTarget(id, lineDur, snap) {
+    const c = cur.char, now = performance.now() / 1000, h = hub(c), to = emo(c, id);
+    const settle = to.egyszeri ? h : id;   // a one-off gesture ends in the neutral loop
+    const cutTo = () => {
+      G.seq = [];
+      if (to.egyszeri && to.be) { G.seq.push({ s: to.be, from: 0, to: cur.s[to.be].length - 1, fps: 12 }); G.target = settle; next(now, true); return; }
+      G.target = settle; G.seg = loopSeg(c, settle); G.t0 = now; G.fadeAt = now;
+    };
+    if (G.target === null || to.teljes) { cutTo(); return; }
+    if (id === G.target && !to.egyszeri) return;
+    const from = emo(c, G.target);
+    if (from.teljes) { cutTo(); return; }
+    const out = G.target !== h ? (from.ki ? { s: from.ki, rev: false } : from.be ? { s: from.be, rev: true } : null) : null;
+    const inn = id !== h && to.be ? { s: to.be, rev: false } : null;
+    const n = (out ? cur.s[out.s].length : 0) + (inn ? cur.s[inn.s].length : 0);
+    const fps = Math.max(12, n / Math.max(.1, lineDur * .35));
+    if (snap || fps > 30 || !n) { cutTo(); return; }
+    const f = Math.min(16, fps), seg = x => ({ s: x.s, from: x.rev ? cur.s[x.s].length - 1 : 0, to: x.rev ? 0 : cur.s[x.s].length - 1, fps: f });
+    G.seq = [];
+    if (out) G.seq.push(seg(out));
+    if (inn) G.seq.push(seg(inn));
+    G.target = settle; next(now, true);
+  }
+  function next(t, cut) { G.seg = G.seq.length ? G.seq.shift() : loopSeg(cur.char, G.target); G.t0 = t; if (cut) G.fadeAt = t; }
+  function frame(t) {
+    let s = G.seg, n = Math.abs(s.to - s.from) + 1, kf = (t - G.t0) * s.fps, k = Math.floor(kf);
+    if (k >= n) { next(t); s = G.seg; n = Math.abs(s.to - s.from) + 1; kf = 0; k = 0; }
+    const at = j => cur.s[s.s][s.from <= s.to ? s.from + j : s.from - j];
+    // the frame after this one, for characters drawn with in-between blending ('simit'): the next take starts where this
+    // one ends (every take starts and ends on the emotion's own pose), so the last frame blends into the next take's first
+    let nx;
+    if (k + 1 < n) nx = at(k + 1);
+    else { const q = G.seq[0]; nx = q ? cur.s[q.s][q.from] : cur.s[s.s][s.from]; }
+    G.mix = { nx, f: kf - k };
+    return at(k);
+  }
+  function fit() {
+    const r = el.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    // 16:9 picture, filling the screen (cropped like a cover background)
+    const w = Math.max(1, Math.round(r.width * d)), h = Math.max(1, Math.round(r.height * d));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  }
+  function draw() {
+    raf = requestAnimationFrame(draw);
+    if (!cur || el.hidden) return;
+    fit();
+    const t = performance.now() / 1000, c = cur.char, P = cur.place;
+    bx.imageSmoothingEnabled = false;
+    bx.clearRect(0, 0, big.width, big.height);
+    const fr = frame(t), full = cur.full.has(G.seg.s);
+    if (full) {
+      // a full-frame close-up of its own: no place, no stamping
+      bx.drawImage(fr, 0, 0, W * UP, H * UP);
+      G.last = null;
+    } else {
+      bx.drawImage(cur.bg[Math.floor(t * (P.fps || 8)) % cur.bg.length], 0, 0, W * UP, H * UP);
+      const sx = (c.x || 0) * UP, gx = sx + c.w * UP * .45;
+      const g = bx.createRadialGradient(gx, 120 * UP, 5 * UP, gx, 120 * UP, 70 * UP); g.addColorStop(0, 'rgba(0,0,0,.45)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+      bx.fillStyle = g; bx.fillRect(0, 40 * UP, big.width, big.height);
+      const by = Math.round(Math.sin(t * 1.7) * .6 * UP);
+      if (G.fadeAt >= 0 && G.last && t - G.fadeAt < .12) { bx.drawImage(G.last, sx, by, c.w * UP, (c.h || H) * UP); bx.globalAlpha = (t - G.fadeAt) / .12; }
+      bx.drawImage(fr, sx, by, c.w * UP, (c.h || H) * UP); bx.globalAlpha = 1;
+      // a character whose takes move in jerks (dark, slow Nightmare) is drawn with a soft blend into the next frame
+      if (c.simit && G.mix && G.mix.nx && G.mix.nx !== fr && !(G.fadeAt >= 0 && t - G.fadeAt < .12)) {
+        bx.globalAlpha = G.mix.f; bx.drawImage(G.mix.nx, sx, by, c.w * UP, (c.h || H) * UP); bx.globalAlpha = 1;
+      }
+      G.last = fr;
+    }
+    // camera: a slow push toward the face over the line; 'punch' snaps in hard (an outburst; a close-up only jolts)
+    const e = Math.min(1, (t - cur.t0) / Math.max(2, cur.dur + 1));
+    const [fx, fy] = full ? [W / 2, H * .42] : (c.arc || [128, 56]);
+    let z = 1 + .06 * e;
+    if (cur.punch) { const p = Math.min(1, (t - cur.t0) / .18); z = full ? 1.12 - .1 * (1 - Math.pow(1 - p, 3)) + .04 * e : 1 + .55 * (1 - Math.pow(1 - p, 3)) + .03 * e; }
+    // cover-fit the 16:9 picture into the screen, then the camera
+    const s0 = Math.max(cv.width / W, cv.height / H), ox = (cv.width - W * s0) / 2, oy = (cv.height - H * s0) / 2;
+    cx.setTransform(1, 0, 0, 1, 0, 0);
+    cx.fillStyle = '#000'; cx.fillRect(0, 0, cv.width, cv.height);
+    cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high';
+    cx.translate(ox + fx * s0, oy + fy * s0); cx.scale(z, z); cx.translate(-(ox + fx * s0), -(oy + fy * s0));
+    cx.drawImage(big, ox, oy, W * s0, H * s0);
+    cx.setTransform(1, 0, 0, 1, 0, 0);
+    const v = cx.createRadialGradient(cv.width / 2, cv.height / 2, Math.min(cv.width, cv.height) * .4, cv.width / 2, cv.height / 2, Math.max(cv.width, cv.height) * .62);
+    v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.55)');
+    cx.fillStyle = v; cx.fillRect(0, 0, cv.width, cv.height);
+    // subtitles
+    const lt = t - cur.vt0;
+    let k = 0; for (let j = 0; j < cur.cues.length; j++) if (lt >= cur.cues[j].at) k = j;
+    if (k !== cur.shown) { cur.shown = k; sub.innerHTML = ''; const w = document.createElement('span'); w.className = 'who'; w.textContent = cur.name; sub.append(w, document.createTextNode(cur.cues[k].text)); sub.classList.add('on'); }
+  }
+  const voDef = id => (assets.vo || []).find(v => v.id === id) || {};
+  // Load what a list of steps needs, so the first animated line doesn't wait.
+  function preload(list, kit) {
+    (list || []).forEach(s => {
+      if (!s || s.type !== 'anim') return;
+      const c = who(s.who), h = place(s.hely);
+      if (c && h) prepare(c, h).catch(() => {});
+      if (s.vo && kit) kit.voLoad(s.vo).catch(() => {});
+    });
+  }
+  // Play one animated line; done() when the voice (or, without one, a reading pause) is over.
+  let lineNo = 0;
+  async function line(parent, st, kit, done) {
+    build(parent);
+    clearTimeout(endTimer);
+    const my = ++lineNo;
+    const c = who(st.who), h = place(st.hely);
+    if (!c || !h) { done(); return; }
+    const P = await prepare(c, h).catch(() => null);
+    if (!P) { done(); return; }
+    let buf = null;
+    if (st.vo) buf = await kit.voLoad(st.vo).catch(() => null);
+    if (my !== lineNo) return;   // skipped or closed meanwhile
+    const start = +(voDef(st.vo).start || 0), text = String(st.text || voDef(st.vo).label || '').split('{name}').join(typeof PLAYER_NAME !== 'undefined' ? PLAYER_NAME : 'Dóri');
+    const dur = buf ? Math.max(.3, buf.duration - start) : Math.max(2, text.length / 14);
+    const now = performance.now() / 1000;
+    if (!cur || cur.char !== c || cur.place !== h) { G.target = null; G.seq = []; G.last = null; }
+    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', name: c.name || '', cues: cues(text, buf, start), shown: -1 });
+    setTarget(emo(c, st.e).id, dur, st.fx === 'punch');
+    sub.classList.remove('on');
+    const wasHidden = el.hidden;
+    el.hidden = false;
+    if (wasHidden) { G.fadeAt = -1; }
+    if (!raf) raf = requestAnimationFrame(draw);
+    stopVoice();
+    const a = kit.audioContext();
+    if (buf && a) {
+      voSrc = a.createBufferSource(); voSrc.buffer = buf;
+      voSrc.connect(spaceIn(a, st.ter || h.ter || 'nincs'));
+      voSrc.start(a.currentTime + .02, start);
+      if (kit.duck) kit.duck(.45, .25);   // the music steps back under the voice...
+    }
+    duckKit = kit;
+    endTimer = setTimeout(() => { if (kit.duck) kit.duck(1, .8); done(); }, (dur + .02 + .45) * 1000);   // ...and returns after it
+  }
+  function stopVoice() { if (voSrc) { try { voSrc.stop(); } catch (e) {} voSrc = null; } }
+  let duckKit = null;
+  function hide() {
+    lineNo++;
+    clearTimeout(endTimer);
+    if (duckKit && duckKit.duck) duckKit.duck(1, .5);
+    stopVoice();
+    if (el) { el.hidden = true; sub.classList.remove('on'); }
+    cancelAnimationFrame(raf); raf = 0;
+  }
+  const active = () => !!el && !el.hidden;
+  return { line, hide, preload, active, who, place, sentences, voStart: id => +(voDef(id).start || 0) };
+})();
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
 // The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
 const porUrl = id => 'por/' + id + '.png' + (typeof CHARS !== 'undefined' && CHARS[id] ? '?n=' + CHARS[id].emotions.length : '');
@@ -2842,6 +3180,38 @@ async function ghPublish(obj) {
     body: JSON.stringify({ message: 'Napok frissítve a szerkesztőből', content: utf8b64(JSON.stringify(obj, null, 1) + '\n'), sha: meta.sha }),
   });
   if (!res.ok) throw new Error('GitHub ' + res.status + ' ' + ((await res.json().catch(() => ({}))).message || ''));
+}
+
+// Any file in the repo (voice lines uploaded from the editor), and eszkozok.json changed in place (the voice list).
+const GH_REPO = 'https://api.github.com/repos/manokalendarium/advent2026/contents/';
+function bufB64(ab) {
+  const bytes = new Uint8Array(ab);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+async function ghGet(path) {
+  const r = await fetch(GH_REPO + path, { headers: ghHeaders(), cache: 'no-store' });
+  if (r.status === 401 || r.status === 403) throw new Error('a GitHub-kulcs nem jó, vagy nincs írási joga');
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('GitHub ' + r.status);
+  return r.json();
+}
+async function ghPut(path, b64, message, sha) {
+  const res = await fetch(GH_REPO + path, { method: 'PUT', headers: Object.assign(ghHeaders(), { 'Content-Type': 'application/json' }), body: JSON.stringify(Object.assign({ message, content: b64 }, sha ? { sha } : {})) });
+  if (!res.ok) throw new Error('GitHub ' + res.status + ' ' + ((await res.json().catch(() => ({}))).message || ''));
+}
+async function ghPutFile(path, b64, message) {
+  const cur = await ghGet(path);
+  await ghPut(path, b64, message, cur && cur.sha);
+}
+async function ghEditAssets(change, message) {
+  const meta = await ghGet('eszkozok.json');
+  if (!meta) throw new Error('nincs eszkozok.json a GitHubon');
+  const bin = atob(meta.content.replace(/\s/g, ''));
+  const obj = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))));
+  change(obj);
+  await ghPut('eszkozok.json', utf8b64(JSON.stringify(obj, null, 1).replace(/\n/g, '\r\n') + '\r\n'), message, meta.sha);
 }
 
 const dayStore = (() => {
@@ -3208,6 +3578,19 @@ const vn = (() => {
     const st = steps[idx];
     clearTimeout(cardTimer);
     kit.voStop();
+    // A Bejglibérc character speaking: cut to their animated, voiced shot; it moves on by itself.
+    if (st.type === 'anim') {
+      setRing(false);
+      clearTimeout(cardFade);
+      vnCard.classList.remove('text', 'black');
+      root.classList.remove('narr');
+      box.style.visibility = 'hidden';
+      typing = false; fading = true;
+      if (st.music) kit.playMusic(st.music);
+      ANIMSHOT.line(root, st, kit, () => { if (steps[i] !== st) return; fading = false; advance(true); });
+      return;
+    }
+    if (ANIMSHOT.active()) ANIMSHOT.hide();   // back from an animated shot: a hard cut to the old screen
     if (st.type === 'narr') { setRing(false); playNarration(idx); return; }
     if (st.type === 'klip') { setRing(false); playKlip(st); return; }
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
@@ -3269,8 +3652,9 @@ const vn = (() => {
       kit.voLoad(st.vo).then(buf => {
         if (steps[i] !== st) return;
         const now = performance.now() / 1000;
-        kit.voPlay(buf, at - now);
-        voCps = text.length / Math.max(.4, buf.duration - .2);
+        const off = ANIMSHOT.voStart(st.vo);
+        kit.voPlay(buf, at - now, off);
+        voCps = text.length / Math.max(.4, buf.duration - off - .2);
         lineAt = Math.max(at, now);
       }).catch(() => { if (steps[i] === st) lineAt = Math.max(at, performance.now() / 1000); });
     }
@@ -3325,7 +3709,7 @@ const vn = (() => {
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
     if (auto !== true && fading) return;
-    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk' || steps[i].type === 'klip')) return;
+    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk' || steps[i].type === 'klip' || steps[i].type === 'anim')) return;
     if (typing) {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
@@ -3434,6 +3818,7 @@ const vn = (() => {
   function resetNarr() {
     kit.voStop();
     closeKlip();
+    ANIMSHOT.hide();
     fading = false;
     root.classList.remove('narr');
     typedEl = dlgTyped; restEl = dlgRest;
@@ -3478,6 +3863,7 @@ const vn = (() => {
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
     if (list.some(s => s && s.type === 'klip')) { loadCrash(); list.forEach(s => { if (s && s.type === 'klip') loadKlipAudio(s.klip || 'no_appeal'); }); }
+    ANIMSHOT.preload(list, kit);   // animated shots: strips lit for their place, voice lines decoded
     preloadVoices();
     steps = list; onEnd = done || null; i = (from || 0) - 1; narrLine = Infinity;   // starting mid-day: the step before isn't ours to finish
     clearTimeout(cardFade); clearTimeout(cardTimer);
@@ -3702,6 +4088,7 @@ const editor = (() => {
     if (st.type === 'walk') return 'Séta a térképen';
     if (st.type === 'klip') return isAnim(klipDef(st.klip)) ? 'Animáció' : 'Zeneklip';
     if (st.type === 'narr') return 'Narráció · ' + voiceName(st.voice || 'barkley');
+    if (st.type === 'anim') { const c = ANIMSHOT.who(st.who), e = c && c.erzelmek.find(x => x.id === st.e); return (c ? c.name : st.who) + ' · ' + (e ? e.label : st.e) + ' · animált'; }
     if (st.sp === 'narr') return 'Narrátor';
     if (st.sp === 'off') return st.name || 'Más';
     const p = st[st.sp];
@@ -3804,6 +4191,7 @@ const editor = (() => {
       if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
       if (st.type === 'klip') { const an = isAnim(klipDef(st.klip)); th.style.background = an ? '#1d1830' : '#5a0f1e'; th.innerHTML = '<span class="cardmark">' + (an ? 'Anim.' : 'Klip') + '</span>'; }
       if (st.type === 'narr') { th.style.background = st.img ? '#000 center / cover url("' + st.img + '.png")' : '#000'; th.innerHTML = '<span class="narrmark">Narráció</span>'; }
+      if (st.type === 'anim') { const h = ANIMSHOT.place(st.hely); th.style.background = h ? '#000 center / cover url("' + (h.kep || h.img) + '")' : '#2a0a12'; th.innerHTML = '<span class="narrmark">Szinkron</span>'; }
       const p = !st.type && (st.sp === 'left' || st.sp === 'right') ? st[st.sp] : null;
       if (p) { const im = portraitEl(p); im.style[st.sp === 'left' ? 'left' : 'right'] = '2px'; th.appendChild(im); }
       const mid = document.createElement('div');
@@ -3812,6 +4200,7 @@ const editor = (() => {
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
         : st.type === 'klip' ? klipLabel(st.klip) + (st.music ? ' · zene: ' + (st.music === 'csend' ? 'csend' : musicLabel(st.music)) : '') + ' · kattints a beállításhoz' + (((assets.klipek || []).find(k => k.id === st.klip) || {}).crash === false ? ' · elsötétül, indul' : ' · csattanás, elsötétül, indul a klip')
         : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '')
+        : st.type === 'anim' ? (st.text || '(nincs felirat)') + (st.vo ? ' · 🔊' : ' · ⚠ nincs hang') + (st.fx === 'punch' ? ' · kitörés' : '')
         : st.text;
       mid.append(who, txt);
       const ops = document.createElement('div'); ops.className = 'ops';
@@ -3821,7 +4210,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : st.type === 'klip' ? editKlip(idx) : editStep(idx));
+      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : st.type === 'klip' ? editKlip(idx) : st.type === 'anim' ? editAnimLine(idx) : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -3852,6 +4241,8 @@ const editor = (() => {
     $('edComp').classList.toggle('walkmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'walk');
     $('edComp').classList.toggle('narrmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'narr');
     $('edComp').classList.toggle('klipmode', sel >= 0 && !!S()[sel] && S()[sel].type === 'klip');
+    $('edComp').classList.toggle('alinemode', sel >= 0 && !!S()[sel] && S()[sel].type === 'anim');
+    $('edAlAdd').hidden = !!curCall() || !(assets.animSzereplok || []).length;
     $('edWalk').hidden = !!curCall();
     $('edKlip').hidden = !!curCall();
     $('edAnimStep').hidden = !!curCall();
@@ -4041,6 +4432,139 @@ const editor = (() => {
     persist();
     render();
   }
+  // ---- Animated, voiced lines (Bejglibérc): pick who, emotion, place, voice, space; the text is the subtitle ----
+  const voLocal = {};   // voice files uploaded in this session: playable before GitHub Pages has them
+  let voPrev = null;
+  function voOptions(sel, whoName, none) {
+    const cur = sel.value;
+    sel.innerHTML = '';
+    sel.add(new Option(none, ''));
+    const all = assets.vo || [], mine = all.filter(v => whoName && v.who === whoName), rest = all.filter(v => !(whoName && v.who === whoName));
+    [[whoName ? whoName + ' hangjai' : 'Hangok', mine], [whoName ? 'Többi hang' : 'Hangok', rest]].forEach(([lbl, vs]) => {
+      if (!vs.length) return;
+      const g = document.createElement('optgroup'); g.label = lbl;
+      vs.forEach(v => g.appendChild(new Option((v.who ? v.who + ': ' : '') + v.label, v.id)));
+      sel.appendChild(g);
+    });
+    sel.value = cur;
+  }
+  function playVoice(id) {
+    if (!id) return;
+    if (voPrev) voPrev.pause();
+    voPrev = new Audio(voLocal[id] || 'hang/vo/' + id + '.mp3');
+    voPrev.currentTime = ANIMSHOT.voStart(id);
+    voPrev.play().catch(() => {});
+  }
+  function addAnimLine() {
+    const c = (assets.animSzereplok || [])[0], h = (assets.animHelyek || [])[0];
+    if (!c || !h) return;
+    const prev = S().slice(0, sel >= 0 ? sel + 1 : S().length).reverse().find(s => s.type === 'anim');
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, { type: 'anim', who: prev ? prev.who : c.id, e: prev ? prev.e : (c.kozep || c.erzelmek[0].id), hely: prev ? prev.hely : h.id, vo: '', text: '' });
+    persist();
+    editAnimLine(at);
+  }
+  function paintAlForm() {
+    const c = ANIMSHOT.who($('edAlWho').value), h = ANIMSHOT.place($('edAlPlace').value);
+    const em = $('edAlEmo'), keep = em.value;
+    em.innerHTML = '';
+    if (c) c.erzelmek.forEach(e => em.add(new Option(e.label, e.id)));
+    if ([...em.options].some(o => o.value === keep)) em.value = keep;
+    voOptions($('edAlVo'), c && c.name, '(nincs hang: a felirat hosszáig marad)');
+    const ter = $('edAlTer');
+    if (ter.options.length) ter.options[0].textContent = 'a helyszínéé (' + ((VOICE_SPACES[h && h.ter] || {}).label || 'nincs') + ')';
+    $('edAlPrev').style.backgroundImage = h ? 'url("' + (h.kep || h.img) + '")' : 'none';
+    const im = $('edAlWhoImg');
+    if (c) { im.src = c.dir + (c.alap || c.erzelmek[0].loops[0]) + '.png'; im.style.left = (c.x / 256 * 100) + '%'; im.style.width = (c.w / 256 * 100) + '%'; im.hidden = false; } else im.hidden = true;
+  }
+  function editAnimLine(idx) {
+    const st = S()[idx];
+    sel = idx;
+    const w = $('edAlWho'), pl = $('edAlPlace'), ter = $('edAlTer');
+    w.innerHTML = ''; (assets.animSzereplok || []).forEach(c => w.add(new Option(c.label || c.name, c.id)));
+    pl.innerHTML = ''; (assets.animHelyek || []).forEach(h => pl.add(new Option(h.label, h.id)));
+    if (!ter.options.length) { ter.add(new Option('a helyszínéé', '')); Object.entries(VOICE_SPACES).forEach(([k, v]) => ter.add(new Option(v.label, k))); }
+    if (st.who) w.value = st.who;
+    if (st.hely) pl.value = st.hely;
+    paintAlForm();
+    if (st.e) $('edAlEmo').value = st.e;
+    $('edAlVo').value = st.vo || '';
+    ter.value = st.ter || '';
+    $('edAlText').value = st.text || '';
+    $('edAlPunch').checked = st.fx === 'punch';
+    $('edAlMusic').value = st.music || '';
+    $('edAlUpMsg').textContent = '';
+    render();
+  }
+  function saveAnimLine() {
+    const st = S()[sel];
+    if (!st || st.type !== 'anim') return cancelEdit();
+    st.who = $('edAlWho').value; st.e = $('edAlEmo').value; st.hely = $('edAlPlace').value;
+    st.vo = $('edAlVo').value; st.text = $('edAlText').value.trim();
+    if ($('edAlTer').value) st.ter = $('edAlTer').value; else delete st.ter;
+    if ($('edAlPunch').checked) st.fx = 'punch'; else delete st.fx;
+    if ($('edAlMusic').value) st.music = $('edAlMusic').value; else delete st.music;
+    persist();
+    cancelEdit();
+  }
+  // Upload an mp3 voice line to the repo (hang/vo/) and add it to eszkozok.json's voice list, with its length and the
+  // silence at its start (skipped when played). It can be picked and heard at once; Dóri's copy has it a minute later.
+  const slug = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\.mp3$/, '').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 40);
+  async function uploadVoice(file, whoName, label, msgEl) {
+    const say = t => { if (msgEl) msgEl.textContent = t; };
+    try {
+      if (!ghToken()) throw new Error('előbb add meg a GitHub-kulcsot (Beállítások fül)');
+      if (!/\.mp3$/i.test(file.name) && file.type !== 'audio/mpeg') throw new Error('mp3 fájlt kérek (az ElevenLabs is ilyet ad)');
+      say('Feltöltés: ' + file.name + '…');
+      const ab = await file.arrayBuffer();
+      const a = intro.kit.audioContext() || new (window.AudioContext || window.webkitAudioContext)();
+      const buf = await new Promise((res, rej) => a.decodeAudioData(ab.slice(0), res, rej));
+      const d = buf.getChannelData(0);
+      let peak = 0;
+      for (let k = 0; k < d.length; k++) if (Math.abs(d[k]) > peak) peak = Math.abs(d[k]);
+      let k0 = 0;
+      while (k0 < d.length && Math.abs(d[k0]) < peak * .04) k0++;
+      const start = Math.max(0, k0 / buf.sampleRate - .03);
+      const ids = new Set((assets.vo || []).map(v => v.id));
+      let id = (slug(whoName) || 'hang') + '_' + (slug(file.name) || 'sor'), n = 2;
+      const base = id;
+      while (ids.has(id)) id = base + '_' + n++;
+      await ghPutFile('hang/vo/' + id + '.mp3', bufB64(ab), 'Új szinkronhang a szerkesztőből: ' + id);
+      const entry = { id, label: label || file.name.replace(/\.mp3$/i, ''), dur: +(buf.duration - start).toFixed(2), who: whoName || '' };
+      if (start > .02) entry.start = +start.toFixed(2);
+      await ghEditAssets(o => { o.vo = o.vo || []; if (!o.vo.some(v => v.id === id)) o.vo.push(entry); }, 'Szinkronhang a listában: ' + id);
+      (assets.vo = assets.vo || []).push(entry);
+      intro.kit.voSeed(id, buf);
+      voLocal[id] = URL.createObjectURL(file);
+      say('Feltöltve ✓ ' + entry.label + (start > .02 ? ' (az elejéről ' + start.toFixed(2) + ' mp csendet kihagy)' : '') + '. Most már kiválasztható.');
+      return entry;
+    } catch (e) { say('Nem sikerült feltölteni: ' + e.message); return null; }
+  }
+  const pickFile = () => new Promise(res => { const f = document.createElement('input'); f.type = 'file'; f.accept = '.mp3,audio/mpeg'; f.onchange = () => res(f.files && f.files[0]); f.click(); });
+  async function alUpload(file) {
+    file = file || await pickFile();
+    if (!file) return;
+    const c = ANIMSHOT.who($('edAlWho').value);
+    const entry = await uploadVoice(file, c ? c.name : '', $('edAlText').value.trim(), $('edAlUpMsg'));
+    if (!entry) return;
+    voOptions($('edAlVo'), c && c.name, '(nincs hang: a felirat hosszáig marad)');
+    $('edAlVo').value = entry.id;
+    if (!$('edAlText').value.trim()) $('edAlText').value = entry.label;
+    voOptions($('edVo'), '', 'nincs (pittyegés)');
+  }
+  async function lineUpload(file) {
+    file = file || await pickFile();
+    if (!file) return;
+    const p = comp.sp === 'left' || comp.sp === 'right' ? comp[comp.sp] : null;
+    const whoName = String(p ? (chars[p.c] || {}).name || p.c : comp.name || '').split('{name}').join(PLAYER_NAME);
+    const entry = await uploadVoice(file, whoName, (comp.text || '').trim(), $('edVoUpMsg'));
+    if (!entry) return;
+    voOptions($('edVo'), '', 'nincs (pittyegés)');
+    comp.vo = entry.id;
+    $('edVo').value = entry.id;
+    renderComp();
+  }
+
   function addWalk() {
     const st = { type: 'walk', to: 'next', arrive: '', bubbles: [], label: '' };
     const at = sel >= 0 ? sel + 1 : S().length;
@@ -4585,7 +5109,7 @@ const editor = (() => {
     const vl = $('edVo');
     [{ id: '', label: 'nincs (pittyegés)' }].concat(assets.vo || []).forEach(v => { const o = document.createElement('option'); o.value = v.id; o.textContent = v.id ? (v.who ? v.who + ': ' : '') + v.label : v.label; vl.appendChild(o); });
     let voPreview = null;
-    const playVo = () => { if (voPreview) voPreview.pause(); voPreview = comp.vo ? new Audio('hang/vo/' + comp.vo + '.mp3') : null; if (voPreview) voPreview.play().catch(() => {}); };
+    const playVo = () => { if (comp.vo) playVoice(comp.vo); };
     vl.addEventListener('change', () => {
       comp.vo = vl.value;
       const v = (assets.vo || []).find(x => x.id === comp.vo);
@@ -4620,6 +5144,27 @@ const editor = (() => {
     $('edNarrSave').addEventListener('click', saveNarr);
     $('edNarrCancel').addEventListener('click', cancelEdit);
     $('edKlipSave').addEventListener('click', saveKlip);
+    $('edAlAdd').addEventListener('click', addAnimLine);
+    $('edAlSave').addEventListener('click', saveAnimLine);
+    $('edAlCancel').addEventListener('click', cancelEdit);
+    $('edAlWho').addEventListener('change', paintAlForm);
+    $('edAlPlace').addEventListener('change', paintAlForm);
+    $('edAlVo').addEventListener('change', () => { const v = (assets.vo || []).find(x => x.id === $('edAlVo').value); if (v && !$('edAlText').value.trim()) $('edAlText').value = v.label; playVoice($('edAlVo').value); });
+    $('edAlVoPlay').addEventListener('click', () => playVoice($('edAlVo').value));
+    $('edAlUp').addEventListener('click', () => alUpload());
+    $('edVoUp').addEventListener('click', () => lineUpload());
+    $('edAlMusic').innerHTML = $('edMusic').innerHTML;
+    // Drop an mp3 on the composer: it is uploaded for the line being edited.
+    const comp0 = $('edComp');
+    comp0.addEventListener('dragover', e => { if ([...(e.dataTransfer.items || [])].some(it => it.kind === 'file')) { e.preventDefault(); comp0.classList.add('drop'); } });
+    comp0.addEventListener('dragleave', () => comp0.classList.remove('drop'));
+    comp0.addEventListener('drop', e => {
+      const f = e.dataTransfer.files && e.dataTransfer.files[0];
+      comp0.classList.remove('drop');
+      if (!f) return;
+      e.preventDefault();
+      if (comp0.classList.contains('alinemode')) alUpload(f); else lineUpload(f);
+    });
     $('edKlipCancel').addEventListener('click', cancelEdit);
     $('edKlipWhich').addEventListener('change', paintKlipForm);
     $('edNarrPrev').addEventListener('click', openNarrPicker);

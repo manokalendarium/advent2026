@@ -1187,7 +1187,9 @@
   "zene_sutotok_kavezo",
   "zene_sutotok_ut",
   "zene_tesztafalu_kunyho",
-  "zene_vege"
+  "zene_vege",
+  "zene_gwibi_cello",
+  "zene_gwibi_altato"
  ],
  "voices": [
   "agnes",
@@ -2005,6 +2007,114 @@
    "label": "Nightmare! Lámpa le!",
    "dur": 1.9,
    "who": "Gwi-bi"
+  },
+  {
+   "id": "nightmare_latogatoid",
+   "label": "Gwi-bi, látogatóid érkeztek.",
+   "dur": 3.12,
+   "who": "Nightmare"
+  },
+  {
+   "id": "gwibi_koszonom",
+   "label": "Köszönöm, hogy bekísérted őket, Nightmare.",
+   "dur": 2.91,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_tortenettel",
+   "label": "Történettel... mi?",
+   "dur": 2.72,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_ezekutan",
+   "label": "És te ezek után mégis képes voltál összeállni ezzel az egész díszes társasággal? Pfff...",
+   "dur": 7.13,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_eleg",
+   "label": "ELÉG!!",
+   "dur": 1.23,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh01",
+   "label": "Először is, ti még KOMOLYAN itt tartotok?! Narráció?! Egy helyben álltok, miközben beszéltek?!",
+   "dur": 6.27,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh02",
+   "label": "Egy kis doboz alattatok, benne a szöveg, és KATTINTGATNI kell?! BASSZA MEG, ez komoly?!",
+   "dur": 5.9,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh03",
+   "label": "Másodszor, SENKI nem hívott titeket!",
+   "dur": 2.78,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh04",
+   "label": "Harmadszor, tudjátok egyáltalán, KI vagyok én?! Tudjátok, mit művel DIÓDOMB?! Tudjátok, kik vagyunk MI?!",
+   "dur": 7.12,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh05",
+   "label": "NEM?! GONDOLTAM!",
+   "dur": 2.13,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh06",
+   "label": "Ti azt hiszitek, hogy a világ ott ér véget, ahol a kis fahéjacskátok elfogy! MÁKVÖLGY a jelenlegi formájában IS nagyobb, mint az összes tartományotok együtt!",
+   "dur": 9.49,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh07",
+   "label": "Hogy van képetek még arra kérni MINKET, sőt, egyáltalán FELTÉTELEZNI, hogy DIÓDOMBBAL működjünk együtt?!",
+   "dur": 6.47,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh08",
+   "label": "Na jó... talán elvetettem a sulykot.",
+   "dur": 4.95,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh09",
+   "label": "Köszönöm, hogy ilyen messziről elutaztatok, csak azért, hogy ezt elmeséljétek.",
+   "dur": 4.93,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh10",
+   "label": "Szerintetek nem hallottunk a kibaszott kombinált csigátokról?",
+   "dur": 3.95,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh11",
+   "label": "Hogyne hallottunk volna. Barkley abban a szent kurva másodpercben felhívott minket, amikor az első tíz ember beállt a sorba.",
+   "dur": 8.54,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh12",
+   "label": "De milyen goromba vagyok, hát még be sem mutatkoztam.",
+   "dur": 3.68,
+   "who": "Gwi-bi"
+  },
+  {
+   "id": "gwibi_duh13",
+   "label": "Nightmare, lekapcsolnád a lámpát, kérlek?",
+   "dur": 3.21,
+   "who": "Gwi-bi"
   }
  ],
  "klipek": [
@@ -2037,6 +2147,139 @@
    "crash": false,
    "audio": "klip/makvolgy/makvolgy_zene.mp3",
    "kind": "animacio"
+  }
+ ],
+ "animSzereplok": [
+  {
+   "id": "gwibi",
+   "name": "Gwi-bi",
+   "label": "Gwi-bi (álló, deréktól)",
+   "dir": "anim/gwibi/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    136,
+    56
+   ],
+   "kozep": "unott",
+   "erzelmek": [
+    {
+     "id": "unott",
+     "label": "unott (alap)",
+     "loops": [
+      "unott1",
+      "unott2",
+      "unott3",
+      "unott4"
+     ]
+    },
+    {
+     "id": "gunyos",
+     "label": "gúnyos",
+     "be": "gunyos_be",
+     "loops": [
+      "gunyos_loop",
+      "gunyos_gest"
+     ]
+    },
+    {
+     "id": "lenezo",
+     "label": "lenéző, undorodó",
+     "be": "lenezo_be",
+     "loops": [
+      "lenezo_loop",
+      "lenezo_gest"
+     ]
+    },
+    {
+     "id": "florto",
+     "label": "flörtölő",
+     "be": "florto_be",
+     "loops": [
+      "florto_loop",
+      "florto_gest"
+     ]
+    },
+    {
+     "id": "duhos",
+     "label": "dühös",
+     "be": "duhos_be",
+     "ki": "duhos_ki",
+     "loops": [
+      "duhos_loop",
+      "duhos_gest"
+     ]
+    },
+    {
+     "id": "eleg",
+     "label": "ordít, közeli (pl. ELÉG!!)",
+     "teljes": true,
+     "loops": [
+      "eleg"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nightmare",
+   "name": "Nightmare",
+   "label": "Nightmare (álló, deréktól)",
+   "dir": "anim/nightmare/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    125,
+    44
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "nyugodt (alap)",
+     "loops": [
+      "alap1",
+      "alap2"
+     ]
+    },
+    {
+     "id": "hajol",
+     "label": "meghajol (egyszer, utána nyugodt)",
+     "be": "hajol",
+     "egyszeri": true
+    },
+    {
+     "id": "fenyeget",
+     "label": "fenyegető",
+     "be": "fenyeget_be",
+     "loops": [
+      "fenyeget_loop"
+     ]
+    }
+   ],
+   "simit": true,
+   "fps": 7
+  }
+ ],
+ "animHelyek": [
+  {
+   "id": "tronterem",
+   "label": "Gwi-bi trónterme",
+   "img": "anim/hely/tronterem.png",
+   "kep": "anim/hely/tronterem_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#ffb060",
+   "fenyJobb": "#ff5040",
+   "arnyalat": [
+    1.04,
+    0.93,
+    0.86
+   ]
   }
  ]
 }
