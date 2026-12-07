@@ -3462,6 +3462,15 @@
      ]
     },
     {
+     "id": "szomoru",
+     "label": "szomorú",
+     "be": "szomoru_be",
+     "loops": [
+      "szomoru_loop",
+      "szomoru_gest"
+     ]
+    },
+    {
      "id": "szemforgat",
      "label": "szemet forgat (egyszer, utána unott)",
      "be": "szemforgat",
