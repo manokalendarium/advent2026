@@ -18617,17 +18617,17 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "lenezo",
+    "e": "oklendezik",
     "hely": "tronterem",
     "vo": "gwibi_n7_107",
-    "text": "(öklendezik)"
+    "text": "..."
    },
    {
     "bg": "hatter/makvolgy_tronterem",
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "sheepish"
+     "e": "deadpan"
     },
     "right": null,
     "sp": "left",
@@ -18654,7 +18654,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "szemforgat",
     "hely": "tronterem",
     "vo": "gwibi_n7_111",
     "text": "Plusz kaptok 10% részesedést minden bejgli után."
@@ -18825,7 +18825,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_128",
     "text": "Hmm, mennyi idő betanítani pár szakácsot?"
@@ -20812,7 +20812,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "szomoru",
     "hely": "tronterem",
     "vo": "gwibi_n7_281",
     "text": "Hé…"
@@ -20828,7 +20828,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "florto",
     "hely": "tronterem",
     "vo": "gwibi_n7_283",
     "text": "Nem fogunk bántani."
@@ -20844,7 +20844,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "florto",
     "hely": "tronterem",
     "vo": "gwibi_n7_285",
     "text": "Ezek vagyunk mi."
@@ -20942,7 +20942,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "florto",
     "hely": "tronterem",
     "vo": "gwibi_n7_296",
     "text": "Helyes válasz!"
