@@ -3471,6 +3471,15 @@
      ]
     },
     {
+     "id": "gondolkodik",
+     "label": "gondolkodik",
+     "be": "gondolkodik_be",
+     "loops": [
+      "gondolkodik_loop",
+      "gondolkodik_gest"
+     ]
+    },
+    {
      "id": "szemforgat",
      "label": "szemet forgat (egyszer, utána unott)",
      "be": "szemforgat",

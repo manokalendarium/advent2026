@@ -17708,7 +17708,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_012",
     "text": "Akkor… hmm…"
@@ -18066,7 +18066,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_048",
     "text": "Lehetne a neve…"
