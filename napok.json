@@ -17621,7 +17621,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_003",
     "text": "Na és, milyen a nemesi lét?"
@@ -17650,7 +17650,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "biztato",
     "hely": "tronterem",
     "vo": "gwibi_n7_006",
     "text": "Mákteát?"
@@ -17692,7 +17692,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_010",
     "text": "Az ópium."
@@ -17716,7 +17716,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_013",
     "text": "Nightmare, van valami mentes italunk itthon?"
@@ -17866,7 +17866,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_028",
     "text": "Te is mehetsz, nem tartalak fel."
@@ -17960,7 +17960,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "szemforgat",
     "hely": "tronterem",
     "vo": "gwibi_n7_036",
     "text": "Kibaszottul könnyes búcsút veszünk egymástól, ti visszamentek Lisztföldére még ma, én pedig maradok."
@@ -18002,7 +18002,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "duhos",
+    "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_n7_040",
     "text": "Szerinted komolyan van bármi szükségem olyan uralkodók kedves kis tisztelettudó szavaira, akiknek semmi, de SEMMI köze nincs a bejglimhez?"
@@ -18010,7 +18010,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "lenezo",
+    "e": "szemforgat",
     "hely": "tronterem",
     "vo": "gwibi_n7_041",
     "text": "Ah, picsába, mindig annyira fura kimondani, hogy BEJGLI."
@@ -18034,7 +18034,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_044",
     "text": "Csinálhatnánk…"
@@ -18042,7 +18042,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "biztato",
     "hely": "tronterem",
     "vo": "gwibi_n7_045",
     "text": "Készítményeket!"
@@ -18050,7 +18050,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_046",
     "text": "Eladhatnánk spirituális megtisztulásnak a teát, vagy berobbanhatnánk vele a gyógyszeriparba!"
@@ -18074,7 +18074,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "",
     "text": "…"
@@ -18082,7 +18082,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "duhos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_050",
     "text": "Nem tudom, mondj már valami jó fájdalomcsillapító-nevet!"
@@ -18103,7 +18103,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "florto",
+    "e": "biztato",
     "hely": "tronterem",
     "vo": "gwibi_n7_052",
     "text": "Pontosan! Látod?"
@@ -18135,7 +18135,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "biztato",
     "hely": "tronterem",
     "vo": "gwibi_n7_056",
     "text": "Van egy kifejezetten családias hangulata."
@@ -18156,7 +18156,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "szemforgat",
     "hely": "tronterem",
     "vo": "gwibi_n7_058",
     "text": "Ah, na jó. Nézd."
@@ -18164,7 +18164,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "szomoru",
     "hely": "tronterem",
     "vo": "gwibi_n7_059",
     "text": "Sajnálom, hogy ennyire agresszív voltam veletek."
@@ -18172,7 +18172,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "biztato",
     "hely": "tronterem",
     "vo": "gwibi_n7_060",
     "text": "Tegezzük egymást, kérlek. Csak szólíts Gwi-binek."
@@ -18217,7 +18217,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "lenezo",
+    "e": "szomoru",
     "hely": "tronterem",
     "vo": "gwibi_n7_065",
     "text": "Ja."
@@ -18225,7 +18225,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "szemforgat",
     "hely": "tronterem",
     "vo": "gwibi_n7_066",
     "text": "Mindegy."
@@ -18283,7 +18283,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "duhos",
+    "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_n7_072",
     "text": "Viszont mostanában akadt egy kis extra problémánk Diódombbal."
@@ -18294,7 +18294,8 @@
     "e": "unott",
     "hely": "cut/n3_tort_10_a_fal",
     "vo": "gwibi_n7_073",
-    "text": "Bizonyára nagyon jól tudod, hogy Mákvölgy és Diódomb között egy hatalmas fal húzódik."
+    "text": "Bizonyára nagyon jól tudod, hogy Mákvölgy és Diódomb között egy hatalmas fal húzódik.",
+    "move": "in"
    },
    {
     "type": "anim",
@@ -18302,7 +18303,8 @@
     "e": "unott",
     "hely": "cut/n3_tort_10_a_fal",
     "vo": "gwibi_n7_074",
-    "text": "Évtizedek óta áll, érintetlenül, a kutya nem megy a közelébe, nemhogy még átmásszanak rajta."
+    "text": "Évtizedek óta áll, érintetlenül, a kutya nem megy a közelébe, nemhogy még átmásszanak rajta.",
+    "move": "right"
    },
    {
     "type": "anim",
@@ -18310,7 +18312,8 @@
     "e": "lenezo",
     "hely": "cut/n7_csuklyasok",
     "vo": "gwibi_n7_075",
-    "text": "Na, viszont a diódombi patkányok elkezdtek… beszivárogni Mákvölgy területére…"
+    "text": "Na, viszont a diódombi patkányok elkezdtek… beszivárogni Mákvölgy területére…",
+    "move": "in"
    },
    {
     "type": "anim",
@@ -18318,7 +18321,8 @@
     "e": "lenezo",
     "hely": "cut/n7_csuklyasok",
     "vo": "gwibi_n7_076",
-    "text": "Barna csuklyát vesznek fel, hogy rejtve maradjanak, és beolvadjanak közénk. Elvégre nem sokban különbözünk, nekünk fekete a hajunk, nekik aranyszőke."
+    "text": "Barna csuklyát vesznek fel, hogy rejtve maradjanak, és beolvadjanak közénk. Elvégre nem sokban különbözünk, nekünk fekete a hajunk, nekik aranyszőke.",
+    "move": "left"
    },
    {
     "type": "anim",
@@ -18326,7 +18330,8 @@
     "e": "gunyos",
     "hely": "cut/n7_csuklyasok",
     "vo": "gwibi_n7_077",
-    "text": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyinek látszanak majd."
+    "text": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyinek látszanak majd.",
+    "move": "right"
    },
    {
     "bg": "cut/n7_csuklyasok",
@@ -18347,7 +18352,8 @@
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
     "vo": "gwibi_n7_079",
-    "text": "A mák nem kellett nekik."
+    "text": "A mák nem kellett nekik.",
+    "move": "in"
    },
    {
     "type": "anim",
@@ -18355,7 +18361,8 @@
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
     "vo": "gwibi_n7_080",
-    "text": "A tésztánk már annál inkább."
+    "text": "A tésztánk már annál inkább.",
+    "move": "right"
    },
    {
     "type": "anim",
@@ -18363,7 +18370,8 @@
     "e": "unott",
     "hely": "cut/n7_kikoto",
     "vo": "gwibi_n7_081",
-    "text": "Biztos elrepültetek felette, nem tudom, hogy láttátok-e, de Bejglibérc kikötője demilitarizált övezet, gyakorlatilag közös."
+    "text": "Biztos elrepültetek felette, nem tudom, hogy láttátok-e, de Bejglibérc kikötője demilitarizált övezet, gyakorlatilag közös.",
+    "move": "out"
    },
    {
     "type": "anim",
@@ -18416,7 +18424,8 @@
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
     "vo": "gwibi_n7_087",
-    "text": "Ja, de. De azt mondták nekik, hogy most átmeneti váltás van, hazamehetnek. És hogy ezt ÉN üzenem."
+    "text": "Ja, de. De azt mondták nekik, hogy most átmeneti váltás van, hazamehetnek. És hogy ezt ÉN üzenem.",
+    "move": "in"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -18484,7 +18493,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_094",
     "text": "Na és itt jössz TE a képbe."
@@ -18516,7 +18525,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "duhos",
+    "e": "lenezo",
     "hely": "tronterem",
     "vo": "gwibi_n7_098",
     "text": "Én nem bukok el. Soha."
@@ -18561,7 +18570,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "gondolkodik",
     "hely": "tronterem",
     "vo": "gwibi_n7_103",
     "text": "Tanítsd meg őket tésztát gyúrni."
