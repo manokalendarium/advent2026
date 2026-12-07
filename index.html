@@ -2623,6 +2623,9 @@ const intro = (() => {
   function voLoad(id) {
     const a = audioContext();
     if (!a || !id) return Promise.reject();
+    if (voBufs[id]) { const keep = voBufs[id]; delete voBufs[id]; voBufs[id] = keep; }   // most recently used goes last
+    const ids = Object.keys(voBufs);
+    if (ids.length > 14) ids.slice(0, ids.length - 14).forEach(k => delete voBufs[k]);   // a day's voices don't all stay in memory
     if (!voBufs[id]) voBufs[id] = fetch('hang/vo/' + id + '.mp3').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).catch(e => { delete voBufs[id]; throw e; });
     return voBufs[id];
   }
@@ -2923,9 +2926,14 @@ const ANIMSHOT = (() => {
   const emo = (c, id) => (c.erzelmek || []).find(e => e.id === id) || c.erzelmek[0];
   const hub = c => c.kozep || c.erzelmek[0].id;
   // A strip cut into frames; character frames get the place's light (warm tint + coloured rim on the edges facing it).
-  async function strip(src, fw, light) {
+  // The promise is cached at once: a day's many lines ask for the same strips at the same time, and each must not cut
+  // its own copy (day 7's 139 lines made tens of thousands of frames and crashed iPhones, 2026-12-07).
+  function strip(src, fw, light) {
     const key = src + '|' + (light ? light.id : '');
-    if (lit[key]) return lit[key];
+    if (!lit[key]) lit[key] = cutStrip(src, fw, light).catch(e => { delete lit[key]; throw e; });
+    return lit[key];
+  }
+  async function cutStrip(src, fw, light) {
     const im = await loadImg(src), n = Math.max(1, Math.round(im.width / fw)), out = [];
     for (let k = 0; k < n; k++) {
       const c = document.createElement('canvas'); c.width = fw; c.height = im.height;
@@ -2946,7 +2954,8 @@ const ANIMSHOT = (() => {
       }
       out.push(c);
     }
-    return (lit[key] = out);
+    delete imgs[src];   // the frames are cut: the decoded picture isn't kept (another light loads it again)
+    return out;
   }
   async function prepare(c, h) {
     let bg;
@@ -2954,9 +2963,10 @@ const ANIMSHOT = (() => {
     else bg = await strip(h.img, h.w || W, null);
     const P = { place: h, char: c, bg, s: {}, full: new Set(), fx: makeFx(h) };
     const names = new Map();
-    for (const e of c.erzelmek) { [e.be, e.ki].concat(e.loops || []).filter(Boolean).forEach(n => names.set(n, !!e.teljes)); }
+    // over a picture the character is never seen: only its neutral strips, so the frame clock still has something to run on
+    for (const e of (h.kepre ? c.erzelmek.filter(x => x.id === hub(c)) : c.erzelmek)) { [e.be, e.ki].concat(e.loops || []).filter(Boolean).forEach(n => names.set(n, !!e.teljes)); }
     await Promise.all([...names].map(async ([n, full]) => {
-      P.s[n] = await strip(c.dir + n + '.png', full ? W : c.w, full ? null : h);
+      P.s[n] = await strip(c.dir + n + '.png', full ? W : c.w, full || h.kepre ? null : h);
       if (full) P.full.add(n);
     }));
     return P;
@@ -3199,13 +3209,28 @@ const ANIMSHOT = (() => {
   }
   const voDef = id => (assets.vo || []).find(v => v.id === id) || {};
   // Load what a list of steps needs, so the first animated line doesn't wait.
-  function preload(list, kit) {
+  function preload(list, kit, from) {
+    const seen = new Set();   // each character and place once, not once per line
     (list || []).forEach(s => {
       if (!s || s.type !== 'anim') return;
       const c = who(s.who), h = place(s.hely);
-      if (c && h) prepare(c, h).catch(() => {});
-      if (s.vo && kit) kit.voLoad(s.vo).catch(() => {});
+      if (!c || !h) return;
+      const k = c.id + '|' + (h.kepre ? 'kep' : h.id);
+      if (seen.has(k)) return;
+      seen.add(k);
+      prepare(c, h).catch(() => {});
     });
+    ahead(list, from || 0, kit);
+  }
+  // The voices of the next few animated lines (a whole day's worth decoded at once is too much for a phone).
+  const AHEAD = 5;
+  function ahead(list, from, kit) {
+    if (!kit || !list) return;
+    let n = 0;
+    for (let j = Math.max(0, from); j < list.length && n < AHEAD; j++) {
+      const s = list[j];
+      if (s && s.type === 'anim' && s.vo) { kit.voLoad(s.vo).catch(() => {}); n++; }
+    }
   }
   // Play one animated line; done() when the voice (or, without one, a reading pause) is over.
   let lineNo = 0;
@@ -3225,7 +3250,7 @@ const ANIMSHOT = (() => {
     const now = performance.now() / 1000;
     if (!cur || cur.char !== c || cur.place !== h) { G.target = null; G.seq = []; G.last = null; }
     cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'none', voiceOnly: !!st.csakHang || !!h.kepre, name: c.name || '', cues: cues(text, buf, start), shown: -1 });
-    setTarget(emo(c, st.e).id, dur, st.fx === 'punch');
+    setTarget(h.kepre ? hub(c) : emo(c, st.e).id, dur, st.fx === 'punch');
     sub.classList.remove('on');
     const wasHidden = el.hidden;
     el.hidden = false;
@@ -3253,7 +3278,7 @@ const ANIMSHOT = (() => {
     cancelAnimationFrame(raf); raf = 0;
   }
   const active = () => !!el && !el.hidden;
-  return { line, hide, preload, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0) };
+  return { line, hide, preload, ahead, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0) };
 })();
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
 // The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
@@ -3705,6 +3730,7 @@ const vn = (() => {
       box.style.visibility = 'hidden';
       typing = false; fading = true;
       if (st.music) kit.playMusic(st.music);
+      ANIMSHOT.ahead(steps, idx + 1, kit);   // the next voices load while this one plays
       ANIMSHOT.line(root, st, kit, () => { if (steps[i] !== st) return; fading = false; advance(true); });
       return;
     }
@@ -3987,7 +4013,7 @@ const vn = (() => {
     if (list.some(s => [s.left, s.right].some(p => p && /^ringing/.test(p.e || '')))) loadRing();
     if (list.some(s => s && s.type === 'narr')) kit.loadBlip();   // Mr. Barkley's voice, ready before the narration
     if (list.some(s => s && s.type === 'klip')) { loadCrash(); list.forEach(s => { if (s && s.type === 'klip') loadKlipAudio(s.klip || 'no_appeal'); }); }
-    ANIMSHOT.preload(list, kit);   // animated shots: strips lit for their place, voice lines decoded
+    ANIMSHOT.preload(list, kit, from || 0);   // animated shots: strips lit for their place, the first voice lines decoded
     preloadVoices();
     steps = list; onEnd = done || null; i = (from || 0) - 1; narrLine = Infinity;   // starting mid-day: the step before isn't ours to finish
     clearTimeout(cardFade); clearTimeout(cardTimer);
