@@ -186,7 +186,8 @@
     "phonelaugh",
     "phoneworried",
     "hungover",
-    "mutat"
+    "mutat",
+    "sohajt"
    ],
    "voice": "casimir",
    "frame": "casimir"
@@ -765,6 +766,19 @@
    ],
    "voice": "",
    "frame": ""
+  },
+  {
+   "id": "mokus",
+   "name": "???",
+   "label": "Mókus pultos (???)",
+   "emotions": [
+    "neutral",
+    "skeptical",
+    "surprised",
+    "wink"
+   ],
+   "voice": "robert",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -1171,6 +1185,14 @@
   {
    "id": "hatter/makvolgy_kocsma",
    "label": "mákvölgyi fekete-bordó kocsma belülről"
+  },
+  {
+   "id": "hatter/makvolgy_szoba",
+   "label": "mákvölgyi fogadó: szoba franciaággyal"
+  },
+  {
+   "id": "hatter/makvolgy_ablak",
+   "label": "mákvölgyi fogadó: kilátás az ablakból a falura, vérhold és kastély"
   }
  ],
  "music": [
@@ -1985,6 +2007,22 @@
   {
    "id": "cut/n7_kocsma_belul",
    "label": "nap 7 este: a fekete-bordó kocsma belülről"
+  },
+  {
+   "id": "cut/n7_pultos",
+   "label": "nap 7 este: a csíkos mókus pultos csukott szemmel a kocsmában"
+  },
+  {
+   "id": "cut/n7_penz",
+   "label": "nap 7 este: Cinnabelle lecsapja a pénzköteget a pultra"
+  },
+  {
+   "id": "cut/n7_szobaba",
+   "label": "nap 7 este: sértetten vonulnak be a szobába, a mókus tartja az ajtót"
+  },
+  {
+   "id": "cut/n7_ablak",
+   "label": "nap 7 este: kilátás a fogadó ablakából, vérhold és kastély"
   }
  ],
  "vo": [

@@ -21595,6 +21595,893 @@
     "text": "",
     "music": "",
     "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_kocsma_belul",
+    "move": "none",
+    "text": "…ahol nem volt senki.",
+    "music": "",
+    "voice": ""
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_pultos",
+    "move": "in",
+    "text": "Csak a pultos.\nEgy fekete csíkos mókus, elegánsan felöltözve.\nA szeme csukva volt.",
+    "music": "",
+    "voice": ""
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Öhm… jó estét kívánunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sze… szeretnénk megkérdezni, hogy van-e a közelben valamilyen szálláshely, ahol meghúzhatjuk magunkat pár napra."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ki kérdezi?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir herceg vagyok, a Lisztföldén található Kakaóerdő uralkodója."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kedvesem pedig Cinnabelle Swirl, Fahéjváros királynője."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hm…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ilyet már hallottam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Személyit!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Személy… mit?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Személyi igazolványt szeretnék kérni, hogy megbizonyosodhassak róla, hogy tényleg ti vagytok azok."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekünk nincs ilyenünk…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem hallott még rólunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "skeptical"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kombinált csigáról?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kislány, nálunk a csiga maximum lassú, nyálkás és fekete."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megyünk máshova."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Haver, szórakozol?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak arról akartam megbizonyosodni, hogy tényleg uralkodók vagytok-e."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szállásom van még attól."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár személyi nélkül drágább."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Belefér?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bele."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_penz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elég lesz?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "E… elég."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "K… kétszemélyes szobát kérnek?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kétszemélyest."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Franciaággyal."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "mokus",
+     "e": "wink"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meglesz."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_szobaba",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mennyit hagytál ott?"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "10 000 fahéjdollárt."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "MII?!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnapoly pénz, butus!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ingyen volt!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy fabatkát sem ér az a pénz!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Néha tartok magamnál vész esetére."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gondoltam, hogy erre az útra jól fog jönni."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez aztán a rafkó!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Büszke vagyok."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_ablak",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerinted minden rendben lesz?"
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden."
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aggódom Teddyékért."
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerinted van hol aludniuk?"
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megoldják. Teddy a jég hátán is elél."
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A lányok pedig okosak, majd megoldják."
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Remélem."
+   },
+   {
+    "bg": "hatter/makvolgy_ablak",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretlek."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2
    }
   ],
   "pic": {
