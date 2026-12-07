@@ -17583,8 +17583,8 @@
   ]
  },
  "nap07": {
-  "title": "",
-  "text": "",
+  "title": "...",
+  "text": "...",
   "calls": [],
   "incoming": [],
   "steps": [
@@ -20070,7 +20070,7 @@
     },
     "right": {
      "c": "teddy-teli",
-     "e": "shout"
+     "e": "angry"
     },
     "sp": "right",
     "anim": "auto",
@@ -20086,7 +20086,7 @@
     },
     "right": {
      "c": "teddy-teli",
-     "e": "shout"
+     "e": "angry"
     },
     "sp": "right",
     "anim": "auto",
@@ -20102,7 +20102,7 @@
     },
     "right": {
      "c": "teddy-teli",
-     "e": "shout"
+     "e": "angry"
     },
     "sp": "right",
     "anim": "auto",
@@ -20642,8 +20642,8 @@
     "img": "",
     "move": "in",
     "text": "",
-    "music": "",
-    "wait": 1.5
+    "music": "zene_gwibi_altato",
+    "wait": 3
    },
    {
     "type": "anim",
@@ -21587,6 +21587,14 @@
     "music": "",
     "wait": 3.5
    }
+  ],
+  "pic": {
+   "c": "gwibi",
+   "e": "smug"
+  },
+  "button": "És most?",
+  "party": [
+   "cornelia-teli"
   ]
  },
  "utvonal": {
