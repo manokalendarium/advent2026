@@ -185,7 +185,8 @@
     "phone",
     "phonelaugh",
     "phoneworried",
-    "hungover"
+    "hungover",
+    "mutat"
    ],
    "voice": "casimir",
    "frame": "casimir"
@@ -1162,6 +1163,14 @@
   {
    "id": "hatter/makvolgy_kapu",
    "label": "mákvölgy kastély kapuja kívülről (alkonyat)"
+  },
+  {
+   "id": "hatter/makvolgy_pipacsmezo",
+   "label": "mákvölgyi végtelen pipacsmező alkonyatkor"
+  },
+  {
+   "id": "hatter/makvolgy_kocsma",
+   "label": "mákvölgyi fekete-bordó kocsma belülről"
   }
  ],
  "music": [
@@ -1948,6 +1957,34 @@
   {
    "id": "cut/n7_gwibi_olel",
    "label": "nap 7: Gwi-bi megöleli a síró Dórit"
+  },
+  {
+   "id": "cut/n7_csok",
+   "label": "nap 7 este: Cinnabelle megcsókolja Casimirt a pipacsmezőn"
+  },
+  {
+   "id": "cut/n7_csok_arc",
+   "label": "nap 7 este: ugyanott fogják egymás arcát és mosolyognak"
+  },
+  {
+   "id": "cut/n7_falucska",
+   "label": "nap 7 este: fekete házas falucska a pipacsmező közepén"
+  },
+  {
+   "id": "cut/n7_falu_kozepe",
+   "label": "nap 7 este: Casimir és Cinnabelle a néptelen falu közepén, lentről"
+  },
+  {
+   "id": "cut/n7_kocsma_kint",
+   "label": "nap 7 este: a fekete kocsma kívülről, éjjel"
+  },
+  {
+   "id": "cut/n7_ajto_kukucs",
+   "label": "nap 7 este: bekukucskálnak a kocsma ajtaján, belülről nézve"
+  },
+  {
+   "id": "cut/n7_kocsma_belul",
+   "label": "nap 7 este: a fekete-bordó kocsma belülről"
   }
  ],
  "vo": [
@@ -2359,6 +2396,958 @@
    "dur": 4.42,
    "who": "Gwi-bi",
    "start": 0.17
+  },
+  {
+   "id": "gwibi_n7_000",
+   "label": "Szóóóval. Te lennél Tésztafalu királynője?",
+   "dur": 5.15,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_002",
+   "label": "Jaj, tényleg. El is felejtettem, hogy átneveztétek.",
+   "dur": 4.99,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_003",
+   "label": "Na és, milyen a nemesi lét?",
+   "dur": 3.16,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_005",
+   "label": "Ó, majdnem megfeledkeztem róla.",
+   "dur": 3.24,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_006",
+   "label": "Mákteát?",
+   "dur": 1.49,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_009",
+   "label": "Ó, igen.",
+   "dur": 1.88,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_010",
+   "label": "Az ópium.",
+   "dur": 1.49,
+   "who": "Gwi-bi",
+   "start": 0.28
+  },
+  {
+   "id": "gwibi_n7_011",
+   "label": "Ez csak itt szokás.",
+   "dur": 1.8,
+   "who": "Gwi-bi",
+   "start": 0.06
+  },
+  {
+   "id": "gwibi_n7_012",
+   "label": "Akkor… hmm…",
+   "dur": 2.95,
+   "who": "Gwi-bi",
+   "start": 1.34
+  },
+  {
+   "id": "gwibi_n7_013",
+   "label": "Nightmare, van valami mentes italunk itthon?",
+   "dur": 3.5,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "nightmare_n7_014",
+   "label": "Fekete kávét tudok hozni egy kis máktejjel. Teljes mértékben ópiummentes, és nagyon finom.",
+   "dur": 7.71,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_015",
+   "label": "Megkóstolja?",
+   "dur": 1.65,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_018",
+   "label": "Máris hozom.",
+   "dur": 1.8,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_020",
+   "label": "Jaj már, mit szomorkodsz?",
+   "dur": 2.81,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_021",
+   "label": "Ennyire bánt, hogy nem lesz mákos-diós bejgli?",
+   "dur": 5.19,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n7_025",
+   "label": "Ja, értük ne aggódj.",
+   "dur": 2.35,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_026",
+   "label": "Csak a kastélyomba nem jöhetnek be.",
+   "dur": 2.38,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_027",
+   "label": "Felőlem addig vándorolnak Mákvölgyben, ameddig akarnak.",
+   "dur": 4.0,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_028",
+   "label": "Te is mehetsz, nem tartalak fel.",
+   "dur": 2.51,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_035",
+   "label": "Nem lesz semmi, ha elmész.",
+   "dur": 2.14,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_036",
+   "label": "Kibaszottul könnyes búcsút veszünk egymástól, ti visszamentek Lisztföldére még ma, én pedig maradok.",
+   "dur": 7.34,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n7_037",
+   "label": "Ennyire egyszerű.",
+   "dur": 1.49,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_040",
+   "label": "Szerinted komolyan van bármi szükségem olyan uralkodók kedves kis tisztelettudó szavaira, akiknek semmi, de SEMMI köze nincs a bejglimhez?",
+   "dur": 8.31,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_041",
+   "label": "Ah, picsába, mindig annyira fura kimondani, hogy BEJGLI.",
+   "dur": 4.41,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n7_042",
+   "label": "Bejgli így, bejgli úgy, karácsony itt, karácsony most.",
+   "dur": 5.69,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n7_043",
+   "label": "Tudod te, mennyi mindenre fel lehet használni a mákot?",
+   "dur": 3.53,
+   "who": "Gwi-bi",
+   "start": 0.08
+  },
+  {
+   "id": "gwibi_n7_044",
+   "label": "Csinálhatnánk…",
+   "dur": 1.67,
+   "who": "Gwi-bi",
+   "start": 0.52
+  },
+  {
+   "id": "gwibi_n7_045",
+   "label": "Készítményeket!",
+   "dur": 1.62,
+   "who": "Gwi-bi",
+   "start": 0.34
+  },
+  {
+   "id": "gwibi_n7_046",
+   "label": "Eladhatnánk spirituális megtisztulásnak a teát, vagy berobbanhatnánk vele a gyógyszeriparba!",
+   "dur": 5.77,
+   "who": "Gwi-bi",
+   "start": 0.72
+  },
+  {
+   "id": "gwibi_n7_047",
+   "label": "Tudod, hogy mennyi kibaszott pénz van a gyógyszeriparban, Dóri?",
+   "dur": 3.87,
+   "who": "Gwi-bi",
+   "start": 0.06
+  },
+  {
+   "id": "gwibi_n7_048",
+   "label": "Lehetne a neve…",
+   "dur": 2.06,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n7_050",
+   "label": "Nem tudom, mondj már valami jó fájdalomcsillapító-nevet!",
+   "dur": 4.7,
+   "who": "Gwi-bi",
+   "start": 0.57
+  },
+  {
+   "id": "gwibi_n7_052",
+   "label": "Pontosan! Látod?",
+   "dur": 2.48,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_053",
+   "label": "De nem, nekünk a kurva bejglit kell sütnünk minden karácsonyra.",
+   "dur": 5.15,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_054",
+   "label": "Ah, na mindegy.",
+   "dur": 1.83,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n7_055",
+   "label": "Amúgy ezt is élvezem.",
+   "dur": 2.38,
+   "who": "Gwi-bi",
+   "start": 0.05
+  },
+  {
+   "id": "gwibi_n7_056",
+   "label": "Van egy kifejezetten családias hangulata.",
+   "dur": 3.42,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n7_058",
+   "label": "Ah, na jó. Nézd.",
+   "dur": 2.87,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_059",
+   "label": "Sajnálom, hogy ennyire agresszív voltam veletek.",
+   "dur": 3.42,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n7_060",
+   "label": "Tegezzük egymást, kérlek. Csak szólíts Gwi-binek.",
+   "dur": 3.58,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_061",
+   "label": "Majd ha közelebb kerülünk, akkor akár szólíthatsz Poppynak is!",
+   "dur": 4.52,
+   "who": "Gwi-bi",
+   "start": 0.02
+  },
+  {
+   "id": "gwibi_n7_062",
+   "label": "Anno így hívott anyám is. A kis Poppy.",
+   "dur": 4.15,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n7_063",
+   "label": "Sajnos már meghalt.",
+   "dur": 1.93,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n7_065",
+   "label": "Ja.",
+   "dur": 0.89,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n7_066",
+   "label": "Mindegy.",
+   "dur": 1.1,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n7_069",
+   "label": "Tudod, a ti tésztátok nélkül nem lenne bejgli.",
+   "dur": 3.81,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_070",
+   "label": "Tészta nélkül a máktölteléket rákenhetem a hajamra, szart se ér.",
+   "dur": 4.7,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_071",
+   "label": "Kell hozzá a tészta.",
+   "dur": 1.96,
+   "who": "Gwi-bi",
+   "start": 0.08
+  },
+  {
+   "id": "gwibi_n7_072",
+   "label": "Viszont mostanában akadt egy kis extra problémánk Diódombbal.",
+   "dur": 4.96,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n7_073",
+   "label": "Bizonyára nagyon jól tudod, hogy Mákvölgy és Diódomb között egy hatalmas fal húzódik.",
+   "dur": 6.56,
+   "who": "Gwi-bi",
+   "start": 0.05
+  },
+  {
+   "id": "gwibi_n7_074",
+   "label": "Évtizedek óta áll, érintetlenül, a kutya nem megy a közelébe, nemhogy még átmásszanak rajta.",
+   "dur": 6.82,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n7_075",
+   "label": "Na, viszont a diódombi patkányok elkezdtek… beszivárogni Mákvölgy területére…",
+   "dur": 7.05,
+   "who": "Gwi-bi",
+   "start": 0.9
+  },
+  {
+   "id": "gwibi_n7_076",
+   "label": "Barna csuklyát vesznek fel, hogy rejtve maradjanak, és beolvadjanak közénk. Elvégre nem sokban különbözünk, nekünk fekete a hajunk, nekik aranyszőke.",
+   "dur": 11.52,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_077",
+   "label": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyinek látszanak majd.",
+   "dur": 5.75,
+   "who": "Gwi-bi",
+   "start": 0.12
+  },
+  {
+   "id": "gwibi_n7_079",
+   "label": "A mák nem kellett nekik.",
+   "dur": 2.46,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_080",
+   "label": "A tésztánk már annál inkább.",
+   "dur": 2.85,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n7_081",
+   "label": "Biztos elrepültetek felette, nem tudom, hogy láttátok-e, de Bejglibérc kikötője demilitarizált övezet, gyakorlatilag közös.",
+   "dur": 9.01,
+   "who": "Gwi-bi",
+   "start": 0.05
+  },
+  {
+   "id": "gwibi_n7_082",
+   "label": "Az elosztás itt történik, a mákvölgyi tészta jön erre, a diódombi megy arra. Pofon egyszerű.",
+   "dur": 6.74,
+   "who": "Gwi-bi",
+   "start": 0.09
+  },
+  {
+   "id": "gwibi_n7_083",
+   "label": "És bazd meg, nem hiszed el, de…",
+   "dur": 2.93,
+   "who": "Gwi-bi",
+   "start": 0.32
+  },
+  {
+   "id": "gwibi_n7_084",
+   "label": "A diódombi rohadékok majdnem egy hónapig minden reggel beálltak a mákvölgyi kikötőbe, és átirányították a mi adagunkat magukhoz.",
+   "dur": 8.83,
+   "who": "Gwi-bi",
+   "start": 0.0
+  },
+  {
+   "id": "gwibi_n7_085",
+   "label": "Csak egy keveset engedtek át hozzánk.",
+   "dur": 2.51,
+   "who": "Gwi-bi",
+   "start": 0.06
+  },
+  {
+   "id": "gwibi_n7_087",
+   "label": "Ja, de. De azt mondták nekik, hogy most átmeneti váltás van, hazamehetnek. És hogy ezt ÉN üzenem.",
+   "dur": 7.97,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_089",
+   "label": "Nem.",
+   "dur": 0.91,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_090",
+   "label": "Száműztem őket.",
+   "dur": 2.04,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n7_093",
+   "label": "Nem. Egyelőre nem.",
+   "dur": 2.93,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_094",
+   "label": "Na és itt jössz TE a képbe.",
+   "dur": 2.93,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_095",
+   "label": "Tudod, hallottam már rólad és a mesteredről, és be kell valljam, le vagyok nyűgözve, kurva finom a tészta, amit kikevertek.",
+   "dur": 9.43,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n7_096",
+   "label": "Viszont nekünk nem felel meg az import.",
+   "dur": 3.08,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_097",
+   "label": "Nem kockáztathatjuk meg, hogy ezek a mocskok ismét kitaláljanak valamit, amibe belebuknánk.",
+   "dur": 5.56,
+   "who": "Gwi-bi",
+   "start": 0.02
+  },
+  {
+   "id": "gwibi_n7_098",
+   "label": "Én nem bukok el. Soha.",
+   "dur": 2.43,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n7_100",
+   "label": "Egy ajánlatom van számodra.",
+   "dur": 2.35,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_101",
+   "label": "Maradj itt velem.",
+   "dur": 1.72,
+   "who": "Gwi-bi",
+   "start": 0.0
+  },
+  {
+   "id": "gwibi_n7_102",
+   "label": "Van egy pár nagyszerű szakácsom.",
+   "dur": 2.53,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_103",
+   "label": "Tanítsd meg őket tésztát gyúrni.",
+   "dur": 2.46,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_107",
+   "label": "(öklendezik)",
+   "dur": 0.72,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_109",
+   "label": "Nincs.",
+   "dur": 1.25,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_110",
+   "label": "De elintézem, hogy neked és a drága csapatodnak többet ne legyen SEMMILYEN gondja.",
+   "dur": 6.03,
+   "who": "Gwi-bi",
+   "start": 0.01
+  },
+  {
+   "id": "gwibi_n7_111",
+   "label": "Plusz kaptok 10% részesedést minden bejgli után.",
+   "dur": 4.36,
+   "who": "Gwi-bi",
+   "start": 0.03
+  },
+  {
+   "id": "gwibi_n7_112",
+   "label": "Na, mit szólsz?",
+   "dur": 1.83,
+   "who": "Gwi-bi",
+   "start": 0.05
+  },
+  {
+   "id": "gwibi_n7_113",
+   "label": "Áll az alku?",
+   "dur": 1.54,
+   "who": "Gwi-bi",
+   "start": 0.06
+  },
+  {
+   "id": "gwibi_n7_117",
+   "label": "Természetesen elmehetsz, bármikor.",
+   "dur": 2.98,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_118",
+   "label": "Nem akarlak fogva tartani.",
+   "dur": 2.17,
+   "who": "Gwi-bi",
+   "start": 0.0
+  },
+  {
+   "id": "gwibi_n7_119",
+   "label": "Viszont akkor számolj azzal, hogy máshogy fogjuk megoldani a dolgokat.",
+   "dur": 4.7,
+   "who": "Gwi-bi",
+   "start": 0.05
+  },
+  {
+   "id": "gwibi_n7_120",
+   "label": "És az is lehet, hogy ezt ti is meg fogjátok érezni.",
+   "dur": 3.79,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_122",
+   "label": "Csak egy ajánlat.",
+   "dur": 1.52,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_123",
+   "label": "Élhetsz vele, de el is mehetsz.",
+   "dur": 2.61,
+   "who": "Gwi-bi",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_124",
+   "label": "Te döntesz, tésztakirálynő!",
+   "dur": 2.61,
+   "who": "Gwi-bi",
+   "start": 0.03
+  },
+  {
+   "id": "gwibi_n7_128",
+   "label": "Hmm, mennyi idő betanítani pár szakácsot?",
+   "dur": 4.13,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_130",
+   "label": "Legyen két hét. Nem ostobák a szakácsok. Higgy nekem.",
+   "dur": 4.6,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_133",
+   "label": "Ez azt jelenti, hogy kezet ráztunk?",
+   "dur": 3.08,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_136",
+   "label": "Elkészült a kávé, királynő. Parancsoljon.",
+   "dur": 3.79,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_142",
+   "label": "A máktej dobja fel.",
+   "dur": 2.19,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_142b",
+   "label": "Nagyon sokan süteményhez is hozzá szokták adni.",
+   "dur": 3.97,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_143",
+   "label": "Mellesleg tele van ásványi anyagokkal. Mi nagyon szeretjük.",
+   "dur": 4.99,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_144",
+   "label": "Örülünk, hogy ízlik.",
+   "dur": 1.7,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_145",
+   "label": "Nightmare, kérlek, kísérd le Dórit a többiekhez.",
+   "dur": 4.05,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n7_146",
+   "label": "Tíz percet kap, hogy beszéljen velük.",
+   "dur": 2.35,
+   "who": "Gwi-bi",
+   "start": 0.01
+  },
+  {
+   "id": "nightmare_n7_148",
+   "label": "Ne vedd a szívedre. Bármennyire is annak tűnik, nem vagyunk kegyetlenek.",
+   "dur": 5.96,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_151",
+   "label": "Tudom, megértem.",
+   "dur": 2.04,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_152",
+   "label": "Nem lesz semmi baj. Nem vagy veszélyben.",
+   "dur": 3.47,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_153",
+   "label": "Megígérem.",
+   "dur": 1.57,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_161",
+   "label": "A külső csak egy csomagolása a személynek és a léleknek.",
+   "dur": 4.41,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_162",
+   "label": "Nem tükrözi minden esetben a belsőt.",
+   "dur": 2.85,
+   "who": "Nightmare",
+   "start": 0.09
+  },
+  {
+   "id": "nightmare_n7_163",
+   "label": "De be kell valljam, nem mindig tudom megtartani a higgadtságom.",
+   "dur": 4.36,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_164",
+   "label": "Viszont akik velünk vannak, azoknak nem fogok ártani.",
+   "dur": 4.21,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_165",
+   "label": "Téged sem foglak bántani.",
+   "dur": 2.01,
+   "who": "Nightmare",
+   "start": 0.16
+  },
+  {
+   "id": "nightmare_n7_166",
+   "label": "És bármikor szólhatsz, ha szükséged van valamire.",
+   "dur": 3.47,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_193",
+   "label": "Attól tartok, hogy Önöket nem engedhetjük be a kastélyba.",
+   "dur": 4.05,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_194",
+   "label": "Nagyon sajnáljuk.",
+   "dur": 1.88,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_197",
+   "label": "Dóri Dough királynő nincs fogva tartva.",
+   "dur": 3.4,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_198",
+   "label": "Lehetőséget kapott, hogy maradjon, vagy menjen.",
+   "dur": 4.6,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_199",
+   "label": "A királynő az előbbit választotta.",
+   "dur": 2.93,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_210",
+   "label": "Királynő, attól tartok, hogy lejárt az idő.",
+   "dur": 3.71,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_211",
+   "label": "Ideje mennünk.",
+   "dur": 1.65,
+   "who": "Nightmare",
+   "start": 0.04
+  },
+  {
+   "id": "gwibi_n7_266",
+   "label": "Nos, sikerült megbeszélni mindent?",
+   "dur": 3.16,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_270",
+   "label": "Rendben. Nightmare, minden rendben ment?",
+   "dur": 3.63,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_271",
+   "label": "A kócos megtámadott.",
+   "dur": 2.04,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_272",
+   "label": "De megoldottam.",
+   "dur": 1.65,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_273",
+   "label": "Királynő, mondja, ő mindig ilyen?",
+   "dur": 3.47,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_279",
+   "label": "…",
+   "dur": 1.31,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_281",
+   "label": "Hé…",
+   "dur": 0.91,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_282",
+   "label": "Ne aggódj, nem lesz gond.",
+   "dur": 2.51,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n7_283",
+   "label": "Nem fogunk bántani.",
+   "dur": 1.65,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_284",
+   "label": "Tudom, tudom, kicsit ijesztőek vagyunk, meg kicsit bunkók is tudunk lenni.",
+   "dur": 6.09,
+   "who": "Gwi-bi",
+   "start": 0.25
+  },
+  {
+   "id": "gwibi_n7_285",
+   "label": "Ezek vagyunk mi.",
+   "dur": 1.44,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n7_286",
+   "label": "Rád attól még szükségünk van.",
+   "dur": 2.22,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n7_287",
+   "label": "Oké?",
+   "dur": 0.89,
+   "who": "Gwi-bi",
+   "start": 0.06
+  },
+  {
+   "id": "gwibi_n7_288",
+   "label": "Nem lesz gond.",
+   "dur": 1.33,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n7_291",
+   "label": "Haha! Én?! Haha!",
+   "dur": 2.95,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_292",
+   "label": "Nightmare, szoktam én hazudni?",
+   "dur": 2.87,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "nightmare_n7_293",
+   "label": "Csak ha nagyon muszáj.",
+   "dur": 2.04,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_294",
+   "label": "Ez nem igaz!",
+   "dur": 1.8,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n7_295",
+   "label": "De most nem muszáj.",
+   "dur": 2.35,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_296",
+   "label": "Helyes válasz!",
+   "dur": 1.8,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_297",
+   "label": "És még valami...",
+   "dur": 1.78,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n7_298",
+   "label": "Mondd, szeretsz feketébe öltözni?",
+   "dur": 3.4,
+   "who": "Gwi-bi",
+   "start": 0
   }
  ],
  "klipek": [

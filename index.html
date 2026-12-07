@@ -860,7 +860,7 @@ body.intromode #snow { display: none; }
         <div class="ed-row"><label for="edAlWho">Ki beszél?</label><select id="edAlWho"></select></div>
         <div class="ed-row"><label for="edAlEmo">Érzelem</label><select id="edAlEmo"></select></div>
         <div class="ed-row"><label for="edAlPlace">Helyszín</label><select id="edAlPlace"></select></div>
-        <div class="ed-row"><label for="edAlMove">Kamera</label><select id="edAlMove"><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option><option value="none">álló kamera</option></select></div>
+        <div class="ed-row"><label for="edAlMove">Kamera</label><select id="edAlMove"><option value="none">álló kamera</option><option value="in">lassú ráközelítés</option><option value="out">lassú távolodás</option><option value="left">úszás balra</option><option value="right">úszás jobbra</option></select></div>
         <div class="ed-row"><label for="edAlVo">Hang</label><select id="edAlVo"></select><button type="button" class="ed-mini" id="edAlVoPlay" aria-label="Hang meghallgatása">▶</button></div>
         <button type="button" class="ed-btn ghost" id="edAlUp">⇪ Új hangfájl feltöltése (vagy húzd ide az mp3-at)</button>
         <div class="ed-upmsg" id="edAlUpMsg"></div>
@@ -1801,7 +1801,7 @@ function openSheet(d) {
   if (!secret && wk && wk.day === d) {
     const ok = Date.now() >= wk.arrive;
     go.disabled = !ok;
-    go.textContent = ok ? 'Folytatás: ' + wk.name : 'Úton vannak · érkezés ' + hhmmOf(wk.arrive);
+    go.textContent = wk.ido ? 'Folytatás: ' + wk.name : ok ? 'Folytatás: ' + wk.name : 'Úton vannak · érkezés ' + hhmmOf(wk.arrive);
   }
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
@@ -2130,6 +2130,29 @@ function startWalk(st, idx, steps, onEnd) {
   }, 1400 + wait);
   return true;
 }
+// An evening pause: a day step {type:'folytatas', at:'HH:MM'} (user's request 2026-12-07). On the day itself, before that
+// time, the story stops here and the map waits with a "Folytatás: 20:00" button where a walk's stop button would be;
+// from that time the button (or the day's card) plays on. Replays on later days, after the time, or in the editor: no pause.
+// It rides on the walk state (viewer.walk with ido: true), the party just stays where it is.
+function startPause(st, idx, steps) {
+  const d = storyDay;
+  if (!d || d !== today || REAL_DAY !== d || !document.getElementById('ed').hidden || !partyEls.length) return false;
+  const [h, m] = String(st.at || '').split(':').map(Number);
+  if (!isFinite(h)) return false;
+  const a = new Date(); a.setHours(h, m || 0, 0, 0);
+  if (Date.now() >= a.getTime()) return false;
+  let t = 0;
+  for (let j = idx - 1; j >= 0; j--) if (steps[j] && steps[j].type === 'walk') { t = stopT(d, steps[j].to); break; }
+  if (viewer.at && viewer.at.day === d) t = viewer.at.t;
+  try { intro.leaveForWalk(); } catch (e) {}
+  viewer.walk = { day: d, idx, stop: '', name: String(st.at), fromT: t, toT: t, start: Date.now(), arrive: a.getTime(), bubbles: [], ido: true };
+  saveViewer();
+  mapFadeIn();
+  placeAvatar();
+  walkTick();
+  setTimeout(scrollToParty, 300);
+  return true;
+}
 function showWalk(d, idx, steps, fromT, toT, bubbles, onEnd) {
   const ed = document.getElementById('ed');
   const fromEditor = !ed.hidden;
@@ -2198,7 +2221,7 @@ function walkTick() {
   }
   const now = Date.now(), arrived = now >= w.arrive;
   // Resting at a stop on the way (a stop with a stay): standing still, and the chip says where and until when.
-  const at = Array.isArray(w.plan) && w.plan.length > 1 ? planAt(w.plan, now) : { t: walkT(w, now), moving: true };
+  const at = Array.isArray(w.plan) && w.plan.length > 1 ? planAt(w.plan, now) : { t: walkT(w, now), moving: !w.ido };
   let rest = null;
   if (!arrived && !at.moving && now > w.start && Array.isArray(w.plan)) {
     const s = stopsOf(w.day).find(x => Math.abs(stopTOf(w.day, x) - at.t) < 1e-3);
@@ -2218,11 +2241,12 @@ function walkTick() {
     stopFlag.textContent = '⚑ ' + w.name + (arrived ? '' : ' · ' + hhmmOf(w.arrive));
     stopFlag.style.left = p.x + 'px';
     stopFlag.style.top = (p.y - (w.toT >= 0.999 ? 30 : 12)) + 'px';
-    stopFlag.hidden = arrived;
+    stopFlag.hidden = arrived || !!w.ido;
   } else stopFlag.hidden = true;
   chip.hidden = false;
   chip.classList.toggle('ready', arrived);
-  chip.textContent = arrived ? 'Megérkeztek: ' + w.name + ' · Folytatás ▶'
+  chip.textContent = w.ido ? 'Folytatás: ' + w.name + (arrived ? ' ▶' : '')
+    : arrived ? 'Megérkeztek: ' + w.name + ' · Folytatás ▶'
     : rest ? 'Pihennek: ' + rest.name + ' · továbbindulás ' + hhmmOf(rest.until)
     : 'Úton: ' + w.name + ' felé · érkezés ' + hhmmOf(w.arrive);
   const mapInView = document.visibilityState === 'visible' && document.getElementById('vn').hidden && document.getElementById('ed').hidden && !sheet.classList.contains('open');
@@ -2860,7 +2884,7 @@ const intro = (() => {
 
 // ---------- Assets (portraits, backgrounds, music) listed in eszkozok.json ----------
 const ASSETS = fetch('eszkozok.json').then(r => r.json()).catch(() => ({ chars: [], backgrounds: [], music: [], voices: [] }));
-const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel', breathless: 'kifulladt', coffee: 'kávézik', popcorn: 'popcornt eszik (döbbent)', phoneshock: 'telefon: döbbent', phonesleepy: 'telefon: álmos, másnapos', yawn: 'ásít', hungover: 'másnapos', felnez: 'szomorúan felnéz', csesze: 'nézi a csészét', sohajt: 'sóhajt', sirdogal: 'sírdogál', uvolt: 'üvöltve sír' };
+const EMO_HU = { neutral: 'alap', pleased: 'elégedett', laughing: 'nevet', moved: 'meghatódott', determined: 'eltökélt', smug: 'önelégült', thinking: 'gondolkodik', surprised: 'meglepett', confused: 'értetlen', sheepish: 'zavart', worried: 'aggódik', sad: 'szomorú', offended: 'sértett', angry: 'dühös', deadpan: 'unott', shocked: 'sokkolt', phone: 'telefonál', speaker: 'kihangosít', ringing: 'csörög', diszes: 'díszes', gombos: 'gombos', ringing2: 'csörög (gombos)', phonewait: 'telefon: vár', phonebored: 'telefon: nem veszik fel', breathless: 'kifulladt', coffee: 'kávézik', popcorn: 'popcornt eszik (döbbent)', phoneshock: 'telefon: döbbent', phonesleepy: 'telefon: álmos, másnapos', yawn: 'ásít', hungover: 'másnapos', felnez: 'szomorúan felnéz', csesze: 'nézi a csészét', sohajt: 'sóhajt', sirdogal: 'sírdogál', uvolt: 'üvöltve sír', mutat: 'a távolba mutat' };
 let CHARS = {};
 let KLIPEK = [];   // eszkozok.json klipek: {id, label, crash}; crash:false = no crash and shake before it (the day 4 nightmare)
 ASSETS.then(a => { CHARS = Object.fromEntries(a.chars.map(c => [c.id, c])); KLIPEK = a.klipek || []; });
@@ -3150,8 +3174,8 @@ const ANIMSHOT = (() => {
     // camera: a slow push toward the face over the line; 'punch' snaps in hard (an outburst; a close-up only jolts)
     const e = Math.min(1, (t - cur.t0) / Math.max(2, cur.dur + 1));
     const [fx, fy] = full ? [W / 2, H * .42] : (c.arc || [128, 56]);
-    // the line's camera move, as for narration pictures: in (default), out, left, right, none
-    const mv = cur.move || 'in', pan = mv === 'left' || mv === 'right';
+    // the line's camera move, as for narration pictures: none (default: a still camera, user 2026-12-07), in, out, left, right
+    const mv = cur.move || 'none', pan = mv === 'left' || mv === 'right';
     let z = mv === 'out' ? 1.07 - .07 * e : mv === 'none' ? 1 : pan ? 1.08 : 1 + .06 * e;
     let tx = mv === 'left' ? .035 - .07 * e : mv === 'right' ? -.035 + .07 * e : 0;
     if (cur.punch) { const p = Math.min(1, (t - cur.t0) / .18); z = full ? 1.12 - .1 * (1 - Math.pow(1 - p, 3)) + .04 * e : 1 + .55 * (1 - Math.pow(1 - p, 3)) + .03 * e; tx = 0; }
@@ -3200,7 +3224,7 @@ const ANIMSHOT = (() => {
     const dur = buf ? Math.max(.3, buf.duration - start) : Math.max(2, text.length / 14);
     const now = performance.now() / 1000;
     if (!cur || cur.char !== c || cur.place !== h) { G.target = null; G.seq = []; G.last = null; }
-    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'in', voiceOnly: !!st.csakHang || !!h.kepre, name: c.name || '', cues: cues(text, buf, start), shown: -1 });
+    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'none', voiceOnly: !!st.csakHang || !!h.kepre, name: c.name || '', cues: cues(text, buf, start), shown: -1 });
     setTarget(emo(c, st.e).id, dur, st.fx === 'punch');
     sub.classList.remove('on');
     const wasHidden = el.hidden;
@@ -3689,6 +3713,12 @@ const vn = (() => {
     if (st.type === 'klip') { setRing(false); playKlip(st); return; }
     if (st.type === 'card') { setRing(false); if (st.music) kit.playMusic(st.music); showCard(st); return; }
     // A walk: on today's first watch the story pauses and the party walks on the map; elsewhere a short card.
+    if (st.type === 'folytatas') {
+      setRing(false);
+      if (!callMode && startPause(st, idx, steps)) { leave(); return; }
+      advance(true);   // replay, editor, or the time has come: the story just goes on
+      return;
+    }
     if (st.type === 'walk') {
       setRing(false);
       const cb = onEnd;
@@ -3803,7 +3833,7 @@ const vn = (() => {
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
     if (auto !== true && fading) return;
-    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk' || steps[i].type === 'klip' || steps[i].type === 'anim')) return;
+    if (auto !== true && i >= 0 && steps[i] && (steps[i].type === 'card' || steps[i].type === 'walk' || steps[i].type === 'folytatas' || steps[i].type === 'klip' || steps[i].type === 'anim')) return;
     if (typing) {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
@@ -3989,7 +4019,7 @@ const vn = (() => {
     if (cs && !cs.answered) { endCall(false); return; }
     // Skipping the talk doesn't skip the journey: it jumps to the next walk step, if the story has one.
     if (!callMode && document.getElementById('ed').hidden) {
-      const j = steps.findIndex((s, k) => k > i && s && s.type === 'walk');
+      const j = steps.findIndex((s, k) => k > i && s && (s.type === 'walk' || s.type === 'folytatas'));
       if (j >= 0) { clearTimeout(cardTimer); clearTimeout(cardFade); typing = false; fading = false; i = j - 1; advance(true); return; }
     }
     finish();
@@ -4203,6 +4233,7 @@ const editor = (() => {
   function speakerLabel(st) {
     if (st.type === 'card') return 'Címkártya';
     if (st.type === 'walk') return 'Séta a térképen';
+    if (st.type === 'folytatas') return 'Esti folytatás';
     if (st.type === 'klip') return isAnim(klipDef(st.klip)) ? 'Animáció' : 'Zeneklip';
     if (st.type === 'narr') return 'Narráció · ' + voiceName(st.voice || 'barkley');
     if (st.type === 'anim') { const c = ANIMSHOT.who(st.who), e = c && c.erzelmek.find(x => x.id === st.e); return (c ? c.name : st.who) + ' · ' + (e ? e.label : st.e) + ' · animált'; }
@@ -4241,6 +4272,14 @@ const editor = (() => {
   }
 
   function persist() { dayStore.save(day, clone(data)); }
+  function editPause(idx) {
+    const st = S()[idx];
+    const v = window.prompt('Hánykor folytatódjon a nap? (óó:pp)', st.at || '20:00');
+    if (v == null) return;
+    if (!/^\d{1,2}:\d{2}$/.test(v.trim())) { window.alert('Időpontot írj, például 20:00'); return; }
+    st.at = v.trim().padStart(5, '0');
+    persist(); render();
+  }
   // "Kik vannak a térképen?": tick who stands on the map from this day on (until a later day sets its own list).
   const PARTY_SKIP = ['barkley-telefon', 'mobil', 'guards'];
   function renderParty() {
@@ -4306,6 +4345,7 @@ const editor = (() => {
       if (st.bg && !st.type) th.style.backgroundImage = 'url("' + st.bg + '.png")';
       if (st.type === 'card') { th.style.background = '#000'; th.innerHTML = '<span class="cardmark">Cím</span>'; }
       if (st.type === 'walk') { th.style.background = '#2f7d4f'; th.innerHTML = '<span class="walkmark">Séta</span>'; }
+      if (st.type === 'folytatas') { th.style.background = '#1f2a4a'; th.innerHTML = '<span class="walkmark">' + (st.at || '?') + '</span>'; }
       if (st.type === 'klip') { const an = isAnim(klipDef(st.klip)); th.style.background = an ? '#1d1830' : '#5a0f1e'; th.innerHTML = '<span class="cardmark">' + (an ? 'Anim.' : 'Klip') + '</span>'; }
       if (st.type === 'narr') { th.style.background = st.img ? '#000 center / cover url("' + st.img + '.png")' : '#000'; th.innerHTML = '<span class="narrmark">Narráció</span>'; }
       if (st.type === 'anim') { const h = ANIMSHOT.place(st.hely); th.style.background = h && !h.fekete ? '#000 center / cover url("' + (h.kep || h.img) + '")' : '#000'; th.innerHTML = '<span class="narrmark">Szinkron</span>'; }
@@ -4314,6 +4354,7 @@ const editor = (() => {
       const mid = document.createElement('div');
       const who = document.createElement('div'); who.className = 'who'; who.textContent = (idx + 1) + '. ' + speakerLabel(st);
       const txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = st.type === 'card' ? (st.sub == null ? 'Lisztföldi advent' : st.sub) + ' · ' + st.text
+        : st.type === 'folytatas' ? 'Folytatás: ' + (st.at || '?') + ' · addig a térkép vár (aznap), kattints az időpont állításához'
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
         : st.type === 'klip' ? klipLabel(st.klip) + (st.music ? ' · zene: ' + (st.music === 'csend' ? 'csend' : musicLabel(st.music)) : '') + ' · kattints a beállításhoz' + (((assets.klipek || []).find(k => k.id === st.klip) || {}).crash === false ? ' · elsötétül, indul' : ' · csattanás, elsötétül, indul a klip')
         : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '')
@@ -4327,7 +4368,7 @@ const editor = (() => {
         ops.appendChild(b);
       });
       card.append(th, mid, ops);
-      card.addEventListener('click', () => st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : st.type === 'klip' ? editKlip(idx) : st.type === 'anim' ? editAnimLine(idx) : editStep(idx));
+      card.addEventListener('click', () => st.type === 'folytatas' ? editPause(idx) : st.type === 'card' ? editCard(idx) : st.type === 'walk' ? editWalk(idx) : st.type === 'narr' ? editNarr(idx) : st.type === 'klip' ? editKlip(idx) : st.type === 'anim' ? editAnimLine(idx) : editStep(idx));
       list.appendChild(card);
     });
   }
@@ -4612,7 +4653,7 @@ const editor = (() => {
     $('edAlPunch').checked = st.fx === 'punch';
     $('edAlNoChar').checked = !!st.csakHang;
     $('edAlWhoImg').style.visibility = st.csakHang ? 'hidden' : '';
-    $('edAlMove').value = st.move || 'in';
+    $('edAlMove').value = st.move || 'none';
     $('edAlMusic').value = st.music || '';
     $('edAlUpMsg').textContent = '';
     render();
@@ -4625,7 +4666,7 @@ const editor = (() => {
     if ($('edAlTer').value) st.ter = $('edAlTer').value; else delete st.ter;
     if ($('edAlPunch').checked) st.fx = 'punch'; else delete st.fx;
     if ($('edAlNoChar').checked) st.csakHang = true; else delete st.csakHang;
-    if ($('edAlMove').value !== 'in') st.move = $('edAlMove').value; else delete st.move;
+    if ($('edAlMove').value !== 'none') st.move = $('edAlMove').value; else delete st.move;
     if ($('edAlMusic').value) st.music = $('edAlMusic').value; else delete st.music;
     persist();
     cancelEdit();

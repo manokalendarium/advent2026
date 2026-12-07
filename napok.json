@@ -17593,7 +17593,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_000",
     "text": "Szóóóval. Te lennél Tésztafalu királynője?",
     "music": "zene_gwibi_cello"
    },
@@ -17615,7 +17615,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_002",
     "text": "Jaj, tényleg. El is felejtettem, hogy átneveztétek."
    },
    {
@@ -17623,7 +17623,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_003",
     "text": "Na és, milyen a nemesi lét?"
    },
    {
@@ -17644,15 +17644,15 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Ó, majd megfeledkeztem róla."
+    "vo": "gwibi_n7_005",
+    "text": "Ó, majdnem megfeledkeztem róla."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_006",
     "text": "Mákteát?"
    },
    {
@@ -17686,15 +17686,15 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Ja, igen."
+    "vo": "gwibi_n7_009",
+    "text": "Ó, igen."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_010",
     "text": "Az ópium."
    },
    {
@@ -17702,7 +17702,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_011",
     "text": "Ez csak itt szokás."
    },
    {
@@ -17710,15 +17710,15 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Akkooooor, hmmmm…"
+    "vo": "gwibi_n7_012",
+    "text": "Akkor… hmm…"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_013",
     "text": "Nightmare, van valami mentes italunk itthon?"
    },
    {
@@ -17726,7 +17726,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_014",
     "text": "Fekete kávét tudok hozni egy kis máktejjel. Teljes mértékben ópiummentes, és nagyon finom."
    },
    {
@@ -17734,7 +17734,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_015",
     "text": "Megkóstolja?"
    },
    {
@@ -17768,7 +17768,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_018",
     "text": "Máris hozom."
    },
    {
@@ -17789,7 +17789,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_020",
     "text": "Jaj már, mit szomorkodsz?"
    },
    {
@@ -17797,7 +17797,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_021",
     "text": "Ennyire bánt, hogy nem lesz mákos-diós bejgli?"
    },
    {
@@ -17844,7 +17844,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_025",
     "text": "Ja, értük ne aggódj."
    },
    {
@@ -17852,7 +17852,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_026",
     "text": "Csak a kastélyomba nem jöhetnek be."
    },
    {
@@ -17860,7 +17860,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_027",
     "text": "Felőlem addig vándorolnak Mákvölgyben, ameddig akarnak."
    },
    {
@@ -17868,7 +17868,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_028",
     "text": "Te is mehetsz, nem tartalak fel."
    },
    {
@@ -17954,23 +17954,23 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Semmi nem lesz, ha elmész."
+    "vo": "gwibi_n7_035",
+    "text": "Nem lesz semmi, ha elmész."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Kibaszott könnyes búcsút veszünk egymástól, ti visszamentek Lisztföldére még ma, én pedig maradok."
+    "vo": "gwibi_n7_036",
+    "text": "Kibaszottul könnyes búcsút veszünk egymástól, ti visszamentek Lisztföldére még ma, én pedig maradok."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_037",
     "text": "Ennyire egyszerű."
    },
    {
@@ -18004,7 +18004,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_040",
     "text": "Szerinted komolyan van bármi szükségem olyan uralkodók kedves kis tisztelettudó szavaira, akiknek semmi, de SEMMI köze nincs a bejglimhez?"
    },
    {
@@ -18012,7 +18012,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_041",
     "text": "Ah, picsába, mindig annyira fura kimondani, hogy BEJGLI."
    },
    {
@@ -18020,7 +18020,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_042",
     "text": "Bejgli így, bejgli úgy, karácsony itt, karácsony most."
    },
    {
@@ -18028,7 +18028,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_043",
     "text": "Tudod te, mennyi mindenre fel lehet használni a mákot?"
    },
    {
@@ -18036,7 +18036,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_044",
     "text": "Csinálhatnánk…"
    },
    {
@@ -18044,7 +18044,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_045",
     "text": "Készítményeket!"
    },
    {
@@ -18052,7 +18052,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_046",
     "text": "Eladhatnánk spirituális megtisztulásnak a teát, vagy berobbanhatnánk vele a gyógyszeriparba!"
    },
    {
@@ -18060,7 +18060,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_047",
     "text": "Tudod, hogy mennyi kibaszott pénz van a gyógyszeriparban, Dóri?"
    },
    {
@@ -18068,7 +18068,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_048",
     "text": "Lehetne a neve…"
    },
    {
@@ -18084,7 +18084,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_050",
     "text": "Nem tudom, mondj már valami jó fájdalomcsillapító-nevet!"
    },
    {
@@ -18105,15 +18105,15 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
-    "text": "EZ AZ! LÁTOD?!"
+    "vo": "gwibi_n7_052",
+    "text": "Pontosan! Látod?"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_053",
     "text": "De nem, nekünk a kurva bejglit kell sütnünk minden karácsonyra."
    },
    {
@@ -18121,15 +18121,15 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Na mindegy."
+    "vo": "gwibi_n7_054",
+    "text": "Ah, na mindegy."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_055",
     "text": "Amúgy ezt is élvezem."
    },
    {
@@ -18137,7 +18137,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_056",
     "text": "Van egy kifejezetten családias hangulata."
    },
    {
@@ -18158,15 +18158,15 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Na jó. Nézd."
+    "vo": "gwibi_n7_058",
+    "text": "Ah, na jó. Nézd."
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_059",
     "text": "Sajnálom, hogy ennyire agresszív voltam veletek."
    },
    {
@@ -18174,7 +18174,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_060",
     "text": "Tegezzük egymást, kérlek. Csak szólíts Gwi-binek."
    },
    {
@@ -18182,15 +18182,15 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Majd ha közelebb kerülünk, akkor akár szólíthatsz Poppynak is, haha!"
+    "vo": "gwibi_n7_061",
+    "text": "Majd ha közelebb kerülünk, akkor akár szólíthatsz Poppynak is!"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_062",
     "text": "Anno így hívott anyám is. A kis Poppy."
    },
    {
@@ -18198,7 +18198,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_063",
     "text": "Sajnos már meghalt."
    },
    {
@@ -18219,7 +18219,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_065",
     "text": "Ja."
    },
    {
@@ -18227,7 +18227,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_066",
     "text": "Mindegy."
    },
    {
@@ -18261,7 +18261,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_069",
     "text": "Tudod, a ti tésztátok nélkül nem lenne bejgli."
    },
    {
@@ -18269,7 +18269,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_070",
     "text": "Tészta nélkül a máktölteléket rákenhetem a hajamra, szart se ér."
    },
    {
@@ -18277,7 +18277,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_071",
     "text": "Kell hozzá a tészta."
    },
    {
@@ -18285,7 +18285,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_072",
     "text": "Viszont mostanában akadt egy kis extra problémánk Diódombbal."
    },
    {
@@ -18293,7 +18293,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n3_tort_10_a_fal",
-    "vo": "",
+    "vo": "gwibi_n7_073",
     "text": "Bizonyára nagyon jól tudod, hogy Mákvölgy és Diódomb között egy hatalmas fal húzódik."
    },
    {
@@ -18301,7 +18301,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n3_tort_10_a_fal",
-    "vo": "",
+    "vo": "gwibi_n7_074",
     "text": "Évtizedek óta áll, érintetlenül, a kutya nem megy a közelébe, nemhogy még átmásszanak rajta."
    },
    {
@@ -18309,7 +18309,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n7_csuklyasok",
-    "vo": "",
+    "vo": "gwibi_n7_075",
     "text": "Na, viszont a diódombi patkányok elkezdtek… beszivárogni Mákvölgy területére…"
    },
    {
@@ -18317,7 +18317,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n7_csuklyasok",
-    "vo": "",
+    "vo": "gwibi_n7_076",
     "text": "Barna csuklyát vesznek fel, hogy rejtve maradjanak, és beolvadjanak közénk. Elvégre nem sokban különbözünk, nekünk fekete a hajunk, nekik aranyszőke."
    },
    {
@@ -18325,8 +18325,8 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "cut/n7_csuklyasok",
-    "vo": "",
-    "text": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyiek lesznek."
+    "vo": "gwibi_n7_077",
+    "text": "Így hát elég egy csuklya a szép kis fejükre, és máris mákvölgyinek látszanak majd."
    },
    {
     "bg": "cut/n7_csuklyasok",
@@ -18346,7 +18346,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_079",
     "text": "A mák nem kellett nekik."
    },
    {
@@ -18354,7 +18354,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_080",
     "text": "A tésztánk már annál inkább."
    },
    {
@@ -18362,7 +18362,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_081",
     "text": "Biztos elrepültetek felette, nem tudom, hogy láttátok-e, de Bejglibérc kikötője demilitarizált övezet, gyakorlatilag közös."
    },
    {
@@ -18370,7 +18370,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_082",
     "text": "Az elosztás itt történik, a mákvölgyi tészta jön erre, a diódombi megy arra. Pofon egyszerű."
    },
    {
@@ -18378,7 +18378,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_083",
     "text": "És bazd meg, nem hiszed el, de…"
    },
    {
@@ -18386,7 +18386,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_084",
     "text": "A diódombi rohadékok majdnem egy hónapig minden reggel beálltak a mákvölgyi kikötőbe, és átirányították a mi adagunkat magukhoz."
    },
    {
@@ -18394,7 +18394,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_085",
     "text": "Csak egy keveset engedtek át hozzánk."
    },
    {
@@ -18415,7 +18415,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n7_kikoto",
-    "vo": "",
+    "vo": "gwibi_n7_087",
     "text": "Ja, de. De azt mondták nekik, hogy most átmeneti váltás van, hazamehetnek. És hogy ezt ÉN üzenem."
    },
    {
@@ -18436,7 +18436,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_089",
     "text": "Nem."
    },
    {
@@ -18444,7 +18444,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_090",
     "text": "Száműztem őket."
    },
    {
@@ -18478,7 +18478,7 @@
     "who": "gwibi",
     "e": "szemforgat",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_093",
     "text": "Nem. Egyelőre nem."
    },
    {
@@ -18486,7 +18486,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_094",
     "text": "Na és itt jössz TE a képbe."
    },
    {
@@ -18494,7 +18494,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_095",
     "text": "Tudod, hallottam már rólad és a mesteredről, és be kell valljam, le vagyok nyűgözve, kurva finom a tészta, amit kikevertek."
    },
    {
@@ -18502,7 +18502,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_096",
     "text": "Viszont nekünk nem felel meg az import."
    },
    {
@@ -18510,7 +18510,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_097",
     "text": "Nem kockáztathatjuk meg, hogy ezek a mocskok ismét kitaláljanak valamit, amibe belebuknánk."
    },
    {
@@ -18518,7 +18518,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_098",
     "text": "Én nem bukok el. Soha."
    },
    {
@@ -18539,7 +18539,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_100",
     "text": "Egy ajánlatom van számodra."
    },
    {
@@ -18547,7 +18547,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_101",
     "text": "Maradj itt velem."
    },
    {
@@ -18555,7 +18555,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_102",
     "text": "Van egy pár nagyszerű szakácsom."
    },
    {
@@ -18563,7 +18563,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_103",
     "text": "Tanítsd meg őket tésztát gyúrni."
    },
    {
@@ -18610,7 +18610,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_107",
     "text": "(öklendezik)"
    },
    {
@@ -18631,7 +18631,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_109",
     "text": "Nincs."
    },
    {
@@ -18639,7 +18639,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_110",
     "text": "De elintézem, hogy neked és a drága csapatodnak többet ne legyen SEMMILYEN gondja."
    },
    {
@@ -18647,7 +18647,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_111",
     "text": "Plusz kaptok 10% részesedést minden bejgli után."
    },
    {
@@ -18655,7 +18655,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_112",
     "text": "Na, mit szólsz?"
    },
    {
@@ -18663,7 +18663,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_113",
     "text": "Áll az alku?"
    },
    {
@@ -18710,7 +18710,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_117",
     "text": "Természetesen elmehetsz, bármikor."
    },
    {
@@ -18718,7 +18718,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_118",
     "text": "Nem akarlak fogva tartani."
    },
    {
@@ -18726,7 +18726,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_119",
     "text": "Viszont akkor számolj azzal, hogy máshogy fogjuk megoldani a dolgokat."
    },
    {
@@ -18734,7 +18734,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_120",
     "text": "És az is lehet, hogy ezt ti is meg fogjátok érezni."
    },
    {
@@ -18755,7 +18755,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_122",
     "text": "Csak egy ajánlat."
    },
    {
@@ -18763,7 +18763,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_123",
     "text": "Élhetsz vele, de el is mehetsz."
    },
    {
@@ -18771,7 +18771,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_124",
     "text": "Te döntesz, tésztakirálynő!"
    },
    {
@@ -18818,8 +18818,8 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Mennyi idő betanítani pár szakácsot?"
+    "vo": "gwibi_n7_128",
+    "text": "Hmm, mennyi idő betanítani pár szakácsot?"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -18839,7 +18839,7 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_130",
     "text": "Legyen két hét. Nem ostobák a szakácsok. Higgy nekem."
    },
    {
@@ -18873,7 +18873,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_133",
     "text": "Ez azt jelenti, hogy kezet ráztunk?"
    },
    {
@@ -18907,8 +18907,8 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Elkészült a kávé, királynő. Parancsolj."
+    "vo": "nightmare_n7_136",
+    "text": "Elkészült a kávé, királynő. Parancsoljon."
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -18980,15 +18980,23 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
-    "text": "A máktej dobja fel. Sokan süteményhez is hozzá szokták adni."
+    "vo": "nightmare_n7_142",
+    "text": "A máktej dobja fel."
    },
    {
     "type": "anim",
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_142b",
+    "text": "Nagyon sokan süteményhez is hozzá szokták adni."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "tronterem",
+    "vo": "nightmare_n7_143",
     "text": "Mellesleg tele van ásványi anyagokkal. Mi nagyon szeretjük."
    },
    {
@@ -18996,7 +19004,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_144",
     "text": "Örülünk, hogy ízlik."
    },
    {
@@ -19004,7 +19012,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_145",
     "text": "Nightmare, kérlek, kísérd le Dórit a többiekhez."
    },
    {
@@ -19012,7 +19020,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_146",
     "text": "Tíz percet kap, hogy beszéljen velük."
    },
    {
@@ -19028,7 +19036,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_148",
     "text": "Ne vedd a szívedre. Bármennyire is annak tűnik, nem vagyunk kegyetlenek."
    },
    {
@@ -19062,15 +19070,15 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
-    "text": "Megértem."
+    "vo": "nightmare_n7_151",
+    "text": "Tudom, megértem."
    },
    {
     "type": "anim",
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_152",
     "text": "Nem lesz semmi baj. Nem vagy veszélyben."
    },
    {
@@ -19078,7 +19086,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_153",
     "text": "Megígérem."
    },
    {
@@ -19172,7 +19180,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_161",
     "text": "A külső csak egy csomagolása a személynek és a léleknek."
    },
    {
@@ -19180,7 +19188,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_162",
     "text": "Nem tükrözi minden esetben a belsőt."
    },
    {
@@ -19188,7 +19196,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_163",
     "text": "De be kell valljam, nem mindig tudom megtartani a higgadtságom."
    },
    {
@@ -19196,7 +19204,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_164",
     "text": "Viszont akik velünk vannak, azoknak nem fogok ártani."
    },
    {
@@ -19204,7 +19212,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_165",
     "text": "Téged sem foglak bántani."
    },
    {
@@ -19212,7 +19220,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "lepcso",
-    "vo": "",
+    "vo": "nightmare_n7_166",
     "text": "És bármikor szólhatsz, ha szükséged van valamire."
    },
    {
@@ -19592,7 +19600,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_193",
     "text": "Attól tartok, hogy Önöket nem engedhetjük be a kastélyba."
    },
    {
@@ -19600,7 +19608,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_194",
     "text": "Nagyon sajnáljuk."
    },
    {
@@ -19640,7 +19648,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_197",
     "text": "Dóri Dough királynő nincs fogva tartva."
    },
    {
@@ -19648,7 +19656,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_198",
     "text": "Lehetőséget kapott, hogy maradjon, vagy menjen."
    },
    {
@@ -19656,7 +19664,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_199",
     "text": "A királynő az előbbit választotta."
    },
    {
@@ -19824,7 +19832,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_210",
     "text": "Királynő, attól tartok, hogy lejárt az idő."
    },
    {
@@ -19832,7 +19840,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "kapu",
-    "vo": "",
+    "vo": "nightmare_n7_211",
     "text": "Ideje mennünk."
    },
    {
@@ -20642,7 +20650,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_266",
     "text": "Nos, sikerült megbeszélni mindent?"
    },
    {
@@ -20689,7 +20697,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_270",
     "text": "Rendben. Nightmare, minden rendben ment?"
    },
    {
@@ -20697,7 +20705,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_271",
     "text": "A kócos megtámadott."
    },
    {
@@ -20705,7 +20713,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_272",
     "text": "De megoldottam."
    },
    {
@@ -20713,8 +20721,8 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Dóri, mondd, ő mindig ilyen?"
+    "vo": "nightmare_n7_273",
+    "text": "Királynő, mondja, ő mindig ilyen?"
    },
    {
     "bg": "hatter/makvolgy_tronterem",
@@ -20781,7 +20789,7 @@
     "who": "gwibi",
     "e": "szemforgat",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_279",
     "text": "…"
    },
    {
@@ -20797,7 +20805,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_281",
     "text": "Hé…"
    },
    {
@@ -20805,7 +20813,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_282",
     "text": "Ne aggódj, nem lesz gond."
    },
    {
@@ -20813,7 +20821,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_283",
     "text": "Nem fogunk bántani."
    },
    {
@@ -20821,7 +20829,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_284",
     "text": "Tudom, tudom, kicsit ijesztőek vagyunk, meg kicsit bunkók is tudunk lenni."
    },
    {
@@ -20829,7 +20837,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_285",
     "text": "Ezek vagyunk mi."
    },
    {
@@ -20837,7 +20845,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_286",
     "text": "Rád attól még szükségünk van."
    },
    {
@@ -20845,7 +20853,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_287",
     "text": "Oké?"
    },
    {
@@ -20853,7 +20861,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_288",
     "text": "Nem lesz gond."
    },
    {
@@ -20887,15 +20895,15 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Én?! Haha!"
+    "vo": "gwibi_n7_291",
+    "text": "Haha! Én?! Haha!"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "gunyos",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_292",
     "text": "Nightmare, szoktam én hazudni?"
    },
    {
@@ -20903,7 +20911,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_293",
     "text": "Csak ha nagyon muszáj."
    },
    {
@@ -20911,7 +20919,7 @@
     "who": "gwibi",
     "e": "szemforgat",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_294",
     "text": "Ez nem igaz!"
    },
    {
@@ -20919,7 +20927,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "nightmare_n7_295",
     "text": "De most nem muszáj."
    },
    {
@@ -20927,15 +20935,15 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
-    "text": "Helyes válasz."
+    "vo": "gwibi_n7_296",
+    "text": "Helyes válasz!"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "biztato",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_297",
     "text": "És még valami..."
    },
    {
@@ -20943,8 +20951,641 @@
     "who": "gwibi",
     "e": "florto",
     "hely": "tronterem",
-    "vo": "",
+    "vo": "gwibi_n7_298",
     "text": "Mondd, szeretsz feketébe öltözni?"
+   },
+   {
+    "type": "folytatas",
+    "at": "20:00"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ekkora egy pofátlan, mocskos…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Engedd el, szívem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a helyzet felzaklatta szerintem őt is."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt ragadtunk egy teljesen másik világban, nem is ismerünk itt semmit."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Őszintén, kicsit én is össze vagyok kavarodva, nem tudom, hogy jól döntöttem-e vagy sem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem logikusan döntöttél."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Így az esély sincs meg arra, hogy szétkapják a géped."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ceylon meg bármikor visszajöhet. Ismeri az utat."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És amúgy is, addig úgyis itt maradunk, amíg Dóri nem szabadul."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "*sóhajt*"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De, igaz."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Olyan jó, hogy itt vagy velem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nélküled most…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom, mitévő lennék."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De máskor ne támadj rá, kérlek, másra."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom, hogy téged is felzaklat ez az egész, de muszáj tiszta fejjel gondolkoznunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne haragudj."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon haragszok rájuk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mármint ezekre a…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezekre a…"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_csok",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_csok_arc",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Zaklatott vagy."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nincs semmi baj."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden rendben lesz."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazad van."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit szólnál, ha keresnénk egy helyet, ahol harapnánk valamit?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Éhen halok."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "mutat"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézd, ott van egy pár épület."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "mutat"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjünk oda!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_falucska",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "mutat"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjünk!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "mutat"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hátha valami jó is történik ma."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_falu_kozepe",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_kocsma_kint",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_ajto_kukucs",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_kocsma_belul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
    }
   ]
  },
