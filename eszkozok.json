@@ -3486,6 +3486,12 @@
      "egyszeri": true
     },
     {
+     "id": "oklendezik",
+     "label": "öklendezik (egyszer, utána unott)",
+     "be": "oklendezik",
+     "egyszeri": true
+    },
+    {
      "id": "eleg",
      "label": "ordít, közeli (pl. ELÉG!!)",
      "teljes": true,
