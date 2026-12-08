@@ -39,6 +39,30 @@
    "frame": "cornelia"
   },
   {
+   "id": "cornelia-estelyi",
+   "name": "{name}",
+   "label": "Dóri (estélyi)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "moved",
+    "determined",
+    "thinking",
+    "surprised",
+    "confused",
+    "sheepish",
+    "worried",
+    "sad",
+    "offended",
+    "angry",
+    "deadpan",
+    "shocked"
+   ],
+   "voice": "cornelia",
+   "frame": "cornelia"
+  },
+  {
    "id": "barkley-telefon",
    "name": "Mr. Barkley",
    "label": "Barkley telefonja",
