@@ -32,7 +32,8 @@
     "felnez",
     "csesze",
     "sohajt",
-    "sirdogal"
+    "sirdogal",
+    "faradt"
    ],
    "voice": "cornelia",
    "frame": "cornelia"
@@ -1193,6 +1194,34 @@
   {
    "id": "hatter/makvolgy_ablak",
    "label": "mákvölgyi fogadó: kilátás az ablakból a falura, vérhold és kastély"
+  },
+  {
+   "id": "hatter/makvolgy_ebedlo",
+   "label": "mákvölgyi kastély: ebédlő reggel, bejgli, máktej"
+  },
+  {
+   "id": "hatter/makvolgy_csarnok",
+   "label": "mákvölgyi kastély: a kerek csarnok (lépcső, ebédlőajtó, folyosó)"
+  },
+  {
+   "id": "hatter/makvolgy_emelet3",
+   "label": "mákvölgyi kastély: 3. emelet, vendégfolyosó"
+  },
+  {
+   "id": "hatter/makvolgy_konyvtar",
+   "label": "mákvölgyi kastély: a könyvtár (6. emelet)"
+  },
+  {
+   "id": "hatter/makvolgy_emelet10",
+   "label": "mákvölgyi kastély: 10. emelet, trónterem kapuja, iroda, lakás ajtaja"
+  },
+  {
+   "id": "hatter/makvolgy_lakas",
+   "label": "mákvölgyi kastély: Gwi-bi stúdiólakása"
+  },
+  {
+   "id": "hatter/makvolgy_lift",
+   "label": "mákvölgyi kastély: a lift ajtaja"
   }
  ],
  "music": [
@@ -1241,7 +1270,8 @@
   "zene_tesztafalu_kunyho",
   "zene_vege",
   "zene_gwibi_cello",
-  "zene_gwibi_altato"
+  "zene_gwibi_altato",
+  "zene_makvolgy_korbevezetes"
  ],
  "voices": [
   "agnes",
@@ -2023,6 +2053,50 @@
   {
    "id": "cut/n7_ablak",
    "label": "nap 7 este: kilátás a fogadó ablakából, vérhold és kastély"
+  },
+  {
+   "id": "cut/n8_ebedlo_kapu",
+   "label": "nap 8: az ebédlő nyitott kapuja"
+  },
+  {
+   "id": "cut/n8_lakresz",
+   "label": "nap 8: a szakácsok lakrésze, hosszú folyosó"
+  },
+  {
+   "id": "cut/n8_lepcso",
+   "label": "nap 8: a kastély nagy belső lépcsője"
+  },
+  {
+   "id": "cut/n8_emelet3",
+   "label": "nap 8: 3. emelet, vendégfolyosó"
+  },
+  {
+   "id": "cut/n8_konyvtar",
+   "label": "nap 8: a kastély könyvtára"
+  },
+  {
+   "id": "cut/n8_emelet10",
+   "label": "nap 8: 10. emelet"
+  },
+  {
+   "id": "cut/n8_lakas",
+   "label": "nap 8: Gwi-bi stúdiólakása"
+  },
+  {
+   "id": "cut/n8_lift",
+   "label": "nap 8: a lift ajtaja"
+  },
+  {
+   "id": "cut/n8_csarnok_ebedlo",
+   "label": "nap 8: csarnok, közelítés az ebédlő ajtajára"
+  },
+  {
+   "id": "cut/n8_csarnok_lepcso",
+   "label": "nap 8: csarnok, közelítés a lépcsőre"
+  },
+  {
+   "id": "cut/n8_csarnok_folyoso",
+   "label": "nap 8: csarnok, közelítés a szakácsok folyosójára"
   }
  ],
  "vo": [
@@ -3386,6 +3460,622 @@
    "dur": 3.4,
    "who": "Gwi-bi",
    "start": 0
+  },
+  {
+   "id": "gwibi_n8_001",
+   "label": "Dóri! Jó reggelt! Hogy aludtál?",
+   "dur": 3.32,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_002",
+   "label": "Azt elhiszem!",
+   "dur": 2.69,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_003",
+   "label": "Készültünk neked egy kis reggelivel. Foglalj helyet!",
+   "dur": 3.55,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_004",
+   "label": "Még mindig rossz kedved van?",
+   "dur": 2.43,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_005",
+   "label": "Hát persze, hogy jobb lesz!",
+   "dur": 2.12,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_006",
+   "label": "Van kedved ma kezdeni?",
+   "dur": 2.19,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_007",
+   "label": "Drágám, nem a te agyadnak kell ma fognia, hanem a szakácsokénak.",
+   "dur": 5.49,
+   "who": "Gwi-bi",
+   "start": 0.56
+  },
+  {
+   "id": "gwibi_n8_008",
+   "label": "Oké, megértem, a tegnap sok volt.",
+   "dur": 4.91,
+   "who": "Gwi-bi",
+   "start": 1.28
+  },
+  {
+   "id": "gwibi_n8_009",
+   "label": "Semmi gond.",
+   "dur": 1.57,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_010",
+   "label": "Mit szólnál, ha ma inkább körbevezetnélek kicsit?",
+   "dur": 3.35,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_011",
+   "label": "Elvégre… jó lenne, ha nem tévednél el.",
+   "dur": 3.57,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n8_012",
+   "label": "Nyugodtan reggelizz meg. Készítettünk ki neked mindent, mákos bejglit, mákos tésztát.",
+   "dur": 6.3,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_013",
+   "label": "…bár azt inkább ebédre szoktuk.",
+   "dur": 2.38,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n8_014",
+   "label": "De kóstold meg! A ti tésztátokból van.",
+   "dur": 3.06,
+   "who": "Gwi-bi",
+   "start": 0.12
+  },
+  {
+   "id": "gwibi_n8_015",
+   "label": "És ha adhatok egy tippet.",
+   "dur": 1.94,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n8_016",
+   "label": "Ha a bejglit választod, mártogasd meg máktejben.",
+   "dur": 3.71,
+   "who": "Gwi-bi",
+   "start": 0.12
+  },
+  {
+   "id": "gwibi_n8_017",
+   "label": "Brrrutttál jó!",
+   "dur": 1.74,
+   "who": "Gwi-bi",
+   "start": 0.29
+  },
+  {
+   "id": "gwibi_n8_018",
+   "label": "Kint várlak!",
+   "dur": 1.38,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n8_019",
+   "label": "Mondtam! Én találtam ki még gyerekkoromban!",
+   "dur": 3.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_020",
+   "label": "A többiek tök hülyének néztek miatta, haha!",
+   "dur": 3.76,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n8_021",
+   "label": "Dehogy próbálták, szerinted?",
+   "dur": 2.85,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_022",
+   "label": "De nem erőltettem.",
+   "dur": 1.69,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_023",
+   "label": "Az élmény így megmaradt csak nekem.",
+   "dur": 2.72,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n8_024",
+   "label": "Na, kezdhetjük?",
+   "dur": 1.73,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n8_025",
+   "label": "Szóval, ez itt a kastély csarnoka. Közvetlen a kastély bejárata után.",
+   "dur": 5.82,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_026",
+   "label": "Három dolgot kell megjegyezned.",
+   "dur": 2.15,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_027",
+   "label": "Innen nyílik az ebédlő,",
+   "dur": 2.06,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_028",
+   "label": "a kastély bejáratával szemben a lépcső felfelé,",
+   "dur": 3.55,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n8_029",
+   "label": "a mellette lévő folyosó pedig a szakácsok lakrésze.",
+   "dur": 3.75,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n8_030",
+   "label": "A többi szoba nem fontos, többnyire levéltárak, személyzeti mosdók és irodák.",
+   "dur": 6.0,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_031",
+   "label": "A lakrész egyszerű. Egy kurva hosszú folyosó, bal oldalt ajtók vannak, és nem hiszed el, de jobb oldalt is.",
+   "dur": 8.08,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_032",
+   "label": "Minden szakácsnak fent van a neve az ajtón, ha bármi gond lenne, kopoghatsz hozzájuk.",
+   "dur": 5.25,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n8_033",
+   "label": "Kiemelten fontos, hogy a szakácsok a lehető legrövidebb úton elérjék a konyhát, ezzel csökkentve a balesetek esélyét, hogy bárki is kiessen a munkából.",
+   "dur": 9.49,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n8_034",
+   "label": "Ja, igen, a konyha az ebédlőből nyílik, látni fogod. De majd megmutatom, ha elkezded a betanítást.",
+   "dur": 7.1,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_035",
+   "label": "Eddig világos?",
+   "dur": 1.56,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_036",
+   "label": "Haha, hoztál egy kávét magaddal? Fel se tűnt.",
+   "dur": 5.07,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_037",
+   "label": "A lépcső felvisz az emeletre, kibaszott meglepő, mi?",
+   "dur": 4.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_038",
+   "label": "A kastélynak tíz emelete van, mindegyik emeleten mást találsz.",
+   "dur": 4.75,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n8_039",
+   "label": "Neked ebből a harmadik emelet, a hatodik emelet és a tizedik emelet lesz fontos. A többi nem érdekes.",
+   "dur": 7.52,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n8_040",
+   "label": "A harmadik emelet a vendégeknek van fenntartva, szintén egy meglehetősen hosszú folyosó, tele szobákkal.",
+   "dur": 7.21,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_041",
+   "label": "Amikor a kastély épült, a Seedwell család úgy számolt, hogy több vendég is meg fog szállni a kastélyban, amennyiben politikai, diplomáciai vagy akár kereskedői céllal érkeznek.",
+   "dur": 11.84,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n8_042",
+   "label": "Ez egyébként valóban így is volt, régen, viszont az idők változnak, a politika is, az emberek is, az uralkodók is.",
+   "dur": 9.69,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n8_043",
+   "label": "Szóval igen, most nem igazán van vendégünk rajtad kívül, így a tiéd az egész emelet.",
+   "dur": 6.18,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_044",
+   "label": "A szobád pedig a 304-es, de ezt már tudod.",
+   "dur": 4.0,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n8_045",
+   "label": "Egyébként elégedett vagy vele? Vagy szükséged van nagyobbra?",
+   "dur": 4.16,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n8_046",
+   "label": "Rendben, akkor marad a mostani.",
+   "dur": 2.72,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_047",
+   "label": "De ha új szobát szeretnél, szólj nyugodtan!",
+   "dur": 3.55,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n8_048",
+   "label": "A hatodik emeleten van a kastély könyvtára. Ha szórakoznál egy kicsit az itt töltött idő alatt.",
+   "dur": 6.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_049",
+   "label": "Novellák, elbeszélések, mesék, mondák, anekdoták, regények, eposzok, tragédiák, komédiák, történelem, nyelvkönyvek…",
+   "dur": 7.7,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n8_050",
+   "label": "Itt mindent megtalálsz.",
+   "dur": 2.87,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n8_051",
+   "label": "Nekem a kastélyban a kedvenc helyem a trónterem után, ha nem ott vagyok, akkor szinte biztos, hogy itt leszek.",
+   "dur": 6.55,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n8_052",
+   "label": "Mondd, szeretsz olvasni?",
+   "dur": 2.43,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_053",
+   "label": "Persze. A világ összes tájáról vannak itt műveink, az is itt van, ha szeretnéd elolvasni.",
+   "dur": 6.43,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_054",
+   "label": "A könyvtárat szabadon használhatod, korlátlanul és bármikor.",
+   "dur": 4.59,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_055",
+   "label": "Akár kávét is hozhatsz be, nem fogok megharagudni.",
+   "dur": 4.16,
+   "who": "Gwi-bi",
+   "start": 0.09
+  },
+  {
+   "id": "gwibi_n8_056",
+   "label": "Örülök.",
+   "dur": 0.82,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_057",
+   "label": "Na! Menjünk tovább akkor!",
+   "dur": 2.42,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n8_058",
+   "label": "A tizedik emelet az én emeletem, a kastély legmagasabb pontja.",
+   "dur": 4.83,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_059",
+   "label": "Itt találod a tróntermem, az irodám és a lakásomat is.",
+   "dur": 4.42,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n8_060",
+   "label": "Hát, valahol nekem is kell aludnom.",
+   "dur": 2.81,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_061",
+   "label": "A trónom erre kurva kényelmetlen.",
+   "dur": 2.69,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n8_062",
+   "label": "Meg amúgy is, ki az, aki ülve alszik?",
+   "dur": 3.42,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_063",
+   "label": "Szóval igen, van egy stúdiólakásom.",
+   "dur": 3.29,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_064",
+   "label": "Szeretem rendezgetni, dekorálni. Kikapcsol.",
+   "dur": 4.17,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n8_065",
+   "label": "Van kedved megnézni?",
+   "dur": 1.75,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n8_066",
+   "label": "Hogyne! De előbb még egy dolog.",
+   "dur": 2.85,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_067",
+   "label": "A tróntermem kapujától balra találod az irodámat. Főleg Nightmare használja adminisztratív célokra, de néha én is megfordulok ott.",
+   "dur": 9.22,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_068",
+   "label": "Ide kérlek, ne menj be. Amúgy sincs semmi bent, csak papírhegyek.",
+   "dur": 4.64,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n8_069",
+   "label": "Ha valamilyen oknál fogva mégis be akarnál menni, kérlek, kopogj, vagy szólj Nightmare-nek.",
+   "dur": 5.98,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_070",
+   "label": "A tróntermem pedig már láttad. Megmutassam még egyszer?",
+   "dur": 4.32,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n8_071",
+   "label": "Na jól van. Akkor nézzük a lakásom!",
+   "dur": 3.24,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_072",
+   "label": "Szóval itt lakom én. Érezd magad megtisztelve, mert nem szoktam ide senkit beengedni.",
+   "dur": 6.7,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_073",
+   "label": "Igyekszem úgy berendezni, hogy lélegezzen, mégis megtartsa otthonos jellegét, de egyben legyen modern is.",
+   "dur": 7.61,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n8_074",
+   "label": "Nem egyszerű feladat, de azt hiszem, hogy egész jól sikerült.",
+   "dur": 4.37,
+   "who": "Gwi-bi",
+   "start": 0.09
+  },
+  {
+   "id": "gwibi_n8_075",
+   "label": "Igen… szoktam…",
+   "dur": 2.14,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_076",
+   "label": "Néha jólesik kicsit kiszakadni a hatalmas uralkodói szerepből.",
+   "dur": 4.65,
+   "who": "Gwi-bi",
+   "start": 0.28
+  },
+  {
+   "id": "gwibi_n8_077",
+   "label": "Néhány hetente rám jön az öt perc, olyankor berendelek a világ minden tájáról hozzávalókat, és főzök valamit, hogy utána a kanapémon egymagam, teljes csöndben befaljam az egészet.",
+   "dur": 11.77,
+   "who": "Gwi-bi",
+   "start": 0.23
+  },
+  {
+   "id": "gwibi_n8_078",
+   "label": "A múltkor például wagyu steaket csináltam, szarvasgombával.",
+   "dur": 4.61,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n8_079",
+   "label": "Ja. Nem volt rossz.",
+   "dur": 2.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_080",
+   "label": "Kérlek, hogy ide se gyere be egyedül. Szeretem megtartani ezt magamnak, mint az én kis privát szférám, ahol csak én vagyok, senki más.",
+   "dur": 10.15,
+   "who": "Gwi-bi",
+   "start": 0.34
+  },
+  {
+   "id": "gwibi_n8_081",
+   "label": "De ha mégis szeretnél valamiért bejönni, előtte kérlek, kérdezz meg engem. Csak ennyit kérek.",
+   "dur": 6.86,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n8_082",
+   "label": "Ja, és még valami!",
+   "dur": 1.81,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_083",
+   "label": "Lift is van,",
+   "dur": 1.36,
+   "who": "Gwi-bi",
+   "start": 0.09
+  },
+  {
+   "id": "gwibi_n8_084",
+   "label": "szóval nem kell lépcsőznöd.",
+   "dur": 1.78,
+   "who": "Gwi-bi",
+   "start": 0.07
+  },
+  {
+   "id": "gwibi_n8_085",
+   "label": "Szabadon használhatod!",
+   "dur": 1.64,
+   "who": "Gwi-bi",
+   "start": 0.11
+  },
+  {
+   "id": "gwibi_n8_086",
+   "label": "Minden érthető?",
+   "dur": 1.53,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n8_087",
+   "label": "Köszönöm. Én is nagyon szeretem.",
+   "dur": 2.75,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n8_088",
+   "label": "Lenne kedved velem ebédelni?",
+   "dur": 2.4,
+   "who": "Gwi-bi",
+   "start": 0.13
   }
  ],
  "klipek": [
@@ -3723,6 +4413,71 @@
      60
     ]
    }
+  },
+  {
+   "id": "csarnok",
+   "label": "a kastély kerek csarnoka (reggel)",
+   "img": "anim/hely/csarnok.png",
+   "kep": "anim/hely/csarnok_kep.png",
+   "w": 256,
+   "fps": 6,
+   "ter": "csarnok",
+   "fenyBal": "#ffd6a0",
+   "fenyJobb": "#ff7a55",
+   "arnyalat": [
+    1.03,
+    0.96,
+    0.9
+   ]
+  },
+  {
+   "id": "ebedlo",
+   "label": "a kastély ebédlője (reggel)",
+   "img": "anim/hely/ebedlo.png",
+   "kep": "anim/hely/ebedlo_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#fff0d8",
+   "fenyJobb": "#ffb080",
+   "arnyalat": [
+    1.04,
+    0.98,
+    0.93
+   ],
+   "fx": {
+    "lampak": [
+     [
+      96,
+      70
+     ],
+     [
+      160,
+      70
+     ]
+    ],
+    "szin": [
+     255,
+     170,
+     90
+    ]
+   }
+  },
+  {
+   "id": "lakas",
+   "label": "Gwi-bi stúdiólakása",
+   "img": "anim/hely/lakas.png",
+   "kep": "anim/hely/lakas_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#a8b8ff",
+   "fenyJobb": "#ffb070",
+   "arnyalat": [
+    0.98,
+    0.96,
+    1.0
+   ]
   }
  ]
 }

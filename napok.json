@@ -23409,5 +23409,1485 @@
     -8.686
    ]
   }
+ },
+ "nap08": {
+  "title": "...",
+  "text": "...",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "gwibi",
+   "e": "pleased"
+  },
+  "party": [
+   "cornelia-teli"
+  ],
+  "steps": [
+   {
+    "type": "narr",
+    "img": "cut/n6_7_kastely_madartavlat",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_ebedlo_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó reggelt."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_001",
+    "text": "Dóri! Jó reggelt! Hogy aludtál?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aludtam már jobban."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De volt mit kipihenni, szóval kidőltem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_002",
+    "text": "Azt elhiszem!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_003",
+    "text": "Készültünk neked egy kis reggelivel. Foglalj helyet!"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sohajt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kedves tőletek."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_004",
+    "text": "Még mindig rossz kedved van?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kicsit."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De majd jobb lesz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_005",
+    "text": "Hát persze, hogy jobb lesz!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_006",
+    "text": "Van kedved ma kezdeni?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Őszintén?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma nem sok."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fáradt vagyok…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom, hogy fogna-e ma az agyam."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_007",
+    "text": "Drágám, nem a te agyadnak kell ma fognia, hanem a szakácsokénak."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, oké. Értsd jól."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_008",
+    "text": "Oké, megértem, a tegnap sok volt."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_009",
+    "text": "Semmi gond."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_010",
+    "text": "Mit szólnál, ha ma inkább körbevezetnélek kicsit?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_011",
+    "text": "Elvégre… jó lenne, ha nem tévednél el."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Legyen."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "faradt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Valóban nem lenne rossz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_012",
+    "text": "Nyugodtan reggelizz meg. Készítettünk ki neked mindent, mákos bejglit, mákos tésztát."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_013",
+    "text": "…bár azt inkább ebédre szoktuk."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_014",
+    "text": "De kóstold meg! A ti tésztátokból van."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_015",
+    "text": "És ha adhatok egy tippet."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_016",
+    "text": "Ha a bejglit választod, mártogasd meg máktejben."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_017",
+    "text": "Brrrutttál jó!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_018",
+    "text": "Kint várlak!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na… nagyon finom volt a bejgli."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Főleg máktejjel."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_019",
+    "text": "Mondtam! Én találtam ki még gyerekkoromban!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_020",
+    "text": "A többiek tök hülyének néztek miatta, haha!"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem próbálták ki, mi?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_021",
+    "text": "Dehogy próbálták, szerinted?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_022",
+    "text": "De nem erőltettem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_023",
+    "text": "Az élmény így megmaradt csak nekem."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jogos."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ebedlo",
+    "vo": "gwibi_n8_024",
+    "text": "Na, kezdhetjük?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sohajt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kezdhetjük."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "csarnok",
+    "vo": "gwibi_n8_025",
+    "text": "Szóval, ez itt a kastély csarnoka. Közvetlen a kastély bejárata után.",
+    "music": "zene_makvolgy_korbevezetes"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "csarnok",
+    "vo": "gwibi_n8_026",
+    "text": "Három dolgot kell megjegyezned."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_csarnok_ebedlo",
+    "vo": "gwibi_n8_027",
+    "text": "Innen nyílik az ebédlő,",
+    "move": "in",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_csarnok_lepcso",
+    "vo": "gwibi_n8_028",
+    "text": "a kastély bejáratával szemben a lépcső felfelé,",
+    "move": "in",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_csarnok_folyoso",
+    "vo": "gwibi_n8_029",
+    "text": "a mellette lévő folyosó pedig a szakácsok lakrésze.",
+    "move": "in",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_csarnok_folyoso",
+    "vo": "gwibi_n8_030",
+    "text": "A többi szoba nem fontos, többnyire levéltárak, személyzeti mosdók és irodák.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_lakresz",
+    "vo": "gwibi_n8_031",
+    "text": "A lakrész egyszerű. Egy kurva hosszú folyosó, bal oldalt ajtók vannak, és nem hiszed el, de jobb oldalt is.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_lakresz",
+    "vo": "gwibi_n8_032",
+    "text": "Minden szakácsnak fent van a neve az ajtón, ha bármi gond lenne, kopoghatsz hozzájuk.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_lakresz",
+    "vo": "gwibi_n8_033",
+    "text": "Kiemelten fontos, hogy a szakácsok a lehető legrövidebb úton elérjék a konyhát, ezzel csökkentve a balesetek esélyét, hogy bárki is kiessen a munkából.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n8_lakresz",
+    "vo": "gwibi_n8_034",
+    "text": "Ja, igen, a konyha az ebédlőből nyílik, látni fogod. De majd megmutatom, ha elkezded a betanítást.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "csarnok",
+    "vo": "gwibi_n8_035",
+    "text": "Eddig világos?"
+   },
+   {
+    "bg": "hatter/makvolgy_csarnok",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "csesze"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mint a nap."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "csarnok",
+    "vo": "gwibi_n8_036",
+    "text": "Haha, hoztál egy kávét magaddal? Fel se tűnt."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_lepcso",
+    "vo": "gwibi_n8_037",
+    "text": "A lépcső felvisz az emeletre, kibaszott meglepő, mi?",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lepcso",
+    "vo": "gwibi_n8_038",
+    "text": "A kastélynak tíz emelete van, mindegyik emeleten mást találsz.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_lepcso",
+    "vo": "gwibi_n8_039",
+    "text": "Neked ebből a harmadik emelet, a hatodik emelet és a tizedik emelet lesz fontos. A többi nem érdekes.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_040",
+    "text": "A harmadik emelet a vendégeknek van fenntartva, szintén egy meglehetősen hosszú folyosó, tele szobákkal.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_041",
+    "text": "Amikor a kastély épült, a Seedwell család úgy számolt, hogy több vendég is meg fog szállni a kastélyban, amennyiben politikai, diplomáciai vagy akár kereskedői céllal érkeznek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_042",
+    "text": "Ez egyébként valóban így is volt, régen, viszont az idők változnak, a politika is, az emberek is, az uralkodók is.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_043",
+    "text": "Szóval igen, most nem igazán van vendégünk rajtad kívül, így a tiéd az egész emelet.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_044",
+    "text": "A szobád pedig a 304-es, de ezt már tudod.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_045",
+    "text": "Egyébként elégedett vagy vele? Vagy szükséged van nagyobbra?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet3",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "csesze"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem megleszek itt. De köszönöm!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_046",
+    "text": "Rendben, akkor marad a mostani.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_emelet3",
+    "vo": "gwibi_n8_047",
+    "text": "De ha új szobát szeretnél, szólj nyugodtan!",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_048",
+    "text": "A hatodik emeleten van a kastély könyvtára. Ha szórakoznál egy kicsit az itt töltött idő alatt.",
+    "move": "in",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_049",
+    "text": "Novellák, elbeszélések, mesék, mondák, anekdoták, regények, eposzok, tragédiák, komédiák, történelem, nyelvkönyvek…",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_050",
+    "text": "Itt mindent megtalálsz.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_051",
+    "text": "Nekem a kastélyban a kedvenc helyem a trónterem után, ha nem ott vagyok, akkor szinte biztos, hogy itt leszek.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_052",
+    "text": "Mondd, szeretsz olvasni?",
+    "ter": "csarnok"
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár nálunk főleg mesék vannak."
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meg receptkönyvek."
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hallottál már „Az elszabadult sodrófa” című könyvről?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_053",
+    "text": "Persze. A világ összes tájáról vannak itt műveink, az is itt van, ha szeretnéd elolvasni.",
+    "ter": "csarnok"
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szuper!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_054",
+    "text": "A könyvtárat szabadon használhatod, korlátlanul és bármikor.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_055",
+    "text": "Akár kávét is hozhatsz be, nem fogok megharagudni.",
+    "ter": "csarnok"
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kedves tőled."
+   },
+   {
+    "bg": "hatter/makvolgy_konyvtar",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lehet, hogy benézek majd."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_056",
+    "text": "Örülök.",
+    "ter": "csarnok"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_konyvtar",
+    "vo": "gwibi_n8_057",
+    "text": "Na! Menjünk tovább akkor!",
+    "ter": "csarnok"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_058",
+    "text": "A tizedik emelet az én emeletem, a kastély legmagasabb pontja.",
+    "move": "in",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_059",
+    "text": "Itt találod a tróntermem, az irodám és a lakásomat is.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet10",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lakásod?"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet10",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Külön lakásod van a kastélyodban, ami…"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet10",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "szintén a lakásod?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_060",
+    "text": "Hát, valahol nekem is kell aludnom.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_061",
+    "text": "A trónom erre kurva kényelmetlen.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_062",
+    "text": "Meg amúgy is, ki az, aki ülve alszik?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_063",
+    "text": "Szóval igen, van egy stúdiólakásom.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_064",
+    "text": "Szeretem rendezgetni, dekorálni. Kikapcsol.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_065",
+    "text": "Van kedved megnézni?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet10",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szabad?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_066",
+    "text": "Hogyne! De előbb még egy dolog.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_067",
+    "text": "A tróntermem kapujától balra találod az irodámat. Főleg Nightmare használja adminisztratív célokra, de néha én is megfordulok ott.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_068",
+    "text": "Ide kérlek, ne menj be. Amúgy sincs semmi bent, csak papírhegyek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_069",
+    "text": "Ha valamilyen oknál fogva mégis be akarnál menni, kérlek, kopogj, vagy szólj Nightmare-nek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_070",
+    "text": "A tróntermem pedig már láttad. Megmutassam még egyszer?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_emelet10",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem egy életre belém égett, köszönöm."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_emelet10",
+    "vo": "gwibi_n8_071",
+    "text": "Na jól van. Akkor nézzük a lakásom!",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_072",
+    "text": "Szóval itt lakom én. Érezd magad megtisztelve, mert nem szoktam ide senkit beengedni.",
+    "move": "in",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_073",
+    "text": "Igyekszem úgy berendezni, hogy lélegezzen, mégis megtartsa otthonos jellegét, de egyben legyen modern is.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_074",
+    "text": "Nem egyszerű feladat, de azt hiszem, hogy egész jól sikerült.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_lakas",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te is szoktál főzni? Azt hittem, hogy csak az embereid készítik neked az ételeket."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_075",
+    "text": "Igen… szoktam…",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_076",
+    "text": "Néha jólesik kicsit kiszakadni a hatalmas uralkodói szerepből.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_077",
+    "text": "Néhány hetente rám jön az öt perc, olyankor berendelek a világ minden tájáról hozzávalókat, és főzök valamit, hogy utána a kanapémon egymagam, teljes csöndben befaljam az egészet.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_078",
+    "text": "A múltkor például wagyu steaket csináltam, szarvasgombával.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_lakas",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Woooow!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_079",
+    "text": "Ja. Nem volt rossz.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_080",
+    "text": "Kérlek, hogy ide se gyere be egyedül. Szeretem megtartani ezt magamnak, mint az én kis privát szférám, ahol csak én vagyok, senki más.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lakas",
+    "vo": "gwibi_n8_081",
+    "text": "De ha mégis szeretnél valamiért bejönni, előtte kérlek, kérdezz meg engem. Csak ennyit kérek.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_lakas",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Világos!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "lakas",
+    "vo": "gwibi_n8_082",
+    "text": "Ja, és még valami!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "lakas",
+    "vo": "gwibi_n8_083",
+    "text": "Lift is van,"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n8_lift",
+    "vo": "gwibi_n8_084",
+    "text": "szóval nem kell lépcsőznöd.",
+    "move": "right",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lift",
+    "vo": "gwibi_n8_085",
+    "text": "Szabadon használhatod!",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lift",
+    "vo": "gwibi_n8_086",
+    "text": "Minden érthető?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden!"
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm a körbevezetést."
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazán gyönyörű kastély."
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A lakásod pedig csodaszép!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n8_lift",
+    "vo": "gwibi_n8_087",
+    "text": "Köszönöm. Én is nagyon szeretem.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "cut/n8_lift",
+    "vo": "gwibi_n8_088",
+    "text": "Lenne kedved velem ebédelni?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sohajt"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elég éhes vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_lift",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben. Legyen!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1
+   },
+   {
+    "type": "folytatas",
+    "at": "20:00"
+   }
+  ]
  }
 }
