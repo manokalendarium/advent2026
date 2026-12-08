@@ -2097,6 +2097,18 @@
   {
    "id": "cut/n8_csarnok_folyoso",
    "label": "nap 8: csarnok, közelítés a szakácsok folyosójára"
+  },
+  {
+   "id": "cut/n8_e10_tron",
+   "label": "nap 8: 10. emelet, a trónterem kapuja közelről"
+  },
+  {
+   "id": "cut/n8_e10_iroda",
+   "label": "nap 8: 10. emelet, az iroda ajtaja közelről"
+  },
+  {
+   "id": "cut/n8_e10_lakas",
+   "label": "nap 8: 10. emelet, a lakás ajtaja közelről"
   }
  ],
  "vo": [

@@ -23191,7 +23191,25 @@
     "hely": "cut/n8_lepcso",
     "vo": "gwibi_n8_039",
     "text": "Neked ebből a harmadik emelet, a hatodik emelet és a tizedik emelet lesz fontos. A többi nem érdekes.",
-    "ter": "csarnok"
+    "ter": "csarnok",
+    "kepek": [
+     {
+      "at": 1.0,
+      "hely": "cut/n8_emelet3"
+     },
+     {
+      "at": 2.34,
+      "hely": "cut/n8_konyvtar"
+     },
+     {
+      "at": 3.72,
+      "hely": "cut/n8_emelet10"
+     },
+     {
+      "at": 5.72,
+      "hely": "cut/n8_lepcso"
+     }
+    ]
    },
    {
     "type": "anim",
@@ -23506,7 +23524,21 @@
     "hely": "cut/n8_emelet10",
     "vo": "gwibi_n8_059",
     "text": "Itt találod a tróntermem, az irodám és a lakásomat is.",
-    "ter": "szoba"
+    "ter": "szoba",
+    "kepek": [
+     {
+      "at": 0.8,
+      "hely": "cut/n8_e10_tron"
+     },
+     {
+      "at": 1.92,
+      "hely": "cut/n8_e10_iroda"
+     },
+     {
+      "at": 2.94,
+      "hely": "cut/n8_e10_lakas"
+     }
+    ]
    },
    {
     "bg": "hatter/makvolgy_emelet10",
