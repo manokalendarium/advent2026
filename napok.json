@@ -22648,7 +22648,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gondolkodik",
+    "e": "szomoru",
     "hely": "ebedlo",
     "vo": "gwibi_n8_004",
     "text": "Még mindig rossz kedved van?"
@@ -22771,7 +22771,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "szomoru",
     "hely": "ebedlo",
     "vo": "gwibi_n8_008",
     "text": "Oké, megértem, a tegnap sok volt."
@@ -23194,7 +23194,7 @@
     "ter": "csarnok",
     "kepek": [
      {
-      "at": 1.0,
+      "at": 1,
       "hely": "cut/n8_emelet3"
      },
      {
@@ -23408,7 +23408,7 @@
     "e": "biztato",
     "hely": "cut/n8_konyvtar",
     "vo": "gwibi_n8_053",
-    "text": "Persze. A világ összes tájáról vannak itt műveink, az is itt van, ha szeretnéd elolvasni.",
+    "text": "Persze. A világ összes tájáról vannak itt művek. Az is itt van, ha szeretnéd elolvasni.",
     "ter": "csarnok"
    },
    {
@@ -23769,7 +23769,7 @@
     "e": "szomoru",
     "hely": "cut/n8_lakas",
     "vo": "gwibi_n8_076",
-    "text": "Néha jólesik kicsit kiszakadni a hatalmas uralkodói szerepből.",
+    "text": "Néha jól esik kicsit kiszakadni a hatalmas uralkodói szerepből.",
     "ter": "szoba"
    },
    {
