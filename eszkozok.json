@@ -338,7 +338,8 @@
     "phoneworried",
     "phoneshock",
     "phonesleepy",
-    "hungover"
+    "hungover",
+    "wink"
    ],
    "voice": "teddy",
    "frame": "teddy"
@@ -804,6 +805,40 @@
    ],
    "voice": "robert",
    "frame": ""
+  },
+  {
+   "id": "betsy",
+   "name": "Betsy",
+   "label": "Betsy (fekete bárány nénike, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "smug",
+    "laughing",
+    "thinking",
+    "sad",
+    "surprised",
+    "wink"
+   ],
+   "voice": "redgranny",
+   "frame": ""
+  },
+  {
+   "id": "betsy-ismeretlen",
+   "name": "???",
+   "label": "Betsy, még bemutatkozás előtt (???)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "smug",
+    "laughing",
+    "thinking",
+    "sad",
+    "surprised",
+    "wink"
+   ],
+   "voice": "redgranny",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -1246,6 +1281,30 @@
   {
    "id": "hatter/makvolgy_lift",
    "label": "mákvölgyi kastély: a lift ajtaja"
+  },
+  {
+   "id": "hatter/makvolgy_szeker",
+   "label": "mákvölgyi pipacsmező: pipaccsal teli szekér (délután)"
+  },
+  {
+   "id": "hatter/makvolgy_betsy_haz",
+   "label": "Betsy háza a pipacsmezőn, kívülről"
+  },
+  {
+   "id": "hatter/makvolgy_betsy_hazikobelul",
+   "label": "Betsy régimódi házikója belülről"
+  },
+  {
+   "id": "cut/n8_vandorlas",
+   "label": "jelenet: nap 8: Teddy, Caroline, Agnes vándorol a pipacsmezőn"
+  },
+  {
+   "id": "cut/n8_haz_a_mezon",
+   "label": "jelenet: nap 8: egy ház a mezőn"
+  },
+  {
+   "id": "cut/n8_kopogas",
+   "label": "jelenet: nap 8: Teddy bekopog Betsy ajtaján"
   }
  ],
  "music": [
@@ -1295,7 +1354,8 @@
   "zene_vege",
   "zene_gwibi_cello",
   "zene_gwibi_altato",
-  "zene_makvolgy_korbevezetes"
+  "zene_makvolgy_korbevezetes",
+  "amb_mezo_szello_madarak"
  ],
  "voices": [
   "agnes",
@@ -2133,6 +2193,18 @@
   {
    "id": "cut/n8_e10_lakas",
    "label": "nap 8: 10. emelet, a lakás ajtaja közelről"
+  },
+  {
+   "id": "cut/n8_vandorlas",
+   "label": "nap 8: Teddy, Caroline, Agnes vándorol a pipacsmezőn"
+  },
+  {
+   "id": "cut/n8_haz_a_mezon",
+   "label": "nap 8: egy ház a mezőn"
+  },
+  {
+   "id": "cut/n8_kopogas",
+   "label": "nap 8: Teddy bekopog Betsy ajtaján"
   }
  ],
  "vo": [

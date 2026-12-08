@@ -24002,6 +24002,2196 @@
    {
     "type": "folytatas",
     "at": "15:00"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "amb_mezo_szello_madarak",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bwaaahh…"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Picsába…"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lányok!"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ébren vagytok?"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ébren."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes?"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szintén."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem ennyire rosszul még sosem aludtam."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne is mondd…"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon remélem, hogy ma este végre találunk már valami szállást."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ráadásul elmondhatatlanul éhes vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ti bírjátok még?"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én még igen."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár tudnék enni én is."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Muszáj lenne keresnünk egy helyet, mert ezt így 2 hétig nem fogjuk bírni."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja. Egyetértek."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kértek egy kis latte-t?"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha, én kérek."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tessék."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Idd meg nyugodtan az egészet."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes?"
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfogadom."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tessék, egy másik, idd meg."
+   },
+   {
+    "bg": "hatter/makvolgy_szeker",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "hungover"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "hungover"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én majd iszok, ha találunk valami menedéket."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_vandorlas",
+    "move": "right",
+    "text": "",
+    "music": "amb_mezo_szello_madarak",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_haz_a_mezon",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_kopogas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tessék?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cs…csókolom!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elnézést…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem zavarunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy-ismeretlen",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy is, kedvesem!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Betsy vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tűntök Mákvölgyinek."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Diódombinak sem."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy a fenébe kerültetek ti ide?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "wink"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szemfüles a néni!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy Spice herceg vagyok, Sütőtökmező hercege. Nagyon örülök, kedves Betsy."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sütőtökmező, mi?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól van, kedvesem, aranyos vagy!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És a két lány? Ők a testvéreid?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes Crumble, hölgyem. Almásvölgy úrnője."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Testvérek!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline Glaze, Karamelland Grófnője."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Örvendek a szerencsének!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj, de aranyosak vagytok!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jó, na jó."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyertek be. Éhesek vagytok?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy kicsit."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon hálásak lennénk!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól van, gyertek."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Maradt még tegnapról egy kis mákos bejgli, megkóstoljátok?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én sütöttem!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon kedves Öntől."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_haz",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfogadjuk!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "zene_tesztafalu_kunyho",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, ízlett?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, ennyire jó süteményt még nem ettem."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon finom volt."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, ez még a karamellás kockádat is kenterbe veri."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bleh."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De be kell valljam, tényleg nagyon finom volt."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Örülök, hogy ízlett, kedveseim!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sajnos nem olyan jó, mint amilyet a kastélyban készítenek."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De azért nem katasztrófa."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Abban a kastélyban semmi jó nem sül ki."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elhiheti."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj, ugyan már, nem olyan vészes az a hely."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogyan is kerültetek ide?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, hát az úgy volt, hogy…"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 4
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "zene_tesztafalu_kunyho",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Foglyul ejtette?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De hát…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ilyet… ilyet nem szokott csinálni!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztosak vagytok ebben?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Holtbiztosak."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A saját szemünkkel láttuk."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagyis hát az a csuklyás… izé…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt mondta, hogy egy lehetőséget kapott. Maradhat, vagy távozhat."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Dóri valamiért mégis azt választotta, hogy marad."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És hát… nem igazán értjük."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nightmare?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nightmare nem szokott hazudni."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A császárnő imádja. Egészen pici kora óta vele van, az egész nép ismeri."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ráadásul a kinézete ellenére egy meglepően kedves teremtés."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, hát… ettől függetlenül úgy érezzük, hogy valami nem stimmel ezzel az egésszel."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit gondoltok, miért pont Dóri maradhatott csak ott?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tud ő valamit, amit ti nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudjuk."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én azt érzem, hogy minket akar megzsarolni valahogy, Dórin keresztül."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fogva tartja, hogy, hát…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felajánljunk neki valamilyen váltságdíjat?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De akkor miért ajánlotta volna fel neki, hogy szabadon távozhat?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igaz."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor sokkal erőszakosabb lett volna."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit gondol, tudunk segítséget szerezni valahonnan?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, a császárnő kastélyát sajnos mi nem tudjuk megközelíteni."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És úgy általánosságban sajnos senki más sem."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak az engedéllyel rendelkező emberek mehetnek be."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit mondtatok, meddig maradtok?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "2 hetet említett Dóri."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Addig minimum várunk."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És reménykedünk a legjobbakban."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kilátástalannak érezzük ezt az egészet…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj, kedveskéim. Megértem."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De szerintem nem lesz semmi baja."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A legrosszabb, ami történhet, hogy száműzik."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ha ti tényleg Lisztföldéről jöttetek, hát akkor nektek az nem nagy seb."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos ebben?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon aggódunk."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na és, van már hol aludnotok?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudok egy helyet, ahol megszállhattok."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sajnos itt nem fértek el, bármennyire is örülnék, ha itt maradnátok."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy szállás jó lenne."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A múlt éjjel egy mezőn aludtunk."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy szekérben."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma már jó lenne párnára hajtani a fejünket."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A mezőn?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj, ti."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, jól van."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól figyeljetek."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menjetek ki innen, majd induljatok el kelet felé."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyenesen menjetek, ne kanyarogjatok, egyenesen."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy idő után fogtok látni egy pár házat."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Feketék, mint az éjszaka, de amúgy kedves kis hely."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szombatonként ott van a helyi piac, imádom."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval, menjetek be jobbról a 3. házba."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ott találtok szállást."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon köszönjük, kedves Betsy!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mivel tartozunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak egy szép szóval."
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És adjátok át az üdvözletem!"
+   },
+   {
+    "bg": "hatter/makvolgy_betsy_hazikobelul",
+    "music": "",
+    "left": {
+     "c": "betsy",
+     "e": "wink"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még lehet, hogy kedvezményt is kaptok!"
    }
   ]
  },
