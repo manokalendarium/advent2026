@@ -31089,10 +31089,8 @@
     "img": "cut/n9_jegyzetel",
     "move": "in",
     "text": "",
-    "music": "zene_makvolgy_reggel",
+    "music": "zene_makvolgy_korbevezetes",
     "wait": 3.5,
-    "hang": "kopogas",
-    "hangAt": 2.2,
     "resz": 3
    },
    {
@@ -31100,7 +31098,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "neutral"
+     "e": "thinking"
     },
     "right": null,
     "sp": "left",
@@ -31143,7 +31141,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "surprised"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31165,7 +31163,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "confused"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31217,7 +31215,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "surprised"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31230,7 +31228,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "surprised"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31273,7 +31271,7 @@
     "img": "cut/n9_ebedlo_egyedul",
     "move": "in",
     "text": "",
-    "music": "zene_makvolgy_reggel",
+    "music": "zene_gwibi_cello",
     "wait": 3.5
    },
    {
@@ -31312,7 +31310,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "deadpan"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31338,7 +31336,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "neutral"
+     "e": "deadpan"
     },
     "right": null,
     "sp": "left",
@@ -31774,7 +31772,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "thinking"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31796,7 +31794,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "worried"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31809,7 +31807,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "worried"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31875,7 +31873,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "confused"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -31934,14 +31932,6 @@
     "text": "",
     "music": "",
     "wait": 3.5
-   },
-   {
-    "type": "narr",
-    "img": "",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 5
    },
    {
     "type": "narr",
@@ -32122,7 +32112,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "confused"
+     "e": "sheepish"
     },
     "right": null,
     "sp": "left",
@@ -32161,7 +32151,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "neutral"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -32222,7 +32212,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "sheepish"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -32473,7 +32463,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "surprised"
+     "e": "offended"
     },
     "right": null,
     "sp": "left",
@@ -32495,7 +32485,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "sheepish"
+     "e": "offended"
     },
     "right": null,
     "sp": "left",
@@ -32508,7 +32498,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "sheepish"
+     "e": "sad"
     },
     "right": null,
     "sp": "left",
@@ -32763,7 +32753,7 @@
    },
    {
     "type": "folytatas",
-    "at": "20:00"
+    "at": "21:00"
    },
    {
     "type": "narr",
@@ -32779,9 +32769,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5,
-    "hang": "csattanas",
-    "hangAt": 0
+    "wait": 3.5
    },
    {
     "type": "anim",
@@ -32797,7 +32785,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "shocked"
+     "e": "faradt"
     },
     "right": null,
     "sp": "left",
