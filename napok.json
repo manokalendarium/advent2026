@@ -26350,7 +26350,20 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Üres az egész. Lenne hely nekik."
+    "text": "Üres az egész."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lenne hely nekik."
    },
    {
     "type": "anim",
@@ -27115,7 +27128,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hyungok, nem sikított. Ilyen még soha nem fordult elő velünk."
+    "text": "Hyungok, nem sikított."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ilyen még soha nem fordult elő velünk."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27131,7 +27160,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Mindenki sikítani szokott. Múlt héten még a postás is sikított, pedig ő hetvennyolc éves, és csak egy csomagot hozott."
+    "text": "Mindenki sikítani szokott."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Múlt héten még a postás is sikított, pedig ő hetvennyolc éves, és csak egy csomagot hozott."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27195,7 +27240,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Nem, nem ismerlek titeket. Kellene?"
+    "text": "Nem, nem ismerlek titeket."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kellene?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27211,7 +27272,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hogy kellene-e?! Mi vagyunk a MÁKBOYZ, Mákvölgy első és egyetlen királyi szakács-idolcsapata!"
+    "text": "Hogy kellene-e?!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi vagyunk a MÁKBOYZ, Mákvölgy első és egyetlen királyi szakács-idolcsapata!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27243,7 +27320,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Négyszázhúsz tagja van, noona! A rajongóinkat Mákszemeknek hívjuk, mert olyan kicsik és aranyosak, mint a mákszemek!"
+    "text": "Négyszázhúsz tagja van, noona!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A rajongóinkat Mákszemeknek hívjuk, mert olyan kicsik és aranyosak, mint a mákszemek!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27259,7 +27352,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hát persze, hogy így hívjátok őket. Mi másnak is hívnátok."
+    "text": "Hát persze, hogy így hívjátok őket."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi másnak is hívnátok."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27391,7 +27500,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "De igenis szín, noona! Olyan feketés, kékes, szürkés, mint az éjszakai ég!"
+    "text": "De igenis szín, noona!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Olyan feketés, kékes, szürkés, mint az éjszakai ég!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27481,7 +27606,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Elnézést, de mire mondta azt, hogy nem? Hiszen még nem is kérdeztem semmit."
+    "text": "Elnézést, de mire mondta azt, hogy nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": {
+     "c": "grandmaok",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hiszen még nem is kérdeztem semmit."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27593,7 +27734,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Nem, nem, nem, szakácsok vagyunk, akik mellesleg idolok is. Ezt már ezerszer elmondtam."
+    "text": "Nem, nem, nem, szakácsok vagyunk, akik mellesleg idolok is."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt már ezerszer elmondtam."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27641,7 +27798,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Fiúk, elég legyen! Ne a vendég előtt, gondoljatok a csapat egységére!"
+    "text": "Fiúk, elég legyen!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne a vendég előtt, gondoljatok a csapat egységére!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27689,7 +27862,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Oké, figyeljetek rám egy percre. Dóri vagyok, Tésztaszigetről jöttem, és Őfelsége küldött hozzátok."
+    "text": "Oké, figyeljetek rám egy percre."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri vagyok, Tésztaszigetről jöttem, és Őfelsége küldött hozzátok."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27721,7 +27910,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Dóri, ugye? Hadd mondjak el neked valamit."
+    "text": "Dóri, ugye?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27737,7 +27926,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "A Kang család tagjai kilencszázhetven éve sütnek ebben a konyhában. A nagyapám itt sütött, az ő nagyapja is itt sütött, és egyikük sem gyúrt soha életében egyetlen tésztát sem."
+    "text": "Hadd mondjak el neked valamit."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27753,7 +27942,55 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Mi ugyanis nem gyúrunk, drágám. Mi SÜTÜNK."
+    "text": "A Kang család tagjai kilencszázhetven éve sütnek ebben a konyhában."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A nagyapám itt sütött, az ő nagyapja is itt sütött, és egyikük sem gyúrt soha életében egyetlen tésztát sem."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi ugyanis nem gyúrunk, drágám."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi SÜTÜNK."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27897,7 +28134,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Látod? Nincs benne."
+    "text": "Látod?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nincs benne."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27939,7 +28192,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Noona, ezt neked adom! Ez egy limitált kiadású fotókártya, csak száz darabot nyomtattak belőle az egész világon!"
+    "text": "Noona, ezt neked adom!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez egy limitált kiadású fotókártya, csak száz darabot nyomtattak belőle az egész világon!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27971,7 +28240,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hát eltennéd valahová, ahol mindig közel van hozzád! Például a szíved fölé!"
+    "text": "Hát eltennéd valahová, ahol mindig közel van hozzád!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Például a szíved fölé!"
    },
    {
     "type": "narr",
@@ -28013,7 +28298,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hyungok, láttátok? Elfogadta a fotókártyámat… azt hiszem, mindjárt elsírom magam."
+    "text": "Hyungok, láttátok?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfogadta a fotókártyámat… azt hiszem, mindjárt elsírom magam."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28077,7 +28378,39 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ládákban érkezik, szépen, hűtve, teljesen készen. Mi kinyitjuk, mi kisütjük, és mi tökéletesek vagyunk benne. Ez a rend, és ez így van rendjén."
+    "text": "Ládákban érkezik, szépen, hűtve, teljesen készen."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi kinyitjuk, mi kisütjük, és mi tökéletesek vagyunk benne."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a rend, és ez így van rendjén."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28093,7 +28426,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Rendben, értem. És szerintetek Tésztaszigeten honnan van az a tészta, ami a ládákba kerül?"
+    "text": "Rendben, értem."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És szerintetek Tésztaszigeten honnan van az a tészta, ami a ládákba kerül?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28157,7 +28506,39 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Tésztaszigeten hatalmas, fehér fák nőnek, és telihold idején megérnek rajtuk a tésztagolyók. Ilyenkor a szigetlakók létrával felmásznak a fára, és szépen leszedik őket. Én magam is láttam egy rajzon."
+    "text": "Tésztaszigeten hatalmas, fehér fák nőnek, és telihold idején megérnek rajtuk a tésztagolyók."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ilyenkor a szigetlakók létrával felmásznak a fára, és szépen leszedik őket."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én magam is láttam egy rajzon."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28439,7 +28820,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ez itt az élesztő, ettől lesz a tészta szép puha. Élő dolog, és ha jól bánunk vele, akkor nekünk dolgozik."
+    "text": "Ez itt az élesztő, ettől lesz a tészta szép puha."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Élő dolog, és ha jól bánunk vele, akkor nekünk dolgozik."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28455,7 +28852,39 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Micsoda? Az, hogy… ÉL?!"
+    "text": "Micsoda?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az, hogy…"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ÉL?!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28545,7 +28974,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "De MILYEN diódombi kém, Jimmy?! Ki az, mikor volt itt, mit csinált?"
+    "text": "De MILYEN diódombi kém, Jimmy?!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ki az, mikor volt itt, mit csinált?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28673,7 +29118,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "A lángjaival, Dóri. A lángjaival táncol."
+    "text": "A lángjaival, Dóri."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A lángjaival táncol."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28715,7 +29176,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Úgy látom, nem tetszett neki. Ő csak a sötét koncepciót szereti, mint én."
+    "text": "Úgy látom, nem tetszett neki."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ő csak a sötét koncepciót szereti, mint én."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28763,7 +29240,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Na jó, akkor kezdjük. Ki szeretné elsőként kipróbálni a gyúrást?"
+    "text": "Na jó, akkor kezdjük."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "grandmaok",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ki szeretné elsőként kipróbálni a gyúrást?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28811,7 +29304,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Én csak vágni tudok. Ha esetleg valamit kettévágni kell, nyugodtan szólj."
+    "text": "Én csak vágni tudok."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha esetleg valamit kettévágni kell, nyugodtan szólj."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28875,7 +29384,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Higgyétek el, nekem sincs több kedvem ehhez, mint nektek. A barátaim azt se tudják, élek-e még, a királynőtök pedig ma reggel kis híján kidobott az ablakon."
+    "text": "Higgyétek el, nekem sincs több kedvem ehhez, mint nektek."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "grandmaok",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A barátaim azt se tudják, élek-e még, a királynőtök pedig ma reggel kis híján kidobott az ablakon."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28923,7 +29448,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Két hét? Drágám, nekünk két hét egy teljes visszatérési ciklus, ennyi idő alatt mi egy egész korszakot élünk le."
+    "text": "Két hét?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Drágám, nekünk két hét egy teljes visszatérési ciklus, ennyi idő alatt mi egy egész korszakot élünk le."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28965,7 +29506,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Sziasztok, Mákszemek! Itt a MÁKBOYZ, egyenesen a királyi konyhából jelentkezünk élőben!"
+    "text": "Sziasztok, Mákszemek!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt a MÁKBOYZ, egyenesen a királyi konyhából jelentkezünk élőben!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29029,7 +29586,39 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Nézzétek, hogyan hajtogatja! Nyomja, hajtja, fordítja, aztán megint elölről! Szerintetek ez valami új koreográfia?"
+    "text": "Nézzétek, hogyan hajtogatja!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyomja, hajtja, fordítja, aztán megint elölről!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintetek ez valami új koreográfia?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29061,7 +29650,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Noona, a Mákszemek azt írják, hogy túl komoly vagy! Mosolyognál egyet nekik a kamerába?"
+    "text": "Noona, a Mákszemek azt írják, hogy túl komoly vagy!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mosolyognál egyet nekik a kamerába?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29135,7 +29740,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Pihennie? Hogy érted azt, hogy pihennie?"
+    "text": "Pihennie?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy érted azt, hogy pihennie?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29247,7 +29868,23 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ezt most komolyan csináljátok? Mi ez egyáltalán?"
+    "text": "Ezt most komolyan csináljátok?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": {
+     "c": "victor",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi ez egyáltalán?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29603,7 +30240,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Én? Hogy… hogy én?"
+    "text": "Én?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy… hogy én?"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29815,7 +30468,39 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Na látjátok? Én elkészítettem a tésztát, Victor pedig megsütötte. Ennyi az egész, együtt sokkal jobban megy."
+    "text": "Na látjátok?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én elkészítettem a tésztát, Victor pedig megsütötte."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ennyi az egész, együtt sokkal jobban megy."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29879,7 +30564,23 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Én nem eszem meg olyasmit, ami valaha élt. Egyébként is szigorú diétán vagyunk a visszatérés miatt."
+    "text": "Én nem eszem meg olyasmit, ami valaha élt."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "disgusted"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyébként is szigorú diétán vagyunk a visszatérés miatt."
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -30071,7 +30772,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Noona, várj! Mielőtt elmész, legalább a rajongói kiáltásunkat tanuld meg, nagyon egyszerű!"
+    "text": "Noona, várj!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -30087,7 +30788,55 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Mák! Boyz! Mák-mák-BOYZ!"
+    "text": "Mielőtt elmész, legalább a rajongói kiáltásunkat tanuld meg, nagyon egyszerű!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mák!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Boyz!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mák-mák-BOYZ!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
