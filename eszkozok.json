@@ -4713,6 +4713,573 @@
    "dur": 2.3,
    "who": "Gwi-bi",
    "start": 0.19
+  },
+  {
+   "id": "gwibi_n9_101",
+   "label": "Tudok róla. Én fizetem őket.",
+   "dur": 2.85,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_102",
+   "label": "Azt mondtam, hogy nem ostobák. Azt nem mondtam, hogy okosak.",
+   "dur": 4.36,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_103",
+   "label": "Talán most az egyszer kibírod.",
+   "dur": 2.22,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_104",
+   "label": "Ha a szerződés miatt jöttél, azt már megkaptad. Nincs több pont, amit kiharcolhatnál tőlem.",
+   "dur": 6.61,
+   "who": "Gwi-bi",
+   "start": 0.24
+  },
+  {
+   "id": "gwibi_n9_105",
+   "label": "Nightmare.",
+   "dur": 2.04,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_106",
+   "label": "Ezt is ő mondta, hogy így mondd, ugye?",
+   "dur": 3.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_107",
+   "label": "Ennyi év után is azt hiszi, hogy nem ismerem.",
+   "dur": 3.71,
+   "who": "Gwi-bi",
+   "start": 0.76
+  },
+  {
+   "id": "gwibi_n9_108",
+   "label": "Nem vagyok éhes, úgyhogy nyugodtan viheted vissza.",
+   "dur": 3.87,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_109",
+   "label": "Tudod, mi volt a legrosszabb ma reggel?",
+   "dur": 2.59,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_110",
+   "label": "Nem. Hanem az, hogy közben pontosan úgy néztél rám, ahogy én nézek a többiekre.",
+   "dur": 6.84,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_111",
+   "label": "Mintha én is csak egy lennék azok közül, akiket a hatalom meg a büszkeség hajt.",
+   "dur": 5.64,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_112",
+   "label": "Egész nap azon gondolkodtam, hogy igazad volt-e.",
+   "dur": 3.28,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_113",
+   "label": "És az dühített fel a legjobban, hogy nem tudtam rávágni, hogy nem.",
+   "dur": 4.27,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n9_116",
+   "label": "És én erre úgy bántam veled, mint egy alattvalóval. Odavetettem neked a szerződést, aztán lezavartalak a konyhára a fiúkhoz, mert pontosan tudtam, hogy ott a pokol vár rád.",
+   "dur": 10.87,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_117",
+   "label": "Bárki más ilyenkor fogta volna a pecsétes papírt, és még délben hazament volna.",
+   "dur": 5.09,
+   "who": "Gwi-bi",
+   "start": 0.27
+  },
+  {
+   "id": "gwibi_n9_118",
+   "label": "Te viszont lementél, és egész délután próbáltad megtanítani őket, csak azért is.",
+   "dur": 5.67,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n9_119",
+   "label": "Tudod, hány ember tartotta be nekem az ígéretét, miután megbántottam?",
+   "dur": 4.73,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n9_120",
+   "label": "Mindössze egy. Te.",
+   "dur": 2.59,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_121",
+   "label": "Egy dologban viszont tévedtél, és ezt szeretném, ha tudnád.",
+   "dur": 4.36,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_122",
+   "label": "Azt kérdezted, hogy túl büszke vagyok-e ahhoz, hogy írjak Do-yunnak.",
+   "dur": 4.39,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_123",
+   "label": "Írtam neki, nem is egyszer, hanem háromszor, és egyikre sem válaszolt.",
+   "dur": 6.06,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n9_124",
+   "label": "Egyikre sem. Úgyhogy ne mondd nekem, hogy csak egy levél kellene, Dóri.",
+   "dur": 4.68,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_125",
+   "label": "Honnan is tudhattad volna.",
+   "dur": 3.24,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_126",
+   "label": "Nem akarok pazarolni.",
+   "dur": 2.12,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_127",
+   "label": "És mi ez a konyharuhába csomagolt valami a tálca közepén?",
+   "dur": 4.28,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_128",
+   "label": "Várj, Victor tényleg megsütötte?",
+   "dur": 3.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_129",
+   "label": "Victor öt éve nem sütött meg semmit, amit nem ő maga bontott ki egy ládából.",
+   "dur": 5.33,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_130",
+   "label": "Nem rossz.",
+   "dur": 2.12,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_131",
+   "label": "Mondom, nem rossz.",
+   "dur": 2.51,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_132",
+   "label": "Ha bármi bajuk lenne a völgyemben, arról én azonnal tudnék. Úgyhogy nyugodtan alhatsz, nincs semmi bajuk.",
+   "dur": 6.92,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_133",
+   "label": "Van egy ötletem! Gyere velem!",
+   "dur": 2.43,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_134",
+   "label": "A saját kastélyomban nem kopogok.",
+   "dur": 2.93,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_135",
+   "label": "Figyelj. Egész este azon a bejglin gondolkodtam.",
+   "dur": 3.19,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_136",
+   "label": "Victor évek óta először megsütött valamit, amit nem egy ládából bontott ki, Grandma Ok pedig azt mondta rá, hogy nem rossz.",
+   "dur": 7.34,
+   "who": "Gwi-bi",
+   "start": 0.09
+  },
+  {
+   "id": "gwibi_n9_137",
+   "label": "Ez azt jelenti, hogy megrepedt a fal.",
+   "dur": 2.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_138",
+   "label": "Ha most nem ütünk rá még egyet, holnapra a fiúk elfelejtik, és kezdheted az egészet elölről.",
+   "dur": 5.65,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n9_139",
+   "label": "Nem. Azt akarom, hogy holnap úgy lépj be a konyhába, hogy leessen az álluk.",
+   "dur": 5.54,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_140",
+   "label": "Ezek a fiúk egész életükben egyetlen dolgot tiszteltek, a vizuált.",
+   "dur": 5.29,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n9_141",
+   "label": "Danny mindenkinek fotókártyát nyom a kezébe, Victor ending fairy pózban süt, Sunny pedig úgy élezi a kést, mintha kamera előtt állna.",
+   "dur": 8.9,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n9_142",
+   "label": "Te ma úgy álltál előttük, mint egy lisztes zsák, ami véletlenül beszélni is tud.",
+   "dur": 5.11,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n9_143",
+   "label": "Bocsi! Nem sértésnek szántam.",
+   "dur": 2.69,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_144",
+   "label": "Pár ruhát?",
+   "dur": 1.72,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_145",
+   "label": "Rendben, mutasd. De készülj fel, hogy Nightmare pontozni fog, egytől tízig.",
+   "dur": 6.35,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_146",
+   "label": "Na, mire vársz még?",
+   "dur": 2.12,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_147",
+   "label": "Úr.  Isten.  Kibaszott.  Jól.  Nézel.  Ki!",
+   "dur": 3.63,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_001",
+   "label": "Jó napot, királynő. Gwi-bi küldi neked ezt a levelet.",
+   "dur": 4.05,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_002",
+   "label": "Az úrnőm ma nem szeretne senkit látni. Sajnálom.",
+   "dur": 4.44,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_003",
+   "label": "Hogy telt az első napod a konyhán?",
+   "dur": 2.69,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_004",
+   "label": "Ez csak Jimmy véleménye.",
+   "dur": 2.12,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_005",
+   "label": "Gwi-bi nem szokott hibázni a számokban.",
+   "dur": 2.86,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_006",
+   "label": "További szép napot, királynő.",
+   "dur": 2.47,
+   "who": "Nightmare",
+   "start": 0.2
+  },
+  {
+   "id": "nightmare_n9_007",
+   "label": "Szabad?",
+   "dur": 1.31,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_008",
+   "label": "Köszönöm, de én nem eszem.",
+   "dur": 2.27,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_009",
+   "label": "Nem. Csak kávézok.",
+   "dur": 2.51,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_010",
+   "label": "Mint mondtam, a máktej dobja fel. Holnap reggel hozzak neked egy csészével?",
+   "dur": 6.27,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_011",
+   "label": "Még sosem próbáltam.",
+   "dur": 2.31,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_012",
+   "label": "Éjszaka általában a folyosókon járok, és figyelem, hogy minden rendben van-e.",
+   "dur": 5.24,
+   "who": "Nightmare",
+   "start": 0.27
+  },
+  {
+   "id": "nightmare_n9_013",
+   "label": "Nem. Az egy bagoly volt.",
+   "dur": 2.46,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_014",
+   "label": "De őt is ismerem. Megkérem, hogy legközelebb ne zavarjon.",
+   "dur": 4.31,
+   "who": "Nightmare",
+   "start": 0.16
+  },
+  {
+   "id": "nightmare_n9_015",
+   "label": "Kötök.",
+   "dur": 1.15,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_016",
+   "label": "Igen, sálakat. Fekete fonalból.",
+   "dur": 3.78,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_017",
+   "label": "Télen nagyon hideg van kint.",
+   "dur": 2.33,
+   "who": "Nightmare",
+   "start": 0.2
+  },
+  {
+   "id": "nightmare_n9_018",
+   "label": "Én nem. De az úrnőm igen, csak ő ezt sosem mondaná ki hangosan.",
+   "dur": 5.45,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_019",
+   "label": "Úgyhogy minden ősszel egy új sál vár rá a trónja karfáján, és ő mindig úgy tesz, mintha nem tudná, honnan került oda.",
+   "dur": 8.03,
+   "who": "Nightmare",
+   "start": 0.17
+  },
+  {
+   "id": "nightmare_n9_020",
+   "label": "Ez is maradjon köztünk, kérlek.",
+   "dur": 3.0,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_021",
+   "label": "A fiúk egyébként azt mesélik, hogy te vagy az első nő Mákvölgyben, aki nem sikított, amikor meglátta őket. Mélyen meg vannak rendülve, és Danny állítólag egész délután sírt miatta.",
+   "dur": 13.17,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_022",
+   "label": "Kaptál már tőle fotókártyát?",
+   "dur": 2.35,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_023",
+   "label": "Nekem is van egy.",
+   "dur": 1.8,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_024",
+   "label": "A szekrényem ajtajának a belsején tartom. Ez is maradjon köztünk.",
+   "dur": 5.07,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_025",
+   "label": "Tudom. Nem szoktam.",
+   "dur": 2.02,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_026",
+   "label": "De az elődödről, aki meg akarta tanítani a fiúkat valamire, ők még ennyi jót sem mondtak, mint rólad.",
+   "dur": 7.07,
+   "who": "Nightmare",
+   "start": 0.12
+  },
+  {
+   "id": "nightmare_n9_027",
+   "label": "Igen, egy fahéjvárosi cukrászmester, de ő mindössze egy napig bírta.",
+   "dur": 5.55,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_028",
+   "label": "Azóta a kastélykertben gondozza a rózsákat, és ha valaki ujjszívet mutat neki, sírva fakad.",
+   "dur": 6.57,
+   "who": "Nightmare",
+   "start": 0.17
+  },
+  {
+   "id": "nightmare_n9_029",
+   "label": "Gwi-bire gondolsz?",
+   "dur": 1.96,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_030",
+   "label": "Gyerekkora óta mellette vagyok, Dóri.",
+   "dur": 3.0,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_031",
+   "label": "Ez alatt láttam már követeket, hercegeket és tábornokokat is, akik ellentmondtak neki, és egyikük sem töltötte itt a következő éjszakát.",
+   "dur": 11.15,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_032",
+   "label": "Te vagy az első, akit nem küldött el, miután ellentmondott neki. Érdemes lenne végiggondolnod, hogy ez mit jelent.",
+   "dur": 8.28,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_033",
+   "label": "Ha beszélni szeretnél vele, a tizedik emeleten, a teraszon megtalálod. Esténként mindig ott van.",
+   "dur": 7.39,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_034",
+   "label": "És vigyél neki valamit enni, mert reggel óta egy falatot sem evett.",
+   "dur": 4.75,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_035",
+   "label": "De ha kérdezi, ezt nem tőlem tudod.",
+   "dur": 3.08,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n9_036",
+   "label": "A hölgy 42 év után először mondott mást, mint hogy nem. Az ilyen hír gyorsan terjed a kastélyban.",
+   "dur": 7.63,
+   "who": "Nightmare",
+   "start": 0
   }
  ],
  "klipek": [

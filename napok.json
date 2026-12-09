@@ -31119,8 +31119,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm001",
+    "vo": "nightmare_n9_001",
     "text": "Jó napot, királynő. Gwi-bi küldi neked ezt a levelet.",
     "ter": "szoba"
    },
@@ -31155,8 +31154,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm002",
+    "vo": "nightmare_n9_002",
     "text": "Az úrnőm ma nem szeretne senkit látni. Sajnálom.",
     "ter": "szoba"
    },
@@ -31178,8 +31176,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm003",
+    "vo": "nightmare_n9_003",
     "text": "Hogy telt az első napod a konyhán?",
     "ter": "szoba"
    },
@@ -31201,8 +31198,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm004",
+    "vo": "nightmare_n9_004",
     "text": "Ez csak Jimmy véleménye.",
     "ter": "szoba"
    },
@@ -31245,8 +31241,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm005",
+    "vo": "nightmare_n9_005",
     "text": "Gwi-bi nem szokott hibázni a számokban.",
     "ter": "szoba"
    },
@@ -31255,8 +31250,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "szoba304_ajto",
-    "vo": "",
-    "voTerv": "n9_nm006",
+    "vo": "nightmare_n9_006",
     "text": "További szép napot, királynő.",
     "ter": "szoba"
    },
@@ -31303,8 +31297,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm007",
+    "vo": "nightmare_n9_007",
     "text": "Szabad?",
     "ter": "szoba"
    },
@@ -31352,8 +31345,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm008",
+    "vo": "nightmare_n9_008",
     "text": "Köszönöm, de én nem eszem.",
     "ter": "szoba"
    },
@@ -31375,8 +31367,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm009",
+    "vo": "nightmare_n9_009",
     "text": "Nem. Csak kávézok.",
     "ter": "szoba"
    },
@@ -31411,8 +31402,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm010",
+    "vo": "nightmare_n9_010",
     "text": "Mint mondtam, a máktej dobja fel. Holnap reggel hozzak neked egy csészével?",
     "ter": "szoba"
    },
@@ -31447,8 +31437,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm011",
+    "vo": "nightmare_n9_011",
     "text": "Még sosem próbáltam.",
     "ter": "szoba"
    },
@@ -31457,8 +31446,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm012",
+    "vo": "nightmare_n9_012",
     "text": "Éjszaka általában a folyosókon járok, és figyelem, hogy minden rendben van-e.",
     "ter": "szoba"
    },
@@ -31480,8 +31468,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm013",
+    "vo": "nightmare_n9_013",
     "text": "Nem. Az egy bagoly volt.",
     "ter": "szoba"
    },
@@ -31490,8 +31477,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm014",
+    "vo": "nightmare_n9_014",
     "text": "De őt is ismerem. Megkérem, hogy legközelebb ne zavarjon.",
     "ter": "szoba"
    },
@@ -31526,8 +31512,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm015",
+    "vo": "nightmare_n9_015",
     "text": "Kötök.",
     "ter": "szoba"
    },
@@ -31549,9 +31534,8 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm016",
-    "text": "Sálakat. Fekete fonalból.",
+    "vo": "nightmare_n9_016",
+    "text": "Igen, sálakat. Fekete fonalból.",
     "ter": "szoba"
    },
    {
@@ -31559,8 +31543,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm017",
+    "vo": "nightmare_n9_017",
     "text": "Télen nagyon hideg van kint.",
     "ter": "szoba"
    },
@@ -31582,8 +31565,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm018",
+    "vo": "nightmare_n9_018",
     "text": "Én nem. De az úrnőm igen, csak ő ezt sosem mondaná ki hangosan.",
     "ter": "szoba"
    },
@@ -31592,8 +31574,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm019",
+    "vo": "nightmare_n9_019",
     "text": "Úgyhogy minden ősszel egy új sál vár rá a trónja karfáján, és ő mindig úgy tesz, mintha nem tudná, honnan került oda.",
     "ter": "szoba"
    },
@@ -31615,8 +31596,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm020",
+    "vo": "nightmare_n9_020",
     "text": "Ez is maradjon köztünk, kérlek.",
     "ter": "szoba"
    },
@@ -31625,8 +31605,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm021",
+    "vo": "nightmare_n9_021",
     "text": "A fiúk egyébként azt mesélik, hogy te vagy az első nő Mákvölgyben, aki nem sikított, amikor meglátta őket. Mélyen meg vannak rendülve, és Danny állítólag egész délután sírt miatta.",
     "ter": "szoba"
    },
@@ -31648,8 +31627,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm022",
+    "vo": "nightmare_n9_022",
     "text": "Kaptál már tőle fotókártyát?",
     "ter": "szoba"
    },
@@ -31684,8 +31662,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm023",
+    "vo": "nightmare_n9_023",
     "text": "Nekem is van egy.",
     "ter": "szoba"
    },
@@ -31707,8 +31684,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm024",
+    "vo": "nightmare_n9_024",
     "text": "A szekrényem ajtajának a belsején tartom. Ez is maradjon köztünk.",
     "ter": "szoba"
    },
@@ -31730,8 +31706,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm025",
+    "vo": "nightmare_n9_025",
     "text": "Tudom. Nem szoktam.",
     "ter": "szoba"
    },
@@ -31740,8 +31715,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm026",
+    "vo": "nightmare_n9_026",
     "text": "De az elődödről, aki meg akarta tanítani a fiúkat valamire, ők még ennyi jót sem mondtak, mint rólad.",
     "ter": "szoba"
    },
@@ -31763,8 +31737,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm027",
+    "vo": "nightmare_n9_027",
     "text": "Igen, egy fahéjvárosi cukrászmester, de ő mindössze egy napig bírta.",
     "ter": "szoba"
    },
@@ -31773,8 +31746,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm028",
+    "vo": "nightmare_n9_028",
     "text": "Azóta a kastélykertben gondozza a rózsákat, és ha valaki ujjszívet mutat neki, sírva fakad.",
     "ter": "szoba"
    },
@@ -31809,8 +31781,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm029",
+    "vo": "nightmare_n9_029",
     "text": "Gwi-bire gondolsz?",
     "ter": "szoba"
    },
@@ -31845,8 +31816,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm030",
+    "vo": "nightmare_n9_030",
     "text": "Gyerekkora óta mellette vagyok, Dóri.",
     "ter": "szoba"
    },
@@ -31855,8 +31825,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm031",
+    "vo": "nightmare_n9_031",
     "text": "Ez alatt láttam már követeket, hercegeket és tábornokokat is, akik ellentmondtak neki, és egyikük sem töltötte itt a következő éjszakát.",
     "ter": "szoba"
    },
@@ -31878,8 +31847,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm032",
+    "vo": "nightmare_n9_032",
     "text": "Te vagy az első, akit nem küldött el, miután ellentmondott neki. Érdemes lenne végiggondolnod, hogy ez mit jelent.",
     "ter": "szoba"
    },
@@ -31914,8 +31882,7 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm033",
+    "vo": "nightmare_n9_033",
     "text": "Ha beszélni szeretnél vele, a tizedik emeleten, a teraszon megtalálod. Esténként mindig ott van.",
     "ter": "szoba"
    },
@@ -31924,8 +31891,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm034",
+    "vo": "nightmare_n9_034",
     "text": "És vigyél neki valamit enni, mert reggel óta egy falatot sem evett.",
     "ter": "szoba"
    },
@@ -31934,8 +31900,7 @@
     "who": "nightmare",
     "e": "alap",
     "hely": "ebedlo_este",
-    "vo": "",
-    "voTerv": "n9_nm035",
+    "vo": "nightmare_n9_035",
     "text": "De ha kérdezi, ezt nem tőlem tudod.",
     "ter": "szoba"
    },
@@ -32011,8 +31976,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_101",
+    "vo": "gwibi_n9_101",
     "text": "Tudok róla. Én fizetem őket.",
     "ter": "szabad"
    },
@@ -32047,8 +32011,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_102",
+    "vo": "gwibi_n9_102",
     "text": "Azt mondtam, hogy nem ostobák. Azt nem mondtam, hogy okosak.",
     "ter": "szabad"
    },
@@ -32070,9 +32033,8 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_103",
-    "text": "Most az egyszer kibírod.",
+    "vo": "gwibi_n9_103",
+    "text": "Talán most az egyszer kibírod.",
     "ter": "szabad"
    },
    {
@@ -32080,8 +32042,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_104",
+    "vo": "gwibi_n9_104",
     "text": "Ha a szerződés miatt jöttél, azt már megkaptad. Nincs több pont, amit kiharcolhatnál tőlem.",
     "ter": "szabad"
    },
@@ -32116,8 +32077,7 @@
     "who": "gwibi",
     "e": "szemforgat",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_105",
+    "vo": "gwibi_n9_105",
     "text": "Nightmare.",
     "ter": "szabad"
    },
@@ -32139,8 +32099,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_106",
+    "vo": "gwibi_n9_106",
     "text": "Ezt is ő mondta, hogy így mondd, ugye?",
     "ter": "szabad"
    },
@@ -32162,8 +32121,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n9_terasz_hattal",
-    "vo": "",
-    "voTerv": "n9_107",
+    "vo": "gwibi_n9_107",
     "text": "Ennyi év után is azt hiszi, hogy nem ismerem.",
     "ter": "szabad"
    },
@@ -32180,8 +32138,7 @@
     "who": "gwibi",
     "e": "lenezo",
     "hely": "cut/n9_terasz_talca",
-    "vo": "",
-    "voTerv": "n9_108",
+    "vo": "gwibi_n9_108",
     "text": "Nem vagyok éhes, úgyhogy nyugodtan viheted vissza.",
     "ter": "szabad"
    },
@@ -32211,8 +32168,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_109",
+    "vo": "gwibi_n9_109",
     "text": "Tudod, mi volt a legrosszabb ma reggel?",
     "ter": "szabad"
    },
@@ -32234,8 +32190,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_110",
+    "vo": "gwibi_n9_110",
     "text": "Nem. Hanem az, hogy közben pontosan úgy néztél rám, ahogy én nézek a többiekre.",
     "ter": "szabad"
    },
@@ -32244,8 +32199,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_111",
+    "vo": "gwibi_n9_111",
     "text": "Mintha én is csak egy lennék azok közül, akiket a hatalom meg a büszkeség hajt.",
     "ter": "szabad"
    },
@@ -32267,8 +32221,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_112",
+    "vo": "gwibi_n9_112",
     "text": "Egész nap azon gondolkodtam, hogy igazad volt-e.",
     "ter": "szabad"
    },
@@ -32277,8 +32230,7 @@
     "who": "gwibi",
     "e": "duhos",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_113",
+    "vo": "gwibi_n9_113",
     "text": "És az dühített fel a legjobban, hogy nem tudtam rávágni, hogy nem.",
     "ter": "szabad"
    },
@@ -32327,9 +32279,9 @@
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
     "vo": "",
-    "voTerv": "n9_114",
     "text": "Nem is kértem, hogy kérj.",
-    "ter": "szabad"
+    "ter": "szabad",
+    "voTerv": "n9_114"
    },
    {
     "type": "anim",
@@ -32337,17 +32289,16 @@
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
     "vo": "",
-    "voTerv": "n9_115",
     "text": "Úgyhogy kimondom, mert ez is jár neked. Igazad volt.",
-    "ter": "szabad"
+    "ter": "szabad",
+    "voTerv": "n9_115"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_116",
+    "vo": "gwibi_n9_116",
     "text": "És én erre úgy bántam veled, mint egy alattvalóval. Odavetettem neked a szerződést, aztán lezavartalak a konyhára a fiúkhoz, mert pontosan tudtam, hogy ott a pokol vár rád.",
     "ter": "szabad"
    },
@@ -32369,8 +32320,7 @@
     "who": "gwibi",
     "e": "meglepodik",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_117",
+    "vo": "gwibi_n9_117",
     "text": "Bárki más ilyenkor fogta volna a pecsétes papírt, és még délben hazament volna.",
     "ter": "szabad"
    },
@@ -32379,8 +32329,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_118",
+    "vo": "gwibi_n9_118",
     "text": "Te viszont lementél, és egész délután próbáltad megtanítani őket, csak azért is.",
     "ter": "szabad"
    },
@@ -32415,8 +32364,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_119",
+    "vo": "gwibi_n9_119",
     "text": "Tudod, hány ember tartotta be nekem az ígéretét, miután megbántottam?",
     "ter": "szabad"
    },
@@ -32438,9 +32386,8 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_120",
-    "text": "Most már egy.",
+    "vo": "gwibi_n9_120",
+    "text": "Mindössze egy. Te.",
     "ter": "szabad"
    },
    {
@@ -32461,8 +32408,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_121",
+    "vo": "gwibi_n9_121",
     "text": "Egy dologban viszont tévedtél, és ezt szeretném, ha tudnád.",
     "ter": "szabad"
    },
@@ -32484,8 +32430,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_122",
+    "vo": "gwibi_n9_122",
     "text": "Azt kérdezted, hogy túl büszke vagyok-e ahhoz, hogy írjak Do-yunnak.",
     "ter": "szabad"
    },
@@ -32494,8 +32439,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_123",
+    "vo": "gwibi_n9_123",
     "text": "Írtam neki, nem is egyszer, hanem háromszor, és egyikre sem válaszolt.",
     "ter": "szabad"
    },
@@ -32530,8 +32474,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_124",
+    "vo": "gwibi_n9_124",
     "text": "Egyikre sem. Úgyhogy ne mondd nekem, hogy csak egy levél kellene, Dóri.",
     "ter": "szabad"
    },
@@ -32566,8 +32509,7 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
-    "voTerv": "n9_125",
+    "vo": "gwibi_n9_125",
     "text": "Honnan is tudhattad volna.",
     "ter": "szabad"
    },
@@ -32597,8 +32539,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_126",
+    "vo": "gwibi_n9_126",
     "text": "Nem akarok pazarolni.",
     "ter": "szabad"
    },
@@ -32607,8 +32548,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_127",
+    "vo": "gwibi_n9_127",
     "text": "És mi ez a konyharuhába csomagolt valami a tálca közepén?",
     "ter": "szabad"
    },
@@ -32643,8 +32583,7 @@
     "who": "gwibi",
     "e": "meglepodik",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_128",
+    "vo": "gwibi_n9_128",
     "text": "Várj, Victor tényleg megsütötte?",
     "ter": "szabad"
    },
@@ -32653,8 +32592,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_129",
+    "vo": "gwibi_n9_129",
     "text": "Victor 5 éve nem sütött meg semmit, amit nem ő maga bontott ki egy ládából.",
     "ter": "szabad"
    },
@@ -32684,8 +32622,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_130",
+    "vo": "gwibi_n9_130",
     "text": "Nem rossz.",
     "ter": "szabad"
    },
@@ -32720,8 +32657,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_131",
+    "vo": "gwibi_n9_131",
     "text": "Mondom, nem rossz.",
     "ter": "szabad"
    },
@@ -32764,8 +32700,7 @@
     "who": "gwibi",
     "e": "biztato",
     "hely": "terasz",
-    "vo": "",
-    "voTerv": "n9_132",
+    "vo": "gwibi_n9_132",
     "text": "Ha bármi bajuk lenne a völgyemben, arról én azonnal tudnék. Úgyhogy nyugodtan alhatsz, nincs semmi bajuk.",
     "ter": "szabad"
    },
@@ -32835,8 +32770,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_133",
+    "vo": "gwibi_n9_133",
     "text": "Van egy ötletem! Gyere velem!",
     "ter": "szoba"
    },
@@ -32858,8 +32792,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_134",
+    "vo": "gwibi_n9_134",
     "text": "A saját kastélyomban nem kopogok.",
     "ter": "szoba"
    },
@@ -32868,8 +32801,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_135",
+    "vo": "gwibi_n9_135",
     "text": "Figyelj. Egész este azon a bejglin gondolkodtam.",
     "ter": "szoba"
    },
@@ -32878,8 +32810,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_136",
+    "vo": "gwibi_n9_136",
     "text": "Victor évek óta először megsütött valamit, amit nem egy ládából bontott ki, Grandma Ok pedig azt mondta rá, hogy nem rossz.",
     "ter": "szoba"
    },
@@ -32901,9 +32832,8 @@
     "who": "nightmare",
     "e": "hajol",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_nm036",
-    "text": "Grandma Ok 42 év után először mondott mást, mint hogy nem. Az ilyen hír gyorsan terjed a kastélyban.",
+    "vo": "nightmare_n9_036",
+    "text": "A hölgy 42 év után először mondott mást, mint hogy nem. Az ilyen hír gyorsan terjed a kastélyban.",
     "ter": "szoba"
    },
    {
@@ -32911,8 +32841,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_137",
+    "vo": "gwibi_n9_137",
     "text": "Ez azt jelenti, hogy megrepedt a fal.",
     "ter": "szoba"
    },
@@ -32921,8 +32850,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_138",
+    "vo": "gwibi_n9_138",
     "text": "Ha most nem ütünk rá még egyet, holnapra a fiúk elfelejtik, és kezdheted az egészet elölről.",
     "ter": "szoba"
    },
@@ -32957,8 +32885,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_139",
+    "vo": "gwibi_n9_139",
     "text": "Nem. Azt akarom, hogy holnap úgy lépj be a konyhába, hogy leessen az álluk.",
     "ter": "szoba"
    },
@@ -32967,8 +32894,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_140",
+    "vo": "gwibi_n9_140",
     "text": "Ezek a fiúk egész életükben egyetlen dolgot tiszteltek, a vizuált.",
     "ter": "szoba"
    },
@@ -32977,8 +32903,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_141",
+    "vo": "gwibi_n9_141",
     "text": "Danny mindenkinek fotókártyát nyom a kezébe, Victor ending fairy pózban süt, Sunny pedig úgy élezi a kést, mintha kamera előtt állna.",
     "ter": "szoba"
    },
@@ -32987,8 +32912,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_142",
+    "vo": "gwibi_n9_142",
     "text": "Te ma úgy álltál előttük, mint egy lisztes zsák, ami véletlenül beszélni is tud.",
     "ter": "szoba"
    },
@@ -33010,8 +32934,7 @@
     "who": "gwibi",
     "e": "unott",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_143",
+    "vo": "gwibi_n9_143",
     "text": "Bocsi! Nem sértésnek szántam.",
     "ter": "szoba"
    },
@@ -33059,8 +32982,7 @@
     "who": "gwibi",
     "e": "gondolkodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_144",
+    "vo": "gwibi_n9_144",
     "text": "Pár ruhát?",
     "ter": "szoba"
    },
@@ -33082,8 +33004,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_145",
+    "vo": "gwibi_n9_145",
     "text": "Rendben, mutasd. De készülj fel, hogy Nightmare pontozni fog, egytől tízig.",
     "ter": "szoba"
    },
@@ -33100,8 +33021,7 @@
     "who": "gwibi",
     "e": "gunyos",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_146",
+    "vo": "gwibi_n9_146",
     "text": "Na, mire vársz még?",
     "ter": "szoba"
    },
@@ -33114,8 +33034,7 @@
     "who": "gwibi",
     "e": "meglepodik",
     "hely": "szoba304_ej",
-    "vo": "",
-    "voTerv": "n9_147",
+    "vo": "gwibi_n9_147",
     "text": "Úr. Isten. Kibaszott. Jól. Nézel. Ki.",
     "ter": "szoba"
    }
