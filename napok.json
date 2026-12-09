@@ -30968,6 +30968,10 @@
     "text": "",
     "music": "csend",
     "wait": 1.5
+   },
+   {
+    "type": "folytatas",
+    "at": "16:00"
    }
   ]
  },
