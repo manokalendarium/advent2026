@@ -889,7 +889,9 @@
     "sad",
     "moved",
     "shocked",
-    "laughing"
+    "laughing",
+    "heart",
+    "phone"
    ],
    "voice": "danny",
    "frame": "danny"
@@ -1429,7 +1431,8 @@
   "zene_gwibi_altato",
   "zene_makvolgy_korbevezetes",
   "amb_mezo_szello_madarak",
-  "zene_makvolgy_reggel"
+  "zene_makvolgy_reggel",
+  "zene_makboyz_konyha"
  ],
  "voices": [
   "agnes",

@@ -2738,9 +2738,14 @@ const intro = (() => {
     const s = shots[p.shot];
     const prog = p.finished ? 1 + (t - total) / durs[p.shot] : p.progress;
     const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < XF() && !p.finished;
-    if (seqFast && !p.finished && p.shot !== fastShot) { fastShot = p.shot; swish(); showCap(s.felirat, p.shot); }
-    punchShot = seqFast ? p.shot : -1;
-    punchZ = seqFast && !p.finished ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
+    if (seqFast && !p.finished && p.shot !== fastShot) {
+      fastShot = p.shot;
+      if (s.fx === 'csattanas') bang(); else if (s.fx === 'karc') scratch(); else swish();
+      showCap(s.felirat, p.shot);
+    }
+    const plain = s.image === 'fekete';
+    punchShot = seqFast && !plain ? p.shot : -1;
+    punchZ = seqFast && !p.finished && !plain ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
     let snowAlpha = s.snow ? 1 : 0;
     if (cross) {
       const k = p.shotTime / XF();
@@ -2763,8 +2768,58 @@ const intro = (() => {
       black = Math.max(0, 1 - t / TT.startFade);
     }
     if (black > 0) { ctx.fillStyle = 'rgba(0,0,0,' + black + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
-    if (seqFast && !p.finished && p.shotTime < .14) { ctx.fillStyle = 'rgba(255,255,255,' + (.6 * (1 - p.shotTime / .14)).toFixed(3) + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
+    if (s.fx === 'disko' && !p.finished) drawDisko(p.shotTime + (s.diskoT0 || 0));
+    if (seqFast && !p.finished && !plain && s.fx !== 'disko' && p.shotTime < .14) { ctx.fillStyle = 'rgba(255,255,255,' + (.6 * (1 - p.shotTime / .14)).toFixed(3) + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
     requestAnimationFrame(frame);
+  }
+  // 'disko': the lights are off and coloured stage beams sweep the picture, flashing on the beat (110 BPM, the MÁKBOYZ track)
+  const DISKO = ['#ff2e9a', '#22e0ff', '#ffe95a', '#9b5cff', '#3dff8f'];
+  function drawDisko(t) {
+    const W2 = cv.width, H2 = cv.height, beat = 60 / 110, ph = t / beat, k = Math.floor(ph), f = ph - k;
+    ctx.save();
+    ctx.fillStyle = 'rgba(8,0,18,.5)';
+    ctx.fillRect(0, 0, W2, H2);
+    ctx.globalCompositeOperation = 'lighter';
+    for (let j = 0; j < 4; j++) {
+      const col = DISKO[(k + j * 2) % DISKO.length], sway = Math.sin(t * 1.7 + j * 1.9) * W2 * .16;
+      const x = W2 * (.14 + .24 * j), top = W2 * .02, bot = W2 * .13, a = .5 * (1 - .65 * f);
+      const g = ctx.createLinearGradient(0, 0, 0, H2);
+      g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.globalAlpha = a;
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.moveTo(x - top, 0); ctx.lineTo(x + top, 0); ctx.lineTo(x + sway + bot, H2); ctx.lineTo(x + sway - bot, H2); ctx.closePath(); ctx.fill();
+      const r = ctx.createRadialGradient(x + sway, H2 * .78, 0, x + sway, H2 * .78, W2 * .14);
+      r.addColorStop(0, col); r.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = r; ctx.fillRect(0, 0, W2, H2);
+    }
+    if (f < .08) { ctx.globalAlpha = .28 * (1 - f / .08); ctx.fillStyle = DISKO[k % DISKO.length]; ctx.fillRect(0, 0, W2, H2); }   // strobe on the beat
+    ctx.restore();
+  }
+  // the lights going off: a deep thump with a click (made here, no file)
+  function bang() {
+    const a = audioContext();
+    if (!a) return;
+    const o = a.createOscillator(), g = a.createGain(), t = a.currentTime;
+    o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(38, t + .3);
+    g.gain.setValueAtTime(.9, t); g.gain.exponentialRampToValueAtTime(.001, t + .45);
+    o.connect(g).connect(a.destination); o.start(t); o.stop(t + .5);
+    const len = Math.floor(a.sampleRate * .05), b = a.createBuffer(1, len, a.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
+    const n = a.createBufferSource(), ng = a.createGain();
+    n.buffer = b; ng.gain.value = .5; n.connect(ng).connect(a.destination); n.start(t);
+  }
+  // the music stopping dead: a record scratch, noise swept down and up
+  function scratch() {
+    const a = audioContext();
+    if (!a) return;
+    const t = a.currentTime, len = Math.floor(a.sampleRate * .42), b = a.createBuffer(1, len, a.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.min(1, (len - i) / (len * .3));
+    const src = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    src.buffer = b; f.type = 'bandpass'; f.Q.value = 6;
+    f.frequency.setValueAtTime(2400, t); f.frequency.exponentialRampToValueAtTime(300, t + .16);
+    f.frequency.exponentialRampToValueAtTime(1800, t + .26); f.frequency.exponentialRampToValueAtTime(200, t + .42);
+    g.gain.value = .55;
+    src.connect(f).connect(g).connect(a.destination); src.start(t);
   }
   // the pörgős narration's swish: a short filtered noise sweep, made here (no file)
   function swish() {
@@ -3798,6 +3853,8 @@ const vn = (() => {
     if (st.wait != null && st.wait !== '' && +st.wait > 0) s.wait = +st.wait;
     if (st.gyors) s.gyors = true;
     if (st.felirat) s.felirat = st.felirat;
+    if (st.fx) s.fx = st.fx;   // 'csattanas' (lights off: a thump), 'disko' (beat-flashing stage lights), 'karc' (record scratch)
+    if (st.diskoT0) s.diskoT0 = +st.diskoT0;
     return s;
   }
   function playNarration(idx) {

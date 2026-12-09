@@ -27010,17 +27010,20 @@
     "text": "Na jó, Gwi-bi azt mondta, hogy a konyha valahonnan innen, az ebédlőből nyílik."
    },
    {
-    "type": "narr",
-    "img": "cut/n9_ajto",
-    "move": "in",
-    "text": "",
+    "bg": "hatter/makvolgy_konyha",
     "music": "",
-    "wait": 1.9,
-    "gyors": true,
-    "felirat": "CSAK STÁBTAGOKNAK?!"
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm, üres."
    },
    {
-    "bg": "hatter/makvolgy_ebedlo",
+    "bg": "hatter/makvolgy_konyha",
     "music": "",
     "left": {
      "c": "cornelia-teli",
@@ -27030,17 +27033,40 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ez most a konyha lenne, vagy valami szórakozóhely?"
+    "text": "Lehet, hogy még a szobájukban vannak."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1,
+    "gyors": true,
+    "felirat": "KATT!",
+    "fx": "csattanas"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_konyha",
+    "move": "none",
+    "text": "",
+    "music": "zene_makboyz_konyha",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "???",
+    "fx": "disko"
    },
    {
     "type": "narr",
     "img": "cut/n9_csoportpoz",
     "move": "in",
     "text": "Victor Kang: Egy, kettő, három!\nMÁKBOYZ: Mákvölgy szíve, MÁKBOYZ!",
-    "music": "csend",
+    "music": "",
     "wait": 1.2,
     "gyors": true,
-    "felirat": "DEBÜTÁLÁS!!"
+    "felirat": "DEBÜTÁLÁS!!",
+    "fx": "disko"
    },
    {
     "type": "narr",
@@ -27056,10 +27082,11 @@
     "img": "cut/n9_csoportpoz",
     "move": "none",
     "text": "",
-    "music": "",
+    "music": "csend",
     "wait": 1.9,
     "gyors": true,
-    "felirat": "…hosszú csend…"
+    "felirat": "…hosszú csend…",
+    "fx": "karc"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27076,7 +27103,7 @@
    },
    {
     "bg": "hatter/makvolgy_konyha",
-    "music": "zene_makvolgy_korbevezetes",
+    "music": "zene_makboyz_konyha",
     "left": {
      "c": "cornelia-teli",
      "e": "deadpan"
@@ -28763,7 +28790,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "heart"
     },
     "sp": "right",
     "anim": "auto",
@@ -28933,7 +28960,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
@@ -28949,7 +28976,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
@@ -28997,7 +29024,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
@@ -29013,7 +29040,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "left",
     "anim": "auto",
@@ -29029,7 +29056,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
@@ -29045,7 +29072,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "left",
     "anim": "auto",
@@ -29757,7 +29784,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "right",
     "anim": "auto",
@@ -29783,7 +29810,7 @@
     },
     "right": {
      "c": "danny",
-     "e": "neutral"
+     "e": "phone"
     },
     "sp": "left",
     "anim": "auto",
@@ -30096,13 +30123,14 @@
    },
    {
     "type": "narr",
-    "img": "cut/n9_ajto",
-    "move": "out",
+    "img": "",
+    "move": "none",
     "text": "",
     "music": "",
-    "wait": 1.9,
+    "wait": 1,
     "gyors": true,
-    "felirat": "BUMM!"
+    "felirat": "BUMM!",
+    "fx": "csattanas"
    },
    {
     "bg": "hatter/makvolgy_konyha",
