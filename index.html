@@ -278,6 +278,11 @@ body.routing .band { padding-bottom: 200px; }
 .go:disabled { background: var(--frost); color: var(--lockfg); box-shadow: none; cursor: default; }
 .go:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .note { font-size: 13px; color: var(--muted); }
+/* replay a day from one of its evening pauses (user 2026-12-09): small chips under the main button */
+.pauses { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.pauses[hidden] { display: none; }
+.pauses button { border: 0; border-radius: 999px; padding: 7px 12px; background: var(--frost); color: var(--berry); font: 700 13px/1 var(--f-body); cursor: pointer; }
+.pauses button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .close { position: absolute; top: 14px; right: max(14px, env(safe-area-inset-right, 0px)); width: 36px; height: 36px; border-radius: 50%; border: 0; background: #efe6d6; color: var(--ink); font: 700 18px/1 var(--f-body); cursor: pointer; }
 .close:focus-visible { outline: 3px solid var(--berry); outline-offset: 2px; }
 
@@ -716,6 +721,7 @@ body.intromode #snow { display: none; }
       <h2 id="sTitle"></h2>
       <p id="sText"></p>
       <button type="button" class="go" id="sGo"></button>
+      <div class="pauses" id="sPauses" hidden></div>
       <span class="note" id="sNote" hidden>Itt indul majd a jelenet. Ez még csak a térkép próbaváltozata.</span>
     </div>
     <button type="button" class="close" id="sClose" aria-label="Bezárás">×</button>
@@ -1815,12 +1821,36 @@ function openSheet(d) {
     go.disabled = !ok;
     go.textContent = wk.ido ? 'Folytatás: ' + wk.name : ok ? 'Folytatás: ' + wk.name : 'Úton vannak · érkezés ' + hhmmOf(wk.arrive);
   }
+  paintPauses(d, secret || !!(wk && wk.day === d));
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
   sheet.classList.add('open');
   sheet.setAttribute('aria-hidden', 'false');
   document.getElementById('demo').hidden = true;
   document.getElementById('sClose').focus({ preventScroll: true });
+}
+
+// The day's evening pauses as replay points: the story starts again right after the chosen one. Today only those
+// whose time has passed (no skipping ahead); earlier days all of them.
+function pauseTime(at) { const [h, m] = String(at || '').split(':').map(Number); if (!isFinite(h)) return null; const a = new Date(); a.setHours(h, m || 0, 0, 0); return a.getTime(); }
+function paintPauses(d, off) {
+  const box = document.getElementById('sPauses');
+  box.textContent = '';
+  const steps = !off && window.dayStore ? dayStore.steps(d) : [];
+  steps.forEach((st, idx) => {
+    if (!st || st.type !== 'folytatas' || idx + 1 >= steps.length) return;
+    if (d === today && REAL_DAY === d && Date.now() < (pauseTime(st.at) || 0)) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = '▶ ' + st.at + '-tól';
+    b.addEventListener('click', () => {
+      closeSheet();
+      storyDay = d;
+      vn.play(steps, () => markWatched(d), idx + 1, (dayStore.day(d) || {}).music);
+    });
+    box.appendChild(b);
+  });
+  box.hidden = !box.children.length;
 }
 
 function closeSheet() {
