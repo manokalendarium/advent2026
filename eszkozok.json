@@ -1305,6 +1305,10 @@
   {
    "id": "cut/n8_kopogas",
    "label": "jelenet: nap 8: Teddy bekopog Betsy ajtaján"
+  },
+  {
+   "id": "hatter/makvolgy_szoba304",
+   "label": "mákvölgyi kastély: Dóri 304-es szobája (reggel)"
   }
  ],
  "music": [
@@ -2205,6 +2209,38 @@
   {
    "id": "cut/n8_kopogas",
    "label": "nap 8: Teddy bekopog Betsy ajtaján"
+  },
+  {
+   "id": "cut/n9_agyon",
+   "label": "nap 9: Dóri az ágyon fekszik, a plafont nézi"
+  },
+  {
+   "id": "cut/n9_gwibi_leul",
+   "label": "nap 9: Gwi-bi leül Dóri mellé az ágyra"
+  },
+  {
+   "id": "cut/n9_felulrol",
+   "label": "nap 9: felülről, Dóri fekve felnéz"
+  },
+  {
+   "id": "cut/n9_felulrol_kozel",
+   "label": "nap 9: felülről, közelebb Dóri arcára"
+  },
+  {
+   "id": "cut/n9_ablak",
+   "label": "nap 9: Gwi-bi háttal az ablaknál, ökölbe szorított kézzel"
+  },
+  {
+   "id": "cut/n9_ablak_kozel",
+   "label": "nap 9: közeli, Gwi-bi ökle az ablaknál"
+  },
+  {
+   "id": "cut/n9_szoba304",
+   "label": "nap 9: Dóri 304-es szobája, üresen"
+  },
+  {
+   "id": "cut/n9_parna",
+   "label": "nap 9: Dóri a párnát az arcára szorítja, mellette a reggeli"
   }
  ],
  "vo": [
@@ -4184,6 +4220,244 @@
    "dur": 2.4,
    "who": "Gwi-bi",
    "start": 0.13
+  },
+  {
+   "id": "gwibi_n9_001",
+   "label": "Szép jó reggelt, hercegnő! Elkészült a reggeli!",
+   "dur": 3.56,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_002",
+   "label": "Nem vagy éhes?",
+   "dur": 1.77,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n9_003",
+   "label": "(sóhajt)",
+   "dur": 2.66,
+   "who": "Gwi-bi",
+   "start": 1.16
+  },
+  {
+   "id": "gwibi_n9_004",
+   "label": "Úgy látom, nem nagyon tudom feldobni a kedved, mi?",
+   "dur": 3.95,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_005",
+   "label": "Meg tudom érteni.",
+   "dur": 1.6,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_006",
+   "label": "A kastélyomba továbbra sem szeretném beengedni őket. És ezen nem is fogok változtatni.",
+   "dur": 6.01,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n9_007",
+   "label": "Tudom, hogy fáj neked, de muszáj megértened.",
+   "dur": 3.62,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n9_008",
+   "label": "Nem, Dóri, sajnálom.",
+   "dur": 2.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_009",
+   "label": "Hogy őszinte legyek, rajtad is gondolkoztam egy pár napig.",
+   "dur": 4.17,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n9_010",
+   "label": "Nem… bízok meg könnyen másokban.",
+   "dur": 3.32,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n9_011",
+   "label": "És erről nem te tehetsz.",
+   "dur": 2.14,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n9_012",
+   "label": "Ez inkább egy ilyen… örökletesség, a múltunkból.",
+   "dur": 4.24,
+   "who": "Gwi-bi",
+   "start": 0.01
+  },
+  {
+   "id": "gwibi_n9_013",
+   "label": "Jó, igazad van.",
+   "dur": 2.66,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_014",
+   "label": "Talán túlzásba viszem ezt az egészet.",
+   "dur": 3.02,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n9_015",
+   "label": "Szeretnéd, ha eltakarítanálak téged is a kastélyomból?",
+   "dur": 4.12,
+   "who": "Gwi-bi",
+   "start": 0.26
+  },
+  {
+   "id": "gwibi_n9_016",
+   "label": "Hah, jó na, csak viccelek.",
+   "dur": 3.02,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_017",
+   "label": "Hadd magyarázzam el.",
+   "dur": 1.62,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n9_018",
+   "label": "A többieknél azt érzem, hogy teljesen elveszi az eszüket a hatalom, és bármelyik pillanatban elpattanhat az agyuk, csak azért, mert még többet akarnak.",
+   "dur": 9.96,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n9_019",
+   "label": "Emlékszel?",
+   "dur": 1.17,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n9_020",
+   "label": "Fahéjvárost közösen elkezdték ostromolni, mert az övéké volt a legsikeresebb süti.",
+   "dur": 5.63,
+   "who": "Gwi-bi",
+   "start": 0.25
+  },
+  {
+   "id": "gwibi_n9_021",
+   "label": "Ráadásul még egymást is elkezdték támadni, mert ENNYIRE ők akartak a LEGJOBBAK lenni.",
+   "dur": 5.5,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n9_022",
+   "label": "És mi lett majdnem a vége?",
+   "dur": 1.94,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_023",
+   "label": "Hogy majdnem senki nem tudott felmutatni semmit. Mindenki a saját érdekét akarta érvényesíteni, a kibaszott egójuk nagyobb volt, mint az eszük, mert  jaj, jaj, a kurva fahéjas csiga túl jól szerepel, mi az, hogy mi nem szerepelhetünk ilyen jól,  bla bla bla…",
+   "dur": 17.62,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n9_024",
+   "label": "Csak nézz rá Diódombra, ugyanezt a mocskos játékot játsszák. Elterelik a tésztánkat, ellopják a hagyatékunkat.",
+   "dur": 8.35,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n9_025",
+   "label": "Nem akarok ilyen embereket ide.",
+   "dur": 2.04,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n9_026",
+   "label": "Te viszont nem ilyen vagy.",
+   "dur": 1.91,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n9_027",
+   "label": "Körbejártad egész Lisztföldét, csak azért, hogy a rendet visszahozd, és egymagad leállítottál egy egész kontinensen átívelő háborút.",
+   "dur": 9.03,
+   "who": "Gwi-bi",
+   "start": 0.24
+  },
+  {
+   "id": "gwibi_n9_028",
+   "label": "Jó vezető vagy, Dóri.",
+   "dur": 2.09,
+   "who": "Gwi-bi",
+   "start": 0.25
+  },
+  {
+   "id": "gwibi_n9_029",
+   "label": "Hm.",
+   "dur": 0.97,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_030",
+   "label": "Tudod te egyáltalán, kivel beszélsz most így, Dóri?",
+   "dur": 3.31,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n9_031",
+   "label": "Rendben, legyen, ahogy akarod.",
+   "dur": 2.58,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n9_032",
+   "label": "Minden évben a szükséges mennyiséget Tésztaszigettől fogjuk rendelni, és ezt még ma írásban is megkapod, a pecsétemmel együtt.",
+   "dur": 7.87,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n9_033",
+   "label": "A szakácsaimat ettől függetlenül megtanítod, ahogy megbeszéltük, két hétig. Délben a konyhán várnak rád.",
+   "dur": 6.77,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n9_034",
+   "label": "Jó étvágyat a reggelihez, Dóri.",
+   "dur": 2.3,
+   "who": "Gwi-bi",
+   "start": 0.19
   }
  ],
  "klipek": [
@@ -4585,6 +4859,22 @@
     0.98,
     0.96,
     1.0
+   ]
+  },
+  {
+   "id": "szoba304",
+   "label": "Dóri 304-es szobája (reggel)",
+   "img": "anim/hely/szoba304.png",
+   "kep": "anim/hely/szoba304_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffd8a8",
+   "fenyJobb": "#c8b8e0",
+   "arnyalat": [
+    1.03,
+    0.97,
+    0.92
    ]
   }
  ]
