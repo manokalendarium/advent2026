@@ -377,6 +377,15 @@ body.intromode #snow { display: none; }
 .vn-card.cut { transition: none; }
 /* A music video inside the story: full screen over everything, black around the picture. */
 .vn-klip { position: absolute; inset: 0; z-index: 30; background: #000; }
+/* a day with a clip: the whole clip loads before the day starts (user 2026-12-09) */
+.klip-load { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: #0b0a12; color: #f3ead8; font-family: var(--f-body); }
+.klip-load .in { width: min(80vw, 420px); display: grid; gap: 12px; text-align: center; }
+.klip-load .t { font: 700 17px/1.35 var(--f-body); }
+.klip-load .bar { height: 10px; border-radius: 999px; background: rgba(255,255,255,.12); overflow: hidden; }
+.klip-load .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #b0213a, #e8b04a); transition: width .25s ease; }
+.klip-load .p { font: 600 14px/1 var(--f-body); opacity: .8; }
+.klip-load button { justify-self: center; border: 0; border-radius: 999px; padding: 10px 18px; background: rgba(255,255,255,.14); color: #f3ead8; font: 700 14px/1 var(--f-body); cursor: pointer; }
+.klip-load button[hidden] { display: none; }
 .vn-animshot { position: absolute; inset: 0; z-index: 25; background: #000; }
 .vn-animshot[hidden] { display: none; }
 .vn-animshot canvas { display: block; width: 100%; height: 100%; }
@@ -4262,7 +4271,65 @@ const vn = (() => {
     for (let j = from || 0; j >= 0; j--) if (list[j] && list[j].music) return list[j].music;
     return dayMusic || '';
   }
+  // A day with a clip ahead: the clip's every file loads first (eszkozok.json klipek[].files, _titkos/klip_manifest.py),
+  // with a progress bar, so the clip starts at once when the story gets there (user 2026-12-09). Its sound is decoded
+  // here (klipBufs), a video is kept whole as a blob (klipVideoUrl, the clip page asks for it), the rest sits in the
+  // browser cache. After 15 s an "Indítás mégis" button lets the day start anyway; a file that fails is skipped.
+  const KLIP_READY = {}, klipVideo = {};
+  window.klipVideoUrl = id => klipVideo[id] || null;
+  const isPhone = () => matchMedia('(pointer: coarse)').matches || Math.min(screen.width, screen.height) < 600;
+  function klipFilesFor(id) {
+    const def = KLIPEK.find(k => k.id === id) || {}, kind = isPhone() ? 'telefon' : 'asztal';
+    return (def.files || []).filter(f => !f[2] || f[2] === kind);
+  }
+  async function fetchCounted(path, onBytes) {
+    const r = await fetch(path);
+    if (!r.ok) throw new Error(path + ' ' + r.status);
+    if (!r.body || !r.body.getReader) { const b = await r.arrayBuffer(); onBytes(b.byteLength); return b; }
+    const rd = r.body.getReader(), parts = []; let n = 0;
+    for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); n += value.length; onBytes(value.length); }
+    const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; }
+    return out.buffer;
+  }
+  function klipGate(ids, go) {
+    const el = document.createElement('div');
+    el.className = 'klip-load';
+    el.innerHTML = '<div class="in"><div class="t">Töltöm a mai klipet, hogy akadás nélkül induljon…</div><div class="bar"><i></i></div><div class="p">0%</div><button type="button" hidden>Indítás mégis</button></div>';
+    document.body.appendChild(el);
+    const bar = el.querySelector('.bar i'), pct = el.querySelector('.p'), btn = el.querySelector('button');
+    let started = false;
+    const start = () => { if (started) return; started = true; el.remove(); go(); };
+    btn.addEventListener('click', start);
+    setTimeout(() => { btn.hidden = false; }, 15000);
+    ASSETS.then(async () => {
+      const jobs = [];
+      ids.forEach(id => klipFilesFor(id).forEach(f => jobs.push({ id, path: f[0], size: f[1] })));
+      const total = jobs.reduce((a, j) => a + j.size, 0) || 1; let got = 0;
+      const tick = n => { got += n; const q = Math.min(100, Math.floor(got / total * 100)); bar.style.width = q + '%'; pct.textContent = q + '%'; };
+      const a = kit.audioContext();
+      const one = async j => {
+        const def = KLIPEK.find(k => k.id === j.id) || {};
+        try {
+          const buf = await fetchCounted(j.path, tick);
+          if (def.audio && j.path === def.audio && a && !(klipBufs[j.id] && !klipBufs[j.id].then))
+            klipBufs[j.id] = await new Promise((res, rej) => a.decodeAudioData(buf.slice(0), res, rej)).catch(() => undefined);
+          if (/\.mp4$/.test(j.path)) klipVideo[j.id] = URL.createObjectURL(new Blob([buf], { type: 'video/mp4' }));
+        } catch (err) { tick(Math.max(0, j.size)); }   // a missing file must not hold the day up
+      };
+      let k = 0;
+      await Promise.all([0, 1, 2, 3].map(async () => { while (k < jobs.length) await one(jobs[k++]); }));
+      ids.forEach(id => { KLIP_READY[id] = true; });
+      bar.style.width = '100%'; pct.textContent = '100%';
+      setTimeout(start, 250);
+    });
+  }
   function play(list, done, from, dayMusic, keepScene) {
+    const ahead = [...new Set(list.slice(from || 0).filter(s => s && s.type === 'klip').map(s => s.klip || 'no_appeal'))].filter(id => !KLIP_READY[id]);
+    if (ahead.length && document.getElementById('ed').hidden) {
+      try { const a = kit.audioContext(); if (a && a.state === 'suspended') a.resume(); } catch (err) {}   // still inside the tap
+      klipGate(ahead, () => { ahead.forEach(id => { KLIP_READY[id] = true; }); play(list, done, from, dayMusic, keepScene); });
+      return;
+    }
     const start = startMusic(list, from, dayMusic);
     kit.prime([...new Set(list.map(s => s.music).concat(start))].filter(m => m && m !== 'csend'));
     if (start && !(list[from || 0] && list[from || 0].music)) kit.playMusic(start);
