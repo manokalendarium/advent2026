@@ -31271,7 +31271,7 @@
     "img": "cut/n9_ebedlo_egyedul",
     "move": "in",
     "text": "",
-    "music": "zene_gwibi_cello",
+    "music": "zene_makvolgy_reggel",
     "wait": 3.5
    },
    {
@@ -31938,7 +31938,7 @@
     "img": "cut/n9_lift_nyilik",
     "move": "in",
     "text": "",
-    "music": "zene_makvolgy_reggel",
+    "music": "",
     "wait": 3.5
    },
    {
