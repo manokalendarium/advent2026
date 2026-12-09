@@ -854,7 +854,7 @@
     "disgusted"
    ],
    "voice": "victor",
-   "frame": ""
+   "frame": "victor"
   },
   {
    "id": "sunny",
@@ -865,7 +865,7 @@
     "shocked"
    ],
    "voice": "sunny",
-   "frame": ""
+   "frame": "sunny"
   },
   {
    "id": "jimmy",
@@ -878,7 +878,7 @@
     "shocked"
    ],
    "voice": "jimmy",
-   "frame": ""
+   "frame": "jimmy"
   },
   {
    "id": "danny",
@@ -892,7 +892,7 @@
     "laughing"
    ],
    "voice": "danny",
-   "frame": ""
+   "frame": "danny"
   },
   {
    "id": "grandmaok",
@@ -903,7 +903,7 @@
     "surprised"
    ],
    "voice": "grandmaok",
-   "frame": ""
+   "frame": "grandmaok"
   }
  ],
  "backgrounds": [
@@ -2361,6 +2361,30 @@
   {
    "id": "cut/n9_morzsa",
    "label": "nap 9: Grandma Ok titokban megkóstolja a morzsát"
+  },
+  {
+   "id": "cut/n9_poszter_csapat",
+   "label": "nap 9: MÁKBOYZ-poszter, a csapat logóval"
+  },
+  {
+   "id": "cut/n9_poszter_victor",
+   "label": "nap 9: MÁKBOYZ-poszter, Victor (leader, main vocal)"
+  },
+  {
+   "id": "cut/n9_poszter_sunny",
+   "label": "nap 9: MÁKBOYZ-poszter, Sunny (visual, dark concept)"
+  },
+  {
+   "id": "cut/n9_poszter_jimmy",
+   "label": "nap 9: MÁKBOYZ-poszter, Jimmy (main rapper)"
+  },
+  {
+   "id": "cut/n9_poszter_danny",
+   "label": "nap 9: MÁKBOYZ-poszter, Danny (maknae)"
+  },
+  {
+   "id": "cut/n9_poszter_ending_fairy",
+   "label": "nap 9: MÁKBOYZ-poszter, Victor ending fairy"
   }
  ],
  "vo": [
