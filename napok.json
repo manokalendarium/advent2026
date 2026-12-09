@@ -32682,11 +32682,11 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "unott",
     "hely": "terasz",
     "vo": "",
     "voTerv": "n9_130",
-    "text": "Holnaptól ezt kérem reggelire, minden nap.",
+    "text": "Nem rossz.",
     "ter": "szabad"
    },
    {
@@ -32694,23 +32694,44 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "laughing"
+     "e": "deadpan"
     },
     "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Akkor szólj Victornak, hogy készüljön, mert ez neki fájni fog."
+    "text": "Nem rossz?"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fél bejglit tömtél a szádba egyszerre."
    },
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "unott",
     "hely": "terasz",
     "vo": "",
     "voTerv": "n9_131",
-    "text": "Az legyen az ő baja.",
+    "text": "Mondom, nem rossz.",
     "ter": "szabad"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_kostol2",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
    },
    {
     "bg": "hatter/makvolgy_terasz",
