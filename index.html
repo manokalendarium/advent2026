@@ -908,6 +908,7 @@ body.intromode #snow { display: none; }
         <label for="edNarrCap">Beugró felirat a kép sarkában (csak pörgős módban; üresen nincs)</label><input id="edNarrCap" type="text" maxlength="40" placeholder="pl. KATT! vagy ???">
         <div class="ed-row"><label for="edNarrFx">Effekt a vágásnál (pörgős módban)</label><select id="edNarrFx"><option value="">sima suhanás</option><option value="csattanas">csattanás (villany le, ajtócsapás)</option><option value="disko">diszkófények ütemre</option><option value="karc">lemezkarc</option></select></div>
         <div class="ed-row"><label for="edNarrHang">Hang a képen (kicsivel a kép után)</label><select id="edNarrHang"><option value="">nincs</option><option value="kopogas">kopogás az ajtón</option><option value="csattanas">csattanás (ajtó bevágódik)</option></select></div>
+        <label class="ed-check"><input type="checkbox" id="edNarrVagas"> Hirtelen vágás: a kép beúszás nélkül, egy csapásra jön be</label>
         <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, a felirat magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
@@ -3936,6 +3937,7 @@ const vn = (() => {
     if (st.felirat) s.felirat = st.felirat;
     if (st.fx) s.fx = st.fx;   // 'csattanas' (lights off: a thump), 'disko' (beat-flashing stage lights), 'karc' (record scratch)
     if (st.diskoT0) s.diskoT0 = +st.diskoT0;
+    if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     return s;
   }
@@ -5157,6 +5159,7 @@ const editor = (() => {
     $('edNarrCap').value = st.felirat || '';
     $('edNarrFx').value = st.fx || '';
     $('edNarrHang').value = st.hang || '';
+    $('edNarrVagas').checked = !!st.vagas;
     paintNarrPrev();
     render();
     $('edNarrText').focus();
@@ -5178,6 +5181,7 @@ const editor = (() => {
     const fx = $('edNarrFx').value;
     if (fx) st.fx = fx; else { delete st.fx; delete st.diskoT0; }
     if ($('edNarrHang').value) st.hang = $('edNarrHang').value; else delete st.hang;
+    if ($('edNarrVagas').checked) st.vagas = true; else delete st.vagas;
     persist();
     cancelEdit();
   }

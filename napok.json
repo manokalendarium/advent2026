@@ -31296,7 +31296,8 @@
     "text": "",
     "music": "",
     "wait": 1.9,
-    "gyors": true
+    "gyors": true,
+    "vagas": true
    },
    {
     "type": "anim",
@@ -31917,7 +31918,8 @@
     "text": "",
     "music": "",
     "wait": 1.9,
-    "gyors": true
+    "gyors": true,
+    "vagas": true
    },
    {
     "type": "narr",
@@ -32781,7 +32783,8 @@
     "music": "",
     "wait": 3.5,
     "hang": "csattanas",
-    "hangAt": 0
+    "hangAt": 0,
+    "vagas": true
    },
    {
     "type": "anim",
