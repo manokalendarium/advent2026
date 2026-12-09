@@ -32278,20 +32278,18 @@
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
+    "vo": "gwibi_n9_114",
     "text": "Nem is kértem, hogy kérj.",
-    "ter": "szabad",
-    "voTerv": "n9_114"
+    "ter": "szabad"
    },
    {
     "type": "anim",
     "who": "gwibi",
     "e": "szomoru",
     "hely": "cut/n9_terasz_eszik",
-    "vo": "",
+    "vo": "gwibi_n9_115",
     "text": "Úgyhogy kimondom, mert ez is jár neked. Igazad volt.",
-    "ter": "szabad",
-    "voTerv": "n9_115"
+    "ter": "szabad"
    },
    {
     "type": "anim",
