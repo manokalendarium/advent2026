@@ -283,6 +283,7 @@ body.routing .band { padding-bottom: 200px; }
 .pauses[hidden] { display: none; }
 .pauses button { border: 0; border-radius: 999px; padding: 7px 12px; background: var(--frost); color: var(--berry); font: 700 13px/1 var(--f-body); cursor: pointer; }
 .pauses button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.pauses button:disabled { color: var(--lockfg); cursor: default; opacity: .75; }
 .close { position: absolute; top: 14px; right: max(14px, env(safe-area-inset-right, 0px)); width: 36px; height: 36px; border-radius: 50%; border: 0; background: #efe6d6; color: var(--ink); font: 700 18px/1 var(--f-body); cursor: pointer; }
 .close:focus-visible { outline: 3px solid var(--berry); outline-offset: 2px; }
 
@@ -1821,7 +1822,7 @@ function openSheet(d) {
     go.disabled = !ok;
     go.textContent = wk.ido ? 'Folytatás: ' + wk.name : ok ? 'Folytatás: ' + wk.name : 'Úton vannak · érkezés ' + hhmmOf(wk.arrive);
   }
-  paintPauses(d, secret || !!(wk && wk.day === d));
+  paintPauses(d, secret);
   document.getElementById('sNote').hidden = true;
   scrim.hidden = false;
   sheet.classList.add('open');
@@ -1830,8 +1831,8 @@ function openSheet(d) {
   document.getElementById('sClose').focus({ preventScroll: true });
 }
 
-// The day's evening pauses as replay points: the story starts again right after the chosen one. Today only those
-// whose time has passed (no skipping ahead); earlier days all of them.
+// The day's evening pauses as replay points, always listed (user 2026-12-09): the story starts again right after the
+// chosen one. Today a pause whose time hasn't come yet is shown but can't be pressed (no skipping ahead).
 function pauseTime(at) { const [h, m] = String(at || '').split(':').map(Number); if (!isFinite(h)) return null; const a = new Date(); a.setHours(h, m || 0, 0, 0); return a.getTime(); }
 function paintPauses(d, off) {
   const box = document.getElementById('sPauses');
@@ -1839,10 +1840,10 @@ function paintPauses(d, off) {
   const steps = !off && window.dayStore ? dayStore.steps(d) : [];
   steps.forEach((st, idx) => {
     if (!st || st.type !== 'folytatas' || idx + 1 >= steps.length) return;
-    if (d === today && REAL_DAY === d && Date.now() < (pauseTime(st.at) || 0)) return;
     const b = document.createElement('button');
     b.type = 'button';
-    b.textContent = '▶ ' + st.at + '-tól';
+    b.disabled = d === today && REAL_DAY === d && Date.now() < (pauseTime(st.at) || 0);
+    b.textContent = (b.disabled ? '🔒 ' : '▶ ') + st.at + '-tól';
     b.addEventListener('click', () => {
       closeSheet();
       storyDay = d;
