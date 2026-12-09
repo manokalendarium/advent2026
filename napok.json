@@ -27006,8 +27006,7 @@
     "text": "",
     "music": "zene_makvolgy_korbevezetes",
     "wait": 1.9,
-    "gyors": true,
-    "felirat": "DÉLI 12:00 · ELSŐ BETANÍTÁS"
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_ebedlo",
