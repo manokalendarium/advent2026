@@ -336,6 +336,13 @@ body.intromode #snow { display: none; }
 .demo .again { width: auto; padding: 0 12px; font-size: 13px; }
 
 #intro canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+/* the pörgős narration's variety-show caption (Korean TV style): bounces in at a top corner, thick outline */
+.vs-cap { position: absolute; z-index: 3; top: 7%; left: 5%; max-width: 62%; padding: .12em .5em .18em; border-radius: .35em; font: 900 clamp(18px, 3.6vw, 40px)/1.1 var(--f-display), sans-serif; letter-spacing: .02em; color: #fff; paint-order: stroke fill; -webkit-text-stroke: .16em #2a0a24; text-shadow: 0 .08em 0 #2a0a24, 0 .14em .3em rgba(0, 0, 0, .45); transform-origin: 20% 60%; opacity: 0; pointer-events: none; }
+.vs-cap.jobb { left: auto; right: 5%; transform-origin: 80% 60%; }
+.vs-cap.on { animation: vsPop .42s cubic-bezier(.2, 1.6, .4, 1) forwards, vsBob 2.4s ease-in-out .42s infinite; }
+.vs-cap.c0 { color: #ffe95a; } .vs-cap.c1 { color: #ff7ac4; } .vs-cap.c2 { color: #7dffcf; } .vs-cap.c3 { color: #ffffff; }
+@keyframes vsPop { 0% { opacity: 0; transform: scale(.2) rotate(-14deg); } 60% { opacity: 1; transform: scale(1.16) rotate(-2deg); } 100% { opacity: 1; transform: scale(1) rotate(-5deg); } }
+@keyframes vsBob { 50% { transform: scale(1.04) rotate(-3deg); } 0%, 100% { transform: scale(1) rotate(-5deg); } }
 /* Phones held upright: a narration turns sideways and fills the whole screen; the player turns the phone to the left. */
 #intro.rot { inset: auto; top: 0; left: 0; width: 100vh; height: 100vw; width: 100dvh; height: 100dvw; transform-origin: 0 0; transform: translateX(100vw) rotate(90deg); }
 /* Before such a narration: "turn your phone" with a 3-second countdown */
@@ -729,6 +736,7 @@ body.intromode #snow { display: none; }
 <div class="turn" id="turnPrompt" role="status" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="44" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><line x1="29" y1="44" x2="35" y2="44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M52 34a20 20 0 0 1-14 22" fill="none" stroke="#e8b24a" stroke-width="3" stroke-linecap="round"/><path d="M33 52l5 4-3 6" fill="none" stroke="#e8b24a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Fordítsd el a telefont</div><b id="turnCount">3</b></div>
 <div class="overlay" id="intro" hidden>
   <canvas id="introCanvas" aria-hidden="true"></canvas>
+  <div class="vs-cap" id="vsCap" aria-hidden="true"></div>
   <div class="subpanel" id="subPanel" aria-live="polite"><span class="who" id="subWho">Mr. Barkley:</span> <span id="subTyped"></span><span class="rest" id="subRest"></span></div>
   <button type="button" class="skip" id="skip">Átugrás</button>
   <div class="card" id="card"><span>Lisztföldi advent</span><b>Mák és dió nyomában</b></div>
@@ -2297,7 +2305,12 @@ const intro = (() => {
   // A narration inside a day: same look as the intro, just a shorter lead-in from black.
   // (the end is short: after the last line the picture fades out quickly instead of a long black pause with only music)
   const SEQ = { blackBefore: .4, startFade: 1.8, endFade: .8, blackAfter: .15 };
-  const T = () => seqDone ? SEQ : C;
+  // 'Pörgős' narration (user 2026-12-09, the MÁKBOYZ kitchen): no black at all, it cuts straight in over the dialogue
+  // and straight back; every picture pops in with a white flash, a quick punch-in, a swish and a variety-show caption.
+  const SEQ_FAST = { blackBefore: 0, startFade: .06, endFade: .1, blackAfter: 0 };
+  let seqFast = false, fastShot = -1, punchShot = -1, punchZ = 1;
+  const T = () => seqDone ? (seqFast ? SEQ_FAST : SEQ) : C;
+  const XF = () => seqFast ? .14 : C.crossfade;
   const titleEl = document.getElementById('title');
   const root = document.getElementById('intro');
   const cv = document.getElementById('introCanvas');
@@ -2322,7 +2335,7 @@ const intro = (() => {
       const sum = ld.reduce((a, b) => a + b, 0);
       // With the editor's own seconds the picture stays exactly that long (only the crossfade needs a moment);
       // the intro's minimum shot length is for its default timing only.
-      durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, C.crossfade + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
+      durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, XF() + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
       starts[i] = total;
       total += durs[i];
     });
@@ -2433,7 +2446,7 @@ const intro = (() => {
   }
   function measure() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
-    root.classList.toggle('rot', upright());
+    root.classList.toggle('rot', upright() && !seqFast);
     W = root.clientWidth; H = root.clientHeight;
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     if (W / H >= 1.2) {
@@ -2457,7 +2470,9 @@ const intro = (() => {
     const src = upscaled(s.image, s.winter);
     if (!src) return;
     const w = src.width / C.upscale, h = src.height / C.upscale;
-    const v = viewRect(w, h, poseAt(s, w, h, prog));
+    const pose = poseAt(s, w, h, prog);
+    if (i === punchShot && punchZ !== 1) pose[0] = Math.max(1, pose[0]) * punchZ;
+    const v = viewRect(w, h, pose);
     const aa = area.w / area.h, va = v.w / v.h;
     let sx = v.x, sy = v.y, sw = v.w, sh = v.h;
     if (aa > va) { sh = v.w / aa; sy = v.y + (v.h - sh) / 2; }
@@ -2722,10 +2737,13 @@ const intro = (() => {
     if (!p.finished) musicFor(p.shot);
     const s = shots[p.shot];
     const prog = p.finished ? 1 + (t - total) / durs[p.shot] : p.progress;
-    const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < C.crossfade && !p.finished;
+    const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < XF() && !p.finished;
+    if (seqFast && !p.finished && p.shot !== fastShot) { fastShot = p.shot; swish(); showCap(s.felirat, p.shot); }
+    punchShot = seqFast ? p.shot : -1;
+    punchZ = seqFast && !p.finished ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
     let snowAlpha = s.snow ? 1 : 0;
     if (cross) {
-      const k = p.shotTime / C.crossfade;
+      const k = p.shotTime / XF();
       // Into a black shot the old picture fades out (instead of staying and then popping to black).
       drawOne(p.shot - 1, 1 + p.shotTime / durs[p.shot - 1], s.image === 'fekete' ? 1 - k : 1);
       drawOne(p.shot, prog, k);
@@ -2745,7 +2763,32 @@ const intro = (() => {
       black = Math.max(0, 1 - t / TT.startFade);
     }
     if (black > 0) { ctx.fillStyle = 'rgba(0,0,0,' + black + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
+    if (seqFast && !p.finished && p.shotTime < .14) { ctx.fillStyle = 'rgba(255,255,255,' + (.6 * (1 - p.shotTime / .14)).toFixed(3) + ')'; ctx.fillRect(0, 0, cv.width, cv.height); }
     requestAnimationFrame(frame);
+  }
+  // the pörgős narration's swish: a short filtered noise sweep, made here (no file)
+  function swish() {
+    const a = audioContext();
+    if (!a) return;
+    const len = Math.floor(a.sampleRate * .2), b = a.createBuffer(1, len, a.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.sin(Math.PI * i / len);
+    const src = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain();
+    src.buffer = b; f.type = 'bandpass'; f.Q.value = 1.4;
+    f.frequency.setValueAtTime(700, a.currentTime); f.frequency.exponentialRampToValueAtTime(5200, a.currentTime + .18);
+    g.gain.value = .22;
+    src.connect(f).connect(g).connect(a.destination);
+    src.start();
+  }
+  // its caption: a variety-show sticker that bounces in at a top corner, colours changing picture by picture
+  const capEl = document.getElementById('vsCap');
+  function showCap(txt, n) {
+    if (!capEl) return;
+    capEl.className = 'vs-cap';
+    capEl.textContent = '';
+    if (!txt) return;
+    capEl.textContent = String(txt).split('{name}').join(typeof PLAYER_NAME !== 'undefined' ? PLAYER_NAME : 'Dóri');
+    void capEl.offsetWidth;
+    capEl.className = 'vs-cap on c' + (n % 4) + (n % 2 ? ' jobb' : '');
   }
 
   // Day 1: the narration flows into the day's dialogue (written in the editor), then the title card.
@@ -2799,7 +2842,8 @@ const intro = (() => {
 
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
-  function playSeq(list, done) {
+  function playSeq(list, done, fast) {
+    seqFast = !!fast; fastShot = -1; showCap('', 0);
     prepare(list);
     list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
     seqDone = done || (() => {});
@@ -2816,10 +2860,13 @@ const intro = (() => {
     };
     const a = audioContext();
     if (a && a.state === 'suspended') a.resume();
-    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, 3000))]).then(() => turnFirst(go));
+    // a pörgős one cuts in at once (its pictures were loaded ahead) and never asks to turn the phone
+    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, fast ? 600 : 3000))]).then(() => fast ? go() : turnFirst(go));
   }
+  function preload(imgs) { (imgs || []).forEach(im => { if (im && im !== 'fekete') load(im); }); }
   function endSeq() {
     running = false;
+    seqFast = false; punchShot = -1; punchZ = 1; showCap('', 0);
     setPanel(0);
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, cv.width, cv.height);
@@ -2881,7 +2928,7 @@ const intro = (() => {
   preload();
   function replay() { unlockAudio(); preload(); start(); }
   const kit = { audioContext, track, prime, voice, voiceBlip, loadBlip, voLoad, voPlay, voStop, voSeed, duck, musicVolume, playMusic: n => playMusic(n === 'csend' ? null : n), stopMusic, current: () => currentTrack };
-  return { start, begin, replay, showCalendar, leaveForWalk, playSeq, kit };
+  return { start, begin, replay, showCalendar, leaveForWalk, playSeq, preload, kit };
 })();
 
 
@@ -3749,6 +3796,8 @@ const vn = (() => {
     const s = { image: st.img || 'fekete', move: st.move || 'in', lines: sp.map(x => x.text), who: sp.map(x => x.who), voices: sp.map(x => x.voice) };
     if (st.music === 'csend') s.music = null; else if (st.music) s.music = st.music;
     if (st.wait != null && st.wait !== '' && +st.wait > 0) s.wait = +st.wait;
+    if (st.gyors) s.gyors = true;
+    if (st.felirat) s.felirat = st.felirat;
     return s;
   }
   function playNarration(idx) {
@@ -3758,6 +3807,18 @@ const vn = (() => {
     clearTimeout(cardFade);
     typing = false; fading = true;
     box.style.visibility = 'hidden';
+    // a run of pörgős pictures (st.gyors): no fade to black either way, a hard cut in and a hard cut back
+    if (list.length && list.every(s => s.gyors)) {
+      vnCard.classList.remove('text');
+      intro.playSeq(list, () => {
+        if (root.hidden) return;
+        fading = false;
+        i = j - 1;
+        narrLine = Infinity;
+        advance(true);
+      }, true);
+      return;
+    }
     const wasBlack = vnCard.classList.contains('black'), hadText = vnCard.classList.contains('text');
     vnCard.classList.remove('text');
     vnCard.classList.add('black');
@@ -3777,6 +3838,8 @@ const vn = (() => {
     const st = steps[idx];
     clearTimeout(cardTimer);
     kit.voStop();
+    // the pictures of the next pörgős narrations load now, so they can cut in at once
+    { const ahead = []; for (let k = idx; k < Math.min(steps.length, idx + 12); k++) if (steps[k] && steps[k].type === 'narr' && steps[k].gyors && steps[k].img) ahead.push(steps[k].img); if (ahead.length) intro.preload(ahead); }
     // A Bejglibérc character speaking: cut to their animated, voiced shot; it moves on by itself.
     if (st.type === 'anim') {
       setRing(false);

@@ -26992,7 +26992,9 @@
     "move": "in",
     "text": "",
     "music": "zene_makvolgy_korbevezetes",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "DÉLI 12:00 · ELSŐ BETANÍTÁS"
    },
    {
     "bg": "hatter/makvolgy_ebedlo",
@@ -27013,7 +27015,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "CSAK STÁBTAGOKNAK?!"
    },
    {
     "bg": "hatter/makvolgy_ebedlo",
@@ -27034,7 +27038,9 @@
     "move": "in",
     "text": "Victor Kang: Egy, kettő, három!\nMÁKBOYZ: Mákvölgy szíve, MÁKBOYZ!",
     "music": "csend",
-    "wait": 2
+    "wait": 1.2,
+    "gyors": true,
+    "felirat": "DEBÜTÁLÁS!!"
    },
    {
     "type": "narr",
@@ -27042,7 +27048,8 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.5
+    "wait": 1.9,
+    "gyors": true
    },
    {
     "type": "narr",
@@ -27050,7 +27057,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "…hosszú csend…"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27247,7 +27256,8 @@
     "move": "in",
     "text": "Victor Kang: Victor Kang vagyok, a csapat vezetője és fő énekese. Engem a Kemence hangjának is szoktak hívni.",
     "music": "",
-    "wait": 2.5
+    "wait": 1.2,
+    "gyors": true
    },
    {
     "type": "narr",
@@ -27255,7 +27265,8 @@
     "move": "in",
     "text": "Sunny Bae: Sunny Bae vagyok, én vagyok a csapat arca.\nSunny Bae: Csak egy jó tanács, ne nézz túl sokáig a szemembe, mert az emberek bele szoktak szeretni, és utána nekem kell ezt kezelnem.",
     "music": "",
-    "wait": 2.5
+    "wait": 1.2,
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27279,7 +27290,8 @@
     "move": "in",
     "text": "Jimmy Choi: Yo, Jimmy Choi a mikrofonnál, a gyanú a nevem, ki diódombi kém, azt kiszagolja az eszem,\nJimmy Choi: tésztaszigeti csaj, mit keresel itt bent, a lisztes kezed mögött ott a titkos terv!",
     "music": "",
-    "wait": 2.5
+    "wait": 1.2,
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27319,7 +27331,8 @@
     "move": "in",
     "text": "Danny Yoon: Én pedig Danny Yoon vagyok, a csapat legkisebbje! Tizenkilenc éves vagyok, és a kedvenc színem a mák!",
     "music": "",
-    "wait": 2.5
+    "wait": 1.2,
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27407,7 +27420,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MENEDZSER · 103 ÉVES"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27879,7 +27894,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "LIMITÁLT KIADÁS!!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -27935,7 +27952,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "*zsebre vágva*"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28311,7 +28330,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "VÉSZHELYZET!!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28431,7 +28452,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "AZ ÉLESZTŐ ÉL?!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28647,7 +28670,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "A KEMENCE NEM KEDVEL"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -28895,7 +28920,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "● ÉLŐ ADÁS"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29047,7 +29074,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "kölcsönös megértés"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29279,7 +29308,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "BEJGLI BOUNCE ♪"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29399,7 +29430,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MEGMOZDULT!!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29631,7 +29664,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 4
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "ENDING FAIRY!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -29735,7 +29770,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "…10 másodperc…"
    },
    {
     "bg": "hatter/makvolgy_konyha",
@@ -30063,7 +30100,9 @@
     "move": "out",
     "text": "",
     "music": "",
-    "wait": 2.5
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "BUMM!"
    },
    {
     "bg": "hatter/makvolgy_konyha",
