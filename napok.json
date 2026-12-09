@@ -31089,7 +31089,7 @@
     "img": "cut/n9_jegyzetel",
     "move": "in",
     "text": "",
-    "music": "zene_makvolgy_korbevezetes",
+    "music": "zene_makvolgy_reggel",
     "wait": 3.5,
     "resz": 3
    },
@@ -31267,7 +31267,7 @@
     "img": "cut/n9_ebedlo_egyedul",
     "move": "in",
     "text": "",
-    "music": "zene_gwibi_cello",
+    "music": "zene_makvolgy_reggel",
     "wait": 3.5
    },
    {
