@@ -31091,7 +31091,9 @@
     "text": "",
     "music": "zene_makvolgy_reggel",
     "wait": 3.5,
-    "resz": 3
+    "resz": 3,
+    "hang": "kopogas",
+    "hangAt": 2.2
    },
    {
     "bg": "hatter/makvolgy_szoba304",
@@ -31935,10 +31937,18 @@
    },
    {
     "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 5
+   },
+   {
+    "type": "narr",
     "img": "cut/n9_lift_nyilik",
     "move": "in",
     "text": "",
-    "music": "",
+    "music": "zene_makvolgy_reggel",
     "wait": 3.5
    },
    {
@@ -32769,7 +32779,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 3.5,
+    "hang": "csattanas",
+    "hangAt": 0
    },
    {
     "type": "anim",
