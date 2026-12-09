@@ -27870,72 +27870,32 @@
     "wait": 3.5
    },
    {
-    "type": "narr",
-    "img": "cut/n9_agyon",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_parna",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Áááhh… a PICSÁBA.",
+    "ter": "szoba",
+    "kamera": {
+     "z": 1.25,
+     "x": 0.4,
+     "y": 0.45,
+     "t": 8
+    }
    },
    {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "confused"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Na, szóval ezt most megnyertem. Elértem mindent, amit akartam, minden egyes pontot, amit kértem."
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Akkor miért érzem úgy, mintha közben elvesztettem volna valamit, ami sokkal fontosabb?"
-   },
-   {
-    "type": "narr",
-    "img": "cut/n9_parna",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "angry"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Áááhh… a PICSÁBA."
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "angry"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Barkley meg az idióta kombinált bejglije."
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_parna",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Barkley meg az idióta kombinált bejglije.",
+    "ter": "szoba"
    },
    {
     "type": "narr",
