@@ -839,6 +839,71 @@
    ],
    "voice": "redgranny",
    "frame": ""
+  },
+  {
+   "id": "victor",
+   "name": "Victor Kang",
+   "label": "Victor Kang (MÁKBOYZ, leader, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "smug",
+    "shocked",
+    "angry",
+    "moved",
+    "thinking",
+    "disgusted"
+   ],
+   "voice": "victor",
+   "frame": ""
+  },
+  {
+   "id": "sunny",
+   "name": "Sunny Bae",
+   "label": "Sunny Bae (MÁKBOYZ, visual, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "shocked"
+   ],
+   "voice": "sunny",
+   "frame": ""
+  },
+  {
+   "id": "jimmy",
+   "name": "Jimmy Choi",
+   "label": "Jimmy Choi (MÁKBOYZ, rapper, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "angry",
+    "pleased",
+    "shocked"
+   ],
+   "voice": "jimmy",
+   "frame": ""
+  },
+  {
+   "id": "danny",
+   "name": "Danny Yoon",
+   "label": "Danny Yoon (MÁKBOYZ, maknae, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "sad",
+    "moved",
+    "shocked",
+    "laughing"
+   ],
+   "voice": "danny",
+   "frame": ""
+  },
+  {
+   "id": "grandmaok",
+   "name": "Grandma Ok",
+   "label": "Grandma Ok (a MÁKBOYZ menedzsere, Mákvölgy)",
+   "emotions": [
+    "neutral",
+    "surprised"
+   ],
+   "voice": "grandmaok",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -1309,6 +1374,10 @@
   {
    "id": "hatter/makvolgy_szoba304",
    "label": "mákvölgyi kastély: Dóri 304-es szobája (reggel)"
+  },
+  {
+   "id": "hatter/makvolgy_konyha",
+   "label": "mákvölgyi kastély: a konyha a Nagy Kemencével"
   }
  ],
  "music": [
@@ -1388,7 +1457,13 @@
   "robert",
   "spike",
   "taffy",
-  "teddy"
+  "teddy",
+  "victor",
+  "sunny",
+  "jimmy",
+  "danny",
+  "grandmaok",
+  "makboyz"
  ],
  "cuts": [
   {
@@ -2242,6 +2317,50 @@
   {
    "id": "cut/n9_parna",
    "label": "nap 9: Dóri a párnát az arcára szorítja, mellette a reggeli"
+  },
+  {
+   "id": "cut/n9_ajto",
+   "label": "nap 9: a konyha ajtaja MÁKBOYZ-táblával, gőz"
+  },
+  {
+   "id": "cut/n9_csoportpoz",
+   "label": "nap 9: a MÁKBOYZ csoportpóza a kemencetűz fényében"
+  },
+  {
+   "id": "cut/n9_grandmaok_tuz",
+   "label": "nap 9: Grandma Ok a zsámolyon piszkálja a tüzet"
+  },
+  {
+   "id": "cut/n9_lisztfelho",
+   "label": "nap 9: lisztfelhő, a fiúk maszkban hátrálnak"
+  },
+  {
+   "id": "cut/n9_eleszto",
+   "label": "nap 9: Sunny késsel az élesztőre, Danny mögé bújik"
+  },
+  {
+   "id": "cut/n9_fust",
+   "label": "nap 9: a kemence füstje Dóri arcába"
+  },
+  {
+   "id": "cut/n9_gyuras_live",
+   "label": "nap 9: Dóri gyúr, Danny élő adást közvetít"
+  },
+  {
+   "id": "cut/n9_bejgli_bounce",
+   "label": "nap 9: Bejgli Bounce, repülő levesesfazék"
+  },
+  {
+   "id": "cut/n9_ending_fairy",
+   "label": "nap 9: Victor ending fairy pózban a bejglivel"
+  },
+  {
+   "id": "cut/n9_konyha",
+   "label": "nap 9: a konyha üresen"
+  },
+  {
+   "id": "cut/n9_morzsa",
+   "label": "nap 9: Grandma Ok titokban megkóstolja a morzsát"
   }
  ],
  "vo": [
