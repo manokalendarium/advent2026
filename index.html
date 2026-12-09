@@ -3057,6 +3057,8 @@ const ANIMSHOT = (() => {
   }
   // ---- subtitles one sentence at a time ----
   function sentences(tx) {
+    // a '|' in the text is a forced subtitle break (e.g. a long rant cut at its commas), each piece then as usual
+    if (tx.includes('|')) return tx.split('|').map(s => s.trim()).filter(Boolean).flatMap(p => sentences(p));
     const out = (tx.match(/[^.!?…]+(?:\.\.\.|[.!?…])+["”]?\s*|[^.!?…]+$/g) || [tx]).map(s => s.trim()).filter(Boolean), res = [];
     for (const s of out) {
       if (res.length && (s.length < 9 || res[res.length - 1].length < 9) && (res[res.length - 1] + ' ' + s).length < 60) res[res.length - 1] += ' ' + s;
@@ -3074,7 +3076,7 @@ const ANIMSHOT = (() => {
   }
   function cues(tx, b, from) {
     const ss = sentences(tx);
-    if (!b || ss.length < 2) return [{ at: 0, text: tx }];
+    if (!b || ss.length < 2) return [{ at: 0, text: tx.replace(/\s*\|\s*/g, ' ') }];
     const dur = b.duration - from, total = ss.reduce((a, s) => a + s.length, 0), ps = pauses(b, from), out = [{ at: 0, text: ss[0] }];
     let acc = 0, prev = 0;
     for (let k = 1; k < ss.length; k++) {
