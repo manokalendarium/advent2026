@@ -888,6 +888,9 @@ body.intromode #snow { display: none; }
         <label for="edNarrText">Szöveg (soronként egy felirat, koppintásra jön a következő). Ha egy sor így kezdődik: „Agnes: …", azt a sort Agnes hangja írja ki.</label><textarea id="edNarrText" rows="4" placeholder="Nos, kimondhatjuk, hogy…&#10;Második felirat ugyanezen a képen."></textarea>
         <label for="edNarrWait">Mennyi idő után menjen tovább? (másodperc, minden felirat kiírása után; üresen: mint az intróban, a szöveg hosszától függ)</label><input id="edNarrWait" type="number" min="0" max="60" step="0.5" inputmode="decimal" placeholder="mint az intróban">
         <div class="ed-row"><label for="edNarrMusic">Zene</label><select id="edNarrMusic"></select></div>
+        <label class="ed-check"><input type="checkbox" id="edNarrFast"> Pörgős: kemény vágás fekete nélkül, a képek egymásra csapódnak (mint a MÁKBOYZ konyhában)</label>
+        <label for="edNarrCap">Beugró felirat a kép sarkában (csak pörgős módban; üresen nincs)</label><input id="edNarrCap" type="text" maxlength="40" placeholder="pl. KATT! vagy ???">
+        <div class="ed-row"><label for="edNarrFx">Effekt a vágásnál (pörgős módban)</label><select id="edNarrFx"><option value="">sima suhanás</option><option value="csattanas">csattanás (villany le, ajtócsapás)</option><option value="disko">diszkófények ütemre</option><option value="karc">lemezkarc</option></select></div>
         <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, a felirat magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
@@ -4576,7 +4579,7 @@ const editor = (() => {
         : st.type === 'folytatas' ? 'Folytatás: ' + (st.at || '?') + ' · addig a térkép vár (aznap), kattints az időpont állításához'
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
         : st.type === 'klip' ? klipLabel(st.klip) + (st.music ? ' · zene: ' + (st.music === 'csend' ? 'csend' : musicLabel(st.music)) : '') + ' · kattints a beállításhoz' + (((assets.klipek || []).find(k => k.id === st.klip) || {}).crash === false ? ' · elsötétül, indul' : ' · csattanás, elsötétül, indul a klip')
-        : st.type === 'narr' ? String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '')
+        : st.type === 'narr' ? (st.felirat ? '【' + st.felirat + '】 ' : '') + String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '') + (st.gyors ? ' · pörgős' : '')
         : st.type === 'anim' ? (st.text || '(nincs felirat)') + (st.vo ? ' · 🔊' : st.nev ? '' : ' · ⚠ nincs hang') + (st.csakHang ? ' · csak hang' : '') + (st.fx === 'punch' ? ' · kitörés' : '')
         : st.text;
       mid.append(who, txt);
@@ -5013,6 +5016,9 @@ const editor = (() => {
     $('edNarrWait').value = st.wait != null && st.wait !== '' && +st.wait > 0 ? st.wait : '';
     $('edNarrMusic').value = st.music || '';
     $('edNarrVoice').value = st.voice || 'barkley';
+    $('edNarrFast').checked = !!st.gyors;
+    $('edNarrCap').value = st.felirat || '';
+    $('edNarrFx').value = st.fx || '';
     paintNarrPrev();
     render();
     $('edNarrText').focus();
@@ -5028,6 +5034,11 @@ const editor = (() => {
     st.music = $('edNarrMusic').value;
     const v = $('edNarrVoice').value;
     if (v && v !== 'barkley') st.voice = v; else delete st.voice;
+    if ($('edNarrFast').checked) st.gyors = true; else delete st.gyors;
+    const cap = $('edNarrCap').value.trim();
+    if (cap) st.felirat = cap; else delete st.felirat;
+    const fx = $('edNarrFx').value;
+    if (fx) st.fx = fx; else { delete st.fx; delete st.diskoT0; }
     persist();
     cancelEdit();
   }
