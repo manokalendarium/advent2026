@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Öltöztetős klip</title>
+<style>
+/* End of day 9 (user, 2026-12-09): the dress-up clip (Gwi-bi and Nightmare dress Dóri in the black poppy gown).
+   A rendered video (_titkos/oltozteto/osszerak.py, v4), not a canvas clip: video.mp4 has no sound; the game plays
+   hang.mp3 with its own unlocked audio (an iframe's sound is often blocked on phones) and the video follows its clock. */
+:root { color-scheme: dark; }
+html, body { margin: 0; background: #000; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+.stage { position: relative; width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); aspect-ratio: 16 / 9; background: #000; }
+video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #000; }
+.tap { position: absolute; inset: 0; display: none; place-items: center; color: #eee; font: 600 18px system-ui, sans-serif; background: rgba(0,0,0,.55); cursor: pointer; }
+.tap.on { display: grid; }
+body.jatek { height: 100vh; height: 100dvh; overflow: hidden; }
+</style>
+<div class="stage">
+  <video id="v" src="video.mp4" muted playsinline preload="auto"></video>
+  <div class="tap" id="tap">▶ Koppints a lejátszáshoz</div>
+</div>
+<script>
+const v = document.getElementById('v'), tap = document.getElementById('tap');
+const JATEK = new URLSearchParams(location.search).has('jatek');
+if (JATEK) document.body.classList.add('jatek');
+let t0 = null, over = false, ownSound = false;
+function finish() {
+  if (over) return;
+  over = true;
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+v.addEventListener('ended', finish);
+// The game's sound is the clock: elapsed time since 'indul'. A stalled or drifting video is put back on it.
+function keepInSync() {
+  if (over || t0 === null) return;
+  const t = (performance.now() - t0) / 1000;
+  if (!ownSound && !v.paused && Math.abs(v.currentTime - t) > .25 && t < v.duration - .3) v.currentTime = t;
+  if (isFinite(v.duration) && t > v.duration + 1.5) finish();   // ends even if the video stalls
+  setTimeout(keepInSync, 500);
+}
+function play() {
+  v.play().catch(() => {
+    tap.classList.add('on');
+    tap.onclick = () => { tap.classList.remove('on'); if (t0 !== null && !ownSound) v.currentTime = (performance.now() - t0) / 1000; v.play().catch(() => {}); };
+  });
+}
+function begin(withOwnSound) {
+  if (t0 !== null) return;
+  t0 = performance.now();
+  ownSound = withOwnSound;
+  v.muted = !withOwnSound;     // no sound from the game: the video plays its own (a full copy of the song is in it)
+  play();
+  keepInSync();
+}
+// enough of the video in to start: tell the game (it answers 'indul'; hang: true = it plays the sound)
+let told = false;
+function ready() {
+  if (told) return; told = true;
+  if (!JATEK) { v.controls = true; v.muted = false; return; }
+  addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(!e.data.hang); });
+  try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+  setTimeout(() => begin(true), 6000);   // no answer: start anyway
+}
+v.addEventListener('canplaythrough', ready);
+setTimeout(ready, 8000);                    // a slow line: go with what has loaded
+</script>

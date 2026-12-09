@@ -1380,6 +1380,18 @@
   {
    "id": "hatter/makvolgy_konyha",
    "label": "mákvölgyi kastély: a konyha a Nagy Kemencével"
+  },
+  {
+   "id": "hatter/makvolgy_terasz",
+   "label": "mákvölgyi kastély: a terasz a 10. emeleten, éjjel"
+  },
+  {
+   "id": "hatter/makvolgy_ebedlo_este",
+   "label": "mákvölgyi kastély: az ebédlő este, gyertyafényben"
+  },
+  {
+   "id": "hatter/makvolgy_szoba304_ej",
+   "label": "mákvölgyi kastély: Dóri 304-es szobája éjjel"
   }
  ],
  "music": [
@@ -2396,6 +2408,90 @@
   {
    "id": "cut/n9_zsebre",
    "label": "nap 9: Dóri unottan zsebre teszi a fotókártyát"
+  },
+  {
+   "id": "cut/n9_jegyzetel",
+   "label": "nap 9: délután Dóri az ágyon jegyzetel"
+  },
+  {
+   "id": "cut/n9_nm_belep",
+   "label": "nap 9: Nightmare belép a 304-esbe a pergamennel"
+  },
+  {
+   "id": "cut/n9_pergamen",
+   "label": "nap 9: a kitekert pergamen, Seedwell-pecsét"
+  },
+  {
+   "id": "cut/n9_pergamen_olvas",
+   "label": "nap 9: Dóri az ágyon a pergament olvassa"
+  },
+  {
+   "id": "cut/n9_ebedlo_egyedul",
+   "label": "nap 9: Dóri egyedül eszik az esti ebédlőben"
+  },
+  {
+   "id": "cut/n9_ebedlo_nm",
+   "label": "nap 9: ugyanez, de szemben már ott ül Nightmare"
+  },
+  {
+   "id": "cut/n9_talca",
+   "label": "nap 9: Dóri tálcára pakol a konyhaajtó előtt"
+  },
+  {
+   "id": "cut/n9_lift_fel",
+   "label": "nap 9: a lift ajtaja becsukódik, a mutató tízig megy"
+  },
+  {
+   "id": "cut/n9_lift_nyilik",
+   "label": "nap 9: a tizedik emeleten nyílik a lift, Dóri a tálcával"
+  },
+  {
+   "id": "cut/n9_terasz_hattal",
+   "label": "nap 9: Gwi-bi háttal a terasz korlátján, a hold előtt"
+  },
+  {
+   "id": "cut/n9_terasz_talca",
+   "label": "nap 9: Dóri leteszi a tálcát, Gwi-bi háttal a korláton"
+  },
+  {
+   "id": "cut/n9_terasz_eszik",
+   "label": "nap 9: Dóri eszik, Gwi-bi háttal a korláton"
+  },
+  {
+   "id": "cut/n9_terasz_leul",
+   "label": "nap 9: Gwi-bi leül Dórival szemben, elhúzza a tányért"
+  },
+  {
+   "id": "cut/n9_terasz_kostol",
+   "label": "nap 9: Gwi-bi megkóstolja a bejglit"
+  },
+  {
+   "id": "cut/n9_terasz_sziluett",
+   "label": "nap 9: ketten a korlátnál, hátulról"
+  },
+  {
+   "id": "cut/n9_terasz_befele",
+   "label": "nap 9: Gwi-bi befelé indul a teraszajtóhoz"
+  },
+  {
+   "id": "cut/n9_terasz_egyedul",
+   "label": "nap 9: Dóri egyedül a teraszon, bejglit eszik"
+  },
+  {
+   "id": "cut/n9_kastely_ablak",
+   "label": "nap 9: a kastély messziről, egyetlen világító ablak"
+  },
+  {
+   "id": "cut/n9_ajto_kivagodik",
+   "label": "nap 9: éjjel kivágódik a 304-es ajtaja"
+  },
+  {
+   "id": "cut/n9_gwibi_nm_ajto",
+   "label": "nap 9: Gwi-bi és Nightmare az ajtóban"
+  },
+  {
+   "id": "cut/n9_tablak",
+   "label": "nap 9: Nightmare pontozótáblái, 1 és 10"
   }
  ],
  "vo": [
@@ -4645,6 +4741,12 @@
    "crash": false,
    "audio": "klip/makvolgy/makvolgy_zene.mp3",
    "kind": "animacio"
+  },
+  {
+   "id": "oltozteto",
+   "label": "Öltöztetős klip: Gwi-bi és Nightmare felöltözteti Dórit (2:55)",
+   "crash": false,
+   "audio": "klip/oltozteto/hang.mp3"
   }
  ],
  "animSzereplok": [
@@ -5031,6 +5133,87 @@
     0.97,
     0.92
    ]
+  },
+  {
+   "id": "szoba304_ajto",
+   "label": "Dóri 304-es szobája, az ajtó mellett (délután)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffd8a8",
+   "fenyJobb": "#e0b890",
+   "arnyalat": [
+    1.04,
+    0.97,
+    0.9
+   ],
+   "img": "anim/hely/szoba304_ajto.png",
+   "kep": "anim/hely/szoba304_ajto_kep.png"
+  },
+  {
+   "id": "szoba304_ej",
+   "label": "Dóri 304-es szobája, az ajtó mellett (éjjel)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffcc90",
+   "fenyJobb": "#8090d0",
+   "arnyalat": [
+    0.8,
+    0.82,
+    1.0
+   ],
+   "img": "anim/hely/szoba304_ej.png",
+   "kep": "anim/hely/szoba304_ej_kep.png"
+  },
+  {
+   "id": "ebedlo_este",
+   "label": "a kastély ebédlője (este, gyertyafény)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffc070",
+   "fenyJobb": "#ff9050",
+   "arnyalat": [
+    1.0,
+    0.88,
+    0.78
+   ],
+   "fx": {
+    "lampak": [
+     [
+      96,
+      70
+     ],
+     [
+      160,
+      70
+     ]
+    ],
+    "szin": [
+     255,
+     160,
+     80
+    ]
+   },
+   "img": "anim/hely/ebedlo_este.png",
+   "kep": "anim/hely/ebedlo_este_kep.png"
+  },
+  {
+   "id": "terasz",
+   "label": "a terasz a 10. emeleten (éjjel, telihold)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szabad",
+   "fenyBal": "#ffc080",
+   "fenyJobb": "#b8c8ff",
+   "arnyalat": [
+    0.82,
+    0.86,
+    1.02
+   ],
+   "img": "anim/hely/terasz.png",
+   "kep": "anim/hely/terasz_kep.png"
   }
  ]
 }

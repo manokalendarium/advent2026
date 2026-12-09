@@ -31083,6 +31083,2020 @@
    {
     "type": "folytatas",
     "at": "18:00"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_jegyzetel",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_korbevezetes",
+    "wait": 3.5,
+    "resz": 3
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szabad!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_nm_belep",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm001",
+    "text": "Jó napot, királynő. Gwi-bi küldi neked ezt a levelet.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ő maga nem jön el?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm002",
+    "text": "Az úrnőm ma nem szeretne senkit látni. Sajnálom.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Értem… hát, gondoltam, hogy így lesz."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm003",
+    "text": "Hogy telt az első napod a konyhán?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, kiderült, hogy a szakácsaitok egy fiúbanda, és szerintük a tészta fán terem."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm004",
+    "text": "Ez csak Jimmy véleménye.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_pergamen",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez pontosan az, amit kértem, szóról szóra, egyetlen pontot sem hagyott ki belőle."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még a mennyiséget is jól számolta ki, sőt, őszintén szólva jobban, mint én."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm005",
+    "text": "Gwi-bi nem szokott hibázni a számokban.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "szoba304_ajto",
+    "vo": "",
+    "voTerv": "n9_nm006",
+    "text": "További szép napot, királynő.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_pergamen_olvas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ebedlo_egyedul",
+    "move": "in",
+    "text": "",
+    "music": "zene_gwibi_cello",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ebedlo_nm",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm007",
+    "text": "Szabad?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szabad."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kérsz egy kicsit?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Annyit szedtem, hogy egy egész város jóllakna belőle."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm008",
+    "text": "Köszönöm, de én nem eszem.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyáltalán semmit?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm009",
+    "text": "Nem. Csak kávézok.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja, igen, a te híres kávéd."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azóta is azon gondolkodom, hogy mitől volt olyan finom."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm010",
+    "text": "Mint mondtam, a máktej dobja fel. Holnap reggel hozzak neked egy csészével?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfogadom."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És aludni szoktál?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm011",
+    "text": "Még sosem próbáltam.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm012",
+    "text": "Éjszaka általában a folyosókon járok, és figyelem, hogy minden rendben van-e.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval tegnap éjjel te kopogtál háromszor az ablakomon."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm013",
+    "text": "Nem. Az egy bagoly volt.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm014",
+    "text": "De őt is ismerem. Megkérem, hogy legközelebb ne zavarjon.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na és, ha éppen nem a folyosókon jársz, akkor mit csinálsz?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van valami, amit csak úgy, hobbiból szeretsz?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm015",
+    "text": "Kötök.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te kötsz?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm016",
+    "text": "Sálakat. Fekete fonalból.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm017",
+    "text": "Télen nagyon hideg van kint.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És te fázol?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm018",
+    "text": "Én nem. De az úrnőm igen, csak ő ezt sosem mondaná ki hangosan.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm019",
+    "text": "Úgyhogy minden ősszel egy új sál vár rá a trónja karfáján, és ő mindig úgy tesz, mintha nem tudná, honnan került oda.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez… ez nagyon kedves tőled, Nightmare."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm020",
+    "text": "Ez is maradjon köztünk, kérlek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm021",
+    "text": "A fiúk egyébként azt mesélik, hogy te vagy az első nő Mákvölgyben, aki nem sikított, amikor meglátta őket. Mélyen meg vannak rendülve, és Danny állítólag egész délután sírt miatta.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Danny mindenen sír, ahogy ma láttam."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm022",
+    "text": "Kaptál már tőle fotókártyát?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kaptam."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Limitált kiadás, csak száz darabot nyomtattak belőle az egész világon."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm023",
+    "text": "Nekem is van egy.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Neked?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm024",
+    "text": "A szekrényem ajtajának a belsején tartom. Ez is maradjon köztünk.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nightmare, ma este jó sok titkot bízol rám."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm025",
+    "text": "Tudom. Nem szoktam.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm026",
+    "text": "De az elődödről, aki meg akarta tanítani a fiúkat valamire, ők még ennyi jót sem mondtak, mint rólad.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várj, volt előttem is valaki, aki megpróbálta?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm027",
+    "text": "Igen, egy fahéjvárosi cukrászmester, de ő mindössze egy napig bírta.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm028",
+    "text": "Azóta a kastélykertben gondozza a rózsákat, és ha valaki ujjszívet mutat neki, sírva fakad.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hah, akkor egész jól állok, ha így nézzük."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondd csak… nagyon haragszik rám?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm029",
+    "text": "Gwi-bire gondolsz?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma reggel elég csúnyán beszéltem vele, és most már azt hiszem, hogy túl messzire mentem."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm030",
+    "text": "Gyerekkora óta mellette vagyok, Dóri.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm031",
+    "text": "Ez alatt láttam már követeket, hercegeket és tábornokokat is, akik ellentmondtak neki, és egyikük sem töltötte itt a következő éjszakát.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm032",
+    "text": "Te vagy az első, akit nem küldött el, miután ellentmondott neki. Érdemes lenne végiggondolnod, hogy ez mit jelent.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És szerinted most mit kellene tennem?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm033",
+    "text": "Ha beszélni szeretnél vele, a tizedik emeleten, a teraszon megtalálod. Esténként mindig ott van.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm034",
+    "text": "És vigyél neki valamit enni, mert reggel óta egy falatot sem evett.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "n9_nm035",
+    "text": "De ha kérdezi, ezt nem tőlem tudod.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ebedlo_egyedul",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_talca",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_lift_fel",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_lift_nyilik",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_reggel",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_hattal",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hé."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van egy fiúbanda a konyhádban, tudsz róla?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_101",
+    "text": "Tudok róla. Én fizetem őket.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És azt is tudod, hogy szerintük a tészta fán terem?"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mert ha jól emlékszem, azt mondtad, hogy nem ostobák a szakácsok, és higgyek neked."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_102",
+    "text": "Azt mondtam, hogy nem ostobák. Azt nem mondtam, hogy okosak.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez elég kényelmes megfogalmazás."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_103",
+    "text": "Most az egyszer kibírod.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_104",
+    "text": "Ha a szerződés miatt jöttél, azt már megkaptad. Nincs több pont, amit kiharcolhatnál tőlem.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem a szerződés miatt jöttem."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hoztam vacsorát, mert valaki elárulta, hogy reggel óta egy falatot sem ettél."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_105",
+    "text": "Nightmare.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tőle tudom."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_106",
+    "text": "Ezt is ő mondta, hogy így mondd, ugye?",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "confused"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…Igen."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n9_terasz_hattal",
+    "vo": "",
+    "voTerv": "n9_107",
+    "text": "Ennyi év után is azt hiszi, hogy nem ismerem.",
+    "ter": "szabad"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_talca",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "cut/n9_terasz_talca",
+    "vo": "",
+    "voTerv": "n9_108",
+    "text": "Nem vagyok éhes, úgyhogy nyugodtan viheted vissza.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor megeszem helyetted."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_eszik",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_109",
+    "text": "Tudod, mi volt a legrosszabb ma reggel?",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy tiszteletlen voltam veled a saját kastélyodban?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_110",
+    "text": "Nem. Hanem az, hogy közben pontosan úgy néztél rám, ahogy én nézek a többiekre.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_111",
+    "text": "Mintha én is csak egy lennék azok közül, akiket a hatalom meg a büszkeség hajt.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_112",
+    "text": "Egész nap azon gondolkodtam, hogy igazad volt-e.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_113",
+    "text": "És az dühített fel a legjobban, hogy nem tudtam rávágni, hogy nem.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne haragudj."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A hangnemért tényleg bocsánatot kérek, mert az nem volt szép tőlem."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azért viszont, amit mondtam, nem kérek bocsánatot."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_114",
+    "text": "Nem is kértem, hogy kérj.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_115",
+    "text": "Úgyhogy kimondom, mert ez is jár neked. Igazad volt.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_116",
+    "text": "És én erre úgy bántam veled, mint egy alattvalóval. Odavetettem neked a szerződést, aztán lezavartalak a konyhára a fiúkhoz, mert pontosan tudtam, hogy ott a pokol vár rád.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, ezt elég jól eltaláltad."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_117",
+    "text": "Bárki más ilyenkor fogta volna a pecsétes papírt, és még délben hazament volna.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_118",
+    "text": "Te viszont lementél, és egész délután próbáltad megtanítani őket, csak azért is.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megígértem, hogy megtanítom őket."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Attól, hogy összevesztünk, az ígéret még ígéret marad."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_119",
+    "text": "Tudod, hány ember tartotta be nekem az ígéretét, miután megbántottam?",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hányan?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_120",
+    "text": "Most már egy.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_121",
+    "text": "Egy dologban viszont tévedtél, és ezt szeretném, ha tudnád.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miben tévedtem?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_122",
+    "text": "Azt kérdezted, hogy túl büszke vagyok-e ahhoz, hogy írjak Do-yunnak.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_123",
+    "text": "Írtam neki, nem is egyszer, hanem háromszor, és egyikre sem válaszolt.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Komolyan mondod?"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyikre sem?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_124",
+    "text": "Egyikre sem. Úgyhogy ne mondd nekem, hogy csak egy levél kellene, Dóri.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt tényleg nem tudtam."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne haragudj."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "cut/n9_terasz_eszik",
+    "vo": "",
+    "voTerv": "n9_125",
+    "text": "Honnan is tudhattad volna.",
+    "ter": "szabad"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_leul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hittem, nem vagy éhes."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_126",
+    "text": "Nem akarok pazarolni.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_127",
+    "text": "És mi ez a konyharuhába csomagolt valami a tálca közepén?",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez az első bejgli, ami a te konyhádban készült, a legelejétől kezdve."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A tésztát én gyúrtam, Victor pedig megsütötte."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_128",
+    "text": "Várj, Victor tényleg megsütötte?",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_129",
+    "text": "Victor 5 éve nem sütött meg semmit, amit nem ő maga bontott ki egy ládából.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meg, bár közben végig morgott, és utána még egy ending fairy pózt is bemutatott hozzá."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_kostol",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_130",
+    "text": "Holnaptól ezt kérem reggelire, minden nap.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor szólj Victornak, hogy készüljön, mert ez neki fájni fog."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_131",
+    "text": "Az legyen az ő baja.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi… a többiekről tényleg nem tudsz semmit?"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak azt szeretném tudni, hogy jól vannak-e."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "terasz",
+    "vo": "",
+    "voTerv": "n9_132",
+    "text": "Ha bármi bajuk lenne a völgyemben, arról én azonnal tudnék. Úgyhogy nyugodtan alhatsz, nincs semmi bajuk.",
+    "ter": "szabad"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_sziluett",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_befele",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_terasz_egyedul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_kastely_ablak",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ajto_kivagodik",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_korbevezetes",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_gwibi_nm_ajto",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_133",
+    "text": "Van egy ötletem! Gyere velem!",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi, éjfél van, és te még csak be sem kopogtál."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_134",
+    "text": "A saját kastélyomban nem kopogok.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_135",
+    "text": "Figyelj. Egész este azon a bejglin gondolkodtam.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_136",
+    "text": "Victor évek óta először megsütött valamit, amit nem egy ládából bontott ki, Grandma Ok pedig azt mondta rá, hogy nem rossz.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt meg honnan tudod?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "hajol",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_nm036",
+    "text": "Grandma Ok 42 év után először mondott mást, mint hogy nem. Az ilyen hír gyorsan terjed a kastélyban.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_137",
+    "text": "Ez azt jelenti, hogy megrepedt a fal.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_138",
+    "text": "Ha most nem ütünk rá még egyet, holnapra a fiúk elfelejtik, és kezdheted az egészet elölről.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mit szeretnél, mit csináljak?"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyúrjak nekik még egy bejglit?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_139",
+    "text": "Nem. Azt akarom, hogy holnap úgy lépj be a konyhába, hogy leessen az álluk.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_140",
+    "text": "Ezek a fiúk egész életükben egyetlen dolgot tiszteltek, a vizuált.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_141",
+    "text": "Danny mindenkinek fotókártyát nyom a kezébe, Victor ending fairy pózban süt, Sunny pedig úgy élezi a kést, mintha kamera előtt állna.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_142",
+    "text": "Te ma úgy álltál előttük, mint egy lisztes zsák, ami véletlenül beszélni is tud.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönöm szépen."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_143",
+    "text": "Bocsi! Nem sértésnek szántam.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké… várj, mielőtt bárhová mennénk, van egy ötletem."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hoztam magammal pár ruhát Lisztföldéről!"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megmutatom őket, és szerintem a fiúk imádni fogják!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_144",
+    "text": "Pár ruhát?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen!"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_145",
+    "text": "Rendben, mutasd. De készülj fel, hogy Nightmare pontozni fog, egytől tízig.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_tablak",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_146",
+    "text": "Na, mire vársz még?",
+    "ter": "szoba"
+   },
+   {
+    "type": "klip",
+    "klip": "oltozteto"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "szoba304_ej",
+    "vo": "",
+    "voTerv": "n9_147",
+    "text": "Úr. Isten. Kibaszott. Jól. Nézel. Ki.",
+    "ter": "szoba"
    }
   ]
  },
