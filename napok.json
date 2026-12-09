@@ -26195,6 +26195,799 @@
    }
   ]
  },
+ "nap09": {
+  "title": "Az első nap",
+  "text": "Dóri ma találkozik a szakácsokkal. Várjunk, ezek... tényleg csak szakácsok?",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "cornelia-teli",
+   "e": "thinking"
+  },
+  "party": [
+   "cornelia-teli"
+  ],
+  "steps": [
+   {
+    "type": "narr",
+    "img": "cut/n9_agyon",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_reggel",
+    "wait": 4
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_001",
+    "text": "Szép jó reggelt, hercegnő! Elkészült a reggeli!",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_002",
+    "text": "Nem vagy éhes?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most nem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_003",
+    "text": "…",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_gwibi_leul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_004",
+    "text": "Úgy látom, nem nagyon tudom feldobni a kedved, mi?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak jó lenne tudni valamit a többiekről…"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úgy érzem, hogy totál cserbenhagytam őket, tudod?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_005",
+    "text": "Meg tudom érteni.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_006",
+    "text": "A kastélyomba továbbra sem szeretném beengedni őket. És ezen nem is fogok változtatni.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_007",
+    "text": "Tudom, hogy fáj neked, de muszáj megértened.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudjuk őket elszállásolni legalább itt, ezen az emeleten?"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Üres az egész. Lenne hely nekik."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_008",
+    "text": "Nem, Dóri, sajnálom.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_009",
+    "text": "Hogy őszinte legyek, rajtad is gondolkoztam egy pár napig.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_010",
+    "text": "Nem… bízok meg könnyen másokban.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_011",
+    "text": "És erről nem te tehetsz.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_012",
+    "text": "Ez inkább egy ilyen… örökletesség, a múltunkból.",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, velem mégis elég kedves vagy."
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem úgy tűnik, mint aki nem bízik meg egyből a másikban, már ne haragudj meg."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szemforgat",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_013",
+    "text": "Jó, igazad van.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_014",
+    "text": "Talán túlzásba viszem ezt az egészet.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_015",
+    "text": "Szeretnéd, ha eltakarítanálak téged is a kastélyomból?",
+    "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem így értettem."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "florto",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_016",
+    "text": "Hah, jó na, csak viccelek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_017",
+    "text": "Hadd magyarázzam el.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_018",
+    "text": "A többieknél azt érzem, hogy teljesen elveszi az eszüket a hatalom, és bármelyik pillanatban elpattanhat az agyuk, csak azért, mert még többet akarnak.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_019",
+    "text": "Emlékszel?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_020",
+    "text": "Fahéjvárost közösen elkezdték ostromolni, mert az övéké volt a legsikeresebb süti.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_021",
+    "text": "Ráadásul még egymást is elkezdték támadni, mert ENNYIRE ők akartak a LEGJOBBAK lenni.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_022",
+    "text": "És mi lett majdnem a vége?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_023",
+    "text": "Hogy majdnem senki nem tudott felmutatni semmit. Mindenki a saját érdekét akarta érvényesíteni, | a kibaszott egójuk nagyobb volt, mint az eszük, | mert „jaj, jaj, a kurva fahéjas csiga túl jól szerepel, | mi az, hogy mi nem szerepelhetünk ilyen jól”, bla bla bla…",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_024",
+    "text": "Csak nézz rá Diódombra, ugyanezt a mocskos játékot játsszák. Elterelik a tésztánkat, ellopják a hagyatékunkat.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_025",
+    "text": "Nem akarok ilyen embereket ide.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_026",
+    "text": "Te viszont nem ilyen vagy.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_027",
+    "text": "Körbejártad egész Lisztföldét, csak azért, hogy a rendet visszahozd, és egymagad leállítottál egy egész kontinensen átívelő háborút.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "szoba304",
+    "vo": "gwibi_n9_028",
+    "text": "Jó vezető vagy, Dóri.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Azért jártam körbe Lisztföldét, mert ha nincs süti, nekünk nincs bevételünk.",
+    "ter": "szoba",
+    "kamera": {
+     "z": 2.6,
+     "x": 0.5,
+     "y": 0.38,
+     "t": 129
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Nincs kinek eladnunk a tésztát, a pékség bezár, mi pedig örökre eltűnünk.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Veletek együtt.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "cut/n9_felulrol",
+    "vo": "gwibi_n9_029",
+    "text": "Hm.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "És attól nem félsz, hogy ha már nem rendeltek tésztát tőlünk, mert nektek „nem jó az import”, akkor csak Diódomb fog kapni belőle?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Mi van, ha mi változtatunk a recepten, és felturbózzuk a tésztát, és ti erről nem fogtok tudni? Le lesztek maradva.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Diódomb pedig nem.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "A saját sírod ásod ezzel, Gwi-bi.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Miért nem oldjátok meg kettőtök között a tészta kérdést?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Túl büszke vagy beszélni Do-yun császárral?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Pedig csak egy levelet kellene írnod neki, hogy tisztázzátok a helyzetet.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Ehelyett te zsarolással sakkban tartasz egy független, tisztességes uralkodót, hogy kimaxold a nyereséged, és elzárkózz mindentől.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Ráadásul ezzel minket is cserben hagysz, ugyanis nem lesz rendelés tőletek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Nem lesz annyi bevételünk, és hidd el, a 10% szart sem ér a mostani bevételünkhöz képest.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "És mi van azzal, hogy se nekem, se a többieknek nem lesz semmi problémája később, ha segítünk?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Ha elítéled őket, undorodsz tőlük, akkor miért akarod, hogy ne legyen bajuk később?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Hogy ne lenne bajunk nekünk, ha utána a munkánkat elveszed?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Mi a garancia arra, hogy később nem „felejtitek el” kifizetni a részünket, és a végén már nem is válaszoltok nekünk?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Ne gyere nekem azzal, hogy a Seedwell család milyen büszke, és nem csinálna ilyet.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Nem, Gwi-bi, te is megmondtad.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Az emberek változnak.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Az uralkodók is.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Számomra az az egyetlen biztosíték, ha minden évben a szükséges mennyiséget Tésztaszigettől rendelitek.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_felulrol",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Azt hiszem, nincs értelme itt maradnom.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "cut/n9_ablak",
+    "vo": "gwibi_n9_030",
+    "text": "Tudod te egyáltalán, kivel beszélsz most így, Dóri?",
+    "ter": "szoba",
+    "kamera": {
+     "z": 1.35,
+     "x": 0.64,
+     "y": 0.42,
+     "t": 14
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Igen, tudom. És pont ezért mondom el neked, mert ha valaki elbírja az igazat ebben a kastélyban, akkor az te vagy.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "gwibi_n9_031",
+    "text": "Rendben, legyen, ahogy akarod.",
+    "ter": "szoba",
+    "kamera": {
+     "z": 1.3,
+     "x": 0.4,
+     "y": 0.7,
+     "t": 30
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "gwibi_n9_032",
+    "text": "Minden évben a szükséges mennyiséget Tésztaszigettől fogjuk rendelni, és ezt még ma írásban is megkapod, a pecsétemmel együtt.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Tényleg? Csak így? Nem fogsz vitatkozni velem?",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "gwibi_n9_033",
+    "text": "A szakácsaimat ettől függetlenül megtanítod, ahogy megbeszéltük, két hétig. Délben a konyhán várnak rád.",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Gwi-bi, figyelj, én nem úgy értettem, hogy…",
+    "ter": "szoba"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_ablak_kozel",
+    "vo": "gwibi_n9_034",
+    "text": "Jó étvágyat a reggelihez, Dóri.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_szoba304",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_parna",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Áááhh… a PICSÁBA.",
+    "ter": "szoba",
+    "kamera": {
+     "z": 1.25,
+     "x": 0.4,
+     "y": 0.45,
+     "t": 8
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n9_parna",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Barkley meg az idióta kombinált bejglije.",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
+   },
+   {
+    "type": "folytatas",
+    "at": "12:00"
+   }
+  ]
+ },
  "utvonal": {
   "routes": {
    "1": [
@@ -27117,798 +27910,5 @@
     -9.4985
    ]
   }
- },
- "nap09": {
-  "title": "Az első nap",
-  "text": "Dóri ma találkozik a szakácsokkal. Várjunk, ezek... tényleg csak szakácsok?",
-  "calls": [],
-  "incoming": [],
-  "pic": {
-   "c": "cornelia-teli",
-   "e": "thinking"
-  },
-  "party": [
-   "cornelia-teli"
-  ],
-  "steps": [
-   {
-    "type": "narr",
-    "img": "cut/n9_agyon",
-    "move": "in",
-    "text": "",
-    "music": "zene_makvolgy_reggel",
-    "wait": 4
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_001",
-    "text": "Szép jó reggelt, hercegnő! Elkészült a reggeli!",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_002",
-    "text": "Nem vagy éhes?",
-    "ter": "szoba"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Most nem."
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_003",
-    "text": "…",
-    "ter": "szoba"
-   },
-   {
-    "type": "narr",
-    "img": "cut/n9_gwibi_leul",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 4
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_004",
-    "text": "Úgy látom, nem nagyon tudom feldobni a kedved, mi?",
-    "ter": "szoba"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Csak jó lenne tudni valamit a többiekről…"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Úgy érzem, hogy totál cserbenhagytam őket, tudod?"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_005",
-    "text": "Meg tudom érteni.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_006",
-    "text": "A kastélyomba továbbra sem szeretném beengedni őket. És ezen nem is fogok változtatni.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_007",
-    "text": "Tudom, hogy fáj neked, de muszáj megértened.",
-    "ter": "szoba"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Nem tudjuk őket elszállásolni legalább itt, ezen az emeleten?"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "sad"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Üres az egész. Lenne hely nekik."
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_008",
-    "text": "Nem, Dóri, sajnálom.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gondolkodik",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_009",
-    "text": "Hogy őszinte legyek, rajtad is gondolkoztam egy pár napig.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gondolkodik",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_010",
-    "text": "Nem… bízok meg könnyen másokban.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_011",
-    "text": "És erről nem te tehetsz.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szomoru",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_012",
-    "text": "Ez inkább egy ilyen… örökletesség, a múltunkból.",
-    "ter": "szoba"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "offended"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Hát, velem mégis elég kedves vagy."
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "offended"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Nem úgy tűnik, mint aki nem bízik meg egyből a másikban, már ne haragudj meg."
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "szemforgat",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_013",
-    "text": "Jó, igazad van.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gondolkodik",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_014",
-    "text": "Talán túlzásba viszem ezt az egészet.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gunyos",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_015",
-    "text": "Szeretnéd, ha eltakarítanálak téged is a kastélyomból?",
-    "ter": "szoba"
-   },
-   {
-    "bg": "hatter/makvolgy_szoba304",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "deadpan"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Nem így értettem."
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "florto",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_016",
-    "text": "Hah, jó na, csak viccelek.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_017",
-    "text": "Hadd magyarázzam el.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_018",
-    "text": "A többieknél azt érzem, hogy teljesen elveszi az eszüket a hatalom, és bármelyik pillanatban elpattanhat az agyuk, csak azért, mert még többet akarnak.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gondolkodik",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_019",
-    "text": "Emlékszel?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_020",
-    "text": "Fahéjvárost közösen elkezdték ostromolni, mert az övéké volt a legsikeresebb süti.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_021",
-    "text": "Ráadásul még egymást is elkezdték támadni, mert ENNYIRE ők akartak a LEGJOBBAK lenni.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_022",
-    "text": "És mi lett majdnem a vége?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_023",
-    "text": "Hogy majdnem senki nem tudott felmutatni semmit. Mindenki a saját érdekét akarta érvényesíteni, | a kibaszott egójuk nagyobb volt, mint az eszük, | mert „jaj, jaj, a kurva fahéjas csiga túl jól szerepel, | mi az, hogy mi nem szerepelhetünk ilyen jól”, bla bla bla…",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_024",
-    "text": "Csak nézz rá Diódombra, ugyanezt a mocskos játékot játsszák. Elterelik a tésztánkat, ellopják a hagyatékunkat.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "lenezo",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_025",
-    "text": "Nem akarok ilyen embereket ide.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_026",
-    "text": "Te viszont nem ilyen vagy.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_027",
-    "text": "Körbejártad egész Lisztföldét, csak azért, hogy a rendet visszahozd, és egymagad leállítottál egy egész kontinensen átívelő háborút.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "biztato",
-    "hely": "szoba304",
-    "vo": "gwibi_n9_028",
-    "text": "Jó vezető vagy, Dóri.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Azért jártam körbe Lisztföldét, mert ha nincs süti, nekünk nincs bevételünk.",
-    "ter": "szoba",
-    "kamera": {
-     "z": 2.6,
-     "x": 0.5,
-     "y": 0.38,
-     "t": 129
-    }
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Nincs kinek eladnunk a tésztát, a pékség bezár, mi pedig örökre eltűnünk.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Veletek együtt.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "meglepodik",
-    "hely": "cut/n9_felulrol",
-    "vo": "gwibi_n9_029",
-    "text": "Hm.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "És attól nem félsz, hogy ha már nem rendeltek tésztát tőlünk, mert nektek „nem jó az import”, akkor csak Diódomb fog kapni belőle?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Mi van, ha mi változtatunk a recepten, és felturbózzuk a tésztát, és ti erről nem fogtok tudni? Le lesztek maradva.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Diódomb pedig nem.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "A saját sírod ásod ezzel, Gwi-bi.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Miért nem oldjátok meg kettőtök között a tészta kérdést?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Túl büszke vagy beszélni Do-yun császárral?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Pedig csak egy levelet kellene írnod neki, hogy tisztázzátok a helyzetet.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Ehelyett te zsarolással sakkban tartasz egy független, tisztességes uralkodót, hogy kimaxold a nyereséged, és elzárkózz mindentől.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Ráadásul ezzel minket is cserben hagysz, ugyanis nem lesz rendelés tőletek.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Nem lesz annyi bevételünk, és hidd el, a 10% szart sem ér a mostani bevételünkhöz képest.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "És mi van azzal, hogy se nekem, se a többieknek nem lesz semmi problémája később, ha segítünk?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Ha elítéled őket, undorodsz tőlük, akkor miért akarod, hogy ne legyen bajuk később?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Hogy ne lenne bajunk nekünk, ha utána a munkánkat elveszed?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Mi a garancia arra, hogy később nem „felejtitek el” kifizetni a részünket, és a végén már nem is válaszoltok nekünk?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Ne gyere nekem azzal, hogy a Seedwell család milyen büszke, és nem csinálna ilyet.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Nem, Gwi-bi, te is megmondtad.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Az emberek változnak.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Az uralkodók is.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Számomra az az egyetlen biztosíték, ha minden évben a szükséges mennyiséget Tésztaszigettől rendelitek.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_felulrol",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Azt hiszem, nincs értelme itt maradnom.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "duhos",
-    "hely": "cut/n9_ablak",
-    "vo": "gwibi_n9_030",
-    "text": "Tudod te egyáltalán, kivel beszélsz most így, Dóri?",
-    "ter": "szoba",
-    "kamera": {
-     "z": 1.35,
-     "x": 0.64,
-     "y": 0.42,
-     "t": 14
-    }
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Igen, tudom. És pont ezért mondom el neked, mert ha valaki elbírja az igazat ebben a kastélyban, akkor az te vagy.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "gwibi_n9_031",
-    "text": "Rendben, legyen, ahogy akarod.",
-    "ter": "szoba",
-    "kamera": {
-     "z": 1.3,
-     "x": 0.4,
-     "y": 0.7,
-     "t": 30
-    }
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "gwibi_n9_032",
-    "text": "Minden évben a szükséges mennyiséget Tésztaszigettől fogjuk rendelni, és ezt még ma írásban is megkapod, a pecsétemmel együtt.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Tényleg? Csak így? Nem fogsz vitatkozni velem?",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "gwibi_n9_033",
-    "text": "A szakácsaimat ettől függetlenül megtanítod, ahogy megbeszéltük, két hétig. Délben a konyhán várnak rád.",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Gwi-bi, figyelj, én nem úgy értettem, hogy…",
-    "ter": "szoba"
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_ablak_kozel",
-    "vo": "gwibi_n9_034",
-    "text": "Jó étvágyat a reggelihez, Dóri.",
-    "ter": "szoba"
-   },
-   {
-    "type": "narr",
-    "img": "cut/n9_szoba304",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_parna",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Áááhh… a PICSÁBA.",
-    "ter": "szoba",
-    "kamera": {
-     "z": 1.25,
-     "x": 0.4,
-     "y": 0.45,
-     "t": 8
-    }
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "unott",
-    "hely": "cut/n9_parna",
-    "vo": "",
-    "nev": "{name}",
-    "blip": "cornelia",
-    "text": "Barkley meg az idióta kombinált bejglije.",
-    "ter": "szoba"
-   },
-   {
-    "type": "narr",
-    "img": "",
-    "move": "none",
-    "text": "",
-    "music": "csend",
-    "wait": 1.5
-   },
-   {
-    "type": "folytatas",
-    "at": "12:00"
-   }
-  ]
  }
 }
