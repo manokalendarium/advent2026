@@ -27874,6 +27874,14 @@
     "text": "Akkor írjátok bele, mert mostantól benne van, minden egyes nap."
    },
    {
+    "type": "narr",
+    "img": "cut/n9_fotokartya",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
     "bg": "hatter/makvolgy_konyha",
     "music": "",
     "left": {
@@ -27894,7 +27902,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "confused"
+     "e": "deadpan"
     },
     "right": {
      "c": "danny",
@@ -27910,7 +27918,7 @@
     "music": "",
     "left": {
      "c": "cornelia-teli",
-     "e": "confused"
+     "e": "deadpan"
     },
     "right": {
      "c": "danny",
@@ -27920,6 +27928,14 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Hát eltennéd valahová, ahol mindig közel van hozzád! Például a szíved fölé!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_zsebre",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
    },
    {
     "bg": "hatter/makvolgy_konyha",
