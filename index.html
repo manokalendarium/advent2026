@@ -891,6 +891,7 @@ body.intromode #snow { display: none; }
         <label class="ed-check"><input type="checkbox" id="edNarrFast"> Pörgős: kemény vágás fekete nélkül, a képek egymásra csapódnak (mint a MÁKBOYZ konyhában)</label>
         <label for="edNarrCap">Beugró felirat a kép sarkában (csak pörgős módban; üresen nincs)</label><input id="edNarrCap" type="text" maxlength="40" placeholder="pl. KATT! vagy ???">
         <div class="ed-row"><label for="edNarrFx">Effekt a vágásnál (pörgős módban)</label><select id="edNarrFx"><option value="">sima suhanás</option><option value="csattanas">csattanás (villany le, ajtócsapás)</option><option value="disko">diszkófények ütemre</option><option value="karc">lemezkarc</option></select></div>
+        <div class="ed-row"><label for="edNarrHang">Hang a képen (kicsivel a kép után)</label><select id="edNarrHang"><option value="">nincs</option><option value="kopogas">kopogás az ajtón</option></select></div>
         <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, a felirat magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
       </div>
@@ -2311,7 +2312,7 @@ const intro = (() => {
   // 'Pörgős' narration (user 2026-12-09, the MÁKBOYZ kitchen): no black at all, it cuts straight in over the dialogue
   // and straight back; every picture pops in with a white flash, a quick punch-in, a swish and a variety-show caption.
   const SEQ_FAST = { blackBefore: 0, startFade: .06, endFade: .1, blackAfter: 0 };
-  let seqFast = false, fastShot = -1, punchShot = -1, punchZ = 1;
+  let seqFast = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
   const T = () => seqDone ? (seqFast ? SEQ_FAST : SEQ) : C;
   const XF = () => seqFast ? .14 : C.crossfade;
   const titleEl = document.getElementById('title');
@@ -2746,6 +2747,11 @@ const intro = (() => {
       if (s.fx === 'csattanas') bang(); else if (s.fx === 'karc') scratch(); else swish();
       showCap(s.felirat, p.shot);
     }
+    // a sound on the picture (narr step 'hang'), a moment after it comes in: 'kopogas' = a knock on the door
+    if (s.hang && !p.finished && p.shot !== hangShot && p.shotTime >= (s.hangAt != null ? +s.hangAt : 1.2)) {
+      hangShot = p.shot;
+      if (s.hang === 'kopogas') knock();
+    }
     const plain = s.image === 'fekete';
     punchShot = seqFast && !plain ? p.shot : -1;
     punchZ = seqFast && !p.finished && !plain ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
@@ -2810,6 +2816,24 @@ const intro = (() => {
     for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / len);
     const n = a.createBufferSource(), ng = a.createGain();
     n.buffer = b; ng.gain.value = .5; n.connect(ng).connect(a.destination); n.start(t);
+  }
+  // a knock on a wooden door, three times (made here, no file): a dull thump plus a short woody click each
+  function knock() {
+    const a = audioContext();
+    if (!a) return;
+    const t0 = a.currentTime;
+    [0, .2, .38].forEach((dt, k) => {
+      const t = t0 + dt, v = k === 2 ? 1 : .85;
+      const o = a.createOscillator(), g = a.createGain();
+      o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(95, t + .08);
+      g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.85 * v, t + .004); g.gain.exponentialRampToValueAtTime(.001, t + .13);
+      o.connect(g).connect(a.destination); o.start(t); o.stop(t + .15);
+      const len = Math.floor(a.sampleRate * .03), b = a.createBuffer(1, len, a.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+      const n = a.createBufferSource(), f = a.createBiquadFilter(), ng = a.createGain();
+      n.buffer = b; f.type = 'bandpass'; f.frequency.value = 900; f.Q.value = 1.4; ng.gain.value = .7 * v;
+      n.connect(f).connect(ng).connect(a.destination); n.start(t);
+    });
   }
   // the music stopping dead: a record scratch, noise swept down and up
   function scratch() {
@@ -2901,7 +2925,7 @@ const intro = (() => {
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
   function playSeq(list, done, fast) {
-    seqFast = !!fast; fastShot = -1; showCap('', 0);
+    seqFast = !!fast; fastShot = -1; hangShot = -1; showCap('', 0);
     prepare(list);
     list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
     seqDone = done || (() => {});
@@ -3858,6 +3882,7 @@ const vn = (() => {
     if (st.felirat) s.felirat = st.felirat;
     if (st.fx) s.fx = st.fx;   // 'csattanas' (lights off: a thump), 'disko' (beat-flashing stage lights), 'karc' (record scratch)
     if (st.diskoT0) s.diskoT0 = +st.diskoT0;
+    if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     return s;
   }
   function playNarration(idx) {
@@ -4579,7 +4604,7 @@ const editor = (() => {
         : st.type === 'folytatas' ? 'Folytatás: ' + (st.at || '?') + ' · addig a térkép vár (aznap), kattints az időpont állításához'
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
         : st.type === 'klip' ? klipLabel(st.klip) + (st.music ? ' · zene: ' + (st.music === 'csend' ? 'csend' : musicLabel(st.music)) : '') + ' · kattints a beállításhoz' + (((assets.klipek || []).find(k => k.id === st.klip) || {}).crash === false ? ' · elsötétül, indul' : ' · csattanás, elsötétül, indul a klip')
-        : st.type === 'narr' ? (st.felirat ? '【' + st.felirat + '】 ' : '') + String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '') + (st.gyors ? ' · pörgős' : '')
+        : st.type === 'narr' ? (st.felirat ? '【' + st.felirat + '】 ' : '') + String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '') + (st.gyors ? ' · pörgős' : '') + (st.hang === 'kopogas' ? ' · kopogás' : '')
         : st.type === 'anim' ? (st.text || '(nincs felirat)') + (st.vo ? ' · 🔊' : st.nev ? '' : ' · ⚠ nincs hang') + (st.csakHang ? ' · csak hang' : '') + (st.fx === 'punch' ? ' · kitörés' : '')
         : st.text;
       mid.append(who, txt);
@@ -5019,6 +5044,7 @@ const editor = (() => {
     $('edNarrFast').checked = !!st.gyors;
     $('edNarrCap').value = st.felirat || '';
     $('edNarrFx').value = st.fx || '';
+    $('edNarrHang').value = st.hang || '';
     paintNarrPrev();
     render();
     $('edNarrText').focus();
@@ -5039,6 +5065,7 @@ const editor = (() => {
     if (cap) st.felirat = cap; else delete st.felirat;
     const fx = $('edNarrFx').value;
     if (fx) st.fx = fx; else { delete st.fx; delete st.diskoT0; }
+    if ($('edNarrHang').value) st.hang = $('edNarrHang').value; else delete st.hang;
     persist();
     cancelEdit();
   }

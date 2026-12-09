@@ -31091,6 +31091,8 @@
     "text": "",
     "music": "zene_makvolgy_reggel",
     "wait": 3.5,
+    "hang": "kopogas",
+    "hangAt": 2.2,
     "resz": 3
    },
    {
