@@ -32765,7 +32765,7 @@
    },
    {
     "type": "folytatas",
-    "at": "21:00"
+    "at": "20:45"
    },
    {
     "type": "narr",
@@ -32789,7 +32789,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gunyos",
+    "e": "biztato",
     "hely": "szoba304_ej",
     "vo": "gwibi_n9_133",
     "text": "Van egy ötletem! Gyere velem!",
@@ -33058,6 +33058,19 @@
     "vo": "gwibi_n9_147",
     "text": "Úr. Isten. Kibaszott. Jól. Nézel. Ki.",
     "ter": "szoba"
+   },
+   {
+    "bg": "hatter/makvolgy_szoba304_ej",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
    }
   ]
  },
