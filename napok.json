@@ -31265,6 +31265,10 @@
     "wait": 3.5
    },
    {
+    "type": "folytatas",
+    "at": "19:00"
+   },
+   {
     "type": "narr",
     "img": "cut/n9_ebedlo_egyedul",
     "move": "in",
@@ -31930,6 +31934,14 @@
     "text": "",
     "music": "",
     "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 5
    },
    {
     "type": "narr",
@@ -32750,6 +32762,10 @@
     "wait": 5
    },
    {
+    "type": "folytatas",
+    "at": "20:00"
+   },
+   {
     "type": "narr",
     "img": "cut/n9_ajto_kivagodik",
     "move": "in",
@@ -32763,7 +32779,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 3.5,
+    "hang": "csattanas",
+    "hangAt": 0
    },
    {
     "type": "anim",
