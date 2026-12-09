@@ -901,7 +901,7 @@ body.intromode #snow { display: none; }
       </details>
       <textarea class="ed-text" id="edText" placeholder="Mit mond?" aria-label="A mondat"></textarea>
       <div class="ed-hint">A {name} helyére Dóri neve kerül. A portrékra koppintva választhatsz szereplőt és érzelmet.</div>
-      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (képpel, bárki hangján)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button><button type="button" class="ed-btn ghost ed-wide" id="edAnimStep">+ Animáció (pl. rémálom a gépen)</button><button type="button" class="ed-btn ghost ed-wide" id="edAlAdd">+ Animált beszéd (Gwi-bi, szinkronnal)</button></div>
+      <div class="ed-actions" id="edNewActs"><button type="button" class="ed-btn main" id="edOk">OK, jöhet a következő mondata</button><button type="button" class="ed-btn alt" id="edNext">Következő karakter →</button><button type="button" class="ed-btn ghost ed-wide" id="edCard">+ Címkártya (pl. Lisztföldi advent)</button><button type="button" class="ed-btn ghost ed-wide" id="edWalk">+ Séta a térképen (megállóig)</button><button type="button" class="ed-btn ghost ed-wide" id="edPause">+ Folytatás később (pl. 12:00)</button><button type="button" class="ed-btn ghost ed-wide" id="edNarr">+ Narráció (képpel, bárki hangján)</button><button type="button" class="ed-btn ghost ed-wide" id="edKlip">+ Zeneklip (Gwi-bi: No Appeal)</button><button type="button" class="ed-btn ghost ed-wide" id="edAnimStep">+ Animáció (pl. rémálom a gépen)</button><button type="button" class="ed-btn ghost ed-wide" id="edAlAdd">+ Animált beszéd (Gwi-bi, szinkronnal)</button></div>
       <div class="ed-actions" id="edEditActs" hidden><button type="button" class="ed-btn main" id="edSave">Módosítás mentése</button><button type="button" class="ed-btn" id="edCancel">Mégse</button></div>
     </div>
   </div>
@@ -4362,13 +4362,22 @@ const editor = (() => {
   }
 
   function persist() { dayStore.save(day, clone(data)); }
+  // "+ Folytatás később": a pause after the selected step (user 2026-12-09); cancelling the time prompt takes it out again
+  function addPause() {
+    const at = sel >= 0 ? sel + 1 : S().length;
+    S().splice(at, 0, { type: 'folytatas', at: '12:00' });
+    sel = at;
+    persist(); render();
+    if (!editPause(at)) { S().splice(at, 1); sel = Math.min(at - 1, S().length - 1); persist(); render(); }
+  }
   function editPause(idx) {
     const st = S()[idx];
     const v = window.prompt('Hánykor folytatódjon a nap? (óó:pp)', st.at || '20:00');
-    if (v == null) return;
-    if (!/^\d{1,2}:\d{2}$/.test(v.trim())) { window.alert('Időpontot írj, például 20:00'); return; }
+    if (v == null) return false;
+    if (!/^\d{1,2}:\d{2}$/.test(v.trim())) { window.alert('Időpontot írj, például 20:00'); return false; }
     st.at = v.trim().padStart(5, '0');
     persist(); render();
+    return true;
   }
   // "Kik vannak a térképen?": tick who stands on the map from this day on (until a later day sets its own list).
   const PARTY_SKIP = ['barkley-telefon', 'mobil', 'guards'];
@@ -5389,6 +5398,7 @@ const editor = (() => {
     $('edCardSave').addEventListener('click', saveCard);
     $('edCardCancel').addEventListener('click', cancelEdit);
     $('edWalk').addEventListener('click', addWalk);
+    $('edPause').addEventListener('click', addPause);
     $('edKlip').addEventListener('click', () => addKlip(false));
     $('edAnimStep').addEventListener('click', () => addKlip(true));
     $('edWalkSave').addEventListener('click', saveWalk);
