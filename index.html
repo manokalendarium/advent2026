@@ -377,15 +377,8 @@ body.intromode #snow { display: none; }
 .vn-card.cut { transition: none; }
 /* A music video inside the story: full screen over everything, black around the picture. */
 .vn-klip { position: absolute; inset: 0; z-index: 30; background: #000; }
-/* a day with a clip: the whole clip loads before the day starts (user 2026-12-09) */
-.klip-load { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: #0b0a12; color: #f3ead8; font-family: var(--f-body); }
-.klip-load .in { width: min(80vw, 420px); display: grid; gap: 12px; text-align: center; }
-.klip-load .t { font: 700 17px/1.35 var(--f-body); }
-.klip-load .bar { height: 10px; border-radius: 999px; background: rgba(255,255,255,.12); overflow: hidden; }
-.klip-load .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #b0213a, #e8b04a); transition: width .25s ease; }
-.klip-load .p { font: 600 14px/1 var(--f-body); opacity: .8; }
-.klip-load button { justify-self: center; border: 0; border-radius: 999px; padding: 10px 18px; background: rgba(255,255,255,.14); color: #f3ead8; font: 700 14px/1 var(--f-body); cursor: pointer; }
-.klip-load button[hidden] { display: none; }
+/* a day with a clip: the whole clip loads before the day starts, on a plain black screen (user 2026-12-09) */
+.klip-load { position: fixed; inset: 0; z-index: 60; background: #000; }
 .vn-animshot { position: absolute; inset: 0; z-index: 25; background: #000; }
 .vn-animshot[hidden] { display: none; }
 .vn-animshot canvas { display: block; width: 100%; height: 100%; }
@@ -4274,9 +4267,9 @@ const vn = (() => {
     return dayMusic || '';
   }
   // A day with a clip ahead: the clip's every file loads first (eszkozok.json klipek[].files, _titkos/klip_manifest.py),
-  // with a progress bar, so the clip starts at once when the story gets there (user 2026-12-09). Its sound is decoded
-  // here (klipBufs), a video is kept whole as a blob (klipVideoUrl, the clip page asks for it), the rest sits in the
-  // browser cache. After 15 s an "Indítás mégis" button lets the day start anyway; a file that fails is skipped.
+  // on a plain black screen (no text, user 2026-12-09), so the clip starts at once when the story gets there. Its sound
+  // is decoded here (klipBufs), a video is kept whole as a blob (klipVideoUrl, the clip page asks for it), the rest sits
+  // in the browser cache. A file that fails is skipped; after 20 s the day starts anyway (it never hangs).
   const KLIP_READY = {}, klipVideo = {};
   window.klipVideoUrl = id => klipVideo[id] || null;
   const isPhone = () => matchMedia('(pointer: coarse)').matches || Math.min(screen.width, screen.height) < 600;
@@ -4296,18 +4289,15 @@ const vn = (() => {
   function klipGate(ids, go) {
     const el = document.createElement('div');
     el.className = 'klip-load';
-    el.innerHTML = '<div class="in"><div class="t">Töltöm a mai klipet, hogy akadás nélkül induljon…</div><div class="bar"><i></i></div><div class="p">0%</div><button type="button" hidden>Indítás mégis</button></div>';
     document.body.appendChild(el);
-    const bar = el.querySelector('.bar i'), pct = el.querySelector('.p'), btn = el.querySelector('button');
     let started = false;
     const start = () => { if (started) return; started = true; el.remove(); go(); };
-    btn.addEventListener('click', start);
-    setTimeout(() => { btn.hidden = false; }, 15000);
+    setTimeout(start, 20000);
     ASSETS.then(async () => {
       const jobs = [];
       ids.forEach(id => klipFilesFor(id).forEach(f => jobs.push({ id, path: f[0], size: f[1] })));
       const total = jobs.reduce((a, j) => a + j.size, 0) || 1; let got = 0;
-      const tick = n => { got += n; const q = Math.min(100, Math.floor(got / total * 100)); bar.style.width = q + '%'; pct.textContent = q + '%'; };
+      const tick = n => { got += n; };
       const a = kit.audioContext();
       const one = async j => {
         const def = KLIPEK.find(k => k.id === j.id) || {};
@@ -4321,8 +4311,7 @@ const vn = (() => {
       let k = 0;
       await Promise.all([0, 1, 2, 3].map(async () => { while (k < jobs.length) await one(jobs[k++]); }));
       ids.forEach(id => { KLIP_READY[id] = true; });
-      bar.style.width = '100%'; pct.textContent = '100%';
-      setTimeout(start, 250);
+      start();
     });
   }
   function play(list, done, from, dayMusic, keepScene) {
