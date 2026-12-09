@@ -27510,6 +27510,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Azért jártam körbe Lisztföldét, mert ha nincs süti, nekünk nincs bevételünk.",
     "ter": "szoba",
     "kamera": {
@@ -27526,6 +27527,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Nincs kinek eladnunk a tésztát, a pékség bezár, mi pedig örökre eltűnünk.",
     "ter": "szoba"
    },
@@ -27536,6 +27538,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Veletek együtt.",
     "ter": "szoba"
    },
@@ -27555,6 +27558,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "És attól nem félsz, hogy ha már nem rendeltek tésztát tőlünk, mert nektek „nem jó az import”, akkor csak Diódomb fog kapni belőle?",
     "ter": "szoba"
    },
@@ -27565,6 +27569,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Mi van, ha mi változtatunk a recepten, és felturbózzuk a tésztát, és ti erről nem fogtok tudni? Le lesztek maradva.",
     "ter": "szoba"
    },
@@ -27575,6 +27580,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Diódomb pedig nem.",
     "ter": "szoba"
    },
@@ -27585,6 +27591,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "A saját sírod ásod ezzel, Gwi-bi.",
     "ter": "szoba"
    },
@@ -27595,6 +27602,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Miért nem oldjátok meg kettőtök között a tészta kérdést?",
     "ter": "szoba"
    },
@@ -27605,6 +27613,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Túl büszke vagy beszélni Do-yun császárral?",
     "ter": "szoba"
    },
@@ -27615,6 +27624,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Pedig csak egy levelet kellene írnod neki, hogy tisztázzátok a helyzetet.",
     "ter": "szoba"
    },
@@ -27625,6 +27635,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Ehelyett te zsarolással sakkban tartasz egy független, tisztességes uralkodót, hogy kimaxold a nyereséged, és elzárkózz mindentől.",
     "ter": "szoba"
    },
@@ -27635,6 +27646,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Ráadásul ezzel minket is cserben hagysz, ugyanis nem lesz rendelés tőletek.",
     "ter": "szoba"
    },
@@ -27645,6 +27657,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Nem lesz annyi bevételünk, és hidd el, a 10% szart sem ér a mostani bevételünkhöz képest.",
     "ter": "szoba"
    },
@@ -27655,6 +27668,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "És mi van azzal, hogy se nekem, se a többieknek nem lesz semmi problémája később, ha segítünk?",
     "ter": "szoba"
    },
@@ -27665,6 +27679,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Ha elítéled őket, undorodsz tőlük, akkor miért akarod, hogy ne legyen bajuk később?",
     "ter": "szoba"
    },
@@ -27675,6 +27690,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Hogy ne lenne bajunk nekünk, ha utána a munkánkat elveszed?",
     "ter": "szoba"
    },
@@ -27685,6 +27701,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Mi a garancia arra, hogy később nem „felejtitek el” kifizetni a részünket, és a végén már nem is válaszoltok nekünk?",
     "ter": "szoba"
    },
@@ -27695,6 +27712,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Ne gyere nekem azzal, hogy a Seedwell család milyen büszke, és nem csinálna ilyet.",
     "ter": "szoba"
    },
@@ -27705,6 +27723,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Nem, Gwi-bi, te is megmondtad.",
     "ter": "szoba"
    },
@@ -27715,6 +27734,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Az emberek változnak.",
     "ter": "szoba"
    },
@@ -27725,6 +27745,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Az uralkodók is.",
     "ter": "szoba"
    },
@@ -27735,6 +27756,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Számomra az az egyetlen biztosíték, ha minden évben a szükséges mennyiséget Tésztaszigettől rendelitek.",
     "ter": "szoba"
    },
@@ -27745,6 +27767,7 @@
     "hely": "cut/n9_felulrol",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Azt hiszem, nincs értelme itt maradnom.",
     "ter": "szoba"
    },
@@ -27771,6 +27794,7 @@
     "hely": "cut/n9_ablak",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Igen, tudom. És pont ezért mondom el neked, mert ha valaki elbírja az igazat ebben a kastélyban, akkor az te vagy.",
     "ter": "szoba"
    },
@@ -27805,6 +27829,7 @@
     "hely": "cut/n9_ablak_kozel",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Tényleg? Csak így? Nem fogsz vitatkozni velem?",
     "ter": "szoba"
    },
@@ -27824,6 +27849,7 @@
     "hely": "cut/n9_ablak_kozel",
     "vo": "",
     "nev": "{name}",
+    "blip": "cornelia",
     "text": "Gwi-bi, figyelj, én nem úgy értettem, hogy…",
     "ter": "szoba"
    },

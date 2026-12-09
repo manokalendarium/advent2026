@@ -3289,10 +3289,32 @@ const ANIMSHOT = (() => {
       voSrc.start(a.currentTime + .02, start);
       if (kit.duck) kit.duck(.45, .25);   // the music steps back under the voice...
     }
+    // a subtitle line of someone without a recorded voice (st.nev) still types out in their blip voice (st.blip, e.g. 'cornelia')
+    if (!buf && st.blip) blipLine(kit, st.blip, text, my);
     duckKit = kit;
     endTimer = setTimeout(() => { if (kit.duck) kit.duck(1, .8); done(); }, (dur + .02 + .45) * 1000);   // ...and returns after it
   }
-  function stopVoice() { if (voSrc) { try { voSrc.stop(); } catch (e) {} voSrc = null; } }
+  let blipTimer = null;
+  function blipLine(kit, key, text, my) {
+    clearInterval(blipTimer);
+    if (kit.voice) kit.voice(key);
+    let typed = 0, count = 0, pitch = 1;
+    const t0 = performance.now() + 20;
+    blipTimer = setInterval(() => {
+      if (my !== lineNo) { clearInterval(blipTimer); return; }
+      const n = Math.min(text.length, Math.floor((performance.now() - t0) / 1000 * 42));
+      let play = false;
+      for (let j = typed; j < n; j++) {
+        const ch = text[j];
+        if (/\s/.test(ch)) pitch = 1 + (Math.random() * 2 - 1) * .1;
+        else if (/[\p{L}\p{N}]/u.test(ch) && count++ % 2 === 0) play = true;
+      }
+      typed = Math.max(typed, n);
+      if (play) kit.voiceBlip(key, n / Math.max(1, text.length), pitch);
+      if (typed >= text.length) clearInterval(blipTimer);
+    }, 30);
+  }
+  function stopVoice() { clearInterval(blipTimer); if (voSrc) { try { voSrc.stop(); } catch (e) {} voSrc = null; } }
   let duckKit = null;
   function hide() {
     lineNo++;
