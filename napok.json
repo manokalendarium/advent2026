@@ -33101,7 +33101,10 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -33111,8 +33114,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33121,8 +33130,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33131,8 +33146,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33141,8 +33162,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33151,8 +33178,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33161,8 +33194,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33171,8 +33210,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33181,8 +33226,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33191,8 +33242,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33201,8 +33258,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33211,8 +33274,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33221,8 +33290,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33231,8 +33306,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33241,8 +33322,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33251,8 +33338,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33261,8 +33354,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "fury"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33271,8 +33370,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "fury"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33281,8 +33386,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33291,8 +33402,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33301,8 +33418,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33311,8 +33434,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33321,8 +33450,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33331,8 +33466,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33341,8 +33482,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33351,8 +33498,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33361,8 +33514,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33371,8 +33530,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33381,8 +33546,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33391,8 +33562,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33401,8 +33578,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33411,8 +33594,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33421,8 +33610,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33439,8 +33634,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "moved"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33449,8 +33650,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "moved"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33467,8 +33674,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "moved"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33477,8 +33690,14 @@
    {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "moved"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33495,7 +33714,10 @@
    {
     "bg": "hatter/makvolgy_fekete_hazak",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -33505,7 +33727,10 @@
    {
     "bg": "hatter/makvolgy_fekete_hazak",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -33515,7 +33740,10 @@
    {
     "bg": "hatter/makvolgy_fekete_hazak",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -33525,8 +33753,14 @@
    {
     "bg": "hatter/makvolgy_fekete_hazak",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33535,8 +33769,14 @@
    {
     "bg": "hatter/makvolgy_fekete_hazak",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33564,7 +33804,10 @@
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
     "left": null,
-    "right": null,
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33574,7 +33817,10 @@
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
     "left": null,
-    "right": null,
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33583,8 +33829,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33593,8 +33845,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33603,8 +33861,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33613,8 +33877,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33623,8 +33893,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33633,8 +33909,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33643,8 +33925,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33653,8 +33941,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33663,8 +33957,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33673,8 +33973,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33683,8 +33989,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33693,8 +34005,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33703,8 +34021,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33713,8 +34037,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33723,8 +34053,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33733,8 +34069,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33743,8 +34085,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33753,8 +34101,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33763,8 +34117,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33773,8 +34133,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33783,8 +34149,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33793,8 +34165,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33803,8 +34181,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33813,8 +34197,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33823,8 +34213,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33833,8 +34229,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33843,8 +34245,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33853,8 +34261,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33863,8 +34277,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33873,8 +34293,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33883,8 +34309,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33893,8 +34325,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33903,8 +34341,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33913,8 +34357,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33923,8 +34373,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33933,8 +34389,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33943,8 +34405,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sohajt"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33953,8 +34421,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33963,8 +34437,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -33973,8 +34453,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33983,8 +34469,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -33993,8 +34485,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34003,8 +34501,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34013,8 +34517,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34023,8 +34533,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34033,8 +34549,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34043,8 +34565,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34053,8 +34581,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34071,8 +34605,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34081,8 +34621,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34091,8 +34637,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34101,8 +34653,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34111,8 +34669,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34121,8 +34685,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "offended"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34131,8 +34701,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34141,8 +34717,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34151,8 +34733,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34161,8 +34749,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34171,8 +34765,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34181,8 +34781,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34191,8 +34797,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34201,8 +34813,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34211,8 +34829,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34221,8 +34845,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34231,8 +34861,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34241,8 +34877,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34251,8 +34893,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34261,8 +34909,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34271,8 +34925,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34347,7 +35007,10 @@
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
     "left": null,
-    "right": null,
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34357,7 +35020,10 @@
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
     "left": null,
-    "right": null,
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34366,8 +35032,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34376,8 +35048,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34386,8 +35064,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34404,8 +35088,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34414,8 +35104,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34424,8 +35120,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34434,8 +35136,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34444,8 +35152,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34454,8 +35168,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34464,8 +35184,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34474,8 +35200,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34484,8 +35216,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34494,8 +35232,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "moved"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34504,8 +35248,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34514,8 +35264,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34524,8 +35280,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34534,8 +35296,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34544,8 +35312,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34554,8 +35328,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34572,8 +35352,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34582,8 +35368,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34592,8 +35384,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34602,8 +35400,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34612,8 +35416,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34622,8 +35432,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34632,8 +35448,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "uvolt"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34642,8 +35464,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34652,8 +35480,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34662,8 +35496,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34672,8 +35512,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34682,8 +35528,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34692,8 +35544,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34702,8 +35560,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34712,8 +35576,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34722,8 +35592,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34732,8 +35608,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34742,8 +35624,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34752,8 +35640,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_lepcso",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34770,7 +35664,10 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -34780,7 +35677,10 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
     "right": null,
     "sp": "left",
     "anim": "auto",
@@ -34790,8 +35690,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34800,8 +35706,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34810,8 +35722,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34820,8 +35738,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34830,8 +35754,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34840,8 +35770,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34850,8 +35786,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34860,8 +35802,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34870,8 +35818,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34880,8 +35834,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34890,8 +35850,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34900,8 +35866,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34910,8 +35882,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34920,8 +35898,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34930,8 +35914,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34940,8 +35930,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34950,8 +35946,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -34960,8 +35962,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34970,8 +35978,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34980,8 +35994,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -34990,8 +36010,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35000,8 +36026,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35010,8 +36042,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35020,8 +36058,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35030,8 +36074,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35040,8 +36090,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35050,8 +36106,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35060,8 +36122,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35070,8 +36138,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35080,8 +36154,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35090,8 +36170,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35100,8 +36186,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35110,8 +36202,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35120,8 +36218,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35130,8 +36234,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35140,8 +36250,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35150,8 +36266,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35160,8 +36282,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35170,8 +36298,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35180,8 +36314,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35190,8 +36330,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35200,8 +36346,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35210,8 +36362,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35220,8 +36378,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35230,8 +36394,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35240,8 +36410,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35250,8 +36426,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "determined"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35260,8 +36442,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35270,8 +36458,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35280,8 +36474,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35290,8 +36490,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -35300,8 +36506,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35310,8 +36522,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
@@ -35320,8 +36538,14 @@
    {
     "bg": "hatter/makvolgy_kocsma_szoba",
     "music": "",
-    "left": null,
-    "right": null,
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
