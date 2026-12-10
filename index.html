@@ -1819,6 +1819,7 @@ function openSheet(d) {
   else if (watched) go.textContent = (custom && custom.seenButton) || 'Újranézem';
   else go.textContent = (custom && custom.button) || (st === 'today' ? 'Indul a mai rész' : 'Megnézem');
   // Mid-walk the day goes on from the stop once they've arrived.
+  dropStalePause();
   const wk = viewer.walk;
   if (!secret && wk && wk.day === d) {
     const ok = Date.now() >= wk.arrive;
@@ -2255,7 +2256,18 @@ function sayBubble(list) {
   const iv = setInterval(place, 250);
   setTimeout(() => { el.classList.remove('on'); setTimeout(() => { clearInterval(iv); el.remove(); }, 400); }, 4800);
 }
+// A saved pause whose step is no longer there (the day was rebuilt and reordered after it was saved, user 2026-12-10:
+// day 10 got its morning parts before the 12:00 pause) is dropped, so the day starts from its first step again.
+function dropStalePause() {
+  const w = viewer.walk;
+  if (!w || !w.ido || !window.dayStore) return;
+  const steps = dayStore.steps(w.day) || [];
+  if (!steps.length) return;
+  const st = steps[w.idx];
+  if (!st || st.type !== 'folytatas' || String(st.at) !== String(w.name)) { viewer.walk = null; saveViewer(); }
+}
 function walkTick() {
+  dropStalePause();
   const chip = document.getElementById('walkChip');
   const w = viewer.walk;
   if (!stopFlag) { stopFlag = document.createElement('div'); stopFlag.className = 'stop-flag'; stopFlag.hidden = true; world.appendChild(stopFlag); }
