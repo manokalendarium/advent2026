@@ -2658,7 +2658,17 @@ const intro = (() => {
     }
     return voices[key];
   }
-  function voiceBlip(key, progress, pitch) {
+  // A thought (st.gondolat, user 2026-12-10): the blips ring as in a head, a short dark echo behind a softer dry sound.
+  let echoIn = null;
+  function echoBus() {
+    if (echoIn) return echoIn;
+    echoIn = ac.createGain();
+    const dl = ac.createDelay(1), fb = ac.createGain(), lp = ac.createBiquadFilter(), wet = ac.createGain();
+    dl.delayTime.value = .13; fb.gain.value = .48; lp.type = 'lowpass'; lp.frequency.value = 2200; wet.gain.value = .7;
+    echoIn.connect(dl); dl.connect(lp); lp.connect(fb); fb.connect(dl); lp.connect(wet); wet.connect(ac.destination);
+    return echoIn;
+  }
+  function voiceBlip(key, progress, pitch, echo) {
     const buf = voice(key);
     if (!ac || !buf) return;
     const contour = 1 + C.lift * Math.sin(progress * Math.PI) - C.drop * Math.max(0, progress - .8) / .2;
@@ -2666,8 +2676,9 @@ const intro = (() => {
     src.buffer = buf;
     src.playbackRate.value = pitch * contour * (1 + (Math.random() * 2 - 1) * C.blipJitter);
     const g = ac.createGain();
-    g.gain.value = C.blipVolume;
+    g.gain.value = C.blipVolume * (echo ? .75 : 1);
     src.connect(g).connect(ac.destination);
+    if (echo) g.connect(echoBus());
     src.start();
   }
   // Voiced lines (hang/vo/<id>.mp3, listed in eszkozok.json "vo"): Mákvölgy speaks for real, no typing blips.
@@ -3469,12 +3480,12 @@ const ANIMSHOT = (() => {
       if (kit.duck) kit.duck(.45, .25);   // the music steps back under the voice...
     }
     // a subtitle line of someone without a recorded voice (st.nev) still types out in their blip voice (st.blip, e.g. 'cornelia')
-    if (!buf && st.blip) blipLine(kit, st.blip, text, my);
+    if (!buf && st.blip) blipLine(kit, st.blip, text, my, !!st.gondolat);
     duckKit = kit;
     endTimer = setTimeout(() => { if (kit.duck) kit.duck(1, .8); done(); }, (dur + .02 + .45) * 1000);   // ...and returns after it
   }
   let blipTimer = null;
-  function blipLine(kit, key, text, my) {
+  function blipLine(kit, key, text, my, echo) {
     clearInterval(blipTimer);
     if (kit.voice) kit.voice(key);
     let typed = 0, count = 0, pitch = 1;
@@ -3489,7 +3500,7 @@ const ANIMSHOT = (() => {
         else if (/[\p{L}\p{N}]/u.test(ch) && count++ % 2 === 0) play = true;
       }
       typed = Math.max(typed, n);
-      if (play) kit.voiceBlip(key, n / Math.max(1, text.length), pitch);
+      if (play) kit.voiceBlip(key, n / Math.max(1, text.length), pitch, echo);
       if (typed >= text.length) clearInterval(blipTimer);
     }, 30);
   }
@@ -3713,6 +3724,13 @@ const vn = (() => {
     feszeng: t => [Math.sin(t * TAU * .6) * 2.2, Math.abs(Math.sin(t * TAU * .6)) * 1.2, 0, 0],
     lelegzik: t => [0, 0, 0, Math.sin(t * TAU * .3) * .005],
     liheg: t => [0, Math.abs(Math.sin(t * TAU * .9)) * 3.2, 0, Math.sin(t * TAU * 1.8) * .009],   // panting after a run
+    // (user 2026-12-10) like the "coughing baby" meme: choppy hops at 8 frames a second, jerking toward the viewer and
+    // back, a little tilt; held still between the steps. Day 10: Jimmy's dough answers his rap with "…".
+    coughbaby: t => {
+      const f = Math.floor(t * 8), r = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+      const hop = f % 2 ? r(f) * 70 : r(f) * 18;
+      return [(r(f + 7) - .5) * 30, hop, (r(f + 3) - .5) * 8, r(f + 11) * .12];
+    },
     nincs: () => [0, 0, 0, 0]
   };
   const EMO_LOOP = { angry: 'remeg', shocked: 'remeg_eros', panicked: 'remeg_eros', worried: 'remeg_halk', laughing: 'ugral', pleased: 'lebeg', moved: 'ring', sad: 'sohajt', tired: 'sohajt', thinking: 'ring', smug: 'ring', sheepish: 'feszeng', confused: 'ring', ringing: 'remeg', ringing2: 'remeg', phonelaugh: 'ugral', phoneworried: 'remeg_halk', breathless: 'liheg', phoneshock: 'remeg', phonesleepy: 'sohajt' };

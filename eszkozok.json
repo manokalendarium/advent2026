@@ -862,7 +862,8 @@
    "label": "Sunny Bae (MÁKBOYZ, visual, Mákvölgy)",
    "emotions": [
     "neutral",
-    "shocked"
+    "shocked",
+    "napszemuveg"
    ],
    "voice": "sunny",
    "frame": "sunny"
@@ -906,6 +907,16 @@
    ],
    "voice": "grandmaok",
    "frame": "grandmaok"
+  },
+  {
+   "id": "teszta",
+   "name": "A tészta",
+   "label": "Jimmy tésztája (10. nap, coughing baby módra ugrál)",
+   "emotions": [
+    "neutral"
+   ],
+   "voice": "",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -2496,6 +2507,134 @@
   {
    "id": "cut/n9_terasz_kostol2",
    "label": "nap 9: Gwi-bi szó nélkül letör még egy darabot (a kóstolós kép kivágása)"
+  },
+  {
+   "id": "cut/n10_lepcso",
+   "label": "nap 10: Dóri estélyiben a csigalépcsőn, kávéval és lisztes zsákkal"
+  },
+  {
+   "id": "cut/n10_lepcso_arc",
+   "label": "nap 10: közeli: Dóri unott arca a lépcsőn"
+  },
+  {
+   "id": "cut/n10_lepcso_bogre",
+   "label": "nap 10: közeli: a gőzölgő kávésbögre"
+  },
+  {
+   "id": "cut/n10_lepcso_zsak",
+   "label": "nap 10: közeli: a lisztes zsák a hóna alatt"
+  },
+  {
+   "id": "cut/n10_lepcso_szem",
+   "label": "nap 10: közeli: Dóri szemei a szemüveg mögött"
+  },
+  {
+   "id": "cut/n10_ajto",
+   "label": "nap 10: a konyhaajtó a FORGATÁS-cetlivel, füst az ajtó alól"
+  },
+  {
+   "id": "cut/n10_forgatas",
+   "label": "nap 10: teaserforgatás a konyhában: füst, szélgép, Grandma Ok, Danny a kameránál"
+  },
+  {
+   "id": "cut/n10_forgatas_szelgep",
+   "label": "nap 10: közeli: Grandma Ok teljes erővel tekeri a szélgépet"
+  },
+  {
+   "id": "cut/n10_belepo",
+   "label": "nap 10: Dóri belépője a füstön át (K-pop klip)"
+  },
+  {
+   "id": "cut/n10_allak",
+   "label": "nap 10: a fiúknak leesik az álla"
+  },
+  {
+   "id": "cut/n10_makgubo",
+   "label": "nap 10: Jimmy mákgubós kémtesztje"
+  },
+  {
+   "id": "cut/n10_makoskave",
+   "label": "nap 10: Dóri a kávéjába rázza a mákot"
+  },
+  {
+   "id": "cut/n10_pulton",
+   "label": "nap 10: Dóri a pulton, keresztbe tett lábbal, kávéval"
+  },
+  {
+   "id": "cut/n10_pulton_szemoldok",
+   "label": "nap 10: közeli: Dóri a bögre fölött, felszalad a szemöldöke"
+  },
+  {
+   "id": "cut/n10_pulton_mosoly",
+   "label": "nap 10: közeli: Dóri gonosz kis mosolya"
+  },
+  {
+   "id": "cut/n10_pulton_szemhej",
+   "label": "nap 10: közeli: Dóri félig leeresztett szemhéja"
+  },
+  {
+   "id": "cut/n10_terdeles",
+   "label": "nap 10: a négy fiú térdel, felülről (K-pop poszter)"
+  },
+  {
+   "id": "cut/n10_terdeles_kozel",
+   "label": "nap 10: felülnézet Dóri szemszögéből: a fiúk feje búbja, az elejtett mikrofon"
+  },
+  {
+   "id": "cut/n10_gyurodeszka",
+   "label": "nap 10: a fiúk a gyúródeszkánál, Dóri a pulton"
+  },
+  {
+   "id": "cut/n10_jimmy_rapcsata",
+   "label": "nap 10: közeli: Jimmy szemben áll a tésztájával"
+  },
+  {
+   "id": "cut/n10_victor_1",
+   "label": "nap 10: Victor 1. szettje"
+  },
+  {
+   "id": "cut/n10_victor_2",
+   "label": "nap 10: Victor 2. szettje"
+  },
+  {
+   "id": "cut/n10_victor_3",
+   "label": "nap 10: Victor 3. szettje"
+  },
+  {
+   "id": "cut/n10_kesztyu",
+   "label": "nap 10: Victor kesztyűje a tésztában marad"
+  },
+  {
+   "id": "cut/n10_mochi",
+   "label": "nap 10: Danny és Mochi"
+  },
+  {
+   "id": "cut/n10_mochi_kozel",
+   "label": "nap 10: közeli: Danny óvatosan gyúrja Mochit"
+  },
+  {
+   "id": "cut/n10_jimmy_ragad",
+   "label": "nap 10: Jimmy keze és mikrofonja beleragad a tésztába"
+  },
+  {
+   "id": "cut/n10_metelt",
+   "label": "nap 10: Sunny napszemüvegben metéltet vág"
+  },
+  {
+   "id": "cut/n10_metelt_kozel",
+   "label": "nap 10: közeli: a metélt halom"
+  },
+  {
+   "id": "cut/n10_negy_teszta",
+   "label": "nap 10: a négy elrontott tészta (gúnyos poszter)"
+  },
+  {
+   "id": "cut/n10_mochi_arc",
+   "label": "nap 10: közeli: Mochi mosolygós arca"
+  },
+  {
+   "id": "cut/n10_kimenet",
+   "label": "nap 10: Dóri kisétál a füstön át, Grandma Ok neki tekeri a szélgépet"
   }
  ],
  "vo": [

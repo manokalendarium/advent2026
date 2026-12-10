@@ -33074,6 +33074,1760 @@
    }
   ]
  },
+ "nap10": {
+  "title": "A rejtélyes lány",
+  "text": "Dél van, a konyhában forgatnak. Dóri ma másképp lép be.",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "cornelia-estelyi",
+   "e": "pleased"
+  },
+  "party": [
+   "cornelia-estelyi"
+  ],
+  "steps": [
+   {
+    "type": "folytatas",
+    "at": "12:00",
+    "resz": "n10_del"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_lepcso",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_korbevezetes",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_lepcso_arc",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Gwi-bi ma reggel 3-szor ellenőrizte, hogy tényleg ezt veszem-e fel, mintha legalábbis háborúba indulnék, és nem egy konyhába.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_lepcso_bogre",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "4 szakácsnak öltöztem ki, akiket tegnap egy tál tészta is megijesztett.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_lepcso_zsak",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "De ha egy ruha kell ahhoz, hogy végre figyeljenek rám, hát legyen, ebben legalább tényleg jól nézek ki.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_lepcso_szem",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Na mindegy, legalább a kávé jó.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_ajto",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "FORGATÁS, NE ZAVARJ!"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "zene_makvolgy_korbevezetes",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Forgatás?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez egyre jobb."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_forgatas",
+    "move": "in",
+    "text": "",
+    "music": "zene_makboyz_konyha",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MÁKBOYZ – COMEBACK TEASER, 14. FELVÉTEL"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fiúk, a rejtélyes lány szerepére senki nem jelentkezett, úgyhogy a teaser végén a füstből nem lép elő senki."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez lesz a koncepció, a hiány fájdalma."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor ez egy nagyon rövid teaser lesz, hyung."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "phone"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felvétel indul! 3, 2, 1, és AKCIÓ!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_forgatas_szelgep",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_belepo",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "★ A REJTÉLYES LÁNY ★",
+    "fx": "disko"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_allak",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "LEESETT ÁLLAK"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Noona?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te vagy a rejtélyes lány?!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hiszen senki nem jelentkezett!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem jelentkeztem semmire, Danny, csak dél van, és tanítani jöttem, ahogy tegnap megbeszéltük."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfelejtettétek?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem felejtettük el, noona, de nagyon reméltük, hogy te igen."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mondjátok, 14 felvételen keresztül bámultátok a füstöt, és vártatok valakire, aki úgysem jön?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez nem koncepció, Victor, ez egy átlagos szombat esti randi."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Honnan tudod te, hogy milyenek az én szombat esti randijaim?!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenki tudja, hyung, a falon át is hallatszik, ahogy egyedül énekelsz."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_poszter_sunny",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "*napszemüveg fel*"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocsáss meg, de a vizuálod most túl erős, és erre nem voltam felkészülve."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmi baj, Sunny, ez előfordul, amikor az ember végre egy igazi vizuállal találkozik."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt a mondatot eddig mindig én mondtam másoknak."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom, ma egy kicsit kölcsönvettem tőled."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A napszemüveg egyébként jól áll, legalább ma nem kell a szemedbe néznem."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez most fájt."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_makgubo",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "KÉMTESZT"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a kémteszt, és minden igazi mákvölgyi tudja, hogy erre a hangra az ember szíve dobbanni kezd!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha nem dobban meg a szíved, akkor kiderül, hogy honnan jöttél valójában!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jimmy, tegnap 5-ször elmondtam, hogy Tésztaszigetről jöttem."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_makoskave",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MEGITTA A BIZONYÍTÉKOT",
+    "fx": "csattanas"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hyung… megitta a bizonyítékot."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És egészen finom volt, köszönöm, holnap is hozhatsz egyet."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Danny, ugye vetted?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondd, hogy vetted!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "danny",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden egyes másodpercét, hyung, a füsttől a mákos kávéig!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "danny",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a legjobb felvétel, amit valaha csináltunk!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, te leszel a teaserünk rejtélyes lánya."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ezt ne kérésnek vedd, hanem a legnagyobb megtiszteltetésnek, ami egy tésztaszigeti lánnyal valaha történhet."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom, hogy jól nézek ki, Victor, ezt nem kell külön megmondanod."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De a legnagyobb megtiszteltetés az lenne, ha végre megtanulnátok gyúrni, a klipetek pedig egyáltalán nem érdekel."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_pulton",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_terdeles",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "KÖNYÖRGÉS · 4 SZÓLAMBAN"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, könyörgök, a visszatérésünk múlik rajtad!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Noona, nélküled megint a hiány fájdalma lesz a koncepció, és az nagyon szomorú lesz!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye tudjátok, hogy ez a legszánalmasabb dolog, amit ma láttam?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A szánalom is egy koncepció, Dóri."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az a lemezünk egyébként nem fogyott túl jól."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_pulton_szemoldok",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "4 idol térdel előttem egy konyhában egy ruha miatt, és Gwi-bi terve elsőre bevált.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_terdeles_kozel",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Ekkora lúzereket még életemben nem láttam.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_pulton_mosoly",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Viszont most az egyszer bármit megtennének, amit mondok.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben, kössünk alkut, mit szóltok?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerepelek a teaseretekben, de csak akkor, ha előtte mind a 4-en gyúrtok nekem egy tésztát, a saját kezetekkel."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez zsarolás!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez oktatás, Jimmy."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hatékony oktatás."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_konyha",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "*sutyorgás*"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megbeszéltük, Dóri, és a MÁKBOYZ elfogadja az ajánlatodat."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor gyerünk, ott a deszka, ott a liszt, én meg innen nézlek titeket."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_gyurodeszka",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "GYÚRÁS · 1. FELVÉTEL"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy pillanat, Dóri, ehhez a jelenethez először át kell öltöznöm."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_victor_1",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "1. SZETT",
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_victor_2",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "2. SZETT",
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_victor_3",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "3. SZETT",
+    "vagas": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Victor, ez egy tészta, nem díjátadó gála."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudod, minden alkalom egy díjátadó gála, ha az ember elég fényesen jelenik meg rajta."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor a tészta már most nyert, mert neki legalább nincs szüksége flitterre ahhoz, hogy jól nézzen ki."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A nem a flitter a fontos, Dóri, hanem az életérzés."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_kesztyu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "LIMITÁLT KIADÁS"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kesztyűm!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez limitált kiadás volt, Dóri, csak 4 darab készült belőle!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most már csak 3, a 4. ott van a tésztádban."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_mochi",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MOCHI"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Noona, ő itt Mochi, és mostantól az én tésztám."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_mochi_kozel",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocsánat, Mochi, ez most egy kicsit fájni fog."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne haragudj, Mochi, mindjárt vége."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Danny, ha ennyire sajnálod, akkor ne gyúrd, hanem fogadd örökbe."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Noona, tényleg lehet?!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "heart"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megsütjük."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mochi, ne hallgass rá, én megvédelek!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_jimmy_rapcsata",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "RAPCSATA"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te ragacsos kis senki, puhán fekszel itt nekem, de Jimmy Choi a nevem, és most a földbe döngölöm a fejed!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teszta",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "coughbaby",
+    "text": "…"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_jimmy_ragad",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "K.O.",
+    "fx": "karc"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hyung, elvesztettem a rapcsatát egy tésztával szemben."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne búsulj, Jimmy."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "shocked"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Majd legközelebb."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "jimmy",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne vigasztalj, mert így csak még megalázóbb."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_metelt",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kezemmel nem érek hozzá, de a késem mindenre képes."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_metelt_kozel",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "METÉLT",
+    "fx": "csattanas"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sunny, ez nem bejglitészta így, hanem levesbe való metélt."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "sunny",
+     "e": "napszemuveg"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tészta ez is, Dóri, és ráadásul sokkal esztétikusabb."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_grandmaok_tuz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "MENEDZSER-NIM?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Menedzser-nim, ön mit gondol, ez jó volt?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "grandmaok",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_negy_teszta",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "EREDMÉNY · 0/4"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_pulton_szemhej",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "Én ezt nem bírom.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n10_mochi_arc",
+    "vo": "",
+    "nev": "{name}",
+    "blip": "cornelia",
+    "text": "És ez még napokig fog tartani.",
+    "ter": "szoba",
+    "gondolat": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teljesítettük az alkut, Dóri, mind a 4-en gyúrtunk!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor most jöhet végre a teaser?"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_pulton",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyúrtatok, az igaz, de tésztát egyikőtök sem csinált."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az alku úgy szólt, hogy tésztát gyúrtok, nem pedig az, hogy 4 különböző tetthelyet hoztok létre egy deszkán."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez csalás, Dóri, erről nem volt szó az alkuban!"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ELolvastátok az apróbetűs részt?"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "angry"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Holnap délben újra próbáljuk, és holnapután is, egészen addig, amíg egy igazi tészta nem fekszik ezen a deszkán."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_allak",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "AZ APRÓ BETŰS RÉSZ"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10_kimenet",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "felirat": "★ EXIT ★"
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "danny",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hyung, nézd, Grandma Ok neki is tekeri a szélgépet."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "victor",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekünk még soha nem tekerte így, pedig 14 felvétel óta könyörgünk neki."
+   },
+   {
+    "bg": "hatter/makvolgy_konyha",
+    "music": "",
+    "left": {
+     "c": "cornelia-estelyi",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "grandmaok",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
+   }
+  ]
+ },
  "utvonal": {
   "routes": {
    "1": [
