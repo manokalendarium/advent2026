@@ -34825,6 +34825,2254 @@
     "text": "",
     "music": "csend",
     "wait": 1.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_vandorlas",
+    "move": "in",
+    "text": "",
+    "music": "amb_mezo_szello_madarak",
+    "wait": 2.4,
+    "gyors": true,
+    "felirat": "Ugyanaznap, néhány órával Betsy után",
+    "resz": "n10_tobbiek"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, ugye emlékszel, hogy Betsy azt mondta, egy idő után látni fogunk pár házat?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Emlékszem, ott ültem melletted."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Órák óta gyalogolunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lassan leszakad a lábam."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az enyém is, Carrie, csak én nem mondom be minden harmadik lépésnél."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Betsy azt is mondta, hogy menjünk egyenesen, és ne kanyarogjunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te meg egy órája a malomnál befordultál, mert kolbászszagot éreztél."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, de a malomnál emberek voltak, és meg akartam kérdezni tőlük, hogy jó felé megyünk-e."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kolbász csak mellékes volt."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mit mondtak?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmit, mert a kutyájuk kikergetett."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De a kolbász tényleg kolbász volt, ezt senki nem veheti el tőlem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az éjjel egy szekérben aludtam egy mező közepén, Teddy."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma szeretnék ÁGYBAN aludni."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindannyian ágyban szeretnénk aludni, Caroline."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért gyalogolunk órák óta."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor legközelebb, ha kolbászszagot érzel, fogd be az orrod."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt nem ígérhetem meg."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Amúgy amit Betsy Nightmare-ről mondott, az azóta sem megy ki a fejemből."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy sosem hazudik, és hogy a kinézete ellenére kedves teremtés."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem Betsy tudja, miről beszél."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész életében itt élt, biztos többet látott belőle, mint mi azon a pár percen a kapuban."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lehet, de Betsy mindenkiről jót mond."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rólad is azt mondta, hogy aranyos vagy."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mert az is vagyok!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pont erről beszélek."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én csak azt nem értem, hogy ha Nightmare tényleg ilyen kedves, akkor miért nem hagyta, hogy rendesen elköszönjünk Dóritól."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt mondta, lejárt az idő, és már vitte is."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Engem meg az zavar a legjobban, hogy Dóri úgy beszélt, mint aki pontosan tudja, mit csinál."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha sírt volna, vagy segítséget kért volna, legalább tudnám, mit kell tennem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Így meg fogalmam sincs, hogy meg kell-e mentenünk, vagy csak békén kell hagynunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjatok, csend legyen!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézzétek, ott az út végén!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_fekete_hazak",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Feketék, mint az éjszaka, ahogy Betsy mondta."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Betsy, bocsánat minden csúnya szóért, amit az elmúlt pár órában rád mondtam."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_falu_kozepen",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jobbról a harmadik ház!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyertek már, jobbról a harmadik!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_ceger",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_fekete_hazak",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye tudjátok, hogy ez egy kocsma?"
+   },
+   {
+    "bg": "hatter/makvolgy_fekete_hazak",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, kocsmában akarsz aludni?"
+   },
+   {
+    "bg": "hatter/makvolgy_fekete_hazak",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész éjjel részegek fognak énekelni a fejünk mellett."
+   },
+   {
+    "bg": "hatter/makvolgy_fekete_hazak",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, egész úton azt mondtad, hogy ma ÁGYBAN akarsz aludni."
+   },
+   {
+    "bg": "hatter/makvolgy_fekete_hazak",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha odabent van egy ágy, egy párna meg egy kibaszott meleg takaró, akkor engem onnan két hétig ki nem robbantotok."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_feny_az_ajtobol",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_szoba",
+    "move": "in",
+    "text": "",
+    "music": "zene_tesztafalu_kunyho",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész nap ebben a szobában ülünk, Casimir."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Eltelt egy egész nap, és még mindig semmit nem tudunk Dóriról."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom, szívem."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézd, ezt rajzoltam, amíg te a padlót koptattad."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tíz emelet, egy kapu, és a kapuban az a csuklyás, aki puszta kézzel megállított."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ebből mire jöttél rá?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Arra, hogy hajnalban a szakácsok hátul viszik be a tésztát a konyhára."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha szerzünk két kötényt, beállhatunk közéjük, és senki nem néz ránk kétszer."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir, te egy tojást sem tudsz úgy feltörni, hogy ne kerüljön héj a tálba."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy perc alatt lebuknál a konyhán."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt a tojást már soha nem fogod elfelejteni, ugye?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Soha."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az volt az első randinkon, és a palacsintádban roppant."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De komolyan, Casimir, nem rohanhatunk be oda."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha Gwi-bi észreveszi, hogy be akarunk jutni, Dóri issza meg a levét."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ő ott van bent egyedül, és nekünk fogalmunk sincs, mire képes az a nő, ha dühös."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor talán várnunk kellene, ahogy Dóri kérte."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megígérte, hogy két hét múlva újra együtt leszünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt is megígérte, hogy jól van, és közben remegett a hangja."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Láttam a szemén, hogy fél, csak nem akarta, hogy mi is féljünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem fogok két hétig ebben a szobában ülni, és várni, hogy majd elengedik, ha kedvük tartja."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, de akkor mi a terved?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mert ha csinálunk valamit, annak hirtelen kell történnie, gyorsan, és úgy, hogy senki ne vegye észre, mielőtt vége van."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pontosan ezért kell segítség."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Emlékszel, mit mesélt a Rudolf Diódombról, mielőtt elindultunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy mindenkit befogadtak, akit Mákvölgy kitaszított?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenkinek jutott ágy, kenyér és egy szelet bejgli."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minket is kitaszítottak, Casimir."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ha valaki ezen a földön ismeri Mákvölgyet és Gwi-bit, akkor azok ők."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Át akarsz menni Diódombra?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szívem, ezek évszázadok óta gyűlölik egymást."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha Gwi-bi megtudja, hogy átmentünk az ellenségeihez segítséget kérni, azt árulásnak fogja venni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És akkor megint Dóri lesz az, aki megfizet érte."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir, szerinted Gwi-binek számít, hogy mit csinálunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kint hagyott minket a kapu előtt egy idegen országban, és még csak vissza sem nézett."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Felőle akár meg is halhatnánk itt."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igazad van."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csendben megyünk át, csendben kérdezünk, és ha kiderül, hogy nem tudnak segíteni, csendben visszajövünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha viszont ismernek egy utat a kastélyba, vagy valakit, akire Gwi-bi hallgat, az többet ér, mint hogy itt ülünk, és rajzolunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A rajzaim legalább nem kerültek 10 000 fahéjdollárba."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az továbbra sem került semmibe, butus."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igaz."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A mókus ma reggel is olyan boldogan mosolygott ránk a reggelinél, hogy majdnem megsajnáltam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És hogy jutnál át?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azon a falon még a madarak sem repülnek át szívesen."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kikötőn keresztül megyünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Amikor leszálltunk, láttad, hogy a két fal a kikötőnél ér véget, nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kikötő közös, ott nincs fal, csak rakpart és ládák."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Láttam, a két ország ládái egymás mellett álltak a rakparton."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Le is rajzoltam, várj."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_kikoto_rajz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Látod, ezért szeretlek, te kis művészgyerek."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt most kérlek, ne."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tegnap mindenki mondott csúnyákat, én is."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ha már ott vagyunk, szóba hozhatnánk a közös bejglit is."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi hallani sem akart a mákos-diósról, de Diódombon még senki nem kérdezte meg őket."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyszerre akarod kiszabadítani Dórit, és kibékíteni két országot, amik évszázadok óta háborúznak?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy hét alatt?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért indultunk el Lisztföldéről, nem?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha már itt vagyunk, legalább megpróbálom."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, de a bejglit csak akkor hozod szóba, ha Dóri már biztonságban van."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Előbb Dóri, aztán a világbéke."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megegyeztünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mi lesz Teddy-ékkel?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tűnhetünk el úgy, hogy azt se tudják, hol vagyunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nélkülük én sehova nem megyek."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak azt nem tudom, hol keressem őket."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És azt sem, hogy szóba állnak-e még velem egyáltalán, azok után, amit tegnap a kapuban mondtam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én sem voltam jobb."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rászóltam Teddyre, mert nem bírtam hallgatni, ahogy veled ordít."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ő meg művészgyereknek hívott, és onnantól már egyikünk sem gondolkozott."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "off",
+    "c": "teddy-teli",
+    "tompa": true,
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Istenem, de jó lesz ma végre ágyban aludni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "off",
+    "c": "caroline-teli",
+    "tompa": true,
+    "anim": "auto",
+    "loop": "auto",
+    "text": "VÉGRE, ez lesz életem legszebb éjszakája."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "shocked"
+    },
+    "sp": "off",
+    "c": "agnes-teli",
+    "tompa": true,
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma már egy kőpadlónak is örülnék, nemhogy egy igazi ágynak."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_kirobban",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.9,
+    "gyors": true,
+    "hang": "csattanas",
+    "hangAt": 0.15,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_nyakaba",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyertek már ide!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, Agnes, ne álljatok ott, mint két..., gyertek ide hozzám!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy pillanat, én még haragszom."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_oleles",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Annyira aggódtam értetek."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egész éjjel azon gondolkodtam, hogy van-e hol aludnotok, van-e mit ennetek, vagy valahol egy árokban fagytok meg miattam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Annyira örülök, hogy jól vagytok."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És annyira sajnálom, hogy megbántottalak titeket."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem akartam, tényleg nem akartam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez az egész helyzet borzalmas, elvettek tőlünk valakit, és én csak álltam ott, és nem tudtam, mit csináljak."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Feszült voltam, fáradt voltam, és rajtatok vezettem le."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretlek titeket, ugye tudjátok?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kérlek, ne haragudjatok rám."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinna, ne csináld, mert mindjárt én is elbőgöm magam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is sajnálom."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én voltam a nagyobb barom, és ezt te is tudod."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ordítottam veled a gép miatt, és csak azt láttam, hogy elmegy az egyetlen utunk haza."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ideges voltam, fáradt voltam, és fogalmam sem volt, mi lesz Dórival."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ez nem mentség arra, amit mondtam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretlek titeket, ne haragudjatok rám."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_casimir_ajtoban",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir, bocs a művészgyerekért is."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is bocs."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szar nap volt."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Amúgy amikor nekirontottál a csuklyásnak, az volt az egész nap legjobb pillanata."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kár, hogy meg sem mozdult tőle."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem gondolkoztam, egyszerűen nem bírtam nézni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is szeretlek titeket, és ha még egyszer szétválunk, mindenkit személyesen fojtok meg!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, most, hogy mindenki kisírta magát, elmondom, hogy az a mókus odalent kifosztott minket."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Személyi nélkül dupla árat kért, és Teddy oda is adta neki szinte az összes pénzünket."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fáradt voltam, és nem volt erőm egy mókussal alkudozni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekünk sincs személyink."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi is dupla árat fizettünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak mi játékpénzzel."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Játékpénzzel?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi ott hagytunk egy vagyont annak a mókusnak, ti meg színes papírral fizettetek?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinna, ezt miért nem mondtad hamarabb?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hamarabb?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tíz perce még azt sem tudtam, hogy élsz-e."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_lepcso",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Legalább a mókusnak ma jó napja volt."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n10d_haditanacs",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma reggel egy Betsy nevű néninél ettünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerinte Nightmare nem szokott hazudni, és a császárnő egészen pici kora óta vele van."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt is mondta, hogy a legrosszabb, ami Dórival történhet, az a száműzés."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Betsy szerint az a csuklyás kedves?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lehet, hogy Betsy ennél rosszabbat el sem tud képzelni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én láttam annak a csuklyásnak a szemét, amikor nekirontottam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem vagyok benne biztos, hogy a száműzés minden, amire képesek."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miért, mit láttál?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom elmondani."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem akarok még egyszer belenézni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért gondoltuk, hogy nem várunk két hetet."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Átmegyünk Diódombra a kikötőn keresztül, és segítséget kérünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Diódombra?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha Gwi-bi ezt megtudja, Dórit nyúzza meg helyettünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir is pont ezt mondta."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Gwi-bit nem érdekli, hol vagyunk, felőle meg is halhatnánk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De azért csendben megyünk, és nem kiabáljuk el senkinek, a biztonság kedvéért."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ha Diódomb pont arra akar majd használni minket, hogy kifaggasson Mákvölgyről?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi bent voltunk a kastély kapujában, ők meg évszázadok óta nem jutottak közelebb a falnál."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor nem mondunk nekik semmit, amivel ártanának Dórinak."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi csak segítséget kérünk tőlük."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha kiderül, hogy rossz emberek, eljövünk onnan."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ha nem engednek el?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Erre nem tudok mit mondani, Caroline."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez kockázat, tudom."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjatok."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Betsy azt mondta, hogy a legrosszabb, ami Dórival történhet, hogy száműzik."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha valakit Mákvölgyből száműznek, hova megy?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Diódombra."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindig is oda mentek, ezt mesélte Milton."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor ha Dórival a legrosszabb történik, ő is ott köt ki."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És akkor jobb, ha mi már ott várjuk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, ez most nagyon okos volt."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Néha előfordul."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne szokjatok hozzá."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ott van ágy?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindenkinek jutott ágy, kenyér és egy szelet bejgli."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor én is megyek."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mikor indulunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma éjjel."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma éjjel?"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle, az éjjel egy szekérben aludtam, és most, hogy végre itt van előttem egy ágy, kérlek, ne mondd, hogy ma éjjel."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Éjjel a kikötő szinte üres, csak pár őr járkál."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nappal viszont mindenki látna minket, és lehet, hogy valaki szól a kastélynak."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És minél tovább ülünk itt, annál tovább van Dóri egyedül."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle, én ma éjjel ebből az ágyból ki nem mozdulok."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha kell, idekötözöm magam."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is Caroline-nal vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha ma éjjel indulunk, holtfáradtan, egy kikötőbe, amit egyikünk sem ismer, biztos, hogy valamit el fogunk szúrni."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Dóri…"
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szívem, Agnesnek igaza van."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Holnap nappal lemegyek a kikötőbe, megnézem, hol állnak az őrök, és lerajzolom."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Holnap éjfélkor pedig úgy megyünk át, hogy tudjuk, hova lépünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, legyen."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ma alszunk, holnap Casimir felderít, és holnap éjfélkor indulunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kocsma_szoba",
+    "music": "",
+    "left": null,
+    "right": null,
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De akkor egy percet sem késünk."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
    }
   ]
  },

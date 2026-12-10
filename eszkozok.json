@@ -1403,6 +1403,18 @@
   {
    "id": "hatter/makvolgy_szoba304_ej",
    "label": "mákvölgyi kastély: Dóri 304-es szobája éjjel"
+  },
+  {
+   "id": "hatter/makvolgy_kocsma_szoba",
+   "label": "mákvölgyi kocsma: az emeleti szoba (franciaágy, kályha)"
+  },
+  {
+   "id": "hatter/makvolgy_kocsma_lepcso",
+   "label": "mákvölgyi kocsma: a lépcső és az emeleti folyosó"
+  },
+  {
+   "id": "hatter/makvolgy_fekete_hazak",
+   "label": "mákvölgy: a fekete házak, a mókus kocsmájának bejárata"
   }
  ],
  "music": [
@@ -2635,6 +2647,50 @@
   {
    "id": "cut/n10_kimenet",
    "label": "nap 10: Dóri kisétál a füstön át, Grandma Ok neki tekeri a szélgépet"
+  },
+  {
+   "id": "cut/n10d_fekete_hazak",
+   "label": "nap 10: a fekete házak feltűnnek a pipacsok között"
+  },
+  {
+   "id": "cut/n10d_falu_kozepen",
+   "label": "nap 10: Teddy-ék a kihalt falu közepén"
+  },
+  {
+   "id": "cut/n10d_ceger",
+   "label": "nap 10: a mókusos cégér, Teddy keze a kilincsen"
+  },
+  {
+   "id": "cut/n10d_feny_az_ajtobol",
+   "label": "nap 10: Teddy benyit, a meleg fény kiömlik az útra"
+  },
+  {
+   "id": "cut/n10d_szoba",
+   "label": "nap 10: Cinnabelle fel-alá jár, Casimir az ágyon rajzol"
+  },
+  {
+   "id": "cut/n10d_kikoto_rajz",
+   "label": "nap 10: Casimir füzete: a kikötő rajza"
+  },
+  {
+   "id": "cut/n10d_kirobban",
+   "label": "nap 10: Cinnabelle kirobban a szobából"
+  },
+  {
+   "id": "cut/n10d_nyakaba",
+   "label": "nap 10: Cinnabelle Teddy nyakába ugrik a lépcső tetején"
+  },
+  {
+   "id": "cut/n10d_oleles",
+   "label": "nap 10: a nagy közös ölelés a lépcső tetején"
+  },
+  {
+   "id": "cut/n10d_casimir_ajtoban",
+   "label": "nap 10: Casimir mosolyogva áll az ajtóban"
+  },
+  {
+   "id": "cut/n10d_haditanacs",
+   "label": "nap 10: haditanács a franciaágyon"
   }
  ],
  "vo": [
