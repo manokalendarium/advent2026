@@ -38300,6 +38300,32 @@
    }
   ]
  },
+ "nap11": {
+  "title": "Ma elmarad",
+  "text": "Gwi-bi üzent.",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "gwibi",
+   "e": "smug"
+  },
+  "party": [
+   "cornelia-estelyi"
+  ],
+  "steps": [
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gunyos",
+    "hely": "fekete",
+    "vo": "gwi_bi_n11_uzenet",
+    "text": "Szia Dóri! Nos, hát az van, hogy urunk és megváltónk, az író… ma sajnos nem tudta megfelelő minőségben berakni a mai részt. Mert baszki, CÉGES VACSORÁRA kellett mennie. Elhiszed ezt? … Én sem. Na mindegy. Remélem te azért jól érezted magad! Biztos hosszú napod volt, szóval… azt a nagy pizzát ha még nem vágtad be, akkor itt az ideje. Holnap folytatjuk! JA, és… Nem is teszem magam. És nem is buziskodom a többiekkel. Kikérem magamnak. Majd meglátod. Na puszi!",
+    "music": "csend",
+    "move": "none",
+    "csakHang": true
+   }
+  ]
+ },
  "utvonal": {
   "routes": {
    "1": [
