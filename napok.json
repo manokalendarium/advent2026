@@ -47204,7 +47204,8 @@
     "fx": "uveg",
     "uvegAt": 0.7,
     "uvegX": 0.34,
-    "uvegY": 0.58
+    "uvegY": 0.58,
+    "vagas": true
    },
    {
     "type": "narr",

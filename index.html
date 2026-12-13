@@ -2358,8 +2358,11 @@ const intro = (() => {
   // 'Pörgős' narration (user 2026-12-09, the MÁKBOYZ kitchen): no black at all, it cuts straight in over the dialogue
   // and straight back; every picture pops in with a white flash, a quick punch-in, a swish and a variety-show caption.
   const SEQ_FAST = { blackBefore: 0, startFade: .06, endFade: .1, blackAfter: 0 };
-  let seqFast = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
-  const T = () => seqDone ? (seqFast ? SEQ_FAST : SEQ) : C;
+  // A narration whose first picture is a hard cut (narr step 'vagas', user 2026-12-13: Gwi-bi's eye): no lead-in from
+  // black, the picture is there at once; the rest plays as usual.
+  const SEQ_CUT = { blackBefore: 0, startFade: .06, endFade: .8, blackAfter: .15 };
+  let seqFast = false, seqCut = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
+  const T = () => seqDone ? (seqFast ? SEQ_FAST : seqCut ? SEQ_CUT : SEQ) : C;
   const XF = () => seqFast ? .14 : C.crossfade;
   const titleEl = document.getElementById('title');
   const root = document.getElementById('intro');
@@ -3056,8 +3059,8 @@ const intro = (() => {
 
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
-  function playSeq(list, done, fast) {
-    seqFast = !!fast; fastShot = -1; hangShot = -1; uvegShot = -1; showCap('', 0);
+  function playSeq(list, done, fast, cut) {
+    seqFast = !!fast; seqCut = !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; showCap('', 0);
     if (list.some(sh => sh.hang === 'csattanas')) sfxLoad('audio/sfx_csattanas.mp3');
     prepare(list);
     list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
@@ -3076,12 +3079,12 @@ const intro = (() => {
     const a = audioContext();
     if (a && a.state === 'suspended') a.resume();
     // a pörgős one cuts in at once (its pictures were loaded ahead) and never asks to turn the phone
-    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, fast ? 600 : 3000))]).then(() => fast ? go() : turnFirst(go));
+    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, fast || cut ? 600 : 3000))]).then(() => fast ? go() : turnFirst(go));
   }
   function preload(imgs) { (imgs || []).forEach(im => { if (im && im !== 'fekete') load(im); }); }
   function endSeq() {
     running = false;
-    seqFast = false; punchShot = -1; punchZ = 1; showCap('', 0);
+    seqFast = false; seqCut = false; punchShot = -1; punchZ = 1; showCap('', 0);
     setPanel(0);
     ctx.fillStyle = '#000';
     ctx.fillRect(0, 0, cv.width, cv.height);
@@ -4049,6 +4052,19 @@ const vn = (() => {
       }, true);
       return;
     }
+    const back = () => {
+      if (root.hidden) return;
+      fading = false;
+      i = j - 1;
+      narrLine = Infinity;
+      advance(true);
+    };
+    // the first picture is a hard cut ('vagas'): it comes in at once over the dialogue, no fade to black first
+    if (list.length && list[0].transition === 'cut') {
+      vnCard.classList.remove('text');
+      intro.playSeq(list, back, false, true);
+      return;
+    }
     const wasBlack = vnCard.classList.contains('black'), hadText = vnCard.classList.contains('text');
     vnCard.classList.remove('text');
     vnCard.classList.add('black');
@@ -4069,7 +4085,7 @@ const vn = (() => {
     clearTimeout(cardTimer);
     kit.voStop();
     // the pictures of the next pörgős narrations load now, so they can cut in at once
-    { const ahead = []; for (let k = idx; k < Math.min(steps.length, idx + 12); k++) if (steps[k] && steps[k].type === 'narr' && steps[k].gyors && steps[k].img) ahead.push(steps[k].img); if (ahead.length) intro.preload(ahead); }
+    { const ahead = []; for (let k = idx; k < Math.min(steps.length, idx + 12); k++) if (steps[k] && steps[k].type === 'narr' && (steps[k].gyors || steps[k].vagas) && steps[k].img) ahead.push(steps[k].img); if (ahead.length) intro.preload(ahead); }
     // A Bejglibérc character speaking: cut to their animated, voiced shot; it moves on by itself.
     if (st.type === 'anim') {
       setRing(false);
