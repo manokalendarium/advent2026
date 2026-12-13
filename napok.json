@@ -48189,63 +48189,6 @@
      "y": 0.4,
      "t": 1
     }
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_dori_ablak",
-    "move": "in",
-    "text": "",
-    "music": "zene_n13e_fal",
-    "wait": 3.5,
-    "felirat": "KÉSŐBB, ÉJJEL"
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_kez_repedes",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_ures_fal",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_fiatalember",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_tasak_mak",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3.5
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "out",
-    "text": "",
-    "music": "",
-    "wait": 6
-   },
-   {
-    "type": "narr",
-    "img": "",
-    "move": "none",
-    "text": "",
-    "music": "csend",
-    "wait": 1.5
    }
   ]
  },
