@@ -3404,8 +3404,11 @@ const ANIMSHOT = (() => {
     let tx = mv === 'left' ? .035 - Math.min(.07, .006 * ct) : mv === 'right' ? -.035 + Math.min(.07, .006 * ct) : 0;
     let kp = null;
     if (mv === 'kamera' && cur.kamera) {
+      // {z0, x0, y0}: where the move starts (default: the whole picture, on the end point), so a second move can glide on
+      // from where the first one stopped (Casimir's speech: from his face over to Cinnabelle's)
       const K = cur.kamera, p = Math.min(1, Math.max(0, ct) / Math.max(1, +K.t || 20)), q = p * p * (3 - 2 * p);
-      z = 1 + (Math.max(1, +K.z || 2) - 1) * q; tx = 0; kp = [(+K.x || .5) * W, (+K.y || .5) * H];
+      const x1 = +K.x || .5, y1 = +K.y || .5, x0 = K.x0 != null ? +K.x0 : x1, y0 = K.y0 != null ? +K.y0 : y1, z0 = +K.z0 || 1;
+      z = z0 + (Math.max(1, +K.z || 2) - z0) * q; tx = 0; kp = [(x0 + (x1 - x0) * q) * W, (y0 + (y1 - y0) * q) * H];
     }
     if (cur.punch) { const p = Math.min(1, (t - cur.t0) / .18); z = full ? 1.12 - .1 * (1 - Math.pow(1 - p, 3)) + .04 * e : 1 + .55 * (1 - Math.pow(1 - p, 3)) + .03 * e; tx = 0; }
     const [zx, zy] = kp && !cur.punch ? kp : pan && !cur.punch ? [W / 2, H / 2] : [fx, fy];
@@ -3478,7 +3481,7 @@ const ANIMSHOT = (() => {
     // the lines after it over the same place carry it on (e.g. a push from above onto Dóri's face during her speech)
     const kamera = st.kamera || (same && !st.move ? cur.kamera : null);
     const camMove = st.kamera ? 'kamera' : st.move || (same ? cur.camMove : (h.kepre ? 'in' : 'none'));
-    const camT0 = same && camMove === cur.camMove && cur.camT0 ? cur.camT0 : now;
+    const camT0 = same && !st.kamera && camMove === cur.camMove && cur.camT0 ? cur.camT0 : now;   // a line's own move starts now
     // st.nev: another speaker's name over the picture (a voice-only line said by someone who has no animation, e.g. Dóri)
     const name = st.nev ? String(st.nev).split('{name}').join(typeof PLAYER_NAME !== 'undefined' ? PLAYER_NAME : 'Dóri') : c.name || '';
     cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'none', camMove, camT0, kamera, kepek, voiceOnly: !!st.csakHang || !!h.kepre || !!st.nev, name, cues: cues(text, buf, start), shown: -1 });

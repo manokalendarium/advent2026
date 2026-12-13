@@ -43606,6 +43606,142 @@
     "gyors": true
    },
    {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Kedves Cinnabelle.",
+    "ter": "szabad",
+    "kamera": {
+     "z": 1.7,
+     "x": 0.45,
+     "y": 0.29,
+     "t": 32.2
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Egészen hihetetlen, hogy most itt állunk, ketten.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Először is szeretném elmondani, amit oly sokszor mondok neked, de úgy érzem, hogy sosem lesz elégszer elmondva.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Szeretlek.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Szeretem a személyed, szeretem a mosolyod, szeretem, ahogy néha felrobbansz, majd egy pillanat alatt lenyugszol.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Szeretem, ahogy minden reggel mosollyal kelsz fel, és szeretem, hogy minden este melletted alhatok el.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Minden egyes közös pillanatért hálás vagyok, és szerencsés vagyok, hogy ezeket a pillanatokat veled oszthatom meg.",
+    "ter": "szabad",
+    "kamera": {
+     "z0": 1.7,
+     "x0": 0.45,
+     "y0": 0.29,
+     "z": 2.1,
+     "x": 0.625,
+     "y": 0.42,
+     "t": 29.7
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Köszönöm, hogy elviselsz, köszönöm, hogy elfogadsz, és köszönöm, hogy az életem része vagy.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Te vagy az életem értelme, és kész lennék feladni mindent, ha az azt jelentené, hogy az életem végéig velem lennél.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "Nálam boldogabb ember jelenleg a világon nincs.",
+    "ter": "szabad"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "cut/n13_k52",
+    "vo": "",
+    "nev": "Casimir",
+    "blip": "casimir",
+    "text": "És ez neked köszönhető.",
+    "ter": "szabad"
+   },
+   {
     "type": "narr",
     "img": "cut/n13_zokognak",
     "move": "in",
