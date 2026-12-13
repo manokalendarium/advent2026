@@ -38336,7 +38336,11 @@
    "e": "pleased"
   },
   "party": [
-   "cornelia-estelyi"
+   "caroline-teli",
+   "teddy-teli",
+   "cinnabelle-teli",
+   "casimir-teli",
+   "agnes-teli"
   ],
   "steps": [
    {
@@ -38513,6 +38517,15 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Jó utat, felségek."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.4,
+    "fx": "csattanas"
    },
    {
     "type": "narr",
@@ -38850,8 +38863,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 1.9,
-    "gyors": true
+    "wait": 2
    },
    {
     "bg": "hatter/diodomb_diofa_ejjel",
@@ -39299,8 +39311,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 1.9,
-    "gyors": true
+    "wait": 1.9
    },
    {
     "bg": "hatter/diodomb_diofa_ejjel",
@@ -39340,19 +39351,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 1.9,
-    "gyors": true
-   },
-   {
-    "type": "narr",
-    "img": "cut/n13_k07",
-    "move": "in",
-    "text": "",
-    "music": "zene_n13_diodomb_reggel",
-    "wait": 2.4,
-    "gyors": true,
-    "felirat": "HAJNAL, DIÓDOMB",
-    "resz": "n13_resz1"
+    "wait": 1.9
    },
    {
     "type": "narr",
@@ -39360,8 +39359,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 1.9,
-    "gyors": true
+    "wait": 1.9
    },
    {
     "bg": "hatter/diodomb_diofa_hajnal",
@@ -41147,11 +41145,10 @@
    {
     "type": "narr",
     "img": "cut/n13_1031",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 2.4,
-    "gyors": true,
     "felirat": "10:31",
     "fx": "csattanas"
    },
@@ -41305,7 +41302,7 @@
     "music": "",
     "wait": 2.4,
     "gyors": true,
-    "felirat": "11:02 · ELADVA"
+    "felirat": "11:02 · CAROLINE ELADVA"
    },
    {
     "bg": "hatter/diodomb_dottie_haz",
@@ -42009,6 +42006,15 @@
    },
    {
     "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "zene_n13_diodomb_reggel",
+    "wait": 3,
+    "resz": "n13_resz4"
+   },
+   {
+    "type": "narr",
     "img": "cut/n13_k28",
     "move": "in",
     "text": "",
@@ -42293,7 +42299,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.4,
+    "wait": 4,
     "gyors": true,
     "felirat": "1. A TEHÉN · 2. A KATAPULT · 3. AZ AUTOMATA KALAPÁCSGÉP"
    },
@@ -43236,6 +43242,16 @@
    },
    {
     "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 3,
+    "gyors": true,
+    "resz": "n13_resz5"
+   },
+   {
+    "type": "narr",
     "img": "cut/n13_hickory",
     "move": "in",
     "text": "",
@@ -44076,6 +44092,15 @@
    {
     "type": "folytatas",
     "at": "12:00"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_korbevezetes",
+    "wait": 3.5,
+    "resz": "n13_del"
    },
    {
     "type": "narr",
