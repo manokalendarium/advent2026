@@ -47926,8 +47926,12 @@
     }
    },
    {
+    "type": "klip",
+    "klip": "ramyeon"
+   },
+   {
     "bg": "hatter/makvolgy_lakas_este",
-    "music": "",
+    "music": "zene_n13e_terasz",
     "left": {
      "c": "cornelia-teli",
      "e": "surprised"

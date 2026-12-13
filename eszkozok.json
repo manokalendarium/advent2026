@@ -7701,6 +7701,67 @@
      "telefon"
     ]
    ]
+  },
+  {
+   "id": "ramyeon",
+   "label": "Esti ramyeon: Gwi-bi főz, Dóri kóstol (Cooking Groove, 1:08)",
+   "crash": false,
+   "audio": "klip/ramyeon/hang.mp3",
+   "kind": "animacio",
+   "files": [
+    [
+     "klip/ramyeon/c01.png",
+     252746
+    ],
+    [
+     "klip/ramyeon/c02.png",
+     436013
+    ],
+    [
+     "klip/ramyeon/c03.png",
+     279218
+    ],
+    [
+     "klip/ramyeon/c04.png",
+     550131
+    ],
+    [
+     "klip/ramyeon/c05.png",
+     210425
+    ],
+    [
+     "klip/ramyeon/c06.png",
+     345550
+    ],
+    [
+     "klip/ramyeon/c07.png",
+     458679
+    ],
+    [
+     "klip/ramyeon/c08.png",
+     160452
+    ],
+    [
+     "klip/ramyeon/c09.png",
+     278894
+    ],
+    [
+     "klip/ramyeon/c10.png",
+     845043
+    ],
+    [
+     "klip/ramyeon/c11.png",
+     543278
+    ],
+    [
+     "klip/ramyeon/hang.mp3",
+     1332130
+    ],
+    [
+     "klip/ramyeon/index.html",
+     15516
+    ]
+   ]
   }
  ],
  "animSzereplok": [
