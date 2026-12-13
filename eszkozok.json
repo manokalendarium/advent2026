@@ -917,6 +917,65 @@
    ],
    "voice": "",
    "frame": ""
+  },
+  {
+   "id": "walter",
+   "name": "Walter tanácsúr",
+   "label": "Walter tanácsúr (Diódomb)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "laughing",
+    "worried",
+    "surprised",
+    "thinking",
+    "shocked",
+    "moved",
+    "sheepish"
+   ],
+   "voice": "walter",
+   "frame": ""
+  },
+  {
+   "id": "dottie",
+   "name": "Dottie nagyi",
+   "label": "Dottie nagyi (Diódomb)",
+   "emotions": [
+    "pleased",
+    "surprised",
+    "shocked",
+    "thinking"
+   ],
+   "voice": "dottie",
+   "frame": ""
+  },
+  {
+   "id": "frank",
+   "name": "Frank mester",
+   "label": "Frank mester (Diódomb)",
+   "emotions": [
+    "pleased",
+    "sheepish",
+    "moved",
+    "shocked",
+    "surprised",
+    "determined"
+   ],
+   "voice": "frank",
+   "frame": ""
+  },
+  {
+   "id": "herbert",
+   "name": "Herbert bácsi",
+   "label": "Herbert bácsi (Diódomb)",
+   "emotions": [
+    "neutral",
+    "pleased",
+    "moved",
+    "surprised"
+   ],
+   "voice": "herbert",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -1415,6 +1474,34 @@
   {
    "id": "hatter/makvolgy_fekete_hazak",
    "label": "mákvölgy: a fekete házak, a mókus kocsmájának bejárata"
+  },
+  {
+   "id": "hatter/diodomb_diofa_hajnal",
+   "label": "Diódomb: az öreg diófa a liget szélén, hajnalban"
+  },
+  {
+   "id": "hatter/diodomb_diofa_ejjel",
+   "label": "Diódomb: az öreg diófa éjjel"
+  },
+  {
+   "id": "hatter/diodomb_kikoto_ejjel",
+   "label": "a közös kikötő éjjel"
+  },
+  {
+   "id": "hatter/diodomb_hivatal_eloter",
+   "label": "Diódomb: a Segítségnyújtási Hivatal előtere"
+  },
+  {
+   "id": "hatter/diodomb_dottie_haz",
+   "label": "Diódomb: Dottie nagyi háza"
+  },
+  {
+   "id": "hatter/diodomb_frank_konyha",
+   "label": "Diódomb: Frank mester pékségének konyhája"
+  },
+  {
+   "id": "hatter/diodomb_hickory_ter",
+   "label": "Diódomb: esküvő a Hickory téren"
   }
  ],
  "music": [
@@ -1467,7 +1554,13 @@
   "zene_makvolgy_korbevezetes",
   "amb_mezo_szello_madarak",
   "zene_makvolgy_reggel",
-  "zene_makboyz_konyha"
+  "zene_makboyz_konyha",
+  "zene_n13_lopakodas",
+  "zene_n13_ejjel_diofa",
+  "zene_n13_diodomb_reggel",
+  "zene_n13_het_unoka",
+  "zene_n13_diohegy",
+  "zene_n13_eskuvo"
  ],
  "voices": [
   "agnes",
@@ -1501,7 +1594,11 @@
   "jimmy",
   "danny",
   "grandmaok",
-  "makboyz"
+  "makboyz",
+  "walter",
+  "dottie",
+  "frank",
+  "herbert"
  ],
  "cuts": [
   {
@@ -2691,6 +2788,486 @@
   {
    "id": "cut/n10d_haditanacs",
    "label": "nap 10: haditanács a franciaágyon"
+  },
+  {
+   "id": "cut/n13_k01",
+   "label": "nap 13 (a 12. nap anyaga): éjfél, lopakodás le a lépcsőn, a mókus csukott szemmel"
+  },
+  {
+   "id": "cut/n13_k03",
+   "label": "nap 13 (a 12. nap anyaga): a rakpart diódombi vége éjjel"
+  },
+  {
+   "id": "cut/n13_k04",
+   "label": "nap 13 (a 12. nap anyaga): lerogynak az öreg diófa alatt"
+  },
+  {
+   "id": "cut/n13_k05",
+   "label": "nap 13 (a 12. nap anyaga): a csillagokat nézik a diófa alatt"
+  },
+  {
+   "id": "cut/n13_k07",
+   "label": "nap 13 (a 12. nap anyaga): hajnal, összegabalyodva alszanak"
+  },
+  {
+   "id": "cut/n13_k08",
+   "label": "nap 13 (a 12. nap anyaga): Walter jön az ösvényen"
+  },
+  {
+   "id": "cut/n13_k09",
+   "label": "nap 13 (a 12. nap anyaga): Walter letérdel melléjük"
+  },
+  {
+   "id": "cut/n13_k10",
+   "label": "nap 13 (a 12. nap anyaga): Walter bejglit és pokrócot ad"
+  },
+  {
+   "id": "cut/n13_k11",
+   "label": "nap 13 (a 12. nap anyaga): Diódomb főtere a Hivatallal"
+  },
+  {
+   "id": "cut/n13_k12",
+   "label": "nap 13 (a 12. nap anyaga): a Hivatal előtere"
+  },
+  {
+   "id": "cut/n13_k13",
+   "label": "nap 13 (a 12. nap anyaga): Agnes pörgeti a sodrófát"
+  },
+  {
+   "id": "cut/n13_k14",
+   "label": "nap 13 (a 12. nap anyaga): a 7 gyerek az ajtóban"
+  },
+  {
+   "id": "cut/n13_k16",
+   "label": "nap 13 (a 12. nap anyaga): a legnagyobb unoka füzettel"
+  },
+  {
+   "id": "cut/n13_k17",
+   "label": "nap 13 (a 12. nap anyaga): 10:02, Teddyn lóg a 7 gyerek"
+  },
+  {
+   "id": "cut/n13_k18",
+   "label": "nap 13 (a 12. nap anyaga): 10:15, Caroline a székhez kötözve"
+  },
+  {
+   "id": "cut/n13_k19",
+   "label": "nap 13 (a 12. nap anyaga): 10:32, Teddy a tarkójánál fogva tartja a legkisebbet"
+  },
+  {
+   "id": "cut/n13_k21",
+   "label": "nap 13 (a 12. nap anyaga): 11:02, Caroline-t eladták"
+  },
+  {
+   "id": "cut/n13_k22",
+   "label": "nap 13 (a 12. nap anyaga): a 7 gyerek Teddy arcába üvölt"
+  },
+  {
+   "id": "cut/n13_k23",
+   "label": "nap 13 (a 12. nap anyaga): lekvárbajusz Caroline-on"
+  },
+  {
+   "id": "cut/n13_k24",
+   "label": "nap 13 (a 12. nap anyaga): 11:58, alvás a kanapén"
+  },
+  {
+   "id": "cut/n13_k25",
+   "label": "nap 13 (a 12. nap anyaga): pecsét a lapon"
+  },
+  {
+   "id": "cut/n13_k26",
+   "label": "nap 13 (a 12. nap anyaga): a legkisebb első szava"
+  },
+  {
+   "id": "cut/n13_k27",
+   "label": "nap 13 (a 12. nap anyaga): Dottie nagyi a küszöbön"
+  },
+  {
+   "id": "cut/n13_k28",
+   "label": "nap 13 (a 12. nap anyaga): dióáradat a pékség ajtaján"
+  },
+  {
+   "id": "cut/n13_k30",
+   "label": "nap 13 (a 12. nap anyaga): a tanonc bekötözve"
+  },
+  {
+   "id": "cut/n13_k31",
+   "label": "nap 13 (a 12. nap anyaga): a 3 áthúzott kísérlet"
+  },
+  {
+   "id": "cut/n13_k33",
+   "label": "nap 13 (a 12. nap anyaga): Agnes vadnyugati fogás"
+  },
+  {
+   "id": "cut/n13_k34",
+   "label": "nap 13 (a 12. nap anyaga): 10 dió felrobban"
+  },
+  {
+   "id": "cut/n13_k35",
+   "label": "nap 13 (a 12. nap anyaga): Frank a diós zsákban"
+  },
+  {
+   "id": "cut/n13_k36",
+   "label": "nap 13 (a 12. nap anyaga): Frank nagyapjának sodrófája"
+  },
+  {
+   "id": "cut/n13_k37",
+   "label": "nap 13 (a 12. nap anyaga): beszakad a padló"
+  },
+  {
+   "id": "cut/n13_k38",
+   "label": "nap 13 (a 12. nap anyaga): montázs: háttal egymásnak"
+  },
+  {
+   "id": "cut/n13_k39",
+   "label": "nap 13 (a 12. nap anyaga): montázs: baseballütés"
+  },
+  {
+   "id": "cut/n13_k40",
+   "label": "nap 13 (a 12. nap anyaga): a tömeg az ablakban"
+  },
+  {
+   "id": "cut/n13_k41",
+   "label": "nap 13 (a 12. nap anyaga): Öreg Hank az üvegdobozban"
+  },
+  {
+   "id": "cut/n13_k42",
+   "label": "nap 13 (a 12. nap anyaga): Frank feldobja Öreg Hanket"
+  },
+  {
+   "id": "cut/n13_k43",
+   "label": "nap 13 (a 12. nap anyaga): a suhintás, Hank kettéreped"
+  },
+  {
+   "id": "cut/n13_k44",
+   "label": "nap 13 (a 12. nap anyaga): Hank két fele, a moly"
+  },
+  {
+   "id": "cut/n13_k45",
+   "label": "nap 13 (a 12. nap anyaga): mindenki Agnesre borul"
+  },
+  {
+   "id": "cut/n13_k47",
+   "label": "nap 13 (a 12. nap anyaga): Casimir a létrán, Cinnabelle virágot köt"
+  },
+  {
+   "id": "cut/n13_k48",
+   "label": "nap 13 (a 12. nap anyaga): a vőfélyek az oltár elé viszik őket"
+  },
+  {
+   "id": "cut/n13_k49",
+   "label": "nap 13 (a 12. nap anyaga): a násznép szeme kikerekedik"
+  },
+  {
+   "id": "cut/n13_k50",
+   "label": "nap 13 (a 12. nap anyaga): a nagymamakórus"
+  },
+  {
+   "id": "cut/n13_k51",
+   "label": "nap 13 (a 12. nap anyaga): Cinnabelle mereven mosolyog és sziszeg"
+  },
+  {
+   "id": "cut/n13_k52",
+   "label": "nap 13 (a 12. nap anyaga): Casimir megfogja Cinnabelle kezét"
+  },
+  {
+   "id": "cut/n13_k53",
+   "label": "nap 13 (a 12. nap anyaga): Herbert bácsi pecsétel"
+  },
+  {
+   "id": "cut/n13_k54",
+   "label": "nap 13 (a 12. nap anyaga): a csók a diadalív alatt"
+  },
+  {
+   "id": "cut/n13_k55",
+   "label": "nap 13 (a 12. nap anyaga): a torta rádől a vőfélyekre"
+  },
+  {
+   "id": "cut/n13_k56",
+   "label": "nap 13 (a 12. nap anyaga): a sáros igazi pár"
+  },
+  {
+   "id": "cut/n13_k57",
+   "label": "nap 13 (a 12. nap anyaga): a MÁKBOYZ megfordul a füstben"
+  },
+  {
+   "id": "cut/n13_k58",
+   "label": "nap 13 (a 12. nap anyaga): a szélgép Dóri arcába fúj"
+  },
+  {
+   "id": "cut/n13_k59",
+   "label": "nap 13 (a 12. nap anyaga): Sunny két napszemüvegben"
+  },
+  {
+   "id": "cut/n13_k60",
+   "label": "nap 13 (a 12. nap anyaga): Mochi sírja"
+  },
+  {
+   "id": "cut/n13_k61",
+   "label": "nap 13 (a 12. nap anyaga): Danny szóló balladája"
+  },
+  {
+   "id": "cut/n13_k62",
+   "label": "nap 13 (a 12. nap anyaga): a 4 fiú a szája elé kapja a kezét"
+  },
+  {
+   "id": "cut/n13_k63",
+   "label": "nap 13 (a 12. nap anyaga): Jimmy rapel a fakanállal"
+  },
+  {
+   "id": "cut/n13_k64",
+   "label": "nap 13 (a 12. nap anyaga): a „Lisztmentes szerelem” pólók"
+  },
+  {
+   "id": "cut/n13_k65",
+   "label": "nap 13 (a 12. nap anyaga): Victor lisztes kabátujja"
+  },
+  {
+   "id": "cut/n13_k66",
+   "label": "nap 13 (a 12. nap anyaga): lisztes lábnyomok a Kemence mögé"
+  },
+  {
+   "id": "cut/n13_k67",
+   "label": "nap 13 (a 12. nap anyaga): a betakart lisztes zsák"
+  },
+  {
+   "id": "cut/n13_k68",
+   "label": "nap 13 (a 12. nap anyaga): Dóri arca a Kemence fényében"
+  },
+  {
+   "id": "cut/n13_k69",
+   "label": "nap 13 (a 12. nap anyaga): Victor és Dóri egymásra néz"
+  },
+  {
+   "id": "cut/n13_k70",
+   "label": "nap 13 (a 12. nap anyaga): Jimmy méhészruhában"
+  },
+  {
+   "id": "cut/n13_k71",
+   "label": "nap 13 (a 12. nap anyaga): Jimmy a lisztesládában"
+  },
+  {
+   "id": "cut/n13_k72",
+   "label": "nap 13 (a 12. nap anyaga): Danny tésztáján lyuk"
+  },
+  {
+   "id": "cut/n13_k73",
+   "label": "nap 13 (a 12. nap anyaga): a tészta újraélesztése"
+  },
+  {
+   "id": "cut/n13_k74",
+   "label": "nap 13 (a 12. nap anyaga): Sunny megböki a tésztát"
+  },
+  {
+   "id": "cut/n13_k75",
+   "label": "nap 13 (a 12. nap anyaga): Sunny hanyatt, Grandma Ok legyezi"
+  },
+  {
+   "id": "cut/n13_k76",
+   "label": "nap 13 (a 12. nap anyaga): Victor csendben gyúr"
+  },
+  {
+   "id": "cut/n13_k77",
+   "label": "nap 13 (a 12. nap anyaga): Victor majdnem kerek tésztája"
+  },
+  {
+   "id": "cut/n13_k78",
+   "label": "nap 13 (a 12. nap anyaga): 1. hely, majdnem tészta"
+  },
+  {
+   "id": "cut/n13_k79",
+   "label": "nap 13 (a 12. nap anyaga): Dóri visszanéz az ajtóból"
+  },
+  {
+   "id": "cut/n13_k80",
+   "label": "nap 13 (a 12. nap anyaga): Victor mosolyogva gyúr"
+  },
+  {
+   "id": "cut/n13_k02",
+   "label": "nap 13 (a 12. nap anyaga): lopakodás a ládák között, Teddy belerúg egy ládába"
+  },
+  {
+   "id": "cut/n13_k32",
+   "label": "nap 13 (a 12. nap anyaga): a kalapácsgép mindent szétver"
+  },
+  {
+   "id": "cut/n13_k20",
+   "label": "nap 13 (a 12. nap anyaga): 10:47, lisztrobbanás"
+  },
+  {
+   "id": "cut/n13_kikoto_ejjel",
+   "label": "nap 13 (a 12. nap anyaga): a közös kikötő éjjel, üresen"
+  },
+  {
+   "id": "cut/n13_szemcsik",
+   "label": "nap 13 (a 12. nap anyaga): Agnes szeme, epikus csík"
+  },
+  {
+   "id": "cut/n13_lap",
+   "label": "nap 13 (a 12. nap anyaga): a segítségkérő lap közelről"
+  },
+  {
+   "id": "cut/n13_cinna_ebren",
+   "label": "nap 13 (a 12. nap anyaga): Cinnabelle ébren a diófa alatt"
+  },
+  {
+   "id": "cut/n13_walter_hunyorog",
+   "label": "nap 13 (a 12. nap anyaga): Walter hunyorogva nézi őket"
+  },
+  {
+   "id": "cut/n13_walter_leul",
+   "label": "nap 13 (a 12. nap anyaga): Walter leül közéjük"
+  },
+  {
+   "id": "cut/n13_cetlik",
+   "label": "nap 13 (a 12. nap anyaga): Walter leszedi a 3 cetlit"
+  },
+  {
+   "id": "cut/n13_gyerekek_kozel",
+   "label": "nap 13 (a 12. nap anyaga): a 7 gyerek egyet lép előre"
+  },
+  {
+   "id": "cut/n13_1031",
+   "label": "nap 13 (a 12. nap anyaga): 10:31, a harapás"
+  },
+  {
+   "id": "cut/n13_leteszi",
+   "label": "nap 13 (a 12. nap anyaga): Teddy leteszi a gyereket"
+  },
+  {
+   "id": "cut/n13_ablak",
+   "label": "nap 13 (a 12. nap anyaga): Teddy üldözőbe veszi a talicskát"
+  },
+  {
+   "id": "cut/n13_1109",
+   "label": "nap 13 (a 12. nap anyaga): 11:09, visszagurítják Caroline-t"
+  },
+  {
+   "id": "cut/n13_mutatnak",
+   "label": "nap 13 (a 12. nap anyaga): Teddy és Caroline egymásra mutat"
+  },
+  {
+   "id": "cut/n13_kez_a_kupacbol",
+   "label": "nap 13 (a 12. nap anyaga): kéz a diókupacból"
+  },
+  {
+   "id": "cut/n13_felretolja",
+   "label": "nap 13 (a 12. nap anyaga): Agnes félretolja a kalapácsot"
+  },
+  {
+   "id": "cut/n13_tiz_sorban",
+   "label": "nap 13 (a 12. nap anyaga): Agnes sorba rakja a diót"
+  },
+  {
+   "id": "cut/n13_lyukba_nez",
+   "label": "nap 13 (a 12. nap anyaga): Agnes belenéz a lyukba"
+  },
+  {
+   "id": "cut/n13_dio_a_lyuknal",
+   "label": "nap 13 (a 12. nap anyaga): a dió épen a lyuk szélén"
+  },
+  {
+   "id": "cut/n13_kihuzza",
+   "label": "nap 13 (a 12. nap anyaga): Agnes kihúzza Franket"
+  },
+  {
+   "id": "cut/n13_frank_bajusz",
+   "label": "nap 13 (a 12. nap anyaga): Frank próbálja, bajusz, lámpa, dió"
+  },
+  {
+   "id": "cut/n13_kantal",
+   "label": "nap 13 (a 12. nap anyaga): a tömeg kántál"
+  },
+  {
+   "id": "cut/n13_ernyok",
+   "label": "nap 13 (a 12. nap anyaga): esernyők a dióhéjeső ellen"
+  },
+  {
+   "id": "cut/n13_tal_teli",
+   "label": "nap 13 (a 12. nap anyaga): tálak tele dióbéllel"
+  },
+  {
+   "id": "cut/n13_tanonc_ajul",
+   "label": "nap 13 (a 12. nap anyaga): a tanonc elájul"
+  },
+  {
+   "id": "cut/n13_festekcsik",
+   "label": "nap 13 (a 12. nap anyaga): festékcsík Roger nevén"
+  },
+  {
+   "id": "cut/n13_vendegek_orak",
+   "label": "nap 13 (a 12. nap anyaga): a vendégek az órájukat nézik"
+  },
+  {
+   "id": "cut/n13_diadaliv",
+   "label": "nap 13 (a 12. nap anyaga): a diadalív alatt a füzérrel"
+  },
+  {
+   "id": "cut/n13_suttogas",
+   "label": "nap 13 (a 12. nap anyaga): suttogás a sorok között"
+  },
+  {
+   "id": "cut/n13_vallat_von",
+   "label": "nap 13 (a 12. nap anyaga): a násznép vállat von"
+  },
+  {
+   "id": "cut/n13_fej_fordul",
+   "label": "nap 13 (a 12. nap anyaga): Cinnabelle feje lassan Casimir felé fordul"
+  },
+  {
+   "id": "cut/n13_zokognak",
+   "label": "nap 13 (a 12. nap anyaga): csend, a vendégek zokognak"
+  },
+  {
+   "id": "cut/n13_ket_par",
+   "label": "nap 13 (a 12. nap anyaga): két pár a diadalív alatt"
+  },
+  {
+   "id": "cut/n13_odafesti",
+   "label": "nap 13 (a 12. nap anyaga): Casimir odafesti a nevüket"
+  },
+  {
+   "id": "cut/n13_mic_drop",
+   "label": "nap 13 (a 12. nap anyaga): Jimmy ledobja a fakanalat"
+  },
+  {
+   "id": "cut/n13_polok_kozel",
+   "label": "nap 13 (a 12. nap anyaga): a pólók, hajtásnyommal"
+  },
+  {
+   "id": "cut/n13_victor_mosoly",
+   "label": "nap 13 (a 12. nap anyaga): Victor túl sokáig mosolyog"
+  },
+  {
+   "id": "cut/n13_tanc",
+   "label": "nap 13 (a 12. nap anyaga): a fiúk táncolnak, Dóri elsétál"
+  },
+  {
+   "id": "cut/n13_visszacipeli",
+   "label": "nap 13 (a 12. nap anyaga): Dóri visszacipeli a zsákot"
+  },
+  {
+   "id": "cut/n13_olelkeznek",
+   "label": "nap 13 (a 12. nap anyaga): a tészta él, ölelkeznek"
+  },
+  {
+   "id": "cut/n13_radas",
+   "label": "nap 13 (a 12. nap anyaga): a győztesek ráadása"
+  },
+  {
+   "id": "cut/n13_dori_ajtonal",
+   "label": "nap 13 (a 12. nap anyaga): Dóri az ajtó felé indul"
+  },
+  {
+   "id": "cut/n13_frank_konyha",
+   "label": "nap 13 (a 12. nap anyaga): Frank konyhája, a krétatáblával"
+  },
+  {
+   "id": "cut/n13_dottie_haz",
+   "label": "nap 13 (a 12. nap anyaga): Dottie nagyi rendrakás utáni szobája"
+  },
+  {
+   "id": "cut/n13_hickory",
+   "label": "nap 13 (a 12. nap anyaga): a Hickory tér az esküvővel"
   }
  ],
  "vo": [
