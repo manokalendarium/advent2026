@@ -1502,6 +1502,10 @@
   {
    "id": "hatter/diodomb_hickory_ter",
    "label": "Diódomb: esküvő a Hickory téren"
+  },
+  {
+   "id": "hatter/makvolgy_lakas_este",
+   "label": "mákvölgyi kastély: Gwi-bi stúdiólakása, este"
   }
  ],
  "music": [
@@ -1560,7 +1564,9 @@
   "zene_n13_diodomb_reggel",
   "zene_n13_het_unoka",
   "zene_n13_diohegy",
-  "zene_n13_eskuvo"
+  "zene_n13_eskuvo",
+  "zene_n13e_terasz",
+  "zene_n13e_fal"
  ],
  "voices": [
   "agnes",
@@ -3268,6 +3274,102 @@
   {
    "id": "cut/n13_hickory",
    "label": "nap 13 (a 12. nap anyaga): a Hickory tér az esküvővel"
+  },
+  {
+   "id": "cut/n13e_bogre_kezek",
+   "label": "nap 13 este: Dóri leteszi a kakaót, Gwi-bi érte nyúl"
+  },
+  {
+   "id": "cut/n13e_profil_fal",
+   "label": "nap 13 este: Gwi-bi profilja, a messzi falat nézi"
+  },
+  {
+   "id": "cut/n13e_pipa_fust",
+   "label": "nap 13 este: a pipa és a füst közelről"
+  },
+  {
+   "id": "cut/n13e_pipa_gyujt",
+   "label": "nap 13 este: a pipa kialszik, újragyújtja"
+  },
+  {
+   "id": "cut/n13e_dioheej",
+   "label": "nap 13 este: a fél dióhéj a kezében"
+  },
+  {
+   "id": "cut/n13e_zsebbe",
+   "label": "nap 13 este: a dióhéj a zsebébe csúszik"
+  },
+  {
+   "id": "cut/n13e_pipacs_szel",
+   "label": "nap 13 este: pipacsok a szélben"
+  },
+  {
+   "id": "cut/n13e_bogre_szorit",
+   "label": "nap 13 este: Gwi-bi szorítja az üres bögrét"
+  },
+  {
+   "id": "cut/n13e_dori_asit",
+   "label": "nap 13 este: Dóri ásít"
+  },
+  {
+   "id": "cut/n13e_ablak_tukor",
+   "label": "nap 13 este: Gwi-bi az ablaknál, tükörkép"
+  },
+  {
+   "id": "cut/n13e_dori_ablak",
+   "label": "nap 13 este: Dóri éjjel az ablaknál, lent egy lámpás"
+  },
+  {
+   "id": "cut/n13e_kez_repedes",
+   "label": "nap 13 este: egy kéz a falon, a repedésen"
+  },
+  {
+   "id": "cut/n13e_ures_fal",
+   "label": "nap 13 este: a kéz elválik, a lámpás távolodik"
+  },
+  {
+   "id": "cut/n13e_fiatalember",
+   "label": "nap 13 este: a fiatalember a fal diódombi oldalán"
+  },
+  {
+   "id": "cut/n13e_tasak_mak",
+   "label": "nap 13 este: a vászontasak, mákszemek a tenyérben"
+  },
+  {
+   "id": "cut/n13e_repedes_feny",
+   "label": "nap 13 este: a repedés, két oldalról fény"
+  },
+  {
+   "id": "cut/n13e_korlaton_dudol",
+   "label": "nap 13 este: Gwi-bi a korláton dúdol"
+  },
+  {
+   "id": "cut/n13e_kortyol",
+   "label": "nap 13 este: Gwi-bi belekortyol a kakaóba"
+  },
+  {
+   "id": "cut/n13e_kortyol2",
+   "label": "nap 13 este: Gwi-bi megint kortyol (közelebb)"
+  },
+  {
+   "id": "cut/n13e_kortyol3",
+   "label": "nap 13 este: Gwi-bi sokáig nem szól (egészen közel)"
+  },
+  {
+   "id": "cut/n13e_dori_fele",
+   "label": "nap 13 este: Gwi-bi Dóri felé fordul"
+  },
+  {
+   "id": "cut/n13e_szem_oldal",
+   "label": "nap 13 este: Gwi-bi szeme oldalról (üvegrepedés)"
+  },
+  {
+   "id": "cut/n13e_hajat_koti",
+   "label": "nap 13 este: Gwi-bi felköti a haját, a kincsek"
+  },
+  {
+   "id": "cut/n13e_folyoso",
+   "label": "nap 13 este: a 10. emeleti folyosó este, Gwi-bi ajtaja"
   }
  ],
  "vo": [
@@ -6073,6 +6175,692 @@
    "dur": 47.15,
    "who": "Gwi-bi",
    "start": 0.0
+  },
+  {
+   "id": "gwibi_n12e_001",
+   "label": "Á, a tanárnő!",
+   "dur": 1.84,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_002",
+   "label": "Gyere csak, ülj ide mellém.",
+   "dur": 2.76,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n12e_003",
+   "label": "Hallottam, hogy ma Sunny két napszemüveget vett fel egymásra.",
+   "dur": 4.23,
+   "who": "Gwi-bi",
+   "start": 0.28
+  },
+  {
+   "id": "gwibi_n12e_004",
+   "label": "Ebben a kastélyban semmi nem marad titokban egy óránál tovább.",
+   "dur": 4.56,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_005",
+   "label": "Holnap hármat fog felvenni, meglátod.",
+   "dur": 3.64,
+   "who": "Gwi-bi",
+   "start": 0.46
+  },
+  {
+   "id": "gwibi_n12e_006",
+   "label": "Annál jobb, legalább nem vágja meg magát azzal a késsel, amit egész nap pörget.",
+   "dur": 5.32,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_007",
+   "label": "Ezt a fiúk csinálták?",
+   "dur": 2.49,
+   "who": "Gwi-bi",
+   "start": 0.32
+  },
+  {
+   "id": "gwibi_n12e_008",
+   "label": "Annak a hercegnek a kakaója, aki rá akarta vetni magát Nightmare-re?",
+   "dur": 5.8,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_009",
+   "label": "Nem annyira vészesen rossz, mint amire számítottam.",
+   "dur": 3.63,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_010",
+   "label": "Eszedbe ne jusson, még a végén azt hiszi, hogy megkedveltem.",
+   "dur": 5.64,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_011",
+   "label": "Mert azt nem a fiúk csinálják.",
+   "dur": 2.45,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_012",
+   "label": "A tölteléket Grandma Ok keveri, 80 éve ugyanazzal a fakanállal, és a receptet senkinek nem árulja el.",
+   "dur": 8.08,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_013",
+   "label": "Szerintem pont azért mond mindenre nemet, mert csak ő tudja, milyennek kell lennie.",
+   "dur": 5.49,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_014",
+   "label": "Nem bízza a véletlenre.",
+   "dur": 2.4,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n12e_015",
+   "label": "Pontosan, és most már érted, miért nem alszom jól éjszakánként.",
+   "dur": 6.03,
+   "who": "Gwi-bi",
+   "start": 1.48
+  },
+  {
+   "id": "gwibi_n12e_016",
+   "label": "Erre gondolni sem szeretek.",
+   "dur": 2.07,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_017",
+   "label": "A recept a konyhában van elzárva egy széfben, és ha eljön az idő, a leszármazottja megkapja.",
+   "dur": 6.6,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n12e_018",
+   "label": "Hallottam, hogy Victor ma reggel elrejtette a lisztet a Kemence mögé.",
+   "dur": 4.28,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_019",
+   "label": "Szerinted miért fél ennyire attól, hogy gyúrnia kell?",
+   "dur": 3.77,
+   "who": "Gwi-bi",
+   "start": 0.12
+  },
+  {
+   "id": "gwibi_n12e_020",
+   "label": "A dédunokája, de ezt ne kérdezd tőle, mert elsírja magát.",
+   "dur": 6.1,
+   "who": "Gwi-bi",
+   "start": 1.56
+  },
+  {
+   "id": "gwibi_n12e_021",
+   "label": "Egy recept ugyanis semmit nem ér, ha az, aki megkapja, még egy tésztát sem tud összegyúrni.",
+   "dur": 6.33,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n12e_022",
+   "label": "Ezért is.",
+   "dur": 1.2,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_023",
+   "label": "Meg azért, mert idén a ládáidnak csak a fele érkezett meg.",
+   "dur": 4.44,
+   "who": "Gwi-bi",
+   "start": 0.24
+  },
+  {
+   "id": "gwibi_n12e_024",
+   "label": "Tudom, és a többi valahol a kikötőben eltűnt.",
+   "dur": 3.64,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_025",
+   "label": "Én pedig nem akarom, hogy Mákvölgy karácsonya egy ládán múljon.",
+   "dur": 4.07,
+   "who": "Gwi-bi",
+   "start": 0.12
+  },
+  {
+   "id": "gwibi_n12e_026",
+   "label": "Mindenki fél valamitől ebben a kastélyban, Victor csak rosszabbul rejtegeti, mint a többiek.",
+   "dur": 6.11,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_027",
+   "label": "Én semmitől, Dóri, mert én vagyok az, akitől félni szoktak.",
+   "dur": 4.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_028",
+   "label": "És te?",
+   "dur": 0.83,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_029",
+   "label": "Te mitől félsz, azon kívül, hogy a fiúk talán soha nem tanulnak meg gyúrni?",
+   "dur": 5.52,
+   "who": "Gwi-bi",
+   "start": 0.19
+  },
+  {
+   "id": "gwibi_n12e_030",
+   "label": "Haza fogsz érni, ezt megígértem, és én mindig betartom, amit ígérek.",
+   "dur": 5.64,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_031",
+   "label": "Nálatok hogy megy ilyenkor?",
+   "dur": 2.51,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_032",
+   "label": "Gondolom, te kezded.",
+   "dur": 2.19,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_033",
+   "label": "Nálunk a pipacsok télen sem hervadnak el.",
+   "dur": 3.64,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_034",
+   "label": "Karácsony éjjelén mindenki kimegy a mezőre, és letesz egy lámpást a virágok közé, aztán reggelig ott hagyja.",
+   "dur": 7.32,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n12e_035",
+   "label": "Idefentről ilyenkor az egész völgy világít.",
+   "dur": 3.33,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n12e_036",
+   "label": "Én a császárnő vagyok, én idefentről nézem.",
+   "dur": 5.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_037",
+   "label": "Régen én is kitettem.",
+   "dur": 1.77,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_038",
+   "label": "Pont ilyen, csak alacsonyabb.",
+   "dur": 2.9,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_039",
+   "label": "Rengeteget olvastam, és egész nap parancsolgattam Nightmare-nek.",
+   "dur": 5.15,
+   "who": "Gwi-bi",
+   "start": 0.62
+  },
+  {
+   "id": "gwibi_n12e_040",
+   "label": "Amióta az eszemet tudom.",
+   "dur": 2.08,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_041",
+   "label": "Ő tanított meg olvasni, és még most is ő hozza fel a könyveimet a könyvtárból.",
+   "dur": 5.81,
+   "who": "Gwi-bi",
+   "start": 0.14
+  },
+  {
+   "id": "gwibi_n12e_042",
+   "label": "Mert rossz érzésem van, Dóri.",
+   "dur": 2.39,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_043",
+   "label": "Do-yun azóta sem válaszolt.",
+   "dur": 2.45,
+   "who": "Gwi-bi",
+   "start": 0.23
+  },
+  {
+   "id": "gwibi_n12e_044",
+   "label": "Egy császár, aki nem válaszol, az soha nem jó előjel.",
+   "dur": 3.75,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n12e_045",
+   "label": "Egy császár soha nem annyira elfoglalt, hogy ne írjon vissza egy másik császárnak.",
+   "dur": 5.01,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_046",
+   "label": "Hacsak nem akarja, hogy a másik megtudja, mire készül.",
+   "dur": 4.01,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n12e_047",
+   "label": "Szerintem odaát valami nagyobbat terveznek.",
+   "dur": 3.36,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n12e_048",
+   "label": "Az eltűnt ládák csak kóstolgatás, hogy lássák, meddig mehetnek el, mielőtt visszaütök.",
+   "dur": 5.83,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n12e_049",
+   "label": "Azt, amit egy császárnőnek kell.",
+   "dur": 3.55,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_050",
+   "label": "Egyszer.",
+   "dur": 1.55,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_051",
+   "label": "Régen.",
+   "dur": 1.61,
+   "who": "Gwi-bi",
+   "start": 0.37
+  },
+  {
+   "id": "gwibi_n12e_052",
+   "label": "Gyerekkoromban a fal tövébe jártam olvasni, mert ott senki nem zavart.",
+   "dur": 4.89,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_053",
+   "label": "Egy nap valaki a túloldalról elkezdett kopogni a falon, és nem hagyta abba.",
+   "dur": 5.64,
+   "who": "Gwi-bi",
+   "start": 0.23
+  },
+  {
+   "id": "gwibi_n12e_054",
+   "label": "Napokig kopogott, minden egyes délután.",
+   "dur": 3.84,
+   "who": "Gwi-bi",
+   "start": 0.63
+  },
+  {
+   "id": "gwibi_n12e_055",
+   "label": "Egyszer annyira elegem lett, hogy átkiabáltam neki, hogy fejezze be, mert nem tudok tőle olvasni.",
+   "dur": 5.81,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n12e_056",
+   "label": "Akkor szólt át hozzám először, egy repedésen, ami nem volt szélesebb, mint a kisujjam.",
+   "dur": 5.94,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n12e_057",
+   "label": "Azt kérdezte, hogy ki vagyok.",
+   "dur": 1.89,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_058",
+   "label": "De nem mondtam meg neki.",
+   "dur": 1.96,
+   "who": "Gwi-bi",
+   "start": 0.15
+  },
+  {
+   "id": "gwibi_n12e_059",
+   "label": "És ő sem mondta meg a sajátját.",
+   "dur": 2.76,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n12e_060",
+   "label": "Tudod, nekem az a hely volt a kedvenc olvasóhelyem, mert csönd volt, tudtam figyelni.",
+   "dur": 6.69,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_061",
+   "label": "Úgy tűnt, hogy a fal másik oldalán is nyugalom van azon a ponton, ezért ő is mindig ide járt.",
+   "dur": 6.26,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n12e_062",
+   "label": "Hát... beszélgettünk.",
+   "dur": 2.8,
+   "who": "Gwi-bi",
+   "start": 0.21
+  },
+  {
+   "id": "gwibi_n12e_063",
+   "label": "Aztán sokáig minden délután kiszöktem hozzá.",
+   "dur": 3.57,
+   "who": "Gwi-bi",
+   "start": 0.23
+  },
+  {
+   "id": "gwibi_n12e_064",
+   "label": "Egy nap pedig nem jött többet.",
+   "dur": 2.07,
+   "who": "Gwi-bi",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n12e_065",
+   "label": "Nem tudom, valószínűleg már nem él.",
+   "dur": 4.04,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_066",
+   "label": "Mindegy.",
+   "dur": 1.38,
+   "who": "Gwi-bi",
+   "start": 0.36
+  },
+  {
+   "id": "gwibi_n12e_067",
+   "label": "Hagyjuk ezt kérlek, jó?",
+   "dur": 2.05,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_068",
+   "label": "Semmi.",
+   "dur": 1.3,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_069",
+   "label": "Éhes vagyok.",
+   "dur": 1.21,
+   "who": "Gwi-bi",
+   "start": 0.18
+  },
+  {
+   "id": "gwibi_n12e_070",
+   "label": "Te ettél ma valamit?",
+   "dur": 1.62,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n12e_071",
+   "label": "Az nem vacsora.",
+   "dur": 1.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_072",
+   "label": "Gyere velem, cserébe a kakaóért megtanítalak valamire, ami tényleg finom.",
+   "dur": 5.84,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n12e_073",
+   "label": "A lakásomba.",
+   "dur": 1.49,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_074",
+   "label": "Nem.",
+   "dur": 1.23,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_075",
+   "label": "Kivételesen.",
+   "dur": 1.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_076",
+   "label": "Tartozom neked egy kakaóval, és nem szeretek tartozni.",
+   "dur": 4.44,
+   "who": "Gwi-bi",
+   "start": 0.2
+  },
+  {
+   "id": "gwibi_n12e_077",
+   "label": "Annál sokkal jobb.",
+   "dur": 2.27,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_078",
+   "label": "Ezt a szót még egyszer ne halljam ebben a lakásban.",
+   "dur": 2.92,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_079",
+   "label": "Ez ramyeon, és Mákvölgyben senki nem csinálja jobban nálam.",
+   "dur": 4.55,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n12e_080",
+   "label": "A víz legyen pontosan 550 milliliter, egy cseppel se több.",
+   "dur": 4.91,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_081",
+   "label": "20 éve csinálom, Dóri, a szemem pontosabb, mint a fiúk mérlege.",
+   "dur": 4.75,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_082",
+   "label": "Előbb a fűszer, aztán a tészta, mert így a leves egyszerre lesz forró és csípős.",
+   "dur": 6.61,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_083",
+   "label": "A tésztát soha nem töröd ketté, mert az szerencsétlenséget hoz.",
+   "dur": 4.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_084",
+   "label": "Hogy levegőt kapjon, mert attól lesz rugalmas.",
+   "dur": 3.1,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_085",
+   "label": "Pontosan 4 percig főzöd, és egy másodperccel sem tovább.",
+   "dur": 4.61,
+   "who": "Gwi-bi",
+   "start": 0.16
+  },
+  {
+   "id": "gwibi_n12e_086",
+   "label": "Akkor megeheted egyedül.",
+   "dur": 2.12,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_087",
+   "label": "A tojást nem keverjük meg, mert akkor zavaros lesz a leves.",
+   "dur": 4.28,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_088",
+   "label": "A végén jön rá a sajt, hogy elolvadjon a tetején, és egy marék újhagyma.",
+   "dur": 6.03,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_089",
+   "label": "Mert úgy finomabb, és ezt ne kérdőjelezd meg.",
+   "dur": 4.11,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_090",
+   "label": "És a kimchi nélkül meg se próbáld, mert az a ramyeon fele.",
+   "dur": 4.33,
+   "who": "Gwi-bi",
+   "start": 0.13
+  },
+  {
+   "id": "gwibi_n12e_091",
+   "label": "Tudom.",
+   "dur": 1.23,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_092",
+   "label": "Nightmare.",
+   "dur": 1.19,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_093",
+   "label": "Amikor kicsi voltam, és nem tudtam aludni, mindig főzött nekem egyet, és addig ült mellettem, amíg el nem aludtam.",
+   "dur": 8.68,
+   "who": "Gwi-bi",
+   "start": 0.17
+  },
+  {
+   "id": "gwibi_n12e_094",
+   "label": "Ha ezt bárkinek elmondod, téged is a falhoz küldelek.",
+   "dur": 4.13,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_095",
+   "label": "Menj aludni, holnap is korán kell lemenned a fiúkhoz.",
+   "dur": 3.47,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_096",
+   "label": "Holnap te jössz, és megmutatod, mit tudsz.",
+   "dur": 3.62,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n12e_097",
+   "label": "Ha rosszabb lesz, mint az enyém, kitiltalak a lakásból.",
+   "dur": 3.85,
+   "who": "Gwi-bi",
+   "start": 0.1
+  },
+  {
+   "id": "gwibi_n12e_098",
+   "label": "Jó éjt, Dóri.",
+   "dur": 1.88,
+   "who": "Gwi-bi",
+   "start": 0
   }
  ],
  "klipek": [
@@ -7380,6 +8168,22 @@
    ],
    "img": "anim/hely/terasz.png",
    "kep": "anim/hely/terasz_kep.png"
+  },
+  {
+   "id": "lakas_este",
+   "label": "Gwi-bi stúdiólakása (este)",
+   "img": "anim/hely/lakas_este.png",
+   "kep": "anim/hely/lakas_kep_este.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#a8b8ff",
+   "fenyJobb": "#ff9a60",
+   "arnyalat": [
+    0.98,
+    0.96,
+    1.0
+   ]
   }
  ]
 }
