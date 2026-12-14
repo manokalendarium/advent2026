@@ -49183,10 +49183,7 @@
      "c": "teddy-teli",
      "e": "sheepish"
     },
-    "right": {
-     "c": "teddy-teli",
-     "e": "thinking"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -49199,10 +49196,7 @@
      "c": "teddy-teli",
      "e": "sheepish"
     },
-    "right": {
-     "c": "teddy-teli",
-     "e": "thinking"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -49263,10 +49257,7 @@
      "c": "caroline-teli",
      "e": "pointleft"
     },
-    "right": {
-     "c": "caroline-teli",
-     "e": "sad"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -49279,10 +49270,7 @@
      "c": "caroline-teli",
      "e": "pointleft"
     },
-    "right": {
-     "c": "caroline-teli",
-     "e": "sad"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -49295,10 +49283,7 @@
      "c": "caroline-teli",
      "e": "pointleft"
     },
-    "right": {
-     "c": "caroline-teli",
-     "e": "sad"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -49311,10 +49296,7 @@
      "c": "caroline-teli",
      "e": "sad"
     },
-    "right": {
-     "c": "caroline-teli",
-     "e": "sad"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -50846,10 +50828,7 @@
      "c": "manager",
      "e": "pleased"
     },
-    "right": {
-     "c": "manager",
-     "e": "laughing"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -50862,10 +50841,7 @@
      "c": "manager",
      "e": "pleased"
     },
-    "right": {
-     "c": "manager",
-     "e": "laughing"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -50878,10 +50854,7 @@
      "c": "manager",
      "e": "pleased"
     },
-    "right": {
-     "c": "manager",
-     "e": "laughing"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -50894,10 +50867,7 @@
      "c": "manager",
      "e": "pleased"
     },
-    "right": {
-     "c": "manager",
-     "e": "laughing"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
