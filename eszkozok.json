@@ -8106,8 +8106,8 @@
    "h": 144,
    "x": 32,
    "arc": [
-    97,
-    40
+    96,
+    37
    ],
    "kozep": "kedves",
    "erzelmek": [
@@ -8116,11 +8116,13 @@
      "label": "kedves, mosolygós (alap)",
      "loops": [
       "kedves1",
-      "kedves2"
+      "kedves2",
+      "kedves3"
      ]
     }
    ],
-   "fps": 7
+   "fps": 8,
+   "simit": true
   }
  ],
  "animHelyek": [
