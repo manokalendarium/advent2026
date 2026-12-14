@@ -49151,7 +49151,7 @@
    {
     "type": "narr",
     "img": "cut/n14_neni_mosoly",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3.5
@@ -49163,8 +49163,7 @@
     "text": "",
     "music": "",
     "wait": 2.2,
-    "gyors": true,
-    "fx": "csattanas"
+    "gyors": true
    },
    {
     "type": "narr",
@@ -49385,7 +49384,7 @@
    {
     "type": "narr",
     "img": "cut/n14_dio_times",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3.5
@@ -49393,7 +49392,7 @@
    {
     "type": "narr",
     "img": "cut/n14_nut_magazin",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3.5
@@ -49404,7 +49403,10 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 3.5,
+    "vagas": true,
+    "gyors": true,
+    "fx": "csattanas"
    },
    {
     "type": "narr",
@@ -49429,10 +49431,7 @@
      "c": "teddy-teli",
      "e": "fejet"
     },
-    "right": {
-     "c": "cinnabelle-teli",
-     "e": "sad"
-    },
+    "right": null,
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
@@ -50282,10 +50281,12 @@
    {
     "type": "narr",
     "img": "cut/n14_teddy_beront",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 3.5,
+    "gyors": true,
+    "fx": "csattanas"
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -50991,7 +50992,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 2
    },
    {
     "type": "narr",
@@ -50999,7 +51000,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3.5
+    "wait": 2
    },
    {
     "type": "anim",
@@ -51007,8 +51008,36 @@
     "e": "kedves",
     "hely": "manager_iroda",
     "vo": "do_yun_elevenlabs_2026_12_14t08_40_22_do_yun_ge",
+    "voTerv": "doyun_n14_001",
+    "blip": "manager",
     "text": "Miben segíthetek nektek?",
     "ter": "szoba"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "..."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ó jaj."
    },
    {
     "type": "narr",
@@ -51017,6 +51046,10 @@
     "text": "",
     "music": "csend",
     "wait": 1.5
+   },
+   {
+    "type": "folytatas",
+    "at": "16:00"
    }
   ]
  },
