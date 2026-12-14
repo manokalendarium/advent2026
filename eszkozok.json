@@ -4045,7 +4045,7 @@
   {
    "id": "gwibi_n7_027",
    "label": "Felőlem addig vándorolnak Mákvölgyben, ameddig akarnak.",
-   "dur": 4.0,
+   "dur": 4,
    "who": "Gwi-bi",
    "start": 0.04
   },
@@ -4341,7 +4341,7 @@
    "label": "A diódombi rohadékok majdnem egy hónapig minden reggel beálltak a mákvölgyi kikötőbe, és átirányították a mi adagunkat magukhoz.",
    "dur": 8.83,
    "who": "Gwi-bi",
-   "start": 0.0
+   "start": 0
   },
   {
    "id": "gwibi_n7_085",
@@ -4425,7 +4425,7 @@
    "label": "Maradj itt velem.",
    "dur": 1.72,
    "who": "Gwi-bi",
-   "start": 0.0
+   "start": 0
   },
   {
    "id": "gwibi_n7_102",
@@ -4495,7 +4495,7 @@
    "label": "Nem akarlak fogva tartani.",
    "dur": 2.17,
    "who": "Gwi-bi",
-   "start": 0.0
+   "start": 0
   },
   {
    "id": "gwibi_n7_119",
@@ -5081,7 +5081,7 @@
   {
    "id": "gwibi_n8_030",
    "label": "A többi szoba nem fontos, többnyire levéltárak, személyzeti mosdók és irodák.",
-   "dur": 6.0,
+   "dur": 6,
    "who": "Gwi-bi",
    "start": 0.15
   },
@@ -5130,7 +5130,7 @@
   {
    "id": "gwibi_n8_037",
    "label": "A lépcső felvisz az emeletre, kibaszott meglepő, mi?",
-   "dur": 4.0,
+   "dur": 4,
    "who": "Gwi-bi",
    "start": 0
   },
@@ -5179,7 +5179,7 @@
   {
    "id": "gwibi_n8_044",
    "label": "A szobád pedig a 304-es, de ezt már tudod.",
-   "dur": 4.0,
+   "dur": 4,
    "who": "Gwi-bi",
    "start": 0.1
   },
@@ -5207,7 +5207,7 @@
   {
    "id": "gwibi_n8_048",
    "label": "A hatodik emeleten van a kastély könyvtára. Ha szórakoznál egy kicsit az itt töltött idő alatt.",
-   "dur": 6.0,
+   "dur": 6,
    "who": "Gwi-bi",
    "start": 0
   },
@@ -5767,7 +5767,7 @@
   {
    "id": "gwibi_n9_106",
    "label": "Ezt is ő mondta, hogy így mondd, ugye?",
-   "dur": 3.0,
+   "dur": 3,
    "who": "Gwi-bi",
    "start": 0
   },
@@ -6194,7 +6194,7 @@
   {
    "id": "nightmare_n9_020",
    "label": "Ez is maradjon köztünk, kérlek.",
-   "dur": 3.0,
+   "dur": 3,
    "who": "Nightmare",
    "start": 0
   },
@@ -6264,7 +6264,7 @@
   {
    "id": "nightmare_n9_030",
    "label": "Gyerekkora óta mellette vagyok, Dóri.",
-   "dur": 3.0,
+   "dur": 3,
    "who": "Nightmare",
    "start": 0
   },
@@ -6315,7 +6315,7 @@
    "label": "Szia Dóri! (11. nap, elmaradt rész)",
    "dur": 47.15,
    "who": "Gwi-bi",
-   "start": 0.0
+   "start": 0
   },
   {
    "id": "gwibi_n12e_001",
@@ -6565,7 +6565,7 @@
   {
    "id": "gwibi_n12e_036",
    "label": "Én a császárnő vagyok, én idefentről nézem.",
-   "dur": 5.0,
+   "dur": 5,
    "who": "Gwi-bi",
    "start": 0
   },
@@ -7002,6 +7002,13 @@
    "dur": 1.88,
    "who": "Gwi-bi",
    "start": 0
+  },
+  {
+   "id": "do_yun_elevenlabs_2026_12_14t08_06_28_do_yun_s5",
+   "label": "ElevenLabs 2026-12-14T08 06 28 Do-yun s50 sim75 v4",
+   "dur": 2.55,
+   "who": "Do-yun",
+   "start": 0.22
   }
  ],
  "klipek": [
@@ -8297,7 +8304,7 @@
    "arnyalat": [
     0.98,
     0.96,
-    1.0
+    1
    ]
   },
   {
@@ -8343,7 +8350,7 @@
    "arnyalat": [
     0.8,
     0.82,
-    1.0
+    1
    ],
    "img": "anim/hely/szoba304_ej.png",
    "kep": "anim/hely/szoba304_ej_kep.png"
@@ -8357,7 +8364,7 @@
    "fenyBal": "#ffc070",
    "fenyJobb": "#ff9050",
    "arnyalat": [
-    1.0,
+    1,
     0.88,
     0.78
    ],
@@ -8410,7 +8417,7 @@
    "arnyalat": [
     0.98,
     0.96,
-    1.0
+    1
    ]
   },
   {
