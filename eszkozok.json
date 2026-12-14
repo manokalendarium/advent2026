@@ -339,7 +339,8 @@
     "phoneshock",
     "phonesleepy",
     "hungover",
-    "wink"
+    "wink",
+    "fejet"
    ],
    "voice": "teddy",
    "frame": "teddy"
@@ -976,6 +977,30 @@
    ],
    "voice": "herbert",
    "frame": ""
+  },
+  {
+   "id": "manager",
+   "name": "Manager",
+   "label": "Manager (Diódomb, ingben)",
+   "emotions": [
+    "pleased",
+    "surprised",
+    "thinking",
+    "laughing",
+    "neutral"
+   ],
+   "voice": "manager",
+   "frame": ""
+  },
+  {
+   "id": "ugyintezo",
+   "name": "Ügyintéző",
+   "label": "Ügyintéző (Diódomb)",
+   "emotions": [
+    "deadpan"
+   ],
+   "voice": "ugyintezo",
+   "frame": ""
   }
  ],
  "backgrounds": [
@@ -1506,6 +1531,14 @@
   {
    "id": "hatter/makvolgy_lakas_este",
    "label": "mákvölgyi kastély: Gwi-bi stúdiólakása, este"
+  },
+  {
+   "id": "hatter/diodomb_hivatal_modern",
+   "label": "Diódomb: a Segítségnyújtási Hivatal (modern)"
+  },
+  {
+   "id": "hatter/diodomb_manager_iroda",
+   "label": "Diódomb: a Manager irodája"
   }
  ],
  "music": [
@@ -1566,7 +1599,9 @@
   "zene_n13_diohegy",
   "zene_n13_eskuvo",
   "zene_n13e_terasz",
-  "zene_n13e_fal"
+  "zene_n13e_fal",
+  "zene_n14_hivatal",
+  "zene_n14_pezsgo"
  ],
  "voices": [
   "agnes",
@@ -1604,7 +1639,9 @@
   "walter",
   "dottie",
   "frank",
-  "herbert"
+  "herbert",
+  "manager",
+  "ugyintezo"
  ],
  "cuts": [
   {
@@ -3370,6 +3407,110 @@
   {
    "id": "cut/n13e_folyoso",
    "label": "nap 13 este: a 10. emeleti folyosó este, Gwi-bi ajtaja"
+  },
+  {
+   "id": "cut/n14_hivatal_kivul",
+   "label": "nap 14: a Segítségnyújtási Hivatal kívülről"
+  },
+  {
+   "id": "cut/n14_sorok",
+   "label": "nap 14: kígyózó sorok az ügyintézőkhöz"
+  },
+  {
+   "id": "cut/n14_teddy_neni",
+   "label": "nap 14: Teddy vigyázállásban a néni előtt"
+  },
+  {
+   "id": "cut/n14_teddy_magyaraz",
+   "label": "nap 14: Teddy kedvesen magyaráz a néninek"
+  },
+  {
+   "id": "cut/n14_neni_mosoly",
+   "label": "nap 14: a néni csukott szemmel mosolyog"
+  },
+  {
+   "id": "cut/n14_neni_rage",
+   "label": "nap 14: a néni arca rage face-re vált"
+  },
+  {
+   "id": "cut/n14_neni_ver",
+   "label": "nap 14: a néni elveri Teddyt a botjával"
+  },
+  {
+   "id": "cut/n14_kanape",
+   "label": "nap 14: a többiek leülnek a kanapéra"
+  },
+  {
+   "id": "cut/n14_casimir_magazinok",
+   "label": "nap 14: Casimir felemel 2 magazint"
+  },
+  {
+   "id": "cut/n14_casimir_fapofa",
+   "label": "nap 14: Casimir fapofával visszateszi a magazinokat"
+  },
+  {
+   "id": "cut/n14_ugyintezo_ablak",
+   "label": "nap 14: Teddy az ügyintézői ablaknál"
+  },
+  {
+   "id": "cut/n14_papirok_plexi",
+   "label": "nap 14: a papírok a plexi alatt"
+  },
+  {
+   "id": "cut/n14_folyoso",
+   "label": "nap 14: Teddy a hivatal folyosóján"
+  },
+  {
+   "id": "cut/n14_teddy_szem",
+   "label": "nap 14: felcsillan Teddy szeme"
+  },
+  {
+   "id": "cut/n14_papir_asztal",
+   "label": "nap 14: Teddy az asztalra csapja a papírokat"
+  },
+  {
+   "id": "cut/n14_pezsgo",
+   "label": "nap 14: a többiek pezsgőspohárral az irodában"
+  },
+  {
+   "id": "cut/n14_fogas",
+   "label": "nap 14: a fogason Do-yun császári ruhája és koronája"
+  },
+  {
+   "id": "cut/n14_manager_fogas",
+   "label": "nap 14: a Manager leveszi a ruhát a fogasról"
+  },
+  {
+   "id": "cut/n14_gomb",
+   "label": "nap 14: Casimir megnyomja a „Kérvény benyújtása” gombot"
+  },
+  {
+   "id": "cut/n14_sorszam",
+   "label": "nap 14: a sorszám: 1435, előtted lévők száma: 1434"
+  },
+  {
+   "id": "cut/n14_dio_times",
+   "label": "nap 14: a Dió Times borítója"
+  },
+  {
+   "id": "cut/n14_nut_magazin",
+   "label": "nap 14: a második magazin, cenzúrázva"
+  },
+  {
+   "id": "cut/n14_staff_only",
+   "label": "nap 14: Teddy beront a STAFF ONLY ajtón"
+  },
+  {
+   "id": "cut/n14_manager_ajto",
+   "label": "nap 14: az ajtó: MANAGER"
+  },
+  {
+   "id": "cut/n14_teddy_beront",
+   "label": "nap 14: Teddy beront az irodába"
+  },
+  {
+   "id": "cut/n14_3_oraval_kesobb",
+   "label": "nap 14: címkép: 3 órával később"
   }
  ],
  "vo": [
@@ -7940,6 +8081,32 @@
    ],
    "simit": true,
    "fps": 7
+  },
+  {
+   "id": "doyun",
+   "name": "Do-yun",
+   "label": "Do-yun (császári ruhában, derékig)",
+   "dir": "anim/doyun/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    97,
+    40
+   ],
+   "kozep": "kedves",
+   "erzelmek": [
+    {
+     "id": "kedves",
+     "label": "kedves, mosolygós (alap)",
+     "loops": [
+      "kedves1",
+      "kedves2"
+     ]
+    }
+   ],
+   "fps": 7
   }
  ],
  "animHelyek": [
@@ -8244,6 +8411,22 @@
     0.98,
     0.96,
     1.0
+   ]
+  },
+  {
+   "id": "manager_iroda",
+   "label": "Diódomb: a Manager irodája",
+   "img": "anim/hely/manager_iroda.png",
+   "kep": "anim/hely/manager_iroda_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffd6a0",
+   "fenyJobb": "#ffb070",
+   "arnyalat": [
+    1.03,
+    0.97,
+    0.9
    ]
   }
  ]

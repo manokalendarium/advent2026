@@ -48192,6 +48192,2866 @@
    }
   ]
  },
+ "nap14": {
+  "title": "A harmadik pecsét",
+  "text": "Három papír, három pecsét, és egy hivatal, ahol semmi sem egyszerű.",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "teddy-teli",
+   "e": "fejet"
+  },
+  "party": [
+   "caroline-teli",
+   "teddy-teli",
+   "cinnabelle-teli",
+   "casimir-teli",
+   "agnes-teli"
+  ],
+  "steps": [
+   {
+    "type": "narr",
+    "img": "cut/n14_hivatal_kivul",
+    "move": "in",
+    "text": "",
+    "music": "zene_n14_hivatal",
+    "wait": 3.5,
+    "resz": "n14_resz1"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nnna, meg is volnánk mind a 3 feladattal."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Íme a 3 pecsét, uram!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fantasztikus, nagyon jó!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól ment minden?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon jól éreztük magunkat."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kölykök nagyon aranyosak voltak, bár az egyik adót szedett."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem igazán értem, honnan szedte ezt, de az életben biztos nem ő lesz mások kedvence."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Carrie is nagyon élvezte, ugye, hercegnő?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De legalább a pecsét megvan."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Így, ahogy mondod!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyszerű, örülök, hogy jól éreztétek magatokat!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Általában nem szokták ezt mondani Dottie nagyi háza után, de úgy látszik, ti tudtok valamit!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És úgy hallottam, hogy a dióitok is fel lettek törve."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy kicsit előre dolgoztunk, most egy pár napig tud pihenni a tanonc."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó volt, bár a padlót be kell majd foltozni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tátong rajta egy lyuk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondja, Frank mester iszik?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Frank mester sosem vetette meg az italt."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Viszont hál' istennek sosem süllyedt mélyre."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A diópálinka a kedvence."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Meg kéne kóstolnotok!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Talán majd máskor, de biztos nagyon finom!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ti, gerlepár?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagy inkább házaspár?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem csak díszíteni mentetek?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, de."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De úgy alakult, hogy összeházasodtunk, teljesen véletlenül."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, gyönyörű volt."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudtam, hogy egy emberbe újra bele lehet szeretni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ez most sikerült."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Cinna…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te el voltál jegyezve?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, nem."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De mit számít, a célt elértük!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És a pecsét is megvan."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a lényeg!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mivel ennyire ügyesek voltatok, természetesen a kérvényt is benyújthatjátok a császárnak."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kérlek titeket, hogy álljatok be a sor végére, és várjatok türelmesen."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekem muszáj mennem, egy kis kertimunka még vár rám ma."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És a tanács is fontos összeülést iktatott be mára."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden jót, uralkodók!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "walter",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minden jót, Walter úr!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Öhm."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, hogy ideje beállni a sorba."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_sorok",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjatok, nézzétek."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ott lehet sorszámot húzni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megnézem."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_gomb",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_sorszam",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Öhm."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, azt hiszem, hogy ez egy kicsit hosszú idő lesz."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmmm…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van egy ötletem."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ott egy néni, nagyon kedvesnek tűnik, szerintem beengedne maga elé."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak azt kell mondani, hogy nagyon sietünk, mert most baj van."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjatok, megpróbálom, intek, ha jöhettek!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_teddy_neni",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_teddy_magyaraz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_neni_mosoly",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_neni_rage",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "gyors": true,
+    "fx": "csattanas"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_neni_ver",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "gyors": true,
+    "fx": "csattanas"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, azt hiszem, hogy ez nem fog menni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Valaki más, ötletek?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt hiszem, hogy muszáj lesz kivárni a sorunkat."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Carrie, abban BIZTOS lehetsz, hogy én nem állom ki ezt a sort."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A lábaim össze fognak csuklani."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pointleft"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézzétek, ott van egy pár kanapé, üljetek le oda."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pointleft"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Félóránként váltjuk egymást a sorban."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pointleft"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van ott egy pár magazin is, unatkozni nem fogunk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kibírjuk, úgysincs jobb dolgunk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igaz."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline, kezded akkor?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kezdem."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó pihenést."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kanape",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_casimir_magazinok",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_dio_times",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_nut_magazin",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_casimir_fapofa",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_3_oraval_kesobb",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_ugyintezo_ablak",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "fejet"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Istenem, el sem hiszem, hogy elértünk ide."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "fejet"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudja, mióta várunk itt?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "fejet"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tudom."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "fejet"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Miben segíthetek?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem érdekli? 3 órája várunk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A császárhoz szeretnénk kérvényt benyújtani."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mivel kapcsolatban?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak szeretnénk vele beszélni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A barátunkat elrabolták a mákvölgyiek, és ki kell szabadítsuk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úgy gondoljuk, a császár segítségünkre lehetne ebben."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A papírokat kérném."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Parancsoljon, kedves!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_papirok_plexi",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez csak 2."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "2?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Három papír van ott, három pecséttel."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dottie néni pecsétje itt van."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Frank mesteré is hiteles."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A harmadik egy házassági pecsét, nem hivatalos segítségnyújtást igazoló pecsét."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sajnálom."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a…?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir, Cinnabelle, gyertek ide!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt vagyunk."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ti nem hoztatok pecsétet?!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De hát ott van, odaadtuk!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rajta van a pecsét!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Uram, sajnálom, de ez…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "EGY PECSÉT."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Így, ahogy mondom."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon sajnálom, de ezt nem tudjuk elfogadni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én azt javasolnám, hogy menjenek a táblához, és válasszanak egy nyitott ügyet, ahol segítséget tudnak nyújtani."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A két papírt félrerakom, ha elhozzák a harmadikat is, akkor természetesen benyújthatják a kérvényt."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "DE OTT A PECSÉT!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elvégeztük a feladatot!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hölgyem, értem, de ez egy házasságot igazoló pecsét."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyébként hadd gratuláljak, a házasság egy gyöny…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "El ne kezdje!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hol a felettese?!"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretnék beszélni vele."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sajnos a felettesem most nem elérhető, épp ebédszüneten van. 1 óra múlva tudom őt hívni."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Re… rendben."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Esetleg…"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elkérhetném a pecsétes lapokat?"
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jobb lenne, ha nálam lennének."
+   },
+   {
+    "bg": "hatter/diodomb_hivatal_modern",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "ugyintezo",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Természetesen, parancsoljon."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_staff_only",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_folyoso",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_teddy_szem",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_manager_ajto",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_teddy_beront",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ön a felettese a kint ülő hölgynek?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó… jó napot!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, minden rendben?"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_papir_asztal",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5,
+    "fx": "csattanas"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azért jöttünk, hogy a császárnak kérvényt nyújtsunk be."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Segítségre van szükségünk, nem is kicsire."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A barátunkat elrabolták, Mákvölgyben van, a kastélyban."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "MUSZÁJ a császárral beszélnünk, CSAK Ő tud segíteni. 3 órája várunk kint, begyűjtöttük a kért 3 pecsétet, itt vannak!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És a hölgy azt mondja kint, hogy nem érvényes! 3 pecsét, 3 papír, kit érdekel, hogy az egyik házassági pecsét!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi folyik itt Diódombon?!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ember!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hmmm."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Rendben."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elfogadjuk!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És sok boldogságot kívánok Önöknek!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kedves feleségét hol hagyta?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem én házasodtam, hanem a barátaim!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kint ülnek 3 órája, ahelyett, hogy ünnepelnének!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát akkor hadd hívjam be őket!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Koccintani illik ilyenkor, nem?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Könyörgöm."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak egy kurva kérvényt szeretnénk benyújtani."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmi mást."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kérem."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen, persze!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A kérvényt megcsináljuk közösen, de előbb koccintani szeretnék."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szabad?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kárpótlásként, a hosszú várakozásért."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, legyen."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pompás!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aurelia!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Behívná kérem a többieket is, akik ezzel az úriemberrel jöttek?"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_pezsgo",
+    "move": "in",
+    "text": "",
+    "music": "zene_n14_pezsgo",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretnék bocsánatot kérni a hosszú várakozás miatt."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A mai nap egy kicsit kaotikus, de a hétfők már csak ilyenek."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Önöknek pedig szeretnék őszintén gratulálni, ritka, hogy nem diódombi kel egybe a földünkön."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Érezzék magukat különlegesnek, és bízom benne, hogy egy életre elraktározzák ezt az élményt."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon köszönjük."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Boldogak vagyunk."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hálásan köszönjük."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nos, a házassági pecsét sajnos valóban nem segítségnyújtási pecsét."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár az kétségtelen, hogy fontosabb, és mindig nagyobb öröm látni egy ilyet."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De azt hiszem, hogy most az egyszer tehetünk egy kivételt."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "manager",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tehát akkor a kérvény."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_fogas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_manager_fogas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_001",
+    "blip": "manager",
+    "text": "Miben segíthetek nektek?",
+    "ter": "szoba"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
+   }
+  ]
+ },
  "utvonal": {
   "routes": {
    "1": [
