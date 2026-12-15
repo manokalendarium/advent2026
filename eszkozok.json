@@ -7684,10 +7684,10 @@
    "start": 0
   },
   {
-   "id": "gwibi_n14_ne",
-   "label": "NE! NEEEM!",
-   "dur": 4.13,
-   "who": "Gwi-bi",
+   "id": "gwibi_n14_ne_visszhang",
+   "label": "NE! NEEEM! (visszhangos)",
+   "dur": 3.75,
+   "who": "Kislány",
    "start": 0
   }
  ],
@@ -8992,32 +8992,6 @@
      "be": "nevet_be",
      "loops": [
       "nevet_loop"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "kislany",
-   "name": "",
-   "label": "a kislány az álomban (egész képes sikoly)",
-   "dir": "anim/kislany/",
-   "alap": "alap",
-   "w": 256,
-   "h": 144,
-   "x": 0,
-   "arc": [
-    128,
-    60
-   ],
-   "kozep": "sikit",
-   "erzelmek": [
-    {
-     "id": "sikit",
-     "label": "sikít (egész kép, egyszer fut le)",
-     "teljes": true,
-     "be": "sikit",
-     "loops": [
-      "sikit_veg"
      ]
     }
    ]

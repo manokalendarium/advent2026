@@ -55623,13 +55623,14 @@
     "vagas": true
    },
    {
-    "type": "anim",
-    "who": "kislany",
-    "e": "sikit",
-    "hely": "fekete",
-    "vo": "gwibi_n14_ne",
+    "type": "narr",
+    "img": "cut/n14_alom_pisztoly",
+    "move": "in",
     "text": "NE! NEEEM!",
-    "ter": "szabad"
+    "music": "",
+    "wait": 0.3,
+    "vagas": true,
+    "vo": "gwibi_n14_ne_visszhang"
    },
    {
     "type": "narr",
