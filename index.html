@@ -3558,7 +3558,7 @@ const ANIMSHOT = (() => {
     const camT0 = same && !st.kamera && camMove === cur.camMove && cur.camT0 ? cur.camT0 : now;   // a line's own move starts now
     // st.nev: another speaker's name over the picture (a voice-only line said by someone who has no animation, e.g. Dóri)
     const name = st.nev ? String(st.nev).split('{name}').join(typeof PLAYER_NAME !== 'undefined' ? PLAYER_NAME : 'Dóri') : c.name || '';
-    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'none', camMove, camT0, kamera, kepek, voiceOnly: !!st.csakHang || !!h.kepre || !!st.nev, name, cues: cues(text, buf, start), shown: -1 });
+    cur = Object.assign(P, { t0: now, vt0: now + .02, dur, punch: st.fx === 'punch', move: st.move || 'none', camMove, camT0, kamera, kepek, voiceOnly: !!st.csakHang || !!h.kepre || !!st.nev, name, cues: buf && Array.isArray(st.feliratIdok) && st.feliratIdok.length ? st.feliratIdok.map(([at, t]) => ({ at: +at || 0, text: t })) : cues(text, buf, start), shown: -1 });   // feliratIdok: each sentence's start in the take, from its word timings (day 14)
     setTarget(h.kepre ? hub(c) : emo(c, st.e).id, dur, st.fx === 'punch');
     sub.classList.remove('on');
     const wasHidden = el.hidden;
@@ -5146,6 +5146,10 @@ const editor = (() => {
     if (!st || st.type !== 'anim') return cancelEdit();
     st.who = $('edAlWho').value; st.e = $('edAlEmo').value; st.hely = $('edAlPlace').value;
     st.vo = $('edAlVo').value; st.text = $('edAlText').value.trim();
+    if (Array.isArray(st.feliratIdok)) {   // timed subtitles: an edited text keeps the times while it has as many parts
+      const parts = ANIMSHOT.sentences(st.text);
+      if (parts.length === st.feliratIdok.length) st.feliratIdok = st.feliratIdok.map(([at], k) => [at, parts[k]]); else delete st.feliratIdok;
+    }
     if ($('edAlTer').value) st.ter = $('edAlTer').value; else delete st.ter;
     if ($('edAlPunch').checked) st.fx = 'punch'; else delete st.fx;
     if ($('edAlNoChar').checked) st.csakHang = true; else delete st.csakHang;

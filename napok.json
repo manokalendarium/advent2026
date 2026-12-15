@@ -51076,7 +51076,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Vagyis.."
+    "text": "Vagyis…"
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51089,7 +51089,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ön Do-yun Császár?"
+    "text": "Ön Do-yun császár?"
    },
    {
     "type": "anim",
@@ -51108,6 +51108,20 @@
      "y": 0.361,
      "t": 1
     },
+    "feliratIdok": [
+     [
+      0,
+      "Bizony, személyesen!"
+     ],
+     [
+      2.0,
+      "De maradjunk kérlek a tegeződésnél."
+     ],
+     [
+      4.52,
+      "Nem igazán szeretek magázódni, egyszerűbb így, nem?"
+     ]
+    ],
     "music": "zene_n14_hivatal"
    },
    {
@@ -51163,7 +51177,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hát… azt hiszem mi sem."
+    "text": "Hát… azt hiszem, mi sem."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51197,7 +51211,25 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Dehogyis, rátok is értettem!"
+     ],
+     [
+      2.72,
+      "És megértem, senki nem csinál ilyet, csak én."
+     ],
+     [
+      6.68,
+      "Néha muszáj besegíteni itt is, ha túl sok a munka."
+     ],
+     [
+      10.12,
+      "Ilyenkor ráadásul jó egy kicsit kiszakadni a mindennapokból!"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51245,7 +51277,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Én Casimir Truffle herceg vagyok, kakaóerdőből."
+    "text": "Én Casimir Truffle herceg vagyok, Kakaóerdőből."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51277,7 +51309,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Kedves feleségem Cinnabelle Swirl Királynő, Fahéjváros királynője"
+    "text": "Kedves feleségem, Cinnabelle Swirl királynő, Fahéjváros királynője."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51373,7 +51405,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ő pedig Caroline Grófnő, Karamelland szeretett uralkodója."
+    "text": "Ő pedig Caroline grófnő, Karamelland szeretett uralkodója."
    },
    {
     "type": "anim",
@@ -51391,7 +51423,37 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nagyon örülök, kedves lisztföldi uralkodók!"
+     ],
+     [
+      3.06,
+      "Do-yun Crackwell vagyok."
+     ],
+     [
+      4.68,
+      "Diódomb császára."
+     ],
+     [
+      6.3,
+      "De igazából nem verem nagy dobra ezt a császárságot."
+     ],
+     [
+      10.34,
+      "Szeretem egynek érezni magam a néppel."
+     ],
+     [
+      12.98,
+      "Így érzem át igazán a fájó pontokat."
+     ],
+     [
+      15.62,
+      "Pontosan ezért ülök most itt!"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51425,7 +51487,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Haha, ugyan már, nincs ebben semmi."
+     ],
+     [
+      3.32,
+      "Na, hadd halljam, miben kellene segítenem?"
+     ],
+     [
+      6.18,
+      "Csupa fül vagyok."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51441,7 +51517,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Szóval az a helyzet hogy…"
+    "text": "Szóval az a helyzet, hogy…"
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51457,7 +51533,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ah jézusom, most jut eszembe, hogy egyáltalán miért is jöttünk, annyira máshogy alakult minden, hogy hihetetlen."
+    "text": "Ah, jézusom, most jut eszembe, hogy egyáltalán miért is jöttünk, annyira máshogy alakult minden, hogy hihetetlen."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51521,7 +51597,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Lényeg a lényeg, hogy majdnem az lett a vége, hogy egyáltalán nem tudtunk semmilyen sütit felmutatni Mr. Barkley pékségébe, és majdnem csődbe ment az egész hely."
+    "text": "Lényeg a lényeg, hogy majdnem az lett a vége, hogy egyáltalán nem tudtunk semmilyen sütit felmutatni Mr. Barkley pékségében, és majdnem csődbe ment az egész hely."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51537,7 +51613,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "De jött egy akkor még tésztafalusi lány, Dóri, aki valamilyen csoda folytán sikerült meggyőzzön mindenkit, hogy a jelenlegi konfliktus egyszerűen nem fog eredményt hozni."
+    "text": "De jött egy akkor még tésztafalusi lány, Dóri, akinek valamilyen csoda folytán sikerült meggyőznie mindenkit, hogy a konfliktus egyszerűen nem fog eredményt hozni."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51569,7 +51645,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Készítettünk egy közös csigát, amibe mindannyiunk beleadott mindent!"
+    "text": "Készítettünk egy közös csigát, amibe mindannyian beleadtunk mindent!"
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51601,7 +51677,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Szóval Mr. Barkley kitalálta, hogy ezt az egészet át lehetne ültetni Bejglibércre is, és lehetne készíteni egy közös bejglit, mákos - diósat."
+    "text": "Szóval Mr. Barkley kitalálta, hogy ezt az egészet át lehetne ültetni Bejglibércre is, és lehetne készíteni egy közös bejglit, mákos-diósat."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51617,7 +51693,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hát ezt elmondtuk Gwi-bi-nek."
+    "text": "Hát ezt elmondtuk Gwi-binek."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51697,7 +51773,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Szóval nem tudjuk mi van vele azóta sem."
+    "text": "Szóval nem tudjuk, mi van vele azóta sem."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51729,7 +51805,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Természetesen ezek után megértjük, ha hallani se akarsz semmiről, nem lennénk meglepve"
+    "text": "Természetesen ezek után megértjük, ha hallani se akarsz semmiről, nem lennénk meglepve."
    },
    {
     "type": "anim",
@@ -51747,7 +51823,49 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nagyon sajnálom, ami veletek történt."
+     ],
+     [
+      3.0,
+      "Ez eléggé…"
+     ],
+     [
+      4.04,
+      "Megrendítő élmény lehetett."
+     ],
+     [
+      6.82,
+      "A Seedwell család sajnos ilyen."
+     ],
+     [
+      9.06,
+      "Elég erőskezűek, szigorúak, és nagyon zárkózottak."
+     ],
+     [
+      13.26,
+      "Viszont abban biztos vagyok, hogy nem bántják."
+     ],
+     [
+      16.24,
+      "Valószínűleg valamire szükségük volt tőle."
+     ],
+     [
+      19.14,
+      "Ha bántani akarták volna őt, vagy titeket zsarolni valamivel, akkor az már ott helyben kiderült volna."
+     ],
+     [
+      24.72,
+      "Valóban hidegek és szigorúak, de nagyon kegyetlennek nem igazán mondanám őket."
+     ],
+     [
+      30.58,
+      "Bármennyire is annak tűnnek."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51795,7 +51913,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Pdeig csak nem igazán tudtuk hova tenni a helyzetet."
+    "text": "Pedig csak nem igazán tudtuk, hová tegyük a helyzetet."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51826,7 +51944,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Gwi-bi egyébként legjobb tudomásom szerint szelídebb teremtés, mint az elődei voltak."
+     ],
+     [
+      5.56,
+      "A népe tiszteli, félnek tőle a Seedwell vére miatt, de tisztelik."
+     ],
+     [
+      10.12,
+      "Még azt is mondanám, hogy szeretik őt valamennyire."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51870,7 +52002,25 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nem is tárgyalunk."
+     ],
+     [
+      1.52,
+      "Diódomb népe nagyrészt mákvölgyiekből áll."
+     ],
+     [
+      4.54,
+      "Kitagadott mákvölgyiekből."
+     ],
+     [
+      6.78,
+      "Mondanak ezt-azt."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51883,7 +52033,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Egyébként Do-yun, most hogy mondod, ha mákvölgyiekből áll a néped."
+    "text": "Egyébként, Do-yun, most, hogy mondod, ha mákvölgyiekből áll a néped…"
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51896,7 +52046,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Hogy-hogy nem fekete hajuk van nekik is?"
+    "text": "Hogyhogy nem fekete a hajuk nekik is?"
    },
    {
     "type": "anim",
@@ -51914,7 +52064,33 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Hahaha!"
+     ],
+     [
+      0.7,
+      "Befestjük!"
+     ],
+     [
+      2.04,
+      "Amúgy fekete a hajuk!"
+     ],
+     [
+      3.95,
+      "Hahaha!"
+     ],
+     [
+      4.94,
+      "De érthető okokból szeretnénk elkülönülni tőlük."
+     ],
+     [
+      8.2,
+      "Így hát aranyra festjük a hajukat."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51958,7 +52134,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Hát, ha szeretnéd."
+     ],
+     [
+      2.54,
+      "Bár egy sütőtökmezei inkább maradjon vörös."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -51989,7 +52175,41 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Figyeljetek, a közös bejgli…"
+     ],
+     [
+      1.82,
+      "Szerintem nem fog összejönni."
+     ],
+     [
+      4.3,
+      "Nagyon sajnálom."
+     ],
+     [
+      5.9,
+      "A koncepció viszont érdekes, szóval…"
+     ],
+     [
+      8.1,
+      "Lehet, hogy meggondolom."
+     ],
+     [
+      10.08,
+      "Nem tudom még."
+     ],
+     [
+      11.44,
+      "Szerintetek milyen lenne?"
+     ],
+     [
+      13.08,
+      "Próbáltátok már mindkét bejglit?"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -52041,7 +52261,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Külön - külön teljesen más minden süti."
+    "text": "Külön-külön teljesen más minden süti."
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -52072,7 +52292,25 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ez jogos."
+     ],
+     [
+      1.16,
+      "Mit szólnátok, ha a kastélyban folytatnánk?"
+     ],
+     [
+      3.74,
+      "Talán egy kicsit nagyobb a csend ott, meg a nyugalom."
+     ],
+     [
+      6.96,
+      "Heh, itt eléggé sürgés-forgás van."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_manager_iroda",
@@ -52129,7 +52367,25 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Jól van, akkor menjünk."
+     ],
+     [
+      1.9,
+      "AURELIA!"
+     ],
+     [
+      3.16,
+      "KICSEKKOLOK!"
+     ],
+     [
+      4.14,
+      "HA HOLNAP IS SOK A MUNKA, SZÓLJATOK, ÉS JÖVÖK!"
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -52152,9 +52408,31 @@
     "move": "in",
     "csakHang": true,
     "music": "zene_n14_kastely",
+    "feliratIdok": [
+     [
+      0,
+      "Szóval ez itt a diódombi kastély, Diódomb legmagasabb pontján fekszik."
+     ],
+     [
+      5.28,
+      "Az őseim itt ültették el a még fiatal diófacsemetét, ami amúgy még mindig ott áll a kastély mellett."
+     ],
+     [
+      11.48,
+      "Mi ezt tekintjük az alapkövünknek."
+     ],
+     [
+      13.98,
+      "A gyerekek sokszor próbálják megmászni, ami nem kis feladat!"
+     ],
+     [
+      17.74,
+      "Még nekem sem ment régen."
+     ]
+    ],
     "kepek": [
      {
-      "at": 5.2,
+      "at": 5.28,
       "hely": "cut/n14_aranyfa"
      }
     ]
@@ -52171,17 +52449,51 @@
     "blip": "manager",
     "move": "in",
     "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Ez itt a kastély előcsarnoka, a hatalmas faragott diófa szoborral középen."
+     ],
+     [
+      5.18,
+      "Bal oldalt lehet kimenni a télikertbe."
+     ],
+     [
+      7.78,
+      "Főképp növényeket nevelünk itt, amelyek egyébként nem élnének el Diódombon, illetve pihenni szoktak kijönni ide a kastély lakói."
+     ],
+     [
+      15.58,
+      "Mellette van a lépcső, ami hát…"
+     ],
+     [
+      17.72,
+      "felvezet az emeletre."
+     ],
+     [
+      19.86,
+      "Jobb oldalt pedig az ebédlőt találjátok."
+     ],
+     [
+      22.56,
+      "Itt szoktunk reggelizni, ebédelni, vacsorázni, lakomázni, ünnepelni."
+     ],
+     [
+      27.88,
+      "Van hol aludnotok?"
+     ]
+    ],
     "kepek": [
      {
-      "at": 7.64,
+      "at": 7.78,
       "hely": "cut/n14_telikert"
      },
      {
-      "at": 15.46,
+      "at": 15.58,
       "hely": "cut/n14_elocsarnok"
      },
      {
-      "at": 22.48,
+      "at": 22.56,
       "hely": "cut/n14_ebedlo"
      }
     ]
@@ -52211,9 +52523,23 @@
     "blip": "manager",
     "move": "in",
     "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Akkor irány az első emelet!"
+     ],
+     [
+      2.12,
+      "Az első emelet a lakrész, ide szoktuk befogadni azokat a menekülteket, akik most jöttek át Mákvölgyből, és még nincs hol aludniuk."
+     ],
+     [
+      9.94,
+      "Ti is itt fogtok ma aludni."
+     ]
+    ],
     "kepek": [
      {
-      "at": 2.05,
+      "at": 2.12,
       "hely": "cut/n14_folyoso_1emelet"
      }
     ]
@@ -52242,7 +52568,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "ÚR ISTEN, KÖSZÖNJÜK!"
+    "text": "ÚRISTEN, KÖSZÖNJÜK!"
    },
    {
     "type": "anim",
@@ -52256,13 +52582,63 @@
     "blip": "manager",
     "move": "in",
     "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Haha, ne szórakozz, ez semmiség."
+     ],
+     [
+      3.18,
+      "Pont ezért alakítottuk ki ezt a részt."
+     ],
+     [
+      5.82,
+      "Szóval ez majdnem olyan, mint egy hotel, bal és jobb oldalt ajtók, amik meglepő módon szobákba nyílnak."
+     ],
+     [
+      12.94,
+      "Méretre és kinézetre megegyeznek, remélem, ez nem gond nektek."
+     ],
+     [
+      17.22,
+      "Igyekeztük a legjobban felszerelni őket, így hát van bennük külön zuhany, külön vécé, egy kis konyha, ha esetleg nem lenne kedvetek lejönni közösen enni."
+     ],
+     [
+      26.58,
+      "Nincs belőle semmi gond."
+     ],
+     [
+      27.86,
+      "Szeretném megmutatni nektek a 7."
+     ],
+     [
+      29.9,
+      "emeletet."
+     ],
+     [
+      31.1,
+      "A 7."
+     ],
+     [
+      31.31,
+      "emeleten a tanácstermet találjátok, mi ide fogunk leülni hamarosan megvitatni, hogyan segítsünk a barátotoknak."
+     ],
+     [
+      38.26,
+      "Egyébként főleg politikai viták szoktak itt lezajlani, döntünk a tartomány fontos dolgairól, jövőjéről, és a problémákat igyekszünk megoldani."
+     ],
+     [
+      47.18,
+      "A nép kéréseit is itt beszéljük át, a témákra a közösségi épületünkben tudnak szavazni, a legtöbb szavazatot kapott módosítást, fejlesztést pedig itt vitatjuk meg."
+     ]
+    ],
     "kepek": [
      {
-      "at": 12.81,
+      "at": 12.94,
       "hely": "cut/n14_vendegszoba"
      },
      {
-      "at": 30.99,
+      "at": 31.1,
       "hely": "cut/n14_tanacsterem"
      }
     ]
@@ -52305,9 +52681,39 @@
     "blip": "manager",
     "move": "in",
     "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Köszönöm, Casimir!"
+     ],
+     [
+      1.44,
+      "A 8."
+     ],
+     [
+      1.7,
+      "emeleten pedig a trónterem található."
+     ],
+     [
+      4.56,
+      "Nem meglepő módon itt van a Crackwellek hatalmas becsben tartott trónja, a Diófatrón."
+     ],
+     [
+      10.3,
+      "Az őseim faragták."
+     ],
+     [
+      12.0,
+      "Talán a legszebb dolog az egész tartományban."
+     ],
+     [
+      14.8,
+      "Nagyon büszke vagyok rá."
+     ]
+    ],
     "kepek": [
      {
-      "at": 1.38,
+      "at": 1.44,
       "hely": "cut/n14_diofatron"
      }
     ]
@@ -52349,7 +52755,13 @@
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "A te trónod is diófából készült?"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tronterem",
@@ -52388,7 +52800,45 @@
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Ez kedves tőled."
+     ],
+     [
+      1.5,
+      "A fahéjvárosi trón is biztos gyönyörű."
+     ],
+     [
+      4.1,
+      "Egyszer majd lehet, hogy megnézem!"
+     ],
+     [
+      6.1,
+      "Mindenesetre nem túl gyakran vagyok itt."
+     ],
+     [
+      8.6,
+      "Mindig van valami, vagy a munka, vagy a politika, néha elviszek egy-két segítségkérő posztot is a tábláról."
+     ],
+     [
+      15.38,
+      "Múltkor például az öreg Bruno teheneit kellett megtalálni, mert elszöktek."
+     ],
+     [
+      20.38,
+      "Egy fa mögött álltak, csak hát Bruno már nem lát túl jól, így azt hitte, hogy egy szekér van a fa mögött."
+     ],
+     [
+      26.98,
+      "Mindegy is!"
+     ],
+     [
+      28.14,
+      "Pakoljatok le nyugodtan a szobába, pihenjetek kicsit, utána találkozunk a tanácsteremben."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -52414,7 +52864,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Oké, tehát."
+     ],
+     [
+      1.6,
+      "Dóri jelenleg Mákvölgyben van, Gwi-bi kastélyában, és nem tudtok róla semmit."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52458,7 +52918,25 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nos, amit én tehetek, hogy küldök egy levelet Gwi-binek."
+     ],
+     [
+      4.46,
+      "Megírom neki, hogy Bejglibérc elvei ellen megy a fogvatartás, az emberrablást a törvények szigorúan tiltják."
+     ],
+     [
+      11.44,
+      "Ezt neki is pontosan tudnia kell."
+     ],
+     [
+      13.78,
+      "Felszólítom Dóri szabadon engedésére, a béke fenntartására, és arra, hogy kérjen bocsánatot tőletek."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52471,7 +52949,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ohm, do-yun."
+    "text": "Hm, Do-yun."
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52497,7 +52975,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "… gwi-bit szerinted erdekli, hogy te mire szolitod fel?"
+    "text": "…Gwi-bit szerinted érdekli, hogy te mire szólítod fel?"
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52510,7 +52988,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Minket meg egy kis tortenetert is elkuldott, ez lehet, hogy csak jobban bekavar."
+    "text": "Minket egy kis történetért is elküldött, ez lehet, hogy csak még jobban bekavar."
    },
    {
     "type": "anim",
@@ -52528,7 +53006,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ebben igazad lehet."
+     ],
+     [
+      1.49,
+      "Hmm…"
+     ],
+     [
+      3.74,
+      "Az a baj, hogy kicsit meg vagyok lőve én is, mert ha rátok nem, hát akkor rám aztán végképp nem kíváncsi."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52585,7 +53077,29 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ha gondoljátok, a levelet ettől függetlenül elküldöm neki."
+     ],
+     [
+      3.78,
+      "Ártani valószínűleg nem fog."
+     ],
+     [
+      5.8,
+      "És ahogy mondtam, nem hiszem, hogy Dórinak baja esett."
+     ],
+     [
+      9.44,
+      "Ha bántani akarták volna, ez az egész nem így alakult volna."
+     ],
+     [
+      13.24,
+      "Szóval baja szinte biztosan nincsen."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52629,7 +53143,29 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Elképzelhető, hogy erre össze kéne hívnunk a tanácsot."
+     ],
+     [
+      3.68,
+      "Mégiscsak egy uralkodót tartanak fogva, valamennyire az akarata ellenére."
+     ],
+     [
+      8.62,
+      "Hiába ajánlották fel neki, hogy távozhat."
+     ],
+     [
+      11.5,
+      "Ennek nekem egy kicsit zsarolás szaga van."
+     ],
+     [
+      14.28,
+      "Mit szólnátok, ha összehívnánk a válságstábot, és közösen megvitatnánk?"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52697,7 +53233,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Kedves lisztföldiek, bemutatom nektek Diódomb tanácsát."
+     ],
+     [
+      4.06,
+      "Minden nap együtt dolgozunk."
+     ],
+     [
+      6.0,
+      "Ők a legfőbb segítőim, és nagyra becsülöm a munkájukat."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52819,7 +53369,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Walter urat már ismeritek."
+     ],
+     [
+      2.04,
+      "Ő vezeti a segítségnyújtási hivatalt, és minden pecsét az ő keze alatt születik."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -52837,7 +53397,17 @@
      "x": 0.496,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ma már 47-et ütöttem!"
+     ],
+     [
+      2.14,
+      "Az önöké volt a legszebb."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -52855,7 +53425,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ő Soo-ah Kernwood asszony, a kincstárnokunk."
+     ],
+     [
+      3.0,
+      "Minden egyes dió, ami Diódombon gazdát cserél, átmegy a kezén."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -52881,7 +53461,17 @@
      "x": 0.504,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Örvendek."
+     ],
+     [
+      1.12,
+      "A mai vacsorájuk 34 dióba került."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -52899,7 +53489,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ő Byung-ho Shellby úr, a kikötő felügyelője."
+     ],
+     [
+      3.42,
+      "Minden hajó és minden láda, ami Bejglibércre érkezik, rajta van a listáján."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -52925,7 +53525,17 @@
      "x": 0.48,
      "y": 0.396,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Isten hozta önöket."
+     ],
+     [
+      1.68,
+      "Remélem, kellemes útjuk volt a kikötőn át."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -52969,7 +53579,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ő Mi-ran Huskley asszony."
+     ],
+     [
+      2.04,
+      "Ő gyűjti össze a nép kéréseit, és ő vezeti a szavazásokat a közösségi házban."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -52995,7 +53615,17 @@
      "x": 0.492,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ha bármire szükségük van, csak szóljanak."
+     ],
+     [
+      2.8,
+      "Nálam minden kérés számít, a legkisebb is."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53013,7 +53643,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "És végül Kang-chul Hardshell, a főtanácsos."
+     ],
+     [
+      3.58,
+      "Ha én nem vagyok itt, ő viszi az uralkodói feladatokat."
+     ],
+     [
+      7.18,
+      "Ő a legközelebbi megbízottam, majdnem azt mondanám, hogy a jobb kezem."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -53039,7 +53683,33 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Kedves barátaim, azért hívtalak ma össze titeket, mert segítenünk kell."
+     ],
+     [
+      4.86,
+      "Mákvölgyben a kastélyban tartanak egy távoli uralkodót, Dórit."
+     ],
+     [
+      9.08,
+      "A császárnő ugyan felajánlotta neki, hogy szabadon távozhat, mégis ott maradt."
+     ],
+     [
+      14.0,
+      "Ez már önmagában gyanús, hiszen nem is ismerik egymást."
+     ],
+     [
+      17.86,
+      "A barátait pedig elküldték a kastélyból."
+     ],
+     [
+      20.64,
+      "Úgy gondoljuk, hogy a kedves Gwi-bi császárnő valami rosszban sántikál."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53057,7 +53727,25 @@
      "x": 0.504,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Az a nő mindig rosszban sántikál."
+     ],
+     [
+      2.56,
+      "Nagyon jól ismerjük már."
+     ],
+     [
+      4.62,
+      "És te is nagyon jól ismered, Do-yun."
+     ],
+     [
+      7.2,
+      "Engem ez egyáltalán nem lep meg."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53075,7 +53763,21 @@
      "x": 0.48,
      "y": 0.396,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ebben teljesen igaza van."
+     ],
+     [
+      1.98,
+      "És egyetértek, hogy valami rossz sülhet ki a háttérben."
+     ],
+     [
+      6.06,
+      "Aminek mi biztosan nem fogunk örülni."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53093,7 +53795,21 @@
      "x": 0.492,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "A lányt mindenképpen ki kell hozni onnan."
+     ],
+     [
+      2.72,
+      "Az akarata ellenére van ott, ez pedig Bejglibérc törvényei szerint teljesen elfogadhatatlan."
+     ],
+     [
+      8.86,
+      "Ötleteljünk valamin."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53111,7 +53827,17 @@
      "x": 0.496,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Írhatnánk egy hivatalos kérvényt!"
+     ],
+     [
+      2.04,
+      "Három pecséttel."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -53151,7 +53877,37 @@
      "x": 0.504,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Minek ide ötletelés?"
+     ],
+     [
+      2.26,
+      "A lisztföldiek miért nem mennek vissza, és kopognak be az ajtón, hogy megkérdezzék, mi a probléma?"
+     ],
+     [
+      9.2,
+      "Diódombbal a mákvölgyiek szóba sem állnak."
+     ],
+     [
+      12.48,
+      "Mi ezt nem tudjuk megoldani."
+     ],
+     [
+      14.72,
+      "Ezt egy független félnek kell kezelnie."
+     ],
+     [
+      17.42,
+      "És éppen itt ülnek előttünk."
+     ],
+     [
+      20.42,
+      "Nekik sokkal több esélyük van arra, hogy kihozzák onnan a lányt."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -53273,7 +54029,21 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "És mit szólnátok, ha vinnétek Gwi-binek abból a közös csigából, amit csináltatok?"
+     ],
+     [
+      4.2,
+      "Tészta van itt Diódombon bőven."
+     ],
+     [
+      6.32,
+      "A többit nem hoztátok véletlenül magatokkal?"
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -53421,7 +54191,41 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nagyszerű!"
+     ],
+     [
+      1.26,
+      "Ki tudja, lehet, hogy ízleni fog neki, és meggondolja magát."
+     ],
+     [
+      5.22,
+      "Tudjátok, szerintem Diódomb és Mákvölgy kapcsolatában is előrelépés lenne, ha egyszer mi is csinálnánk valami közöset."
+     ],
+     [
+      12.54,
+      "Rengeteg probléma megoldódna, talán még a feszültség is."
+     ],
+     [
+      16.18,
+      "Egy évszázados viszálynak vethetnénk véget, egész egyszerűen."
+     ],
+     [
+      20.16,
+      "Ez mindkét félnek óriási lehetőség lenne."
+     ],
+     [
+      23.08,
+      "Csak nézzétek meg Lisztföldét."
+     ],
+     [
+      24.76,
+      "Amióta összefogtatok, sokkal jobban működik minden, és sokkal békésebben éltek."
+     ]
+    ]
    },
    {
     "bg": "hatter/diodomb_tanacsterem",
@@ -53473,7 +54277,17 @@
      "x": 0.504,
      "y": 0.36,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Csodálatos gondolat, Do-yun."
+     ],
+     [
+      2.4,
+      "Biztosan eljön majd az ideje."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -53491,7 +54305,17 @@
      "x": 0.504,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Akkor holnap sütünk!"
+     ],
+     [
+      1.54,
+      "A kastély konyhája a tiétek."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -53574,7 +54398,17 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Minden rendben."
+     ],
+     [
+      1.72,
+      "Hogy ment a mai óra?"
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53630,7 +54464,21 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Ne mondj ilyet."
+     ],
+     [
+      2.12,
+      "Élvezik azt a munkát is."
+     ],
+     [
+      4.7,
+      "Ha az nem lenne, valószínűleg a konyhában sem lennének ennyire profik."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53660,7 +54508,13 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Igen, mégiscsak ők csinálják a világ legjobb bejglijét."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53703,7 +54557,17 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Gwi-binek jöttem újratölteni az ópiumpipáját."
+     ],
+     [
+      3.86,
+      "Ismét."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53746,7 +54610,21 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "De, nagyjából 5-6 alkalommal naponta."
+     ],
+     [
+      4.26,
+      "Mostanában kicsit sűrűbben."
+     ],
+     [
+      6.54,
+      "Feszült."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53802,7 +54680,21 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Bár tudnám."
+     ],
+     [
+      2.6,
+      "Diódomb tésztalopása sajnos nem a legjobb előjel."
+     ],
+     [
+      6.46,
+      "De igyekszem bízni a legjobb kimenetelben."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53845,7 +54737,29 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Próbáljuk úgy forgatni a lapokat, hogy ne kelljen."
+     ],
+     [
+      3.6,
+      "Egy kicsit viszont nehéz úgy, hogy a császár nem beszél velünk."
+     ],
+     [
+      7.82,
+      "Úgy értem, hogy nem válaszol a hivatalos leveleinkre."
+     ],
+     [
+      11.54,
+      "Ez is példa nélküli."
+     ],
+     [
+      13.38,
+      "Gwi-bi valószínűleg ettől ennyire feszült."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53901,7 +54815,29 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Számunkra így is hatalmas segítség vagy."
+     ],
+     [
+      3.56,
+      "Bármilyen krízis történjen, éhen halni már nem fogunk."
+     ],
+     [
+      7.92,
+      "Én biztos nem."
+     ],
+     [
+      9.44,
+      "Bár az más tészta."
+     ],
+     [
+      11.4,
+      "Szó szerint."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53931,7 +54867,17 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Hamarosan ideje aludni."
+     ],
+     [
+      2.44,
+      "Vacsoráztál?"
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -53983,7 +54929,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Csak nem van egy ilyen pecsétjük?"
+    "text": "Csak nincs egy ilyen pecsétjük?"
    },
    {
     "type": "anim",
@@ -54000,7 +54946,13 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Tavaly kapta ajándékba a többiektől, ő lett az év szakácsa."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -54043,7 +54995,13 @@
      "x": 0.488,
      "y": 0.361,
      "t": 1
-    }
+    },
+    "feliratIdok": [
+     [
+      0,
+      "Nehéz elhinni, de igen."
+     ]
+    ]
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -54056,7 +55014,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "hihetetlen."
+    "text": "Hihetetlen."
    },
    {
     "bg": "hatter/makvolgy_ebedlo_este",
@@ -54130,7 +55088,17 @@
     "voTerv": "nightmare_n14_t12",
     "text": "Feltöltöttem a pipád, leteszem az asztalodra. Vagy kéred most?",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Feltöltöttem a pipád, leteszem az asztalodra."
+     ],
+     [
+      3.68,
+      "Vagy kéred most?"
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54141,7 +55109,13 @@
     "voTerv": "gwibi_n14_t01",
     "text": "Ideadod, kérlek?",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Ideadod, kérlek?"
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54152,7 +55126,13 @@
     "voTerv": "nightmare_n14_t13",
     "text": "Persze, tessék.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Persze, tessék."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54163,7 +55143,21 @@
     "voTerv": "gwibi_n14_t02",
     "text": "Holnap ki kell találnunk valamit, hogyan vehetnénk fel a kapcsolatot azzal a szerencsétlennel. Egy igazi amatőr, pofátlan mocsok, hogy nem válaszol egy ilyen tett után. Nem szeretnék fegyveres konfliktust, de ha nem tudjuk kezelni a helyzetet diplomatikusan, nem lesz más lehetőségünk.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Holnap ki kell találnunk valamit, hogyan vehetnénk fel a kapcsolatot azzal a szerencsétlennel."
+     ],
+     [
+      6.58,
+      "Egy igazi amatőr, pofátlan mocsok, hogy nem válaszol egy ilyen tett után."
+     ],
+     [
+      11.34,
+      "Nem szeretnék fegyveres konfliktust, de ha nem tudjuk kezelni a helyzetet diplomatikusan, nem lesz más lehetőségünk."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54174,7 +55168,21 @@
     "voTerv": "nightmare_n14_t14",
     "text": "A fegyveres konfliktus muszáj, hogy a legutolsó lehetőség legyen, Gwi-bi. Én inkább a kikötő lezárását és megerősített létszámot javasolnék. Így elkerülhető a további lopás.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "A fegyveres konfliktus muszáj, hogy a legutolsó lehetőség legyen, Gwi-bi."
+     ],
+     [
+      4.84,
+      "Én inkább a kikötő lezárását és megerősített létszámot javasolnék."
+     ],
+     [
+      10.2,
+      "Így elkerülhető a további lopás."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54185,7 +55193,33 @@
     "voTerv": "gwibi_n14_t03",
     "text": "Ez igaz. De érzem, hogy itt a lopás csak egy kis gúnyolódás volt. Egy kis lenéző akció, hogy megmutassák, mennyire balfasz nép vagyunk. Holnap ki kell találnunk valamit. Fogy az időnk. És muszáj felkészülnünk.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Ez igaz."
+     ],
+     [
+      1.68,
+      "De érzem, hogy itt a lopás csak egy kis gúnyolódás volt."
+     ],
+     [
+      5.46,
+      "Egy kis lenéző akció, hogy megmutassák, mennyire balfasz nép vagyunk."
+     ],
+     [
+      12.18,
+      "Holnap ki kell találnunk valamit."
+     ],
+     [
+      14.46,
+      "Fogy az időnk."
+     ],
+     [
+      15.74,
+      "És muszáj felkészülnünk."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54196,7 +55230,25 @@
     "voTerv": "nightmare_n14_t15",
     "text": "Rendben. Kérlek, nyugodj meg egy kicsit. Pihenned kellene. Mostanában keveset alszol, nem eszel.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Rendben."
+     ],
+     [
+      1.36,
+      "Kérlek, nyugodj meg egy kicsit."
+     ],
+     [
+      3.8,
+      "Pihenned kellene."
+     ],
+     [
+      5.4,
+      "Mostanában keveset alszol, nem eszel."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54207,7 +55259,17 @@
     "voTerv": "gwibi_n14_t04",
     "text": "Majd én tudom, hogy mikor kell pihennem és ennem. Köszönöm, Nightmare.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Majd én tudom, hogy mikor kell pihennem és ennem."
+     ],
+     [
+      3.04,
+      "Köszönöm, Nightmare."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54218,7 +55280,25 @@
     "voTerv": "nightmare_n14_t16",
     "text": "Fáradt aggyal nem fogsz tudni úgy figyelni, mint ahogy kéne egy ilyen helyzetben. Nem a bébicsőszöd akarok lenni, nem ezért mondom. Hanem a jobbkezedként. Az emberek rád hallgatnak, ha te nem vagy összeszedett, ők sem lesznek azok.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Fáradt aggyal nem fogsz tudni úgy figyelni, mint ahogy kéne egy ilyen helyzetben."
+     ],
+     [
+      5.04,
+      "Nem a bébicsőszöd akarok lenni, nem ezért mondom."
+     ],
+     [
+      8.98,
+      "Hanem a jobbkezedként."
+     ],
+     [
+      10.92,
+      "Az emberek rád hallgatnak, ha te nem vagy összeszedett, ők sem lesznek azok."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54229,7 +55309,29 @@
     "voTerv": "gwibi_n14_t05",
     "text": "Áh, a PICSÁBA. Igazad van. Bocsánat. Tegnap Dóri eszembe juttatta őt. Nem gondoltam rá évek óta.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Áh, a PICSÁBA."
+     ],
+     [
+      2.84,
+      "Igazad van."
+     ],
+     [
+      4.72,
+      "Bocsánat."
+     ],
+     [
+      8.34,
+      "Tegnap Dóri eszembe juttatta őt."
+     ],
+     [
+      11.18,
+      "Nem gondoltam rá évek óta."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54240,7 +55342,13 @@
     "voTerv": "nightmare_n14_t17",
     "text": "Kicsodát?",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Kicsodát?"
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54251,7 +55359,13 @@
     "voTerv": "gwibi_n14_t06",
     "text": "A diótörőt.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "A diótörőt."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54262,7 +55376,21 @@
     "voTerv": "nightmare_n14_t18",
     "text": "Ó. Rég hallottam róla. Gondolsz még rá?",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Ó."
+     ],
+     [
+      1.04,
+      "Rég hallottam róla."
+     ],
+     [
+      3.42,
+      "Gondolsz még rá?"
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54273,7 +55401,21 @@
     "voTerv": "gwibi_n14_t07",
     "text": "Azóta sokat. Csak… Tudom, hogy miattam nem él már valószínűleg.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Azóta sokat."
+     ],
+     [
+      1.76,
+      "Csak…"
+     ],
+     [
+      2.34,
+      "Tudom, hogy miattam nem él már valószínűleg."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54284,7 +55426,37 @@
     "voTerv": "nightmare_n14_t19",
     "text": "A véleményem azóta sem változott, sajnos megvan az esély arra, hogy már nem él. De arra is, hogy igen. Ha rajtakapták, hogy egy mákvölgyivel beszélget, szinte azonnal árulónak titulálhatták. Az ottani törvényeket nem ismerem pontosan, de valószínűleg vagy börtönnel büntetik, vagy halállal. Tudom, hogy fáj, de szeretném hangsúlyozni, hogy nem veheti el az eszed a bosszúvágy. Felelőtlen lenne, ha ez irányítana. Ennél te erősebb vagy.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "A véleményem azóta sem változott, sajnos megvan az esély arra, hogy már nem él."
+     ],
+     [
+      6.22,
+      "De arra is, hogy igen."
+     ],
+     [
+      8.56,
+      "Ha rajtakapták, hogy egy mákvölgyivel beszélget, szinte azonnal árulónak titulálhatták."
+     ],
+     [
+      14.72,
+      "Az ottani törvényeket nem ismerem pontosan, de valószínűleg vagy börtönnel büntetik, vagy halállal."
+     ],
+     [
+      21.42,
+      "Tudom, hogy fáj, de szeretném hangsúlyozni, hogy nem veheti el az eszed a bosszúvágy."
+     ],
+     [
+      27.64,
+      "Felelőtlen lenne, ha ez irányítana."
+     ],
+     [
+      30.28,
+      "Ennél te erősebb vagy."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54295,7 +55467,21 @@
     "voTerv": "gwibi_n14_t08",
     "text": "Tudom. És nem is ez fog hajtani. De ezért még meg fognak fizetni.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Tudom."
+     ],
+     [
+      1.1,
+      "És nem is ez fog hajtani."
+     ],
+     [
+      3.24,
+      "De ezért még meg fognak fizetni."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54306,7 +55492,21 @@
     "voTerv": "nightmare_n14_t20",
     "text": "Menj aludni, Gwi-bi. Megállok kint az ajtód előtt, biztonságban leszel. Csak pihenj kicsit.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Menj aludni, Gwi-bi."
+     ],
+     [
+      1.82,
+      "Megállok kint az ajtód előtt, biztonságban leszel."
+     ],
+     [
+      5.86,
+      "Csak pihenj kicsit."
+     ]
+    ]
    },
    {
     "type": "anim",
@@ -54317,7 +55517,17 @@
     "voTerv": "gwibi_n14_t09",
     "text": "Jó. Köszönöm.",
     "ter": "szoba",
-    "csakHang": true
+    "csakHang": true,
+    "feliratIdok": [
+     [
+      0,
+      "Jó."
+     ],
+     [
+      1.18,
+      "Köszönöm."
+     ]
+    ]
    },
    {
     "type": "narr",
@@ -54454,7 +55664,7 @@
    {
     "type": "narr",
     "img": "cut/n14_szem_pupilla",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 3,
