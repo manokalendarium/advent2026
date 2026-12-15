@@ -51046,14 +51046,29 @@
     "text": "",
     "music": "csend",
     "wait": 1.5
-   },
-   {
-    "type": "folytatas",
-    "at": "16:00"
-   },
+   }
+  ]
+ },
+ "nap15": {
+  "title": "A diódombi tanács",
+  "text": "Do-yun körbevezet a kastélyában, és összehívja a tanácsot. Mákvölgyben közben nehéz az éjszaka.",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "casimir-teli",
+   "e": "determined"
+  },
+  "party": [
+   "caroline-teli",
+   "teddy-teli",
+   "cinnabelle-teli",
+   "casimir-teli",
+   "agnes-teli"
+  ],
+  "steps": [
    {
     "bg": "hatter/diodomb_manager_iroda",
-    "music": "",
+    "music": "zene_n14_hivatal",
     "left": {
      "c": "teddy-teli",
      "e": "surprised"
@@ -55664,7 +55679,7 @@
    {
     "type": "narr",
     "img": "cut/n14_szem_pupilla",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3,
