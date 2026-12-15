@@ -51129,7 +51129,7 @@
       "Bizony, személyesen!"
      ],
      [
-      2.0,
+      2,
       "De maradjunk kérlek a tegeződésnél."
      ],
      [
@@ -51213,7 +51213,7 @@
    {
     "type": "anim",
     "who": "doyun",
-    "e": "nevet",
+    "e": "kedves",
     "hely": "manager_iroda",
     "vo": "doyun_n14_t02",
     "voTerv": "doyun_n14_t02",
@@ -51489,7 +51489,7 @@
    {
     "type": "anim",
     "who": "doyun",
-    "e": "nevet",
+    "e": "kedves",
     "hely": "manager_iroda",
     "vo": "doyun_n14_t04",
     "voTerv": "doyun_n14_t04",
@@ -51845,7 +51845,7 @@
       "Nagyon sajnálom, ami veletek történt."
      ],
      [
-      3.0,
+      3,
       "Ez eléggé…"
      ],
      [
@@ -52718,7 +52718,7 @@
       "Az őseim faragták."
      ],
      [
-      12.0,
+      12,
       "Talán a legszebb dolog az egész tartományban."
      ],
      [
@@ -53259,7 +53259,7 @@
       "Minden nap együtt dolgozunk."
      ],
      [
-      6.0,
+      6,
       "Ők a legfőbb segítőim, és nagyra becsülöm a munkájukat."
      ]
     ]
@@ -53366,12 +53366,12 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Caroline grófnő, Karamellandból."
+    "text": "Caroline grófnő, Karamellandről."
    },
    {
     "type": "anim",
     "who": "doyun",
-    "e": "nevet",
+    "e": "kedves",
     "hely": "tanacsterem",
     "vo": "doyun_n14_t26",
     "voTerv": "doyun_n14_t26",
@@ -53399,7 +53399,7 @@
    {
     "type": "anim",
     "who": "walter",
-    "e": "nevet",
+    "e": "alap",
     "hely": "tanacsterem",
     "vo": "walter_n14_t01",
     "voTerv": "walter_n14_t01",
@@ -53447,18 +53447,10 @@
       "Ő Soo-ah Kernwood asszony, a kincstárnokunk."
      ],
      [
-      3.0,
+      3,
       "Minden egyes dió, ami Diódombon gazdát cserél, átmegy a kezén."
      ]
     ]
-   },
-   {
-    "type": "narr",
-    "img": "cut/n14_kozeli_sooah",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3
    },
    {
     "type": "anim",
@@ -53515,14 +53507,6 @@
       "Minden hajó és minden láda, ami Bejglibércre érkezik, rajta van a listáján."
      ]
     ]
-   },
-   {
-    "type": "narr",
-    "img": "cut/n14_kozeli_byungho",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3
    },
    {
     "type": "anim",
@@ -53605,14 +53589,6 @@
       "Ő gyűjti össze a nép kéréseit, és ő vezeti a szavazásokat a közösségi házban."
      ]
     ]
-   },
-   {
-    "type": "narr",
-    "img": "cut/n14_kozeli_miran",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3
    },
    {
     "type": "anim",
@@ -53713,7 +53689,7 @@
       "A császárnő ugyan felajánlotta neki, hogy szabadon távozhat, mégis ott maradt."
      ],
      [
-      14.0,
+      14,
       "Ez már önmagában gyanús, hiszen nem is ismerik egymást."
      ],
      [
@@ -55654,7 +55630,9 @@
     "music": "",
     "wait": 2.2,
     "vagas": true,
-    "fx": "karc"
+    "fx": "karc",
+    "vo": "hang_elevenlabs_2026_12_15t07_47_19_gwi_bi_2_",
+    "hang": "pisztoly"
    },
    {
     "type": "narr",
@@ -55663,7 +55641,6 @@
     "text": "",
     "music": "csend",
     "wait": 3,
-    "hang": "pisztoly",
     "hangAt": 0.05
    },
    {
@@ -56442,7 +56419,8 @@
     ]
    ],
    "7": [],
-   "8": []
+   "8": [],
+   "15": []
   },
   "stops": {
    "1": [
@@ -56597,7 +56575,8 @@
     }
    ],
    "7": [],
-   "8": []
+   "8": [],
+   "15": []
   },
   "nodes": {
    "2": [
@@ -56635,6 +56614,46 @@
    "10": [
     0.5135,
     -9.1964
+   ],
+   "15": [
+    0.5094,
+    -15.3256
+   ],
+   "16": [
+    0.7281,
+    -15.0339
+   ],
+   "17": [
+    0.374,
+    -15.0839
+   ],
+   "18": [
+    0.6885,
+    -15.5172
+   ],
+   "19": [
+    0.1552,
+    -15.261
+   ],
+   "20": [
+    0.4656,
+    -15.6422
+   ],
+   "21": [
+    0.1344,
+    -15.4943
+   ],
+   "22": [
+    0.8906,
+    -15.6401
+   ],
+   "23": [
+    0.7302,
+    -15.6714
+   ],
+   "24": [
+    0.1823,
+    -15.6568
    ]
   }
  }
