@@ -55600,7 +55600,7 @@
     "img": "cut/n14_alom_iszony",
     "move": "none",
     "text": "",
-    "music": "",
+    "music": "zene_n15_basszus",
     "wait": 2.5,
     "vagas": true
    },
@@ -55637,10 +55637,19 @@
     "img": "",
     "move": "none",
     "text": "",
-    "music": "",
-    "wait": 3,
+    "music": "csend",
+    "wait": 1.5,
     "hang": "pisztoly",
     "hangAt": 0,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "zene_n15_alom_vege",
+    "wait": 1.5,
     "vagas": true
    },
    {
