@@ -55659,7 +55659,7 @@
    },
    {
     "type": "narr",
-    "img": "anim/alom/felriad_00",
+    "img": "anim/alom/felpattan_00",
     "move": "none",
     "text": "",
     "music": "",
@@ -55667,11 +55667,11 @@
     "fx": "csattanas",
     "vagas": true,
     "vo": "gwibi_n14_megijed",
-    "voAt": 0.02,
+    "voAt": 0.18,
     "kockak": {
-     "kep": "anim/alom/felriad",
-     "n": 13,
-     "fps": 12,
+     "kep": "anim/alom/felpattan",
+     "n": 15,
+     "fps": 16,
      "utana": "anim/alom/liheg",
      "un": 12,
      "ufps": 8
