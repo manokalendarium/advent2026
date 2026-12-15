@@ -55659,7 +55659,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n14_felul",
+    "img": "anim/alom/felriad_00",
     "move": "none",
     "text": "",
     "music": "",
@@ -55667,7 +55667,15 @@
     "fx": "csattanas",
     "vagas": true,
     "vo": "gwibi_n14_megijed",
-    "voAt": 0.02
+    "voAt": 0.02,
+    "kockak": {
+     "kep": "anim/alom/felriad",
+     "n": 13,
+     "fps": 12,
+     "utana": "anim/alom/liheg",
+     "un": 12,
+     "ufps": 8
+    }
    },
    {
     "type": "narr",

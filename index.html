@@ -2522,10 +2522,19 @@ const intro = (() => {
   }
 
   const drawnAt = {};
+  // an animated picture (narr 'kockak', user 2026-12-15: Gwi-bi jolting awake, then panting): its frames are separate
+  // images; the first run plays once at its fps, then the second run loops for as long as the picture is up
+  function frameName(i, prog) {
+    const s = shots[i];
+    if (!s.frames) return s.image;
+    const t = Math.max(0, prog) * durs[i], k = Math.floor(t * s.kfps);
+    let n = k < s.n1 ? s.frames[k] : s.frames.length > s.n1 ? s.frames[s.n1 + Math.floor((t - s.n1 / s.kfps) * s.ufps) % (s.frames.length - s.n1)] : s.frames[s.n1 - 1];
+    return ready[n] ? n : s.image;
+  }
   function drawOne(i, prog, alpha) {
     const s = shots[i];
     if (s.image === 'fekete' || alpha <= 0) return;
-    const src = upscaled(s.image, s.winter);
+    const src = upscaled(frameName(i, prog), s.winter);
     if (!src) return;
     const w = src.width / C.upscale, h = src.height / C.upscale;
     const pose = poseAt(s, w, h, prog);
@@ -3095,7 +3104,7 @@ const intro = (() => {
     const a = audioContext();
     if (a && a.state === 'suspended') a.resume();
     // a pörgős one cuts in at once (its pictures were loaded ahead) and never asks to turn the phone
-    Promise.race([Promise.all(list.map(s => load(s.image)).concat(loadBlip())), new Promise(r => setTimeout(r, fast || cut ? 600 : 3000))]).then(() => fast ? go() : turnFirst(go));
+    Promise.race([Promise.all(list.map(s => load(s.image)).concat(...list.map(s => (s.frames || []).map(load)), loadBlip())), new Promise(r => setTimeout(r, fast || cut ? 600 : 3000))]).then(() => fast ? go() : turnFirst(go));
   }
   function preload(imgs) { (imgs || []).forEach(im => { if (im && im !== 'fekete') load(im); }); }
   function endSeq() {
@@ -4046,7 +4055,13 @@ const vn = (() => {
     if (st.fx) s.fx = st.fx;   // 'csattanas' (lights off: a thump), 'disko' (beat-flashing stage lights), 'karc' (record scratch)
     if (st.diskoT0) s.diskoT0 = +st.diskoT0;
     if (st.fx === 'uveg') ['uvegAt', 'uvegX', 'uvegY'].forEach(k => { if (st[k] != null) s[k] = +st[k]; });
-    if (st.atuntes > 0) s.xf = +st.atuntes;   // seconds of dissolve into this picture (default .8)
+    if (st.atuntes > 0) s.xf = +st.atuntes;
+    if (st.kockak && st.kockak.kep) {   // {kep, n, fps, utana, un, ufps}: frames <kep>_00.. played once, then <utana>_00.. looped
+      const K = st.kockak, nm = (b, k) => b + '_' + String(k).padStart(2, '0');
+      s.frames = Array.from({ length: +K.n || 0 }, (_, k) => nm(K.kep, k)).concat(K.utana ? Array.from({ length: +K.un || 0 }, (_, k) => nm(K.utana, k)) : []);
+      s.n1 = +K.n || 0; s.kfps = +K.fps || 12; s.ufps = +K.ufps || 8;
+      if (!s.frames.length) delete s.frames;
+    }   // seconds of dissolve into this picture (default .8)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); if (st.voAt != null) s.voAt = +st.voAt;
