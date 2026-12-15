@@ -7175,6 +7175,41 @@
    "start": 0.1
   },
   {
+   "id": "gwibi_n14_ne_visszhang",
+   "label": "NE! NEEEM! (visszhangos)",
+   "dur": 3.2,
+   "who": "Kislány",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n14_megijed",
+   "label": "Gwi-bi megijed (felriad)",
+   "dur": 0.7,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n14_legzes",
+   "label": "Gwi-bi remegő légzése",
+   "dur": 7.55,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "hang_elevenlabs_2026_12_15t07_47_19_gwi_bi_2_",
+   "label": "ElevenLabs 2026-12-15T07 47 19 Gwi-bi 2 gen s50 sim75 v4",
+   "dur": 3.91,
+   "who": "",
+   "start": 0.22
+  },
+  {
+   "id": "gwibi_n14_felriad_legzes",
+   "label": "Gwi-bi felriad, aztán remegve lélegzik",
+   "dur": 8.25,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
    "id": "byungho_n14_t01",
    "label": "Byung-ho: Isten hozta önöket. Remélem, kellemes útjuk volt a kikötőn át.",
    "dur": 4.754,
@@ -7438,7 +7473,7 @@
    "label": "Gwi-bi: Holnap ki kell találnunk valamit, hogyan vehetnénk fel a kapcsolatot azzal a sze",
    "dur": 20.689,
    "who": "Gwi-bi",
-   "start": 1.86
+   "start": 0
   },
   {
    "id": "gwibi_n14_t03",
@@ -7459,7 +7494,7 @@
    "label": "Gwi-bi: Áh, a PICSÁBA. Igazad van. Bocsánat. Tegnap Dóri eszembe juttatta őt. Nem gondol",
    "dur": 15.386,
    "who": "Gwi-bi",
-   "start": 1.78
+   "start": 0
   },
   {
    "id": "gwibi_n14_t06",
@@ -7480,7 +7515,7 @@
    "label": "Gwi-bi: Tudom. És nem is ez fog hajtani. De ezért még meg fognak fizetni.",
    "dur": 9.561,
    "who": "Gwi-bi",
-   "start": 3.34
+   "start": 0
   },
   {
    "id": "gwibi_n14_t09",
@@ -7606,7 +7641,7 @@
    "label": "Nightmare: Persze, tessék.",
    "dur": 2.116,
    "who": "Nightmare",
-   "start": 0.48
+   "start": 0
   },
   {
    "id": "nightmare_n14_t14",
@@ -7683,41 +7718,6 @@
    "label": "Walter: Írhatnánk egy hivatalos kérvényt! Három pecséttel.",
    "dur": 3.709,
    "who": "Walter",
-   "start": 0
-  },
-  {
-   "id": "gwibi_n14_ne_visszhang",
-   "label": "NE! NEEEM! (visszhangos)",
-   "dur": 3.2,
-   "who": "Kislány",
-   "start": 0
-  },
-  {
-   "id": "gwibi_n14_megijed",
-   "label": "Gwi-bi megijed (felriad)",
-   "dur": 0.7,
-   "who": "Gwi-bi",
-   "start": 0
-  },
-  {
-   "id": "gwibi_n14_legzes",
-   "label": "Gwi-bi remegő légzése",
-   "dur": 7.55,
-   "who": "Gwi-bi",
-   "start": 0
-  },
-  {
-   "id": "hang_elevenlabs_2026_12_15t07_47_19_gwi_bi_2_",
-   "label": "ElevenLabs 2026-12-15T07 47 19 Gwi-bi 2 gen s50 sim75 v4",
-   "dur": 3.91,
-   "who": "",
-   "start": 0.22
-  },
-  {
-   "id": "gwibi_n14_felriad_legzes",
-   "label": "Gwi-bi felriad, aztán remegve lélegzik",
-   "dur": 8.25,
-   "who": "Gwi-bi",
    "start": 0
   }
  ],
