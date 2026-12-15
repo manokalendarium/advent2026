@@ -901,6 +901,9 @@ body.intromode #snow { display: none; }
         <label for="edNarrCap">Beugró felirat a kép sarkában (csak pörgős módban; üresen nincs)</label><input id="edNarrCap" type="text" maxlength="40" placeholder="pl. KATT! vagy ???">
         <div class="ed-row"><label for="edNarrFx">Effekt a vágásnál (pörgős módban)</label><select id="edNarrFx"><option value="">sima suhanás</option><option value="csattanas">csattanás (villany le, ajtócsapás)</option><option value="disko">diszkófények ütemre</option><option value="karc">lemezkarc</option><option value="uveg">üvegrepedés (a kép megreped)</option></select></div>
         <div class="ed-row"><label for="edNarrHang">Hang a képen (kicsivel a kép után)</label><select id="edNarrHang"><option value="">nincs</option><option value="kopogas">kopogás az ajtón</option><option value="csattanas">csattanás (ajtó bevágódik)</option><option value="pisztoly">pisztolylövés</option></select></div>
+        <div class="ed-row"><label for="edNarrVo">Szinkron a képen (a kép addig marad, amíg szól)</label><select id="edNarrVo"></select><button type="button" class="ed-mini" id="edNarrVoPlay" aria-label="Hang meghallgatása">▶</button></div>
+        <button type="button" class="ed-btn ghost" id="edNarrUp">⇪ Új hangfájl feltöltése (vagy húzd ide az mp3-at)</button>
+        <div class="ed-upmsg" id="edNarrUpMsg"></div>
         <label class="ed-check"><input type="checkbox" id="edNarrVagas"> Hirtelen vágás: a kép beúszás nélkül, egy csapásra jön be</label>
         <div class="ed-hint">Pont úgy megy, mint az 1. nap intrója: az egymás utáni narrációs sorok egy jelenetet alkotnak, a képek egymásba úsznak, a felirat magától halad. Előtte elsötétül, a végén feketén át jön a következő sor. A {name} helyére Dóri neve kerül.</div>
         <div class="ed-actions"><button type="button" class="ed-btn main" id="edNarrSave">Mentés</button><button type="button" class="ed-btn" id="edNarrCancel">Kész / Mégse</button></div>
@@ -2389,6 +2392,7 @@ const intro = (() => {
       // With the editor's own seconds the picture stays exactly that long (only the crossfade needs a moment);
       // the intro's minimum shot length is for its default timing only.
       durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, XF() + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
+      if (s.voNeed) durs[i] = Math.max(durs[i], s.voNeed);   // a voiced picture (narr 'vo') stays until its line has been said
       starts[i] = total;
       total += durs[i];
     });
@@ -2788,7 +2792,7 @@ const intro = (() => {
         typed = n;
         typedEl.textContent = text.slice(0, n);
         restEl.textContent = text.slice(n);
-        if (play) { if (lineVoice !== 'barkley') voiceBlip(lineVoice, n / Math.max(1, text.length), wordPitch); else blip(n / Math.max(1, text.length), wordPitch); }
+        if (play && !shots[shownShot].vo) { if (lineVoice !== 'barkley') voiceBlip(lineVoice, n / Math.max(1, text.length), wordPitch); else blip(n / Math.max(1, text.length), wordPitch); }
       }
     }
     setPanel(shownLine >= 0 ? since / C.lineFade : 0);
@@ -2820,6 +2824,12 @@ const intro = (() => {
     if (s.hang && !p.finished && p.shot !== hangShot && p.shotTime >= (s.hangAt != null ? +s.hangAt : 1.2)) {
       hangShot = p.shot;
       if (s.hang === 'kopogas') knock(); else if (s.hang === 'csattanas') sfxFile('audio/sfx_csattanas.mp3'); else if (s.hang === 'pisztoly') sfxFile('audio/sfx_pisztoly.mp3');
+    }
+    // a voice line on the picture (narr step 'vo', user 2026-12-15): the recorded take plays as the picture comes in
+    if (s.vo && !p.finished && p.shot !== voShot && p.shotTime >= .35) {
+      voShot = p.shot;
+      const mine = p.shot;
+      voLoad(s.vo).then(buf => { if (running && voShot === mine) voPlay(buf, 0, s.voStart || 0); }).catch(() => {});
     }
     // 'uveg' (user 2026-12-13, Gwi-bi's eye): the picture cracks like glass at uvegAt, with a sharp ringing crack
     if (s.fx === 'uveg' && !p.finished && p.shot !== uvegShot && p.shotTime >= (s.uvegAt != null ? s.uvegAt : .6)) { uvegShot = p.shot; glassCrack(); }
@@ -2877,7 +2887,7 @@ const intro = (() => {
     ctx.restore();
   }
   // 'uveg': cracks shoot out from a point of the picture (fractions), stay a few seconds, then fade; same pattern each time
-  let uvegShot = -1;
+  let uvegShot = -1, voShot = -1;
   function drawCracks(n, ct, fx, fy) {
     if (ct < 0) return;
     const m = drawnAt[n], AX = area.x * dpr, AY = area.y * dpr, AW = area.w * dpr, AH = area.h * dpr;
@@ -3062,7 +3072,8 @@ const intro = (() => {
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
   function playSeq(list, done, fast, cut) {
-    seqFast = !!fast; seqCut = !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; showCap('', 0);
+    seqFast = !!fast; seqCut = !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
+    list.forEach(sh => { if (sh.vo) voLoad(sh.vo).catch(() => {}); });
     if (list.some(sh => sh.hang === 'csattanas')) sfxLoad('audio/sfx_csattanas.mp3'); if (list.some(sh => sh.hang === 'pisztoly')) sfxLoad('audio/sfx_pisztoly.mp3');
     prepare(list);
     list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
@@ -3086,6 +3097,7 @@ const intro = (() => {
   function preload(imgs) { (imgs || []).forEach(im => { if (im && im !== 'fekete') load(im); }); }
   function endSeq() {
     running = false;
+    if (voShot >= 0) { voStop(); voShot = -1; }
     seqFast = false; seqCut = false; punchShot = -1; punchZ = 1; showCap('', 0);
     setPanel(0);
     ctx.fillStyle = '#000';
@@ -3604,7 +3616,7 @@ const ANIMSHOT = (() => {
     el.style.transition = 'opacity ' + ms + 'ms ease'; el.style.opacity = '0';
     setTimeout(() => { hide(); el.style.transition = ''; el.style.opacity = ''; }, ms + 30);
   }
-  return { line, hide, fadeOut, preload, ahead, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0) };
+  return { line, hide, fadeOut, preload, ahead, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0), voDur: id => +(voDef(id).dur || 0), voWho: id => voDef(id).who || '' };
 })();
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
 // The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
@@ -4033,6 +4045,8 @@ const vn = (() => {
     if (st.fx === 'uveg') ['uvegAt', 'uvegX', 'uvegY'].forEach(k => { if (st[k] != null) s[k] = +st[k]; });
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
+    if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); s.voNeed = Math.max(0, ANIMSHOT.voDur(st.vo) - s.voStart) + .35 + .6;
+      const vw = ANIMSHOT.voWho(st.vo); if (vw) s.who = s.who.map(w => !w || /barkley/i.test(w) ? vw : w); }   // the voice's owner speaks, not Mr. Barkley
     return s;
   }
   function playNarration(idx) {
@@ -4826,7 +4840,7 @@ const editor = (() => {
         : st.type === 'folytatas' ? 'Folytatás: ' + (st.at || '?') + ' · addig a térkép vár (aznap), kattints az időpont állításához'
         : st.type === 'walk' ? '→ ' + stopName(day, st.to) + (st.arrive ? ' · érkezés ' + st.arrive : ' · azonnal') + ' · ' + (st.bubbles || []).length + ' buborék'
         : st.type === 'klip' ? klipLabel(st.klip) + (st.music ? ' · zene: ' + (st.music === 'csend' ? 'csend' : musicLabel(st.music)) : '') + ' · kattints a beállításhoz' + (((assets.klipek || []).find(k => k.id === st.klip) || {}).crash === false ? ' · elsötétül, indul' : ' · csattanás, elsötétül, indul a klip')
-        : st.type === 'narr' ? (st.felirat ? '【' + st.felirat + '】 ' : '') + String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '') + (st.gyors ? ' · pörgős' : '') + (st.hang === 'kopogas' ? ' · kopogás' : st.hang === 'csattanas' ? ' · csattanás' : '')
+        : st.type === 'narr' ? (st.felirat ? '【' + st.felirat + '】 ' : '') + String(st.text || '(csak kép)').split('\n').join(' / ') + (st.wait > 0 ? ' · ' + st.wait + ' mp' : '') + (st.gyors ? ' · pörgős' : '') + (st.hang === 'kopogas' ? ' · kopogás' : st.hang === 'csattanas' ? ' · csattanás' : st.hang === 'pisztoly' ? ' · pisztolylövés' : '') + (st.vo ? ' · 🔊' : '')
         : st.type === 'anim' ? (st.text || '(nincs felirat)') + (st.vo ? ' · 🔊' : st.nev ? '' : ' · ⚠ nincs hang') + (st.csakHang ? ' · csak hang' : '') + (st.fx === 'punch' ? ' · kitörés' : '')
         : st.text;
       mid.append(who, txt);
@@ -5187,6 +5201,14 @@ const editor = (() => {
     if (!$('edAlText').value.trim()) $('edAlText').value = entry.label;
     voOptions($('edVo'), '', 'nincs (pittyegés)');
   }
+  async function narrUpload(file) {
+    file = file || await pickFile();
+    if (!file) return;
+    const entry = await uploadVoice(file, '', ($('edNarrText').value.split('\n')[0] || '').trim(), $('edNarrUpMsg'));
+    if (!entry) return;
+    voOptions($('edNarrVo'), '', 'nincs szinkron');
+    $('edNarrVo').value = entry.id;
+  }
   async function lineUpload(file) {
     file = file || await pickFile();
     if (!file) return;
@@ -5267,6 +5289,9 @@ const editor = (() => {
     $('edNarrCap').value = st.felirat || '';
     $('edNarrFx').value = st.fx || '';
     $('edNarrHang').value = st.hang || '';
+    voOptions($('edNarrVo'), '', 'nincs szinkron');
+    $('edNarrVo').value = st.vo || '';
+    $('edNarrUpMsg').textContent = '';
     $('edNarrVagas').checked = !!st.vagas;
     paintNarrPrev();
     render();
@@ -5281,6 +5306,7 @@ const editor = (() => {
     const w = parseFloat(String($('edNarrWait').value).replace(',', '.'));
     if (isFinite(w) && w > 0) st.wait = Math.min(60, w); else delete st.wait;
     st.music = $('edNarrMusic').value;
+    if ($('edNarrVo').value) st.vo = $('edNarrVo').value; else delete st.vo;   // a recorded voice on the picture (user 2026-12-15)
     const v = $('edNarrVoice').value;
     if (v && v !== 'barkley') st.voice = v; else delete st.voice;
     if ($('edNarrFast').checked) st.gyors = true; else delete st.gyors;
@@ -5812,11 +5838,14 @@ const editor = (() => {
       comp0.classList.remove('drop');
       if (!f) return;
       e.preventDefault();
-      if (comp0.classList.contains('alinemode')) alUpload(f); else lineUpload(f);
+      if (comp0.classList.contains('alinemode')) alUpload(f); else if (comp0.classList.contains('narrmode')) narrUpload(f); else lineUpload(f);
     });
     $('edKlipCancel').addEventListener('click', cancelEdit);
     $('edKlipWhich').addEventListener('change', paintKlipForm);
     $('edNarrPrev').addEventListener('click', openNarrPicker);
+    $('edNarrVo').addEventListener('change', () => playVoice($('edNarrVo').value));
+    $('edNarrVoPlay').addEventListener('click', () => playVoice($('edNarrVo').value));
+    $('edNarrUp').addEventListener('click', () => narrUpload());
     $('edNarrMusic').innerHTML = $('edMusic').innerHTML;
     const nv = $('edNarrVoice');
     ['barkley'].concat(assets.voices.filter(v => v !== 'barkley')).forEach(v => nv.add(new Option(voiceName(v), v)));
