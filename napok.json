@@ -55606,7 +55606,7 @@
     "move": "none",
     "text": "",
     "music": "zene_n15_basszus",
-    "wait": 2.5,
+    "wait": 4,
     "atuntes": 1.6
    },
    {
@@ -55616,7 +55616,7 @@
     "text": "",
     "music": "",
     "wait": 3,
-    "atuntes": 1.6
+    "vagas": true
    },
    {
     "type": "narr",
@@ -55624,8 +55624,8 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 1.8,
-    "atuntes": 1.6
+    "wait": 2,
+    "vagas": true
    },
    {
     "type": "narr",
@@ -55635,7 +55635,8 @@
     "music": "",
     "wait": 0.3,
     "vo": "gwibi_n14_ne_visszhang",
-    "atuntes": 1.6
+    "vagas": true,
+    "voAt": 0.05
    },
    {
     "type": "narr",
