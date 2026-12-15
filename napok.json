@@ -51224,7 +51224,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_005",
     "voTerv": "doyun_n14_005",
-    "text": "Dehogy is, rátok is értettem!",
+    "text": "Dehogyis, rátok is értettem!",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -51614,7 +51614,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_016",
     "voTerv": "doyun_n14_016",
-    "text": "Ugyan már, nincs ebben semmi.",
+    "text": "Haha, ugyan már, nincs ebben semmi.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -51632,7 +51632,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_017",
     "voTerv": "doyun_n14_017",
-    "text": "Na hadd halljam, miben kellene segítenem?",
+    "text": "Na, hadd halljam, miben kellene segítenem?",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52008,7 +52008,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_021",
     "voTerv": "doyun_n14_021",
-    "text": "megrendítő élmény lehetett.",
+    "text": "Megrendítő élmény lehetett.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52116,7 +52116,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_027",
     "voTerv": "doyun_n14_027",
-    "text": "Hidegek, szigorúak, de nagyon kegyetlennek nem igazán mondanám őket.",
+    "text": "Valóban hidegek és szigorúak, de nagyon kegyetlennek nem igazán mondanám őket.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52311,7 +52311,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_033",
     "voTerv": "doyun_n14_033",
-    "text": "Diódomb népe nagyrészt Mákvölgyiekből áll.",
+    "text": "Diódomb népe nagyrészt mákvölgyiekből áll.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52329,7 +52329,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_034",
     "voTerv": "doyun_n14_034",
-    "text": "Kitagadott Mákvölgyiekből.",
+    "text": "Kitagadott mákvölgyiekből.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52391,7 +52391,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_036",
     "voTerv": "doyun_n14_036",
-    "text": "Befestjük!",
+    "text": "Hahaha! Befestjük!",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52409,7 +52409,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_037",
     "voTerv": "doyun_n14_037",
-    "text": "Amúgy fekete a hajuk haha!",
+    "text": "Amúgy fekete a hajuk! Hahaha!",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52489,7 +52489,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_040",
     "voTerv": "doyun_n14_040",
-    "text": "Hah, hát ha szeretnéd.",
+    "text": "Hát, ha szeretnéd.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52610,7 +52610,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_046",
     "voTerv": "doyun_n14_046",
-    "text": "Lehet meggondolom.",
+    "text": "Lehet, hogy meggondolom.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52801,7 +52801,7 @@
     "hely": "manager_iroda",
     "vo": "doyun_n14_053",
     "voTerv": "doyun_n14_053",
-    "text": "Itt eléggé sürgés - forgás van.",
+    "text": "Heh, itt eléggé sürgés-forgás van.",
     "ter": "szoba",
     "blip": "manager",
     "kamera": {
@@ -52938,7 +52938,7 @@
     "hely": "cut/n14_kastely_kivul",
     "vo": "doyun_n14_058",
     "voTerv": "doyun_n14_058",
-    "text": "Szóval ez  itt a Diódombi kastély, Diódomb legmagasabb pontján fekszik.",
+    "text": "Szóval ez itt a diódombi kastély, Diódomb legmagasabb pontján fekszik.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -52952,7 +52952,7 @@
     "hely": "cut/n14_aranyfa",
     "vo": "doyun_n14_059",
     "voTerv": "doyun_n14_059",
-    "text": "Az őseim itt ültették el a még fiatal Diófa csemetét, ami amúgy még mindig ott áll a kastély mellett",
+    "text": "Az őseim itt ültették el a még fiatal diófacsemetét, ami amúgy még mindig ott áll a kastély mellett.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53217,7 +53217,7 @@
     "hely": "cut/n14_folyoso_1emelet",
     "vo": "doyun_n14_075",
     "voTerv": "doyun_n14_075",
-    "text": "Szóval ez majdnem olyan, mint egy hotel, bal és jobb oldalt ajtók, amik meglepő módon szobkba nyílnak.",
+    "text": "Szóval ez majdnem olyan, mint egy hotel, bal és jobb oldalt ajtók, amik meglepő módon szobákba nyílnak.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53230,7 +53230,7 @@
     "hely": "cut/n14_vendegszoba",
     "vo": "doyun_n14_076",
     "voTerv": "doyun_n14_076",
-    "text": "Méretre és kinézetre megegyeznek, remélem ez nem gond nektek.",
+    "text": "Méretre és kinézetre megegyeznek, remélem, ez nem gond nektek.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53243,7 +53243,7 @@
     "hely": "cut/n14_vendegszoba",
     "vo": "doyun_n14_077",
     "voTerv": "doyun_n14_077",
-    "text": "Igyekeztük a legjobban felszerelni őket, így hát van bennük külön zuhany, külön WC, egy kis konyha, ha esetleg nem lenne kedvetek lejönni közösen enni.",
+    "text": "Igyekeztük a legjobban felszerelni őket, így hát van bennük külön zuhany, külön vécé, egy kis konyha, ha esetleg nem lenne kedvetek lejönni közösen enni.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53308,7 +53308,7 @@
     "hely": "cut/n14_tanacsterem",
     "vo": "doyun_n14_082",
     "voTerv": "doyun_n14_082",
-    "text": "A nép kéréseit is itt beszéljük át, a témáka a közösségi épületünkben tudnak szavazni, a legtöbb szavazatot kapott módosítást, fejlesztést pedig itt vitatjuk meg.",
+    "text": "A nép kéréseit is itt beszéljük át, a témákra a közösségi épületünkben tudnak szavazni, a legtöbb szavazatot kapott módosítást, fejlesztést pedig itt vitatjuk meg.",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53516,7 +53516,7 @@
     "hely": "cut/n14_diofatron",
     "vo": "doyun_n14_092",
     "voTerv": "doyun_n14_092",
-    "text": "Egyszer majd lehet megnézem!",
+    "text": "Egyszer majd lehet, hogy megnézem!",
     "ter": "szabad",
     "blip": "manager",
     "move": "in",
@@ -53677,7 +53677,7 @@
     "hely": "tanacsterem",
     "vo": "doyun_n14_101",
     "voTerv": "doyun_n14_101",
-    "text": "Nos, amit én tehetek, hogy küldök egy levelet Gwi-bi-nek.",
+    "text": "Nos, amit én tehetek, hogy küldök egy levelet Gwi-binek.",
     "ter": "csarnok",
     "blip": "manager",
     "kamera": {
@@ -53731,7 +53731,7 @@
     "hely": "tanacsterem",
     "vo": "doyun_n14_104",
     "voTerv": "doyun_n14_104",
-    "text": "Felszólitom Dóri szabadon engedésére, a béke fenntartására, és arra, hogy kérjen bocsánatot tőletek.",
+    "text": "Felszólítom Dóri szabadon engedésére, a béke fenntartására, és arra, hogy kérjen bocsánatot tőletek.",
     "ter": "csarnok",
     "blip": "manager",
     "kamera": {
@@ -53819,7 +53819,7 @@
     "hely": "tanacsterem",
     "vo": "doyun_n14_106",
     "voTerv": "doyun_n14_106",
-    "text": "Hmmmm…",
+    "text": "Hmm…",
     "ter": "csarnok",
     "blip": "manager",
     "kamera": {
@@ -53837,7 +53837,7 @@
     "hely": "tanacsterem",
     "vo": "doyun_n14_107",
     "voTerv": "doyun_n14_107",
-    "text": "Az a baj, hogy kicsit meg vagyok lőve én is, mert ha rátok nem, hát akkor rám aztán végképp nem kiváncsi.",
+    "text": "Az a baj, hogy kicsit meg vagyok lőve én is, mert ha rátok nem, hát akkor rám aztán végképp nem kíváncsi.",
     "ter": "csarnok",
     "blip": "manager",
     "kamera": {
@@ -54150,7 +54150,7 @@
     "hely": "tanacsterem",
     "vo": "doyun_n14_118",
     "voTerv": "doyun_n14_118",
-    "text": "Lisztföldiek, bemutatom nektek Diódomb tanácsát.",
+    "text": "Kedves lisztföldiek, bemutatom nektek Diódomb tanácsát.",
     "ter": "csarnok",
     "blip": "manager",
     "kamera": {
@@ -55964,7 +55964,7 @@
     "hely": "ebedlo_este",
     "vo": "nightmare_n14_007",
     "voTerv": "nightmare_n14_007",
-    "text": "Gwi-bi-nek jöttem újratölteni az ópiumpipáját.",
+    "text": "Gwi-binek jöttem újratölteni az ópiumpipáját.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -56191,7 +56191,7 @@
     "hely": "ebedlo_este",
     "vo": "nightmare_n14_015",
     "voTerv": "nightmare_n14_015",
-    "text": "Próbáljuk úgy forgtani a lapokat, hogy ne kelljen.",
+    "text": "Próbáljuk úgy forgatni a lapokat, hogy ne kelljen.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -56771,7 +56771,7 @@
     "hely": "ablak_fal",
     "vo": "nightmare_n14_033",
     "voTerv": "nightmare_n14_033",
-    "text": "Én inkább a kikötő lezárását és megerősített létszámot javasolnék oda.",
+    "text": "Én inkább a kikötő lezárását és megerősített létszámot javasolnék.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -56924,7 +56924,7 @@
     "hely": "ablak_fal",
     "vo": "nightmare_n14_036",
     "voTerv": "nightmare_n14_036",
-    "text": "Kérlek nyugodj meg, egy kicsit.",
+    "text": "Kérlek, nyugodj meg egy kicsit.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -57196,7 +57196,7 @@
     "hely": "ablak_fal",
     "vo": "nightmare_n14_044",
     "voTerv": "nightmare_n14_044",
-    "text": "Oh.",
+    "text": "Ó.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -57332,7 +57332,7 @@
     "hely": "ablak_fal",
     "vo": "nightmare_n14_049",
     "voTerv": "nightmare_n14_049",
-    "text": "Ha rajtakapták, hogy egy mákvölgyivel beszélget, szinte azonnal árulónak tituálhatták.",
+    "text": "Ha rajtakapták, hogy egy mákvölgyivel beszélget, szinte azonnal árulónak titulálhatták.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
@@ -57451,7 +57451,7 @@
     "hely": "ablak_fal",
     "vo": "gwibi_n14_024",
     "voTerv": "gwibi_n14_024",
-    "text": "De ezért még meg fizetni fognak.",
+    "text": "De ezért még meg fognak fizetni.",
     "ter": "szoba",
     "kamera": {
      "z0": 1.35,
