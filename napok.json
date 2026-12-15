@@ -55667,10 +55667,10 @@
     "fx": "csattanas",
     "vagas": true,
     "vo": "gwibi_n14_megijed",
-    "voAt": 0.18,
+    "voAt": 0.3,
     "kockak": {
      "kep": "anim/alom/felpattan",
-     "n": 15,
+     "n": 13,
      "fps": 16,
      "utana": "anim/alom/liheg",
      "un": 12,
