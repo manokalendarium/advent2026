@@ -51129,7 +51129,7 @@
       "Bizony, személyesen!"
      ],
      [
-      2.0,
+      2,
       "De maradjunk kérlek a tegeződésnél."
      ],
      [
@@ -51845,7 +51845,7 @@
       "Nagyon sajnálom, ami veletek történt."
      ],
      [
-      3.0,
+      3,
       "Ez eléggé…"
      ],
      [
@@ -52718,7 +52718,7 @@
       "Az őseim faragták."
      ],
      [
-      12.0,
+      12,
       "Talán a legszebb dolog az egész tartományban."
      ],
      [
@@ -53259,7 +53259,7 @@
       "Minden nap együtt dolgozunk."
      ],
      [
-      6.0,
+      6,
       "Ők a legfőbb segítőim, és nagyra becsülöm a munkájukat."
      ]
     ]
@@ -53447,7 +53447,7 @@
       "Ő Soo-ah Kernwood asszony, a kincstárnokunk."
      ],
      [
-      3.0,
+      3,
       "Minden egyes dió, ami Diódombon gazdát cserél, átmegy a kezén."
      ]
     ]
@@ -53689,7 +53689,7 @@
       "A császárnő ugyan felajánlotta neki, hogy szabadon távozhat, mégis ott maradt."
      ],
      [
-      14.0,
+      14,
       "Ez már önmagában gyanús, hiszen nem is ismerik egymást."
      ],
      [
@@ -54007,7 +54007,7 @@
    {
     "type": "anim",
     "who": "doyun",
-    "e": "kedves",
+    "e": "gondolkodik",
     "hely": "tanacsterem",
     "vo": "doyun_n14_t32",
     "voTerv": "doyun_n14_t32",
@@ -56647,28 +56647,28 @@
     -15.3256
    ],
    "16": [
-    0.7281,
-    -15.0339
+    0.601,
+    -15.7131
    ],
    "17": [
-    0.374,
-    -15.0839
+    0.3198,
+    -15.6693
    ],
    "18": [
-    0.6885,
-    -15.5172
+    0.7927,
+    -15.7131
    ],
    "19": [
-    0.1552,
-    -15.261
+    0.0698,
+    -15.6714
    ],
    "20": [
     0.4656,
     -15.6422
    ],
    "21": [
-    0.1344,
-    -15.4943
+    0.4177,
+    -15.7131
    ],
    "22": [
     0.8906,
