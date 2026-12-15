@@ -55666,12 +55666,13 @@
     "wait": 3.5,
     "fx": "csattanas",
     "vagas": true,
-    "vo": "gwibi_n14_megijed",
-    "voAt": 0.3,
+    "vo": "gwibi_n14_felriad_legzes",
+    "voAt": 0.62,
+    "voTovabb": true,
     "kockak": {
      "kep": "anim/alom/felpattan",
-     "n": 13,
-     "fps": 16,
+     "n": 23,
+     "fps": 24,
      "utana": "anim/alom/liheg",
      "un": 12,
      "ufps": 8
@@ -55684,10 +55685,7 @@
     "text": "",
     "music": "",
     "wait": 3,
-    "atuntes": 1.6,
-    "vo": "gwibi_n14_legzes",
-    "voAt": 0.3,
-    "voTovabb": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
