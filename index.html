@@ -2827,7 +2827,7 @@ const intro = (() => {
       if (s.hang === 'kopogas') knock(); else if (s.hang === 'csattanas') sfxFile('audio/sfx_csattanas.mp3'); else if (s.hang === 'pisztoly') sfxFile('audio/sfx_pisztoly.mp3', 1.6);   // loud (user 2026-12-15)
     }
     // a voice line on the picture (narr step 'vo', user 2026-12-15): the recorded take plays as the picture comes in
-    if (s.vo && !p.finished && p.shot !== voShot && p.shotTime >= .35) {
+    if (s.vo && !p.finished && p.shot !== voShot && p.shotTime >= (s.voAt != null ? s.voAt : .35)) {
       voShot = p.shot;
       const mine = p.shot;
       voLoad(s.vo).then(buf => { if (running && voShot === mine) voPlay(buf, 0, s.voStart || 0); }).catch(() => {});
@@ -4049,7 +4049,9 @@ const vn = (() => {
     if (st.atuntes > 0) s.xf = +st.atuntes;   // seconds of dissolve into this picture (default .8)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
-    if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); s.voNeed = Math.max(0, ANIMSHOT.voDur(st.vo) - s.voStart) + .35 + .6;
+    if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); if (st.voAt != null) s.voAt = +st.voAt;
+      // 'voTovabb': the voice runs on over the next pictures instead of holding this one (Gwi-bi's breathing, day 15)
+      s.voNeed = st.voTovabb ? 0 : Math.max(0, ANIMSHOT.voDur(st.vo) - s.voStart) + (s.voAt != null ? s.voAt : .35) + .6;
       const vw = ANIMSHOT.voWho(st.vo); if (vw) s.who = s.who.map(w => !w || /barkley/i.test(w) ? vw : w); }   // the voice's owner speaks, not Mr. Barkley
     return s;
   }

@@ -7691,6 +7691,20 @@
    "dur": 3.75,
    "who": "Kislány",
    "start": 0
+  },
+  {
+   "id": "gwibi_n14_megijed",
+   "label": "Gwi-bi megijed (felriad)",
+   "dur": 0.7,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n14_legzes",
+   "label": "Gwi-bi remegő légzése",
+   "dur": 7.55,
+   "who": "Gwi-bi",
+   "start": 0
   }
  ],
  "klipek": [

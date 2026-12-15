@@ -55531,7 +55531,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_haloszoba",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 4.5,
@@ -55540,7 +55540,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_homlok",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 4,
@@ -55549,7 +55549,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_kislany_fal",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "zene_n14_alom",
     "wait": 5.5,
@@ -55558,7 +55558,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_konyv",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 4,
@@ -55567,7 +55567,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_felnez",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 2.5,
@@ -55576,7 +55576,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_mosoly",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3,
@@ -55585,7 +55585,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_fiu",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 4,
@@ -55594,7 +55594,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_mosoly",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 2.5,
@@ -55603,7 +55603,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_iszony",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "zene_n15_basszus",
     "wait": 2.5,
@@ -55612,7 +55612,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_pisztoly",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3,
@@ -55621,7 +55621,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_iszony",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 1.8,
@@ -55630,7 +55630,7 @@
    {
     "type": "narr",
     "img": "cut/n14_alom_pisztoly",
-    "move": "in",
+    "move": "none",
     "text": "NE! NEEEM!",
     "music": "",
     "wait": 0.3,
@@ -55654,32 +55654,36 @@
     "move": "none",
     "text": "",
     "music": "zene_n15_zongora",
-    "wait": 1.5,
-    "atuntes": 1.6
+    "wait": 1.5
    },
    {
     "type": "narr",
     "img": "cut/n14_felul",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3.5,
     "fx": "csattanas",
-    "atuntes": 1.6
+    "vagas": true,
+    "vo": "gwibi_n14_megijed",
+    "voAt": 0.02
    },
    {
     "type": "narr",
     "img": "cut/n14_szem_pupilla",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3,
-    "atuntes": 1.6
+    "atuntes": 1.6,
+    "vo": "gwibi_n14_legzes",
+    "voAt": 0.3,
+    "voTovabb": true
    },
    {
     "type": "narr",
     "img": "cut/n14_szem_konny",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 4,
