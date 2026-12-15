@@ -7684,11 +7684,11 @@
    "start": 0
   },
   {
-   "id": "hang_elevenlabs_2026_12_15t07_47_19_gwi_bi_2_",
-   "label": "ElevenLabs 2026-12-15T07 47 19 Gwi-bi 2 gen s50 sim75 v4",
-   "dur": 3.91,
-   "who": "",
-   "start": 0.22
+   "id": "gwibi_n14_ne",
+   "label": "NE! NEEEM!",
+   "dur": 4.13,
+   "who": "Gwi-bi",
+   "start": 0
   }
  ],
  "klipek": [
@@ -8992,6 +8992,32 @@
      "be": "nevet_be",
      "loops": [
       "nevet_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kislany",
+   "name": "",
+   "label": "a kislány az álomban (egész képes sikoly)",
+   "dir": "anim/kislany/",
+   "alap": "alap",
+   "w": 256,
+   "h": 144,
+   "x": 0,
+   "arc": [
+    128,
+    60
+   ],
+   "kozep": "sikit",
+   "erzelmek": [
+    {
+     "id": "sikit",
+     "label": "sikít (egész kép, egyszer fut le)",
+     "teljes": true,
+     "be": "sikit",
+     "loops": [
+      "sikit_veg"
      ]
     }
    ]

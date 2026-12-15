@@ -55623,23 +55623,20 @@
     "vagas": true
    },
    {
-    "type": "narr",
-    "img": "cut/n14_alom_ne",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 2.2,
-    "vagas": true,
-    "fx": "karc",
-    "vo": "hang_elevenlabs_2026_12_15t07_47_19_gwi_bi_2_",
-    "hang": "pisztoly"
+    "type": "anim",
+    "who": "kislany",
+    "e": "sikit",
+    "hely": "fekete",
+    "vo": "gwibi_n14_ne",
+    "text": "NE! NEEEM!",
+    "ter": "szabad"
    },
    {
     "type": "narr",
     "img": "",
     "move": "none",
     "text": "",
-    "music": "csend",
+    "music": "",
     "wait": 3,
     "hang": "pisztoly",
     "hangAt": 0,
@@ -55669,7 +55666,7 @@
     "img": "cut/n14_szem_konny",
     "move": "none",
     "text": "",
-    "music": "",
+    "music": "csend",
     "wait": 4
    },
    {
