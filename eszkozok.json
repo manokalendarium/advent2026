@@ -8783,7 +8783,8 @@
      "loops": [
       "kedves1",
       "kedves2",
-      "kedves3"
+      "kedves3",
+      "kedves_gest"
      ]
     },
     {
@@ -8791,7 +8792,8 @@
      "label": "szomorú, együttérző",
      "be": "szomoru_be",
      "loops": [
-      "szomoru_loop"
+      "szomoru_loop",
+      "szomoru_gest"
      ]
     },
     {
@@ -8799,7 +8801,8 @@
      "label": "nevet",
      "be": "nevet_be",
      "loops": [
-      "nevet_loop"
+      "nevet_loop",
+      "nevet_gest"
      ]
     },
     {
@@ -8807,7 +8810,8 @@
      "label": "gondolkodó",
      "be": "gondolkodik_be",
      "loops": [
-      "gondolkodik_loop"
+      "gondolkodik_loop",
+      "gondolkodik_gest"
      ]
     }
    ]
