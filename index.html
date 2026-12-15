@@ -2391,7 +2391,7 @@ const intro = (() => {
       const sum = ld.reduce((a, b) => a + b, 0);
       // With the editor's own seconds the picture stays exactly that long (only the crossfade needs a moment);
       // the intro's minimum shot length is for its default timing only.
-      durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, XF() + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
+      durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, (s.xf || XF()) + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
       if (s.voNeed) durs[i] = Math.max(durs[i], s.voNeed);   // a voiced picture (narr 'vo') stays until its line has been said
       starts[i] = total;
       total += durs[i];
@@ -2812,7 +2812,8 @@ const intro = (() => {
     if (!p.finished) musicFor(p.shot);
     const s = shots[p.shot];
     const prog = p.finished ? 1 + (t - total) / durs[p.shot] : p.progress;
-    const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < XF() && !p.finished;
+    const xfK = s.xf > 0 && !seqFast ? s.xf : XF();   // a shot's own, longer dissolve (narr 'atuntes', user 2026-12-15: the dream flows)
+    const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < xfK && !p.finished;
     // a pörgős picture inside a calmer narration (user 2026-12-14): it cuts in hard too, with the swish, flash and caption
     const fastHere = seqFast || !!s.gyors;
     if (fastHere && !p.finished && p.shot !== fastShot) {
@@ -2838,7 +2839,7 @@ const intro = (() => {
     punchZ = fastHere && !p.finished && !plain ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
     let snowAlpha = s.snow ? 1 : 0;
     if (cross) {
-      const k = p.shotTime / XF();
+      const k = p.shotTime / xfK;
       // Into a black shot the old picture fades out (instead of staying and then popping to black).
       drawOne(p.shot - 1, 1 + p.shotTime / durs[p.shot - 1], s.image === 'fekete' ? 1 - k : 1);
       drawOne(p.shot, prog, k);
@@ -4045,6 +4046,7 @@ const vn = (() => {
     if (st.fx) s.fx = st.fx;   // 'csattanas' (lights off: a thump), 'disko' (beat-flashing stage lights), 'karc' (record scratch)
     if (st.diskoT0) s.diskoT0 = +st.diskoT0;
     if (st.fx === 'uveg') ['uvegAt', 'uvegX', 'uvegY'].forEach(k => { if (st[k] != null) s[k] = +st[k]; });
+    if (st.atuntes > 0) s.xf = +st.atuntes;   // seconds of dissolve into this picture (default .8)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); s.voNeed = Math.max(0, ANIMSHOT.voDur(st.vo) - s.voStart) + .35 + .6;

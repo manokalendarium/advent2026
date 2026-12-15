@@ -55534,7 +55534,8 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 4.5
+    "wait": 4.5,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55542,7 +55543,8 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 4
+    "wait": 4,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55550,7 +55552,8 @@
     "move": "in",
     "text": "",
     "music": "zene_n14_alom",
-    "wait": 5.5
+    "wait": 5.5,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55558,25 +55561,26 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 4
+    "wait": 4,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_alom_felnez",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 2.5,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_alom_mosoly",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 3,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55584,25 +55588,26 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 4
+    "wait": 4,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_alom_mosoly",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 2.5,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_alom_iszony",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "zene_n15_basszus",
     "wait": 2.5,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55611,16 +55616,16 @@
     "text": "",
     "music": "",
     "wait": 3,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_alom_iszony",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 1.8,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55629,8 +55634,8 @@
     "text": "NE! NEEEM!",
     "music": "",
     "wait": 0.3,
-    "vagas": true,
-    "vo": "gwibi_n14_ne_visszhang"
+    "vo": "gwibi_n14_ne_visszhang",
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55648,9 +55653,9 @@
     "img": "",
     "move": "none",
     "text": "",
-    "music": "zene_n15_alom_vege",
+    "music": "zene_n15_zongora",
     "wait": 1.5,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
@@ -55659,25 +55664,26 @@
     "text": "",
     "music": "",
     "wait": 3.5,
-    "vagas": true,
-    "fx": "csattanas"
+    "fx": "csattanas",
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_szem_pupilla",
-    "move": "none",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 3,
-    "vagas": true
+    "atuntes": 1.6
    },
    {
     "type": "narr",
     "img": "cut/n14_szem_konny",
-    "move": "none",
+    "move": "in",
     "text": "",
-    "music": "csend",
-    "wait": 4
+    "music": "",
+    "wait": 4,
+    "atuntes": 1.6
    },
    {
     "type": "narr",
