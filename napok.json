@@ -54454,7 +54454,7 @@
    {
     "type": "narr",
     "img": "cut/n14_szem_pupilla",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
     "wait": 3,
