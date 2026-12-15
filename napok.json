@@ -51050,6 +51050,6666 @@
    {
     "type": "folytatas",
     "at": "16:00"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te…",
+    "resz": "n14_resz2"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagyis.."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ön Do-yun Császár?"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_002",
+    "text": "Személyesen!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    },
+    "music": "zene_n14_hivatal"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_003",
+    "text": "De maradjunk kérlek a tegeződésnél.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_004",
+    "text": "Nem igazán szeretek magázódni, egyszerűbb így, nem?",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "D… de…"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én… elnézést, ne haragudj, nem tudtam, hogy a császár egy irodában dolgozik."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Erre egyáltalán nem számítottam."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát… azt hiszem mi sem."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem gond, ha mi is tegezünk?"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_005",
+    "text": "Dehogy is, rátok is értettem!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_006",
+    "text": "És megértem, senki nem csinál ilyet, csak én.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_007",
+    "text": "Néha muszáj besegíteni itt is, ha túl sok a munka.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_008",
+    "text": "Ilyenkor ráadásul jó egy kicsit kiszakadni a mindennapokból!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megértjük!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem mutatkozzunk be."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én Casimir Truffle herceg vagyok, kakaóerdőből."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mindannyian Lisztföldéről érkeztünk."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kedves feleségem Cinnabelle Swirl Királynő, Fahéjváros királynője"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ő itt Teddy Spice herceg, Sütőtökmező uralkodója."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bizonyára hallottál már a legendás Pumpkin Spice Latte-ről."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tőlük van!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A fennséges Agnes Crumble, Almásvölgy királynője."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Náluk készülnek a legjobb almás rétesek, ezt garantálom!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ő pedig Caroline Grófnő, Karamelland szeretett uralkodója."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_009",
+    "text": "Nagyon örülök, kedves lisztföldi uralkodók!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_010",
+    "text": "Do-yun Crackwell vagyok.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_011",
+    "text": "Diódomb császára.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_012",
+    "text": "De igazából nem verem nagy dobra ezt a császárságot.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_013",
+    "text": "Szeretem egynek érezni magam a néppel.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_014",
+    "text": "Így érzem át igazán a fájó pontokat.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_015",
+    "text": "Pontosan ezért ülök most itt!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez igazán tiszteletreméltó!"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_016",
+    "text": "Ugyan már, nincs ebben semmi.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_017",
+    "text": "Na hadd halljam, miben kellene segítenem?",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_018",
+    "text": "Csupa fül vagyok.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval az a helyzet hogy…"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ah jézusom, most jut eszembe, hogy egyáltalán miért is jöttünk, annyira máshogy alakult minden, hogy hihetetlen."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval azért jöttünk Lisztföldéről, mert szerettünk volna egy történetet mesélni, elsősorban Gwi-bi császárnőnek, aztán pedig neked."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az ősszel, nos hát, kicsit összekaptunk a többiekkel…"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagyis hát inkább ők velem… és egy elég nagy konfliktusba keveredtünk, ami alatt mindenki próbálta ellehetetleníteni a másik tartományát."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lényeg a lényeg, hogy majdnem az lett a vége, hogy egyáltalán nem tudtunk semmilyen sütit felmutatni Mr. Barkley pékségébe, és majdnem csődbe ment az egész hely."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De jött egy akkor még tésztafalusi lány, Dóri, aki valamilyen csoda folytán sikerült meggyőzzön mindenkit, hogy a jelenlegi konfliktus egyszerűen nem fog eredményt hozni."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Konkrétan egy pár nap alatt megoldódott minden, és az eredmény eddigi pályafutásunk legsikeresebb szezonja lett."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Készítettünk egy közös csigát, amibe mindannyiunk beleadott mindent!"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hatalmas siker lett, az emberek imádták, így úgy döntöttünk, megtartjuk a hagyományt."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval Mr. Barkley kitalálta, hogy ezt az egészet át lehetne ültetni Bejglibércre is, és lehetne készíteni egy közös bejglit, mákos - diósat."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát ezt elmondtuk Gwi-bi-nek."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Valahogy éreztük, hogy nem lesz egyből pozitív kimenetele a dolognak."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De odáig fajult a dolog, hogy minket gyakorlatilag kitiltott a kastélyból, Dórit pedig fogva tartja."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagyis hát FELAJÁNLOTTA neki, hogy maradhat, vagy mehet."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De Dóri úgy döntött, hogy a mi érdekünkben inkább marad."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szóval nem tudjuk mi van vele azóta sem."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi pedig Mákvölgyet jártuk egészen eddig."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Természetesen ezek után megértjük, ha hallani se akarsz semmiről, nem lennénk meglepve"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_019",
+    "text": "Nagyon sajnálom, ami veletek történt.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_020",
+    "text": "Ez eléggé…",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_021",
+    "text": "megrendítő élmény lehetett.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_022",
+    "text": "A Seedwell család sajnos ilyen.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_023",
+    "text": "Elég erőskezűek, szigorúak, és nagyon zárkózottak.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_024",
+    "text": "Viszont abban biztos vagyok, hogy nem bántják.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_025",
+    "text": "Valószínűleg valamire szükségük volt tőle.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_026",
+    "text": "Ha bántani akarták volna őt, vagy titeket zsarolni valamivel, akkor az már ott helyben kiderült volna.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_027",
+    "text": "Hidegek, szigorúak, de nagyon kegyetlennek nem igazán mondanám őket.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_028",
+    "text": "Bármennyire is annak tűnnek.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát, nekünk elég rossz tapasztalatunk van velük."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elég kegyetlenül leordított minket."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pdeig csak nem igazán tudtuk hova tenni a helyzetet."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az a csuklyás fazon pedig kiborító."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_029",
+    "text": "Gwi-bi egyébként legjobb tudomásom szerint szelídebb teremtés, mint az elődei voltak.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_030",
+    "text": "A népe tiszteli, félnek tőle a Seedwell vére miatt, de tisztelik.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_031",
+    "text": "Még azt is mondanám, hogy szeretik őt valamennyire.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Honnan tudod ezt?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úgy tudtam, hogy nem tárgyaltok egymással."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_032",
+    "text": "Nem is tárgyalunk.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_033",
+    "text": "Diódomb népe nagyrészt Mákvölgyiekből áll.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_034",
+    "text": "Kitagadott Mákvölgyiekből.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_035",
+    "text": "Mondanak ezt-azt.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyébként Do-yun, most hogy mondod, ha mákvölgyiekből áll a néped."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy-hogy nem fekete hajuk van nekik is?"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_036",
+    "text": "Befestjük!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_037",
+    "text": "Amúgy fekete a hajuk haha!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_038",
+    "text": "De érthető okokból szeretnénk elkülönülni tőlük.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_039",
+    "text": "Így hát aranyra festjük a hajukat.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az enyém is lehet arany?"
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól hangzik!"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_040",
+    "text": "Hah, hát ha szeretnéd.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_041",
+    "text": "Bár egy sütőtökmezei inkább maradjon vörös.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jogos!"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_042",
+    "text": "Figyeljetek, a közös bejgli…",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_043",
+    "text": "Szerintem nem fog összejönni.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_044",
+    "text": "Nagyon sajnálom.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_045",
+    "text": "A koncepció viszont érdekes, szóval…",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_046",
+    "text": "Lehet meggondolom.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_047",
+    "text": "Nem tudom még.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_048",
+    "text": "Szerintetek milyen lenne?",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_049",
+    "text": "Mákos bejglit ettetek?",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ettünk, nem volt rossz."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A diós jobb."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem is."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Külön - külön teljesen más minden süti."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A mi csigánk is egybesütve teljesen más lett, mint például külön egy kakaós és egy fahéjas csiga."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_050",
+    "text": "Ez jogos.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_051",
+    "text": "Mit szólnátok, ha a kastélyban folytatnánk?",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_052",
+    "text": "Talán egy kicsit nagyobb a csend ott, meg a nyugalom.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_053",
+    "text": "Itt eléggé sürgés - forgás van.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha meghívsz, és bemehetünk, én örömmel mennék."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én is."
+   },
+   {
+    "bg": "hatter/diodomb_manager_iroda",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintem mindannyian."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_054",
+    "text": "Jól van, akkor menjünk.",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_055",
+    "text": "AURELIA!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_056",
+    "text": "KICSEKKOLOK!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "manager_iroda",
+    "vo": "",
+    "voTerv": "doyun_n14_057",
+    "text": "HA HOLNAP IS SOK A MUNKA, SZÓLJATOK, ÉS JÖVÖK!",
+    "ter": "szoba",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_kastely_kivul",
+    "vo": "",
+    "voTerv": "doyun_n14_058",
+    "text": "Szóval ez  itt a Diódombi kastély, Diódomb legmagasabb pontján fekszik.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true,
+    "music": "zene_n14_kastely"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_aranyfa",
+    "vo": "",
+    "voTerv": "doyun_n14_059",
+    "text": "Az őseim itt ültették el a még fiatal Diófa csemetét, ami amúgy még mindig ott áll a kastély mellett",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_aranyfa",
+    "vo": "",
+    "voTerv": "doyun_n14_060",
+    "text": "Mi ezt tekintjük az alapkövünknek.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_aranyfa",
+    "vo": "",
+    "voTerv": "doyun_n14_061",
+    "text": "A gyerekek sokszor próbálják megmászni, ami nem kis feladat!",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_aranyfa",
+    "vo": "",
+    "voTerv": "doyun_n14_062",
+    "text": "Még nekem sem ment régen.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_elocsarnok",
+    "vo": "",
+    "voTerv": "doyun_n14_063",
+    "text": "Ez itt a kastély előcsarnoka, a hatalmas faragott diófa szoborral középen.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_elocsarnok",
+    "vo": "",
+    "voTerv": "doyun_n14_064",
+    "text": "Bal oldalt lehet kimenni a télikertbe.",
+    "ter": "szabad",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1,
+     "z": 1.9,
+     "x": 0.12,
+     "y": 0.5,
+     "t": 3
+    },
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_telikert",
+    "vo": "",
+    "voTerv": "doyun_n14_065",
+    "text": "Főképp növényeket nevelünk itt, amelyek egyébként nem élnének el Diódombon, illetve pihenni szoktak kijönni ide a kastély lakói.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_elocsarnok",
+    "vo": "",
+    "voTerv": "doyun_n14_066",
+    "text": "Mellette van a lépcső, ami hát… felvezet az emeletre.",
+    "ter": "szabad",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1,
+     "z": 1.8,
+     "x": 0.6,
+     "y": 0.45,
+     "t": 3
+    },
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_elocsarnok",
+    "vo": "",
+    "voTerv": "doyun_n14_067",
+    "text": "Jobb oldalt pedig az ebédlőt találjátok.",
+    "ter": "szabad",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1,
+     "z": 1.9,
+     "x": 0.9,
+     "y": 0.5,
+     "t": 3
+    },
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_ebedlo",
+    "vo": "",
+    "voTerv": "doyun_n14_068",
+    "text": "Itt szoktunk reggelizni, ebédelni, vacsorázni, lakomázni, ünnepelni.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_ebedlo",
+    "vo": "",
+    "voTerv": "doyun_n14_069",
+    "text": "Van hol aludnotok?",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "bg": "hatter/diodomb_kastely_ebedlo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…Nincs."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_ebedlo",
+    "vo": "",
+    "voTerv": "doyun_n14_070",
+    "text": "Akkor irány az első emelet!",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_folyoso_1emelet",
+    "vo": "",
+    "voTerv": "doyun_n14_071",
+    "text": "Az első emelet a lakrész, ide szoktuk befogadni azokat a menekülteket, akik most jöttek át Mákvölgyből, és még nincs hol aludniuk.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_folyoso_1emelet",
+    "vo": "",
+    "voTerv": "doyun_n14_072",
+    "text": "Ti is itt fogtok ma aludni.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "bg": "hatter/diodomb_kastely_folyoso",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "EZ KOMOLY?"
+   },
+   {
+    "bg": "hatter/diodomb_kastely_folyoso",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "ÚR ISTEN, KÖSZÖNJÜK!"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_folyoso_1emelet",
+    "vo": "",
+    "voTerv": "doyun_n14_073",
+    "text": "Ne viccelj, ez semmiség.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_folyoso_1emelet",
+    "vo": "",
+    "voTerv": "doyun_n14_074",
+    "text": "Pont ezért alakítottuk ki ezt a részt.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_folyoso_1emelet",
+    "vo": "",
+    "voTerv": "doyun_n14_075",
+    "text": "Szóval ez majdnem olyan, mint egy hotel, bal és jobb oldalt ajtók, amik meglepő módon szobkba nyílnak.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_vendegszoba",
+    "vo": "",
+    "voTerv": "doyun_n14_076",
+    "text": "Méretre és kinézetre megegyeznek, remélem ez nem gond nektek.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_vendegszoba",
+    "vo": "",
+    "voTerv": "doyun_n14_077",
+    "text": "Igyekeztük a legjobban felszerelni őket, így hát van bennük külön zuhany, külön WC, egy kis konyha, ha esetleg nem lenne kedvetek lejönni közösen enni.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_vendegszoba",
+    "vo": "",
+    "voTerv": "doyun_n14_078",
+    "text": "Nincs belőle semmi gond.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_vendegszoba",
+    "vo": "",
+    "voTerv": "doyun_n14_079",
+    "text": "Szeretném megmutatni nektek a 7. emeletet.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_080",
+    "text": "A 7. emeleten a tanácstermet találjátok, mi ide fogunk leülni hamarosan megvitatni, hogyan segítsünk a barátotoknak.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "cut/n14_tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_081",
+    "text": "Egyébként főleg politikai viták szoktak itt lezajlani, döntünk a tartomány fontos dolgairól, jövőjéről, és a problémákat igyekszünk megoldani.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_082",
+    "text": "A nép kéréseit is itt beszéljük át, a témáka a közösségi épületünkben tudnak szavazni, a legtöbb szavazatot kapott módosítást, fejlesztést pedig itt vitatjuk meg.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyönyörű ez az asztal, Do-yun."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon tetszik."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_083",
+    "text": "Köszönöm, Casimir!",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_084",
+    "text": "A 8. emeleten pedig a trónterem található.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_085",
+    "text": "Nem meglepő módon itt van a Crackwellek hatalmas becsben tartott trónja, a Diófatrón.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_086",
+    "text": "Az őseim faragták.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_087",
+    "text": "Talán a legszebb dolog az egész tartományban.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_088",
+    "text": "Nagyon büszke vagyok rá.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "bg": "hatter/diodomb_tronterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinna, ez még a te trónod is kenterbe veri."
+   },
+   {
+    "bg": "hatter/diodomb_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "offended"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy!"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_089",
+    "text": "A te trónod is diófából készült?",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "bg": "hatter/diodomb_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Préselt fahéjból."
+   },
+   {
+    "bg": "hatter/diodomb_tronterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De tényleg nem annyira szép, mint ez itt."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_090",
+    "text": "Ez kedves tőled.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_091",
+    "text": "A fahéjvárosi trón is biztos gyönyörű.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_092",
+    "text": "Egyszer majd lehet megnézem!",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_093",
+    "text": "Mindenesetre nem túl gyakran vagyok itt.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_094",
+    "text": "Mindig van valami, vagy a munka, vagy a politika, néha elviszek egy-két segítségkérő posztot is a tábláról.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_095",
+    "text": "Múltkor például az öreg Bruno teheneit kellett megtalálni, mert elszöktek.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_096",
+    "text": "Egy fa mögött álltak, csak hát Bruno már nem lát túl jól, így azt hitte, hogy egy szekér van a fa mögött.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_097",
+    "text": "Mindegy is!",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n14_diofatron",
+    "vo": "",
+    "voTerv": "doyun_n14_098",
+    "text": "Pakoljatok le nyugodtan a szobába, pihenjetek kicsit, utána találkozunk a tanácsteremben.",
+    "ter": "szabad",
+    "blip": "manager",
+    "move": "in",
+    "csakHang": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_1_oraval_kesobb",
+    "move": "none",
+    "text": "",
+    "music": "zene_n14_tanacs",
+    "wait": 2.6
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_099",
+    "text": "Oké, tehát.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_100",
+    "text": "Dóri jelenleg Mákvölgyben van, Gwi-bi kastélyában, és nem tudtok róla semmit.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egen."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Itt tartunk most."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_101",
+    "text": "Nos, amit én tehetek, hogy küldök egy levelet Gwi-bi-nek.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_102",
+    "text": "Megírom neki, hogy Bejglibérc elvei ellen megy a fogvatartás, az emberrablást a törvények szigorúan tiltják.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_103",
+    "text": "Ezt neki is pontosan tudnia kell.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_104",
+    "text": "Felszólitom Dóri szabadon engedésére, a béke fenntartására, és arra, hogy kérjen bocsánatot tőletek.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ohm, do-yun."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem akarok tiszteletlen lenni, de…"
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "… gwi-bit szerinted erdekli, hogy te mire szolitod fel?"
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Minket meg egy kis tortenetert is elkuldott, ez lehet, hogy csak jobban bekavar."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_105",
+    "text": "Ebben igazad lehet.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_106",
+    "text": "Hmmmm…",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "szomoru",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_107",
+    "text": "Az a baj, hogy kicsit meg vagyok lőve én is, mert ha rátok nem, hát akkor rám aztán végképp nem kiváncsi.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, ez az."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi is teljesen meg vagyunk lőve."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De muszáj lenne segítenünk neki."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_108",
+    "text": "Ha gondoljátok, a levelet ettől függetlenül elküldöm neki.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_109",
+    "text": "Ártani valószínűleg nem fog.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_110",
+    "text": "És ahogy mondtam, nem hiszem, hogy Dórinak baja esett.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_111",
+    "text": "Ha bántani akarták volna, ez az egész nem így alakult volna.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_112",
+    "text": "Szóval baja szinte biztosan nincsen.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Sajnos ezt nehéz elhinnünk, bár nagyon próbáljuk."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Reméljük, hogy tényleg nincs semmi baj."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_113",
+    "text": "Elképzelhető, hogy erre össze kéne hívnunk a tanácsot.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_114",
+    "text": "Mégiscsak egy uralkodót tartanak fogva, valamennyire az akarata ellenére.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_115",
+    "text": "Hiába ajánlották fel neki, hogy távozhat.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_116",
+    "text": "Ennek nekem egy kicsit zsarolás szaga van.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_117",
+    "text": "Mit szólnátok, ha összehívnánk a válságstábot, és közösen megvitatnánk?",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez jó ötletnek hangzik."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha neked nem probléma, Do-yun, akkor nagyon megköszönnénk."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_tanacs_belep",
+    "move": "in",
+    "text": "",
+    "music": "zene_n14_tanacs",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_tanacs_leul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_118",
+    "text": "Lisztföldiek, bemutatom nektek Diódomb tanácsát.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_119",
+    "text": "Minden nap együtt dolgozunk.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_120",
+    "text": "Ők a legfőbb segítőim, és nagyra becsülöm a munkájukat.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Casimir Truffle herceg vagyok, Kakaóerdőből."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Örülünk, hogy fogadtak minket."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cinnabelle Swirl, Fahéjváros királynője."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És mától Casimir felesége."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy Spice, Sütőtökmező."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A Pumpkin Spice Latte tőlünk van, szívesen."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes Crumble, Almásvölgy királynője."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline grófnő, Karamellandból."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_121",
+    "text": "Walter urat már ismeritek.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_122",
+    "text": "Ő vezeti a segítségnyújtási hivatalt, és minden pecsét az ő keze alatt születik.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "walter",
+    "e": "nevet",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "walter_n14_001",
+    "text": "Ma már 47-et ütöttem!",
+    "ter": "csarnok",
+    "blip": "walter",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.496,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "walter",
+    "e": "nevet",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "walter_n14_002",
+    "text": "Az önöké volt a legszebb.",
+    "ter": "csarnok",
+    "blip": "walter",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.496,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_123",
+    "text": "Ő Soo-ah Kernwood asszony, a kincstárnokunk.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "nevet",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_124",
+    "text": "Minden egyes dió, ami Diódombon gazdát cserél, átmegy a kezén.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kozeli_sooah",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_001",
+    "text": "Örvendek.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_002",
+    "text": "A mai vacsorájuk 34 dióba került.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_125",
+    "text": "Ő Byung-ho Shellby úr, a kikötő felügyelője.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_126",
+    "text": "Minden hajó és minden láda, ami Bejglibércre érkezik, rajta van a listáján.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kozeli_byungho",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "byungho",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "byungho_n14_001",
+    "text": "Isten hozta önöket.",
+    "ter": "csarnok",
+    "blip": "herbert",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.48,
+     "y": 0.396,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "byungho",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "byungho_n14_002",
+    "text": "Remélem, kellemes útjuk volt a kikötőn át.",
+    "ter": "csarnok",
+    "blip": "herbert",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.48,
+     "y": 0.396,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát…"
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sheepish"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elég sötét volt."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_127",
+    "text": "Ő Mi-ran Huskley asszony.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_128",
+    "text": "Ő gyűjti össze a nép kéréseit, és ő vezeti a szavazásokat a közösségi házban.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kozeli_miran",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "miran",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "miran_n14_001",
+    "text": "Ha bármire szükségük van, csak szóljanak.",
+    "ter": "csarnok",
+    "blip": "mami",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.492,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "miran",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "miran_n14_002",
+    "text": "Nálam minden kérés számít, a legkisebb is.",
+    "ter": "csarnok",
+    "blip": "mami",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.492,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_129",
+    "text": "És végül Kang-chul Hardshell, a főtanácsos.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_130",
+    "text": "Ha én nem vagyok itt, ő viszi az uralkodói feladatokat.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_131",
+    "text": "Ő a legközelebbi megbízottam, majdnem azt mondanám, hogy a jobb kezem.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kozeli_kangchul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_132",
+    "text": "Kedves barátaim, azért hívtalak ma össze titeket, mert segítenünk kell.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_133",
+    "text": "Mákvölgyben a kastélyban tartanak egy távoli uralkodót, Dórit.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_134",
+    "text": "A császárnő ugyan felajánlotta neki, hogy szabadon távozhat, mégis ott maradt.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_135",
+    "text": "Ez már önmagában gyanús, hiszen nem is ismerik egymást.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_136",
+    "text": "A barátait pedig elküldték a kastélyból.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_137",
+    "text": "Úgy gondoljuk, hogy a kedves Gwi-bi császárnő valami rosszban sántikál.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_003",
+    "text": "Az a nő mindig rosszban sántikál.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_004",
+    "text": "Nagyon jól ismerjük már.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_005",
+    "text": "És te is nagyon jól ismered, Do-yun.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "sooah",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "sooah_n14_006",
+    "text": "Engem ez egyáltalán nem lep meg.",
+    "ter": "csarnok",
+    "blip": "dottie",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "byungho",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "byungho_n14_003",
+    "text": "Ebben teljesen igaza van.",
+    "ter": "csarnok",
+    "blip": "herbert",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.48,
+     "y": 0.396,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "byungho",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "byungho_n14_004",
+    "text": "És egyetértek, hogy valami rossz sülhet ki a háttérben.",
+    "ter": "csarnok",
+    "blip": "herbert",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.48,
+     "y": 0.396,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "byungho",
+    "e": "gondolkodik",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "byungho_n14_005",
+    "text": "Aminek mi biztosan nem fogunk örülni.",
+    "ter": "csarnok",
+    "blip": "herbert",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.48,
+     "y": 0.396,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "miran",
+    "e": "eltokelt",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "miran_n14_003",
+    "text": "A lányt mindenképpen ki kell hozni onnan.",
+    "ter": "csarnok",
+    "blip": "mami",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.492,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "miran",
+    "e": "eltokelt",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "miran_n14_004",
+    "text": "Az akarata ellenére van ott, ez pedig Bejglibérc törvényei szerint teljesen elfogadhatatlan.",
+    "ter": "csarnok",
+    "blip": "mami",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.492,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "miran",
+    "e": "eltokelt",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "miran_n14_005",
+    "text": "Ötleteljünk valamin.",
+    "ter": "csarnok",
+    "blip": "mami",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.492,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "walter",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "walter_n14_003",
+    "text": "Írhatnánk egy hivatalos kérvényt!",
+    "ter": "csarnok",
+    "blip": "walter",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.496,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "walter",
+    "e": "alap",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "walter_n14_004",
+    "text": "Három pecséttel.",
+    "ter": "csarnok",
+    "blip": "walter",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.496,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "NEM."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_kangchul_felnez",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4,
+    "vagas": true
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_001",
+    "text": "Minek ide ötletelés?",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_002",
+    "text": "A lisztföldiek miért nem mennek vissza, és kopognak be az ajtón, hogy megkérdezzék, mi a probléma?",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_003",
+    "text": "Diódombbal a mákvölgyiek szóba sem állnak.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_004",
+    "text": "Mi ezt nem tudjuk megoldani.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_005",
+    "text": "Ezt egy független félnek kell kezelnie.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_006",
+    "text": "És éppen itt ülnek előttünk.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_007",
+    "text": "Nekik sokkal több esélyük van arra, hogy kihozzák onnan a lányt.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jaj, ne."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most sétáltunk el idáig, mindenkinek leszakad a lába."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És most menjünk vissza megint Mákvölgybe, hogy onnan megint kiutasítsanak minket?"
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline-nak igaza van."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez nem lesz túl hatásos, az biztos."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyetértek."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Eddig sem vált be."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A csuklyás csávó egyszerűen elküldött minket."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_138",
+    "text": "És mit szólnátok, ha vinnétek Gwi-binek abból a közös csigából, amit csináltatok?",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_139",
+    "text": "Tészta van itt Diódombon bőven.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_140",
+    "text": "A többit nem hoztátok véletlenül magatokkal?",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Fahéj nálam mindig van."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kakaó nálam is."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Karamell van a táskámban."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "agnes-teli",
+     "e": "smug"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Almát mindig hordok magamnál."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én meg hoztam sütőtökfűszert."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És kolbászt."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, a kolbász marad."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Akkor végül is megpróbálhatjuk."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocsánatkérésként visszük neki, ajándékba."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_141",
+    "text": "Pompás.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_142",
+    "text": "Ki tudja, lehet, hogy ízleni fog neki, és meggondolja magát.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_143",
+    "text": "Tudjátok, szerintem Diódomb és Mákvölgy kapcsolatában is előrelépés lenne, ha egyszer mi is csinálnánk valami közöset.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_144",
+    "text": "Rengeteg probléma megoldódna, talán még a feszültség is.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_145",
+    "text": "Egy évszázados viszálynak vethetnénk véget, egész egyszerűen.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_146",
+    "text": "Ez mindkét félnek óriási lehetőség lenne.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_147",
+    "text": "Csak nézzétek meg Lisztföldét.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_148",
+    "text": "Amióta összefogtatok, sokkal jobban működik minden, és sokkal békésebben éltek.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt mi is pont így mondtuk el Gwi-binek."
+   },
+   {
+    "bg": "hatter/diodomb_tanacsterem",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért vagyunk most itt."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_osszeneznek",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4.5
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "mosolyog",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_008",
+    "text": "Csodálatos gondolat, Do-yun.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "mosolyog",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "kangchul_n14_009",
+    "text": "Biztosan eljön majd az ideje.",
+    "ter": "csarnok",
+    "blip": "frank",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.36,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_149",
+    "text": "Akkor holnap sütünk!",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "tanacsterem",
+    "vo": "",
+    "voTerv": "doyun_n14_150",
+    "text": "A kastély konyhája a tiétek.",
+    "ter": "csarnok",
+    "blip": "manager",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.504,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n6_7_kastely_madartavlat",
+    "move": "in",
+    "text": "",
+    "music": "zene_n13e_terasz",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_ebedlo_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ebedlo_egyedul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n9_ebedlo_nm",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó estét kívánok!"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi a helyzet?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_001",
+    "text": "Minden rendben.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_002",
+    "text": "Hogy ment a mai óra?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Alakul."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt érzem, hogy kezdik komolyan venni a feladatot a fiúk."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És kevesebb idő megy el az idióta fiúbandás marhaságukra."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_003",
+    "text": "Ne mondj ilyet.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_004",
+    "text": "Élvezik azt a munkát is.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_005",
+    "text": "Ha az nem lenne, valószínűleg a konyhában sem lennének ennyire profik.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Profik?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_006",
+    "text": "Igen, mégiscsak ők csinálják a világ legjobb bejglijét.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, igaz, van benne valami."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit keresel a konyhában?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_007",
+    "text": "Gwi-bi-nek jöttem újratölteni az ópiumpipáját.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_008",
+    "text": "Ismét.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ismét?"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem szoktad naponta többször újratölteni?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_009",
+    "text": "De, nagyjából 5-6 alkalommal naponta.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_010",
+    "text": "Mostanában kicsit sűrűbben.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_011",
+    "text": "Feszült.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondta, hogy aggódik, és hogy rosszat sejt."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Diódomb miatt."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gondolod, hogy tényleg valami rossz fog történni?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_012",
+    "text": "Bár tudnám.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_013",
+    "text": "Diódomb tésztalopása sajnos nem a legjobb előjel.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_014",
+    "text": "De igyekszem bízni a legjobb kimenetelben.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De ugye…"
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "worried"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem készültök háborúba menni?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_015",
+    "text": "Próbáljuk úgy forgtani a lapokat, hogy ne kelljen.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_016",
+    "text": "Egy kicsit viszont nehéz úgy, hogy a császár nem beszél velünk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_017",
+    "text": "Úgy értem, hogy nem válaszol a hivatalos leveleinkre.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_018",
+    "text": "Ez is példa nélküli.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_019",
+    "text": "Gwi-bi valószínűleg ettől ennyire feszült.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretnénk segíteni."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A barátaim is."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pont ezért jöttünk."
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_020",
+    "text": "Számunkra így is hatalmas segítség vagy.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_021",
+    "text": "Bármilyen krízis történjen, éhen halni már nem fogunk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_022",
+    "text": "Én biztos nem.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_023",
+    "text": "Bár az más tészta.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_024",
+    "text": "Szó szerint.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_025",
+    "text": "Lassan ideje aludni.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_026",
+    "text": "Vacsoráztál?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Igen."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A fiúk készítettek nekem egy kis bejglit."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bár arról nem tudtam, hogy Danny arcképét bele tudják égetni a közepére."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak nem van egy ilyen pecsétjük?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_027",
+    "text": "Tavaly kapta ajándékba a többiektől, ő lett az év szakácsa.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Danny lett az év szakácsa."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Komolyan?"
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ebedlo_este",
+    "vo": "",
+    "voTerv": "nightmare_n14_028",
+    "text": "Nehéz elhinni, de igen.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "hihetetlen."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na jó, azt hiszem, én most felmegyek aludni."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Holnap találkozunk."
+   },
+   {
+    "bg": "hatter/makvolgy_ebedlo_este",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó folyosón bolyongást!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_gwibi_ablak",
+    "move": "in",
+    "text": "",
+    "music": "zene_n13e_fal",
+    "wait": 4.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_ablak_kilatas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_029",
+    "text": "Feltöltöttem a pipád, leteszem az asztalodra.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_030",
+    "text": "Vagy kéred most?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_001",
+    "text": "Ideadod, kérlek?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_031",
+    "text": "Persze, tessék.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_002",
+    "text": "Holnap ki kell találnunk valamit, hogyan vehetnénk fel a kapcsolatot azzal a szerencsétlennel.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_003",
+    "text": "Egy igazi amatőr, pofátlan mocsok, hogy nem válaszol egy ilyen tett után.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_004",
+    "text": "Nem szeretnék fegyveres konfliktust, de ha nem tudjuk kezelni a helyzetet diplomatikusan, nem lesz más lehetőségünk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_032",
+    "text": "A fegyveres konfliktus muszáj, hogy a legutolsó lehetőség legyen, Gwi-bi.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_033",
+    "text": "Én inkább a kikötő lezárását és megerősített létszámot javasolnék oda.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_034",
+    "text": "Így elkerülhető a további lopás.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_005",
+    "text": "Ez igaz.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_006",
+    "text": "De érzem, hogy itt a lopás csak egy kis gúnyolódás volt.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_007",
+    "text": "Egy kis lenéző akció, hogy megmutassák, mennyire balfasz nép vagyunk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_008",
+    "text": "Holnap ki kell találnunk valamit.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_009",
+    "text": "Fogy az időnk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_010",
+    "text": "És muszáj felkészülnünk.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_035",
+    "text": "Rendben.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_036",
+    "text": "Kérlek nyugodj meg, egy kicsit.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_037",
+    "text": "Pihenned kellene.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_038",
+    "text": "Mostanában keveset alszol, nem eszel.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_011",
+    "text": "Majd én tudom, hogy mikor kell pihennem és ennem.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_012",
+    "text": "Köszönöm, Nightmare.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_039",
+    "text": "Fáradt aggyal nem fogsz tudni úgy figyelni, mint ahogy kéne egy ilyen helyzetben.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_040",
+    "text": "Nem a bébicsőszöd akarok lenni, nem ezért mondom.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_041",
+    "text": "Hanem a jobbkezedként.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_042",
+    "text": "Az emberek rád hallgatnak, ha te nem vagy összeszedett, ők sem lesznek azok.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_013",
+    "text": "Áh, a PICSÁBA.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_014",
+    "text": "Igazad van.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_015",
+    "text": "Bocsánat.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_016",
+    "text": "Tegnap Dóri eszembe juttatta őt.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_017",
+    "text": "Nem gondoltam rá évek óta.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_043",
+    "text": "Kicsodát?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_018",
+    "text": "A diótörőt.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_044",
+    "text": "Oh.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_045",
+    "text": "Rég hallottam róla.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_046",
+    "text": "Gondolsz még rá?",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_019",
+    "text": "Azóta sokat.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_020",
+    "text": "Csak…",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_021",
+    "text": "Tudom, hogy miattam nem él már valószínűleg.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_047",
+    "text": "A véleményem azóta sem változott, sajnos megvan az esély arra, hogy már nem él.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_048",
+    "text": "De arra is, hogy igen.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_049",
+    "text": "Ha rajtakapták, hogy egy mákvölgyivel beszélget, szinte azonnal árulónak tituálhatták.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_050",
+    "text": "Az ottani törvényeket nem ismerem pontosan, de valószínűleg vagy börtönnel büntetik, vagy halállal.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_051",
+    "text": "Tudom, hogy fáj, de szeretném hangsúlyozni, hogy nem veheti el az eszed a bosszúvágy.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_052",
+    "text": "Felelőtlen lenne, ha ez irányítana.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_053",
+    "text": "Ennél te erősebb vagy.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_022",
+    "text": "Tudom.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_023",
+    "text": "És nem is ez fog hajtani.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "lenezo",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_024",
+    "text": "De ezért még meg fizetni fognak.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_054",
+    "text": "Menj aludni, Gwi-bi.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_055",
+    "text": "Megállok kint az ajtód előtt, biztonságban leszel.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "nightmare",
+    "e": "alap",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "nightmare_n14_056",
+    "text": "Csak pihenj kicsit.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.488,
+     "y": 0.361,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_025",
+    "text": "Jó.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "ablak_fal",
+    "vo": "",
+    "voTerv": "gwibi_n14_026",
+    "text": "Köszönöm.",
+    "ter": "szoba",
+    "kamera": {
+     "z0": 1.35,
+     "z": 1.35,
+     "x": 0.531,
+     "y": 0.444,
+     "t": 1
+    }
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_haloszoba",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_homlok",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_kislany_fal",
+    "move": "in",
+    "text": "",
+    "music": "zene_n14_alom",
+    "wait": 5.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_konyv",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_felnez",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.5,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_mosoly",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_fiu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_mosoly",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.5,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_iszony",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.5,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_pisztoly",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_iszony",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_alom_ne",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "vagas": true,
+    "fx": "karc"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3,
+    "hang": "pisztoly",
+    "hangAt": 0.05
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_felul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5,
+    "vagas": true,
+    "fx": "csattanas"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_szem_pupilla",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3,
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n14_szem_konny",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.5
    }
   ]
  },

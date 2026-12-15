@@ -1539,6 +1539,26 @@
   {
    "id": "hatter/diodomb_manager_iroda",
    "label": "Diódomb: a Manager irodája"
+  },
+  {
+   "id": "hatter/diodomb_tanacsterem",
+   "label": "Diódomb: a tanácsterem (7. emelet)"
+  },
+  {
+   "id": "hatter/diodomb_kastely_ebedlo",
+   "label": "Diódomb: a kastély ebédlője"
+  },
+  {
+   "id": "hatter/diodomb_kastely_folyoso",
+   "label": "Diódomb: az első emeleti folyosó"
+  },
+  {
+   "id": "hatter/diodomb_tronterem",
+   "label": "Diódomb: a trónterem, a Diófatrón"
+  },
+  {
+   "id": "hatter/makvolgy_ablak_fal",
+   "label": "Mákvölgy: kilátás Gwi-bi ablakából a falra (éjjel)"
   }
  ],
  "music": [
@@ -1601,7 +1621,10 @@
   "zene_n13e_terasz",
   "zene_n13e_fal",
   "zene_n14_hivatal",
-  "zene_n14_pezsgo"
+  "zene_n14_pezsgo",
+  "zene_n14_kastely",
+  "zene_n14_tanacs",
+  "zene_n14_alom"
  ],
  "voices": [
   "agnes",
@@ -3511,6 +3534,138 @@
   {
    "id": "cut/n14_3_oraval_kesobb",
    "label": "nap 14: címkép: 3 órával később"
+  },
+  {
+   "id": "n14_kastely_kivul",
+   "label": "Diódomb: a kastély kívülről, mellette a nagy aranyfa"
+  },
+  {
+   "id": "n14_aranyfa",
+   "label": "a nagy arany diófa, gyerekek másznák"
+  },
+  {
+   "id": "n14_elocsarnok",
+   "label": "a kastély fehér-arany előcsarnoka, faragott diófa szoborral"
+  },
+  {
+   "id": "n14_telikert",
+   "label": "a télikert"
+  },
+  {
+   "id": "n14_ebedlo",
+   "label": "a fehér-arany ebédlő"
+  },
+  {
+   "id": "n14_folyoso_1emelet",
+   "label": "az első emeleti hotelfolyosó"
+  },
+  {
+   "id": "n14_vendegszoba",
+   "label": "egy vendégszoba belülről"
+  },
+  {
+   "id": "n14_tanacsterem",
+   "label": "a 7. emeleti tanácsterem, a kerek diófa asztal"
+  },
+  {
+   "id": "n14_diofatron",
+   "label": "a 8. emeleti trónterem, a Diófatrón"
+  },
+  {
+   "id": "n14_tanacs_belep",
+   "label": "a tanácstagok benyitnak, elöl Kang-chul"
+  },
+  {
+   "id": "n14_tanacs_leul",
+   "label": "mindenki leül a kerek asztalhoz"
+  },
+  {
+   "id": "n14_kangchul_felnez",
+   "label": "Kang-chul lassan felnéz, gúnyos félmosollyal"
+  },
+  {
+   "id": "n14_osszeneznek",
+   "label": "a tanácsosok némán egymásra néznek"
+  },
+  {
+   "id": "n14_gwibi_ablak",
+   "label": "Gwi-bi kinéz a lakása ablakán"
+  },
+  {
+   "id": "n14_ablak_kilatas",
+   "label": "kilátás Gwi-bi ablakából a falra"
+  },
+  {
+   "id": "n14_alom_haloszoba",
+   "label": "Gwi-bi alszik a sötét hálószobában, fekete pizsamában"
+  },
+  {
+   "id": "n14_alom_homlok",
+   "label": "extrém közeli: álmában összeráncolja a homlokát"
+  },
+  {
+   "id": "n14_alom_kislany_fal",
+   "label": "álom: kislány a hatalmas fal tövében, könyvvel"
+  },
+  {
+   "id": "n14_alom_konyv",
+   "label": "álom: a kislány oldalról, nézi a könyvet"
+  },
+  {
+   "id": "n14_alom_felnez",
+   "label": "álom: a kislány felnéz a könyvből"
+  },
+  {
+   "id": "n14_alom_mosoly",
+   "label": "álom: a kislány elmosolyodik"
+  },
+  {
+   "id": "n14_alom_fiu",
+   "label": "álom: a kisfiú sziluett a távolban, vörös hold"
+  },
+  {
+   "id": "n14_alom_iszony",
+   "label": "álom: a kislány elszörnyed"
+  },
+  {
+   "id": "n14_alom_pisztoly",
+   "label": "álom: magas alak a fiú mellett, pisztolyt tart felé"
+  },
+  {
+   "id": "n14_alom_ne",
+   "label": "álom: a kislány könnyes szemmel üvölti, hogy NE!"
+  },
+  {
+   "id": "n14_felul",
+   "label": "Gwi-bi felül az ágyban, kikerekedett szemmel"
+  },
+  {
+   "id": "n14_szem_pupilla",
+   "label": "Gwi-bi szeme, apró pupillával"
+  },
+  {
+   "id": "n14_szem_konny",
+   "label": "Gwi-bi szeme könnybe lábad"
+  },
+  {
+   "id": "n14_1_oraval_kesobb",
+   "label": "címkép: 1 órával később"
+  },
+  {
+   "id": "n14_kozeli_sooah",
+   "label": "közeli: Soo-ah, a kincstárnok"
+  },
+  {
+   "id": "n14_kozeli_byungho",
+   "label": "közeli: Byung-ho, a kikötő felügyelője"
+  },
+  {
+   "id": "n14_kozeli_miran",
+   "label": "közeli: Mi-ran, a nép kéréseinek gyűjtője"
+  },
+  {
+   "id": "n14_kozeli_kangchul",
+   "label": "közeli: Kang-chul, a főtanácsos"
   }
  ],
  "vo": [
@@ -8118,6 +8273,203 @@
       "kedves1",
       "kedves2"
      ]
+    },
+    {
+     "id": "szomoru",
+     "label": "szomorú, együttérző",
+     "be": "szomoru_be",
+     "loops": [
+      "szomoru_loop"
+     ]
+    },
+    {
+     "id": "nevet",
+     "label": "nevet",
+     "be": "nevet_be",
+     "loops": [
+      "nevet_loop"
+     ]
+    },
+    {
+     "id": "gondolkodik",
+     "label": "gondolkodó",
+     "be": "gondolkodik_be",
+     "loops": [
+      "gondolkodik_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sooah",
+   "name": "Soo-ah",
+   "label": "Soo-ah (Diódomb tanácsa, derékig)",
+   "dir": "anim/sooah/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    129,
+    43
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "semleges, szigorú (alap)",
+     "loops": [
+      "idle1",
+      "idle2"
+     ]
+    },
+    {
+     "id": "gunyos",
+     "label": "gúnyos",
+     "be": "gunyos_be",
+     "loops": [
+      "gunyos_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "byungho",
+   "name": "Byung-ho",
+   "label": "Byung-ho (Diódomb tanácsa, derékig)",
+   "dir": "anim/byungho/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    123,
+    49
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "udvarias mosoly (alap)",
+     "loops": [
+      "idle1",
+      "idle2"
+     ]
+    },
+    {
+     "id": "gondolkodik",
+     "label": "gondolkodó",
+     "be": "gondolkodik_be",
+     "loops": [
+      "gondolkodik_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "miran",
+   "name": "Mi-ran",
+   "label": "Mi-ran (Diódomb tanácsa, derékig)",
+   "dir": "anim/miran/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    126,
+    39
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "kedves mosoly (alap)",
+     "loops": [
+      "idle1",
+      "idle2"
+     ]
+    },
+    {
+     "id": "eltokelt",
+     "label": "eltökélt",
+     "be": "eltokelt_be",
+     "loops": [
+      "eltokelt_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kangchul",
+   "name": "Kang-chul",
+   "label": "Kang-chul (Diódomb tanácsa, derékig)",
+   "dir": "anim/kangchul/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    129,
+    39
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "komoly, hideg (alap)",
+     "loops": [
+      "idle1",
+      "idle2"
+     ]
+    },
+    {
+     "id": "gunyos",
+     "label": "gúnyos",
+     "be": "gunyos_be",
+     "loops": [
+      "gunyos_loop"
+     ]
+    },
+    {
+     "id": "mosolyog",
+     "label": "mosolyog",
+     "be": "mosolyog_be",
+     "loops": [
+      "mosolyog_loop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walter",
+   "name": "Walter",
+   "label": "Walter (Diódomb tanácsa, derékig)",
+   "dir": "anim/walter/",
+   "alap": "alap",
+   "w": 192,
+   "h": 144,
+   "x": 32,
+   "arc": [
+    127,
+    39
+   ],
+   "kozep": "alap",
+   "erzelmek": [
+    {
+     "id": "alap",
+     "label": "elégedett (alap)",
+     "loops": [
+      "idle1",
+      "idle2"
+     ]
+    },
+    {
+     "id": "nevet",
+     "label": "nevet",
+     "be": "nevet_be",
+     "loops": [
+      "nevet_loop"
+     ]
     }
    ]
   }
@@ -8439,6 +8791,38 @@
    "arnyalat": [
     1.03,
     0.97,
+    0.9
+   ]
+  },
+  {
+   "id": "tanacsterem",
+   "label": "Diódomb: a tanácsterem",
+   "img": "anim/hely/tanacsterem.png",
+   "kep": "anim/hely/tanacsterem_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#ffe0a8",
+   "fenyJobb": "#ffc880",
+   "arnyalat": [
+    1.03,
+    0.99,
+    0.92
+   ]
+  },
+  {
+   "id": "ablak_fal",
+   "label": "Mákvölgy: Gwi-bi ablaka, kint a fal (éjjel)",
+   "img": "anim/hely/ablak_fal.png",
+   "kep": "anim/hely/ablak_fal_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "szoba",
+   "fenyBal": "#ffb070",
+   "fenyJobb": "#ff6070",
+   "arnyalat": [
+    0.92,
+    0.84,
     0.9
    ]
   }
