@@ -55641,7 +55641,9 @@
     "text": "",
     "music": "csend",
     "wait": 3,
-    "hangAt": 0.05
+    "hang": "pisztoly",
+    "hangAt": 0,
+    "vagas": true
    },
    {
     "type": "narr",

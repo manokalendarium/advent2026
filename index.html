@@ -2823,7 +2823,7 @@ const intro = (() => {
     // a sound on the picture (narr step 'hang'), a moment after it comes in: 'kopogas' = a knock on the door
     if (s.hang && !p.finished && p.shot !== hangShot && p.shotTime >= (s.hangAt != null ? +s.hangAt : 1.2)) {
       hangShot = p.shot;
-      if (s.hang === 'kopogas') knock(); else if (s.hang === 'csattanas') sfxFile('audio/sfx_csattanas.mp3'); else if (s.hang === 'pisztoly') sfxFile('audio/sfx_pisztoly.mp3');
+      if (s.hang === 'kopogas') knock(); else if (s.hang === 'csattanas') sfxFile('audio/sfx_csattanas.mp3'); else if (s.hang === 'pisztoly') sfxFile('audio/sfx_pisztoly.mp3', 1.6);   // loud (user 2026-12-15)
     }
     // a voice line on the picture (narr step 'vo', user 2026-12-15): the recorded take plays as the picture comes in
     if (s.vo && !p.finished && p.shot !== voShot && p.shotTime >= .35) {
@@ -2958,11 +2958,13 @@ const intro = (() => {
     if (!a || sfxBufs[src]) return;
     sfxBufs[src] = fetch(src).then(r => r.arrayBuffer()).then(b => new Promise((res, rej) => a.decodeAudioData(b, res, rej))).then(b => { sfxBufs[src] = b; }).catch(() => { delete sfxBufs[src]; });
   }
-  function sfxFile(src) {
+  function sfxFile(src, gain) {
     const a = audioContext(), b = sfxBufs[src];
     if (!a) return;
     if (!b || b.then) { sfxLoad(src); return; }
-    const n = a.createBufferSource(); n.buffer = b; n.connect(a.destination); n.start();
+    const n = a.createBufferSource(); n.buffer = b;
+    if (gain && gain !== 1) { const g = a.createGain(); g.gain.value = gain; n.connect(g).connect(a.destination); } else n.connect(a.destination);
+    n.start();
   }
   // a knock on a wooden door, three times (made here, no file): a dull thump plus a short woody click each
   function knock() {
