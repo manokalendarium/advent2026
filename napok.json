@@ -55667,11 +55667,11 @@
     "fx": "csattanas",
     "vagas": true,
     "vo": "gwibi_n14_felriad_legzes",
-    "voAt": 0.62,
+    "voAt": 0.02,
     "voTovabb": true,
     "kockak": {
      "kep": "anim/alom/felpattan",
-     "n": 23,
+     "n": 6,
      "fps": 24,
      "utana": "anim/alom/liheg",
      "un": 12,
@@ -55702,7 +55702,8 @@
     "move": "none",
     "text": "",
     "music": "csend",
-    "wait": 3
+    "wait": 3,
+    "atuntes": 2.5
    },
    {
     "type": "narr",
