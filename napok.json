@@ -60450,12 +60450,6 @@
     "text": "A negyedik napon, amikor már megállás nélkül kopogott, átkiabáltam neki.",
     "music": "",
     "wait": 3.82,
-    "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 13,
-     "fps": 1.3009,
-     "k0": 0
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -60469,9 +60463,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m04",
-     "n": 6,
-     "fps": 1.3009,
-     "k0": 7
+     "n": 13,
+     "fps": 2.8403,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_01",
     "voTovabb": true,
@@ -60489,9 +60483,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m04",
-     "n": 3,
-     "fps": 1.3009,
-     "k0": 10
+     "n": 7,
+     "fps": 2.8403,
+     "k0": 6
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60503,12 +60497,6 @@
     "text": "Tudtam, hogy diódombi, és hogy úgysem fogom soha látni.",
     "music": "",
     "wait": 3.3,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 13,
-     "fps": 0.2114,
-     "k0": 0
-    },
     "vo": "gwibi_n16_g04",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60523,12 +60511,6 @@
     "music": "",
     "wait": 2.68,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 13,
-     "fps": 0.2114,
-     "k0": 0
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -60540,12 +60522,6 @@
     "music": "",
     "wait": 1.67,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 12,
-     "fps": 0.2114,
-     "k0": 1
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -60557,12 +60533,6 @@
     "music": "",
     "wait": 2.91,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 11,
-     "fps": 0.2114,
-     "k0": 2
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -60574,12 +60544,6 @@
     "music": "",
     "wait": 2.15,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 10,
-     "fps": 0.2114,
-     "k0": 3
-    },
     "vo": "fiu_n16_01",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60594,12 +60558,6 @@
     "music": "",
     "wait": 1.08,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 10,
-     "fps": 0.2114,
-     "k0": 3
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60611,12 +60569,6 @@
     "music": "",
     "wait": 1.73,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 9,
-     "fps": 0.2114,
-     "k0": 4
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60630,9 +60582,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 9,
-     "fps": 0.2114,
-     "k0": 4
+     "n": 13,
+     "fps": 1.709,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_02",
     "voTovabb": true,
@@ -60650,9 +60602,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 8,
-     "fps": 0.2114,
-     "k0": 5
+     "n": 9,
+     "fps": 1.709,
+     "k0": 4
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60667,9 +60619,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 8,
-     "fps": 0.2114,
-     "k0": 5
+     "n": 6,
+     "fps": 1.709,
+     "k0": 7
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60682,12 +60634,6 @@
     "music": "",
     "wait": 1.02,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 7,
-     "fps": 0.2114,
-     "k0": 6
-    },
     "vo": "fiu_n16_02",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60702,12 +60648,6 @@
     "music": "",
     "wait": 2.03,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 7,
-     "fps": 0.2114,
-     "k0": 6
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60719,12 +60659,6 @@
     "music": "",
     "wait": 2.26,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 6,
-     "fps": 0.2114,
-     "k0": 7
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60738,9 +60672,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 6,
-     "fps": 0.2114,
-     "k0": 7
+     "n": 13,
+     "fps": 1.7267,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_03",
     "voTovabb": true,
@@ -60758,9 +60692,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 5,
-     "fps": 0.2114,
-     "k0": 8
+     "n": 9,
+     "fps": 1.7267,
+     "k0": 4
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60775,9 +60709,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 5,
-     "fps": 0.2114,
-     "k0": 8
+     "n": 3,
+     "fps": 1.7267,
+     "k0": 10
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60790,12 +60724,6 @@
     "music": "",
     "wait": 1.86,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 4,
-     "fps": 0.2114,
-     "k0": 9
-    },
     "vo": "fiu_n16_03",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60810,12 +60738,6 @@
     "music": "",
     "wait": 1.74,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 4,
-     "fps": 0.2114,
-     "k0": 9
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60827,12 +60749,6 @@
     "music": "",
     "wait": 1.47,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 3,
-     "fps": 0.2114,
-     "k0": 10
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -60846,9 +60762,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 3,
-     "fps": 0.2114,
-     "k0": 10
+     "n": 13,
+     "fps": 3.1855,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_04",
     "voTovabb": true,
@@ -60866,9 +60782,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m05",
-     "n": 3,
-     "fps": 0.2114,
-     "k0": 10
+     "n": 8,
+     "fps": 3.1855,
+     "k0": 5
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60881,12 +60797,6 @@
     "music": "",
     "wait": 2.95,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 2,
-     "fps": 0.2114,
-     "k0": 11
-    },
     "vo": "gwibi_n16_g05",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60901,12 +60811,6 @@
     "music": "",
     "wait": 3.04,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 1,
-     "fps": 0.2114,
-     "k0": 12
-    },
     "vo": "fiu_n16_04",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60923,7 +60827,7 @@
     "kockak": {
      "kep": "anim/n16/m06",
      "n": 13,
-     "fps": 0.5368,
+     "fps": 2.8403,
      "k0": 0
     },
     "vo": "kisgwibi_n16_05",
@@ -60942,9 +60846,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m06",
-     "n": 12,
-     "fps": 0.5368,
-     "k0": 1
+     "n": 7,
+     "fps": 2.8403,
+     "k0": 6
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60957,12 +60861,6 @@
     "music": "",
     "wait": 1.48,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 11,
-     "fps": 0.5368,
-     "k0": 2
-    },
     "vo": "gwibi_n16_g06",
     "voTovabb": true,
     "voAt": 0.05,
@@ -60977,12 +60875,6 @@
     "music": "",
     "wait": 1.4,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 10,
-     "fps": 0.5368,
-     "k0": 3
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -60994,12 +60886,6 @@
     "music": "",
     "wait": 2.58,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 9,
-     "fps": 0.5368,
-     "k0": 4
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -61011,12 +60897,6 @@
     "music": "",
     "wait": 3.35,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 7,
-     "fps": 0.5368,
-     "k0": 6
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -61028,12 +60908,6 @@
     "music": "",
     "wait": 1.43,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 4,
-     "fps": 0.5368,
-     "k0": 9
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -61045,12 +60919,6 @@
     "music": "",
     "wait": 3.83,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 3,
-     "fps": 0.5368,
-     "k0": 10
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -61080,7 +60948,7 @@
     "kockak": {
      "kep": "anim/n16/m04",
      "n": 13,
-     "fps": 0.7114,
+     "fps": 4.1388,
      "k0": 0
     },
     "vo": "kisgwibi_n16_06",
@@ -61097,12 +60965,6 @@
     "music": "",
     "wait": 1.59,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 11,
-     "fps": 0.7114,
-     "k0": 2
-    },
     "vo": "fiu_n16_05",
     "voTovabb": true,
     "voAt": 0.05,
@@ -61117,12 +60979,6 @@
     "music": "",
     "wait": 2.39,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 10,
-     "fps": 0.7114,
-     "k0": 3
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -61134,12 +60990,6 @@
     "music": "",
     "wait": 1.88,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 7,
-     "fps": 0.7114,
-     "k0": 6
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -61153,9 +61003,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m04",
-     "n": 6,
-     "fps": 0.7114,
-     "k0": 7
+     "n": 13,
+     "fps": 5.0663,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_07",
     "voTovabb": true,
@@ -61171,12 +61021,6 @@
     "music": "",
     "wait": 3.9,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 4,
-     "fps": 0.7114,
-     "k0": 9
-    },
     "vo": "fiu_n16_06",
     "voTovabb": true,
     "voAt": 0.05,
@@ -62044,12 +61888,6 @@
     "text": "Még sokáig ott álltak.",
     "music": "",
     "wait": 1.79,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 13,
-     "fps": 0.4786,
-     "k0": 0
-    },
     "vo": "gwibi_n16_g17",
     "voTovabb": true,
     "voAt": 0.05,
@@ -62064,12 +61902,6 @@
     "music": "",
     "wait": 2.86,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 12,
-     "fps": 0.4786,
-     "k0": 1
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -62081,12 +61913,6 @@
     "music": "",
     "wait": 3.43,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 11,
-     "fps": 0.4786,
-     "k0": 2
-    },
     "ki": "Gwi-bi",
     "nema": true
    },
@@ -62098,12 +61924,6 @@
     "music": "",
     "wait": 2.24,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 8,
-     "fps": 0.4786,
-     "k0": 5
-    },
     "vo": "fiu_n16_09",
     "voTovabb": true,
     "voAt": 0.05,
@@ -62118,12 +61938,6 @@
     "music": "",
     "wait": 1.23,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 7,
-     "fps": 0.4786,
-     "k0": 6
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -62137,9 +61951,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m20",
-     "n": 6,
-     "fps": 0.4786,
-     "k0": 7
+     "n": 13,
+     "fps": 4.0385,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_08",
     "voTovabb": true,
@@ -62157,9 +61971,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m20",
-     "n": 6,
-     "fps": 0.4786,
-     "k0": 7
+     "n": 8,
+     "fps": 4.0385,
+     "k0": 5
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -62172,12 +61986,6 @@
     "music": "",
     "wait": 2.11,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 5,
-     "fps": 0.4786,
-     "k0": 8
-    },
     "vo": "fiu_n16_10",
     "voTovabb": true,
     "voAt": 0.05,
@@ -62192,12 +62000,6 @@
     "music": "",
     "wait": 2.64,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 4,
-     "fps": 0.4786,
-     "k0": 9
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -62211,9 +62013,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m20",
-     "n": 2,
-     "fps": 0.4786,
-     "k0": 11
+     "n": 13,
+     "fps": 4.1388,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_09",
     "voTovabb": true,
@@ -62231,9 +62033,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m20",
-     "n": 1,
-     "fps": 0.4786,
-     "k0": 12
+     "n": 6,
+     "fps": 4.1388,
+     "k0": 7
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -63847,12 +63649,6 @@
     "text": "Figyelj csak, Pipacs.",
     "music": "",
     "wait": 1.41,
-    "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 13,
-     "fps": 0.7954,
-     "k0": 0
-    },
     "vo": "fiu_n16_21",
     "voTovabb": true,
     "voAt": 0.05,
@@ -63867,12 +63663,6 @@
     "music": "",
     "wait": 2.48,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 12,
-     "fps": 0.7954,
-     "k0": 1
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -63884,12 +63674,6 @@
     "music": "",
     "wait": 1.06,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 9,
-     "fps": 0.7954,
-     "k0": 4
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -63901,12 +63685,6 @@
     "music": "",
     "wait": 1.24,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 8,
-     "fps": 0.7954,
-     "k0": 5
-    },
     "ki": "A fiú a fal mögül",
     "nema": true
    },
@@ -63918,12 +63696,6 @@
     "music": "",
     "wait": 2.55,
     "vagas": true,
-    "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 7,
-     "fps": 0.7954,
-     "k0": 6
-    },
     "vo": "fiu_n16_22",
     "voTovabb": true,
     "voAt": 0.05,
@@ -63940,9 +63712,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m34",
-     "n": 4,
-     "fps": 0.7954,
-     "k0": 9
+     "n": 13,
+     "fps": 2.9458,
+     "k0": 0
     },
     "vo": "kisgwibi_n16_14",
     "voTovabb": true,
@@ -63960,9 +63732,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/m34",
-     "n": 3,
-     "fps": 0.7954,
-     "k0": 10
+     "n": 10,
+     "fps": 2.9458,
+     "k0": 3
     },
     "ki": "Kis Gwi-bi",
     "nema": true
