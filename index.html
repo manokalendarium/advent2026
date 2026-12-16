@@ -2801,7 +2801,7 @@ const intro = (() => {
         typed = n;
         typedEl.textContent = text.slice(0, n);
         restEl.textContent = text.slice(n);
-        if (play && !shots[shownShot].vo) { if (lineVoice !== 'barkley') voiceBlip(lineVoice, n / Math.max(1, text.length), wordPitch); else blip(n / Math.max(1, text.length), wordPitch); }
+        if (play && !shots[shownShot].vo && !shots[shownShot].nema) { if (lineVoice !== 'barkley') voiceBlip(lineVoice, n / Math.max(1, text.length), wordPitch); else blip(n / Math.max(1, text.length), wordPitch); }
       }
     }
     setPanel(shownLine >= 0 ? since / C.lineFade : 0);
@@ -4058,10 +4058,12 @@ const vn = (() => {
     if (st.atuntes > 0) s.xf = +st.atuntes;
     if (st.kockak && st.kockak.kep) {   // {kep, n, fps, utana, un, ufps}: frames <kep>_00.. played once, then <utana>_00.. looped
       const K = st.kockak, nm = (b, k) => b + '_' + String(k).padStart(2, '0');
-      s.frames = Array.from({ length: +K.n || 0 }, (_, k) => nm(K.kep, k)).concat(K.utana ? Array.from({ length: +K.un || 0 }, (_, k) => nm(K.utana, k)) : []);
+      s.frames = Array.from({ length: +K.n || 0 }, (_, k) => nm(K.kep, k + (+K.k0 || 0))).concat(K.utana ? Array.from({ length: +K.un || 0 }, (_, k) => nm(K.utana, k)) : []);
       s.n1 = +K.n || 0; s.kfps = +K.fps || 12; s.ufps = +K.ufps || 8;
       if (!s.frames.length) delete s.frames;
     }   // seconds of dissolve into this picture (default .8)
+    if (st.ki) s.who = s.who.map(() => st.ki);   // the speaker's name over the subtitle (day 16: Gwi-bi's wall story, her take runs on)
+    if (st.nema) s.nema = true;                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); if (st.voAt != null) s.voAt = +st.voAt;

@@ -1559,6 +1559,10 @@
   {
    "id": "hatter/makvolgy_ablak_fal",
    "label": "Mákvölgy: kilátás Gwi-bi ablakából a falra (éjjel)"
+  },
+  {
+   "id": "hatter/diodomb_konyha",
+   "label": "Diódomb: a kastély konyhája (reggel)"
   }
  ],
  "music": [
@@ -1626,7 +1630,8 @@
   "zene_n14_tanacs",
   "zene_n14_alom",
   "zene_n15_basszus",
-  "zene_n15_zongora"
+  "zene_n15_zongora",
+  "zene_n16_fal"
  ],
  "voices": [
   "agnes",
@@ -3668,6 +3673,254 @@
   {
    "id": "n14_kozeli_kangchul",
    "label": "közeli: Kang-chul, a főtanácsos"
+  },
+  {
+   "id": "n16_a017_kotenyek",
+   "label": "16. nap: a017 kotenyek"
+  },
+  {
+   "id": "n16_a021_cinna_fahej",
+   "label": "16. nap: a021 cinna fahej"
+  },
+  {
+   "id": "n16_a022_casimir_kakao",
+   "label": "16. nap: a022 casimir kakao"
+  },
+  {
+   "id": "n16_a023_caroline_karamell",
+   "label": "16. nap: a023 caroline karamell"
+  },
+  {
+   "id": "n16_a024b_agnes_alma",
+   "label": "16. nap: a024b agnes alma"
+  },
+  {
+   "id": "n16_a025_teddy_fuszer",
+   "label": "16. nap: a025 teddy fuszer"
+  },
+  {
+   "id": "n16_a029_teszta_pecset",
+   "label": "16. nap: a029 teszta pecset"
+  },
+  {
+   "id": "n16_a038_pecsetet_nezik",
+   "label": "16. nap: a038 pecsetet nezik"
+  },
+  {
+   "id": "n16_a042_egymasra_neznek",
+   "label": "16. nap: a042 egymasra neznek"
+  },
+  {
+   "id": "n16_a056_teddy_ragad",
+   "label": "16. nap: a056 teddy ragad"
+  },
+  {
+   "id": "n16_a057_casimir_viz",
+   "label": "16. nap: a057 casimir viz"
+  },
+  {
+   "id": "n16_a058_agnes_kemeny",
+   "label": "16. nap: a058 agnes kemeny"
+  },
+  {
+   "id": "n16_a059_cinna_orr",
+   "label": "16. nap: a059 cinna orr"
+  },
+  {
+   "id": "n16_a069_doyun_liszt",
+   "label": "16. nap: a069 doyun liszt"
+  },
+  {
+   "id": "n16_a070_doyun_gyur",
+   "label": "16. nap: a070 doyun gyur"
+  },
+  {
+   "id": "n16_a086_kesz_teszta",
+   "label": "16. nap: a086 kesz teszta"
+  },
+  {
+   "id": "n16_a093_agnes_nyujt",
+   "label": "16. nap: a093 agnes nyujt"
+  },
+  {
+   "id": "n16_a094_almakrem",
+   "label": "16. nap: a094 almakrem"
+  },
+  {
+   "id": "n16_a095_casimir_csoki",
+   "label": "16. nap: a095 casimir csoki"
+  },
+  {
+   "id": "n16_a101_cinna_fahejkrem",
+   "label": "16. nap: a101 cinna fahejkrem"
+  },
+  {
+   "id": "n16_a102b_cinna_teker",
+   "label": "16. nap: a102b cinna teker"
+  },
+  {
+   "id": "n16_a103_caroline_karamell_ont",
+   "label": "16. nap: a103 caroline karamell ont"
+  },
+  {
+   "id": "n16_a111_teddy_fuszer_szor",
+   "label": "16. nap: a111 teddy fuszer szor"
+  },
+  {
+   "id": "n16_a114_kemence",
+   "label": "16. nap: a114 kemence"
+  },
+  {
+   "id": "n16_a115_asztalnal",
+   "label": "16. nap: a115 asztalnal"
+  },
+  {
+   "id": "n16_a180_talca",
+   "label": "16. nap: a180 talca"
+  },
+  {
+   "id": "n16_a190_teddy_harap",
+   "label": "16. nap: a190 teddy harap"
+  },
+  {
+   "id": "n16_a191_doyun_harap",
+   "label": "16. nap: a191 doyun harap"
+  },
+  {
+   "id": "n16_a208_doboz",
+   "label": "16. nap: a208 doboz"
+  },
+  {
+   "id": "n16_a209_szalag",
+   "label": "16. nap: a209 szalag"
+  },
+  {
+   "id": "n16_a210_mosoly",
+   "label": "16. nap: a210 mosoly"
+  },
+  {
+   "id": "n16_b242_hattal",
+   "label": "16. nap: b242 hattal"
+  },
+  {
+   "id": "n16_b265_magno",
+   "label": "16. nap: b265 magno"
+  },
+  {
+   "id": "n16_b266_hajtsd",
+   "label": "16. nap: b266 hajtsd"
+  },
+  {
+   "id": "n16_b267_nyomd",
+   "label": "16. nap: b267 nyomd"
+  },
+  {
+   "id": "n16_b268_forditsd",
+   "label": "16. nap: b268 forditsd"
+  },
+  {
+   "id": "n16_b269_poz",
+   "label": "16. nap: b269 poz"
+  },
+  {
+   "id": "n16_b291_uj_koreo",
+   "label": "16. nap: b291 uj koreo"
+  },
+  {
+   "id": "n16_b299_ket_ujj",
+   "label": "16. nap: b299 ket ujj"
+  },
+  {
+   "id": "n16_b307_tal",
+   "label": "16. nap: b307 tal"
+  },
+  {
+   "id": "n16_b318_orseg",
+   "label": "16. nap: b318 orseg"
+  },
+  {
+   "id": "n16_b319_47perc",
+   "label": "16. nap: b319 47perc"
+  },
+  {
+   "id": "n16_b325_dori_mak",
+   "label": "16. nap: b325 dori mak"
+  },
+  {
+   "id": "n16_b326_tekerik",
+   "label": "16. nap: b326 tekerik"
+  },
+  {
+   "id": "n16_b327_negy_bejgli",
+   "label": "16. nap: b327 negy bejgli"
+  },
+  {
+   "id": "n16_b336_grandmaok",
+   "label": "16. nap: b336 grandmaok"
+  },
+  {
+   "id": "n16_b346_szelgep",
+   "label": "16. nap: b346 szelgep"
+  },
+  {
+   "id": "n16_b352_dori_szelet",
+   "label": "16. nap: b352 dori szelet"
+  },
+  {
+   "id": "n16_b361_borzongas",
+   "label": "16. nap: b361 borzongas"
+  },
+  {
+   "id": "n16_c365_dori_felnez",
+   "label": "16. nap: c365 dori felnez"
+  },
+  {
+   "id": "n16_c366_gwibi_terasz",
+   "label": "16. nap: c366 gwibi terasz"
+  },
+  {
+   "id": "n16_c388_bejgli_asztal",
+   "label": "16. nap: c388 bejgli asztal"
+  },
+  {
+   "id": "n16_c543_sohaj",
+   "label": "16. nap: c543 sohaj"
+  },
+  {
+   "id": "n16_c937d_gwibi_sir_vallon",
+   "label": "16. nap: c937d gwibi sir vallon"
+  },
+  {
+   "id": "n16_c943_naplemente_fal",
+   "label": "16. nap: c943 naplemente fal"
+  },
+  {
+   "id": "n16_m11_pipacs_porba",
+   "label": "16. nap: m11 pipacs porba"
+  },
+  {
+   "id": "n16_m17_diofa_rajz",
+   "label": "16. nap: m17 diofa rajz"
+  },
+  {
+   "id": "n16_m22_apa_arnyek",
+   "label": "16. nap: m22 apa arnyek"
+  },
+  {
+   "id": "n16_m33_kimondja",
+   "label": "16. nap: m33 kimondja"
+  },
+  {
+   "id": "n16_m35_utolso_altato",
+   "label": "16. nap: m35 utolso altato"
+  },
+  {
+   "id": "n16_t01_konyha",
+   "label": "16. nap: t01 konyha"
+  },
+  {
+   "id": "n16_t02_doyun_koteny",
+   "label": "16. nap: t02 doyun koteny"
   }
  ],
  "vo": [
@@ -7719,6 +7972,755 @@
    "dur": 3.709,
    "who": "Walter",
    "start": 0
+  },
+  {
+   "id": "doyun_n16_t01",
+   "label": "Sziasztok! Jó reggelt! Elküldtem a szakácsokat egy szabadnapra, úgyhogy ma csak ",
+   "dur": 8.908,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t02",
+   "label": "Kötényt mindenki kaphat, a fogason vannak.",
+   "dur": 3.004,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t03",
+   "label": "A tésztát pedig én adom. Tegnap érkezett a kikötőből egy egész szállítmány.",
+   "dur": 5.329,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t04",
+   "label": "Igen, onnan hozzák nekünk. Ennél jobb tésztát sehol nem találni.",
+   "dur": 4.833,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t05",
+   "label": "Majd megkóstolja, amit sütünk.",
+   "dur": 2.194,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t06",
+   "label": "Itt, ebben a konyhában. Gyerekként sokat voltam egyedül a palotában. A szakácsok",
+   "dur": 17.789,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t07",
+   "label": "Na. Mutassátok, hogyan csináltátok ősszel.",
+   "dur": 3.631,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t08",
+   "label": "És most várunk?",
+   "dur": 1.881,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t09",
+   "label": "Nem, még soha. Csak politikai leveleket váltottunk. Semmi személyes nem volt ben",
+   "dur": 10.606,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t10",
+   "label": "Teljesen komolyan. Nem szeretném tovább folytatni ezt a feszültséget, és ezt az ",
+   "dur": 30.276,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t11",
+   "label": "Diódomb erről szól. Segítünk egymásnak, egy nép vagyunk, és összetartunk. És azo",
+   "dur": 13.636,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t12",
+   "label": "Nem, nem, nem. Annak valószínűleg nem lenne jó vége. Jó esetben szóba sem állnán",
+   "dur": 22.361,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t13",
+   "label": "Persze, nyugodtan. Bár biztos vagyok benne, hogy nagyon finom lett.",
+   "dur": 5.564,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t14",
+   "label": "Ez a legjobb dolog, amit valaha kóstoltam. Ha valami meggyőz egy közös süteményr",
+   "dur": 41.718,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t15",
+   "label": "Annyit fel tudok ajánlani, hogy a kocsimmal elviszlek titeket a falig. Mákvölgyb",
+   "dur": 13.087,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t16",
+   "label": "Ez most vicces lesz. Van egy kicsit furcsa hobbim, a steampunk. A garázsomban ál",
+   "dur": 17.084,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n16_t17",
+   "label": "Ugyan, semmiség. Ha nektek is jó, ma éjjel indulunk. Éjszaka üresek az utak, így",
+   "dur": 9.874,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t01",
+   "label": "Igen, minden oké.",
+   "dur": 2.847,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t02",
+   "label": "Nincs semmi, hagyjuk. Tényleg minden oké. Milyen volt a mai sütés?",
+   "dur": 6.269,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t03",
+   "label": "Valóban. Ez nem rossz. Sőt, ez jobb. Nagyon ügyes vagy. Tudtam, hogy jó ötlet vo",
+   "dur": 10.919,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t04",
+   "label": "Az nem zsarolás volt. És továbbra is nyugodtan elmehetsz.",
+   "dur": 4.519,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t05",
+   "label": "Miért gondoltad, hogy kegyetlen leszek?",
+   "dur": 2.926,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t06",
+   "label": "Jó, igen. Kívülről talán tényleg így néz ki. És talán belülről is egy kicsit. De",
+   "dur": 18.442,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t07",
+   "label": "Igen, eléggé zavar, hogy a császár nem válaszol. Biztosan titkol valamit. Eddig ",
+   "dur": 48.771,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t08",
+   "label": "Ebből korábban egy háború is lett. Rengeteg áldozattal járt. Az elődeink úgy ére",
+   "dur": 24.999,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t09",
+   "label": "Nem. Még nem. Csak politikai leveleket váltottunk. Azokban sem volt soha túl ked",
+   "dur": 15.491,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t10",
+   "label": "Nem gondoltam át. A véleményem sem változott, nem szeretnék közösködni. Úgy érze",
+   "dur": 17.006,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t11",
+   "label": "Nem. Azóta sem jött semmi. Úgyhogy arra jutottunk, hogy személyesen megyünk el h",
+   "dur": 27.951,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t12",
+   "label": "Ma délelőtt elindult. Már úton van. Valószínűleg pár nap múlva ér vissza. Emiatt",
+   "dur": 17.162,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_t14",
+   "label": "A segítségedért cserébe már megkaptad a szerződést. De ezen még elgondolkodom.",
+   "dur": 6.609,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g01",
+   "label": "Tudod, ezt még nem mondtam el senkinek. Egyedül Nightmare tud róla. Kellemetlen ",
+   "dur": 26.593,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g02",
+   "label": "Kislány voltam még, amikor elkezdtem kijárni a fal tövébe olvasni. Azért jártam ",
+   "dur": 27.402,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g03",
+   "label": "Aztán egy nap valaki ütemesen kopogni kezdett a fal túloldalán. Kopogott, abbaha",
+   "dur": 18.286,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g04",
+   "label": "Tudtam, hogy diódombi, és hogy úgysem fogom soha látni. Gyerekkoromban azt tanít",
+   "dur": 14.446,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g05",
+   "label": "Először csak nevetést hallottam a fal túloldaláról.",
+   "dur": 3.631,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g06",
+   "label": "Erre már nem kaptam választ. De nem is érdekelt. Azért voltam ott, hogy olvassak",
+   "dur": 24.111,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g07",
+   "label": "Nem tudtam megállni nevetés nélkül. Pedig nagyon igyekeztem.",
+   "dur": 5.956,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g08",
+   "label": "Onnantól minden délután ott volt. Ő törte a diót, én olvastam. Egy idő után már ",
+   "dur": 18.207,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g09",
+   "label": "Tudom. Aztán lett egy jelünk is. Ha valamelyikünk odaért, háromszor koppantott a",
+   "dur": 17.711,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g10",
+   "label": "A nevünket sosem mondtuk el. Megbeszéltük, hogy majd ha leomlik a fal, akkor elm",
+   "dur": 13.636,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g11",
+   "label": "Az a repedés nem volt szélesebb, mint a kisujjam, és a fal rettentő vastag volt.",
+   "dur": 12.669,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g12",
+   "label": "Nem mertük. Féltünk, hogy ha kimondjuk a nevünket, abból baj lesz. Elég lett vol",
+   "dur": 28.369,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g13",
+   "label": "Egy egész dió volt. Az első dió, amit valaha a kezemben tartottam.",
+   "dur": 6.191,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g14",
+   "label": "Onnantól így küldtünk egymásnak dolgokat, a fal fölött. Ő papírba csavart diókat",
+   "dur": 32.758,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g15",
+   "label": "Az volt. Volt egy másik jelünk is. Ha valaki csak kétszer koppantott, az azt jel",
+   "dur": 15.073,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g16",
+   "label": "Azt kérdezték tőle, hogy kivel beszél.",
+   "dur": 2.926,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g17",
+   "label": "Még sokáig ott álltak. Egy órán át meg sem mertem mozdulni. Csak akkor mertem új",
+   "dur": 10.449,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g18",
+   "label": "Egyszer megkérdezte, hogy Mákvölgyben milyen dalokat énekelnek. Megtanítottam ne",
+   "dur": 15.569,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g19",
+   "label": "Hetekig tartott, mire megtanulta. Onnantól minden este azzal búcsúzott, hogy elé",
+   "dur": 7.706,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g20",
+   "label": "Hallgattam. Imádtam, még annak ellenére is, hogy hamis volt. Volt egy nap, amiko",
+   "dur": 30.668,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g21",
+   "label": "Így hát sírtam. Ő nem kérdezett semmit, nem mondta, hogy ne sírjak, és azt sem, ",
+   "dur": 11.886,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g22",
+   "label": "Sötétedésig ott maradt. Amikor végre elindultam haza, még utánam szólt.",
+   "dur": 6.191,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g23",
+   "label": "Ő volt az egyetlen, aki előtt sírhattam. Biztonságban éreztem magam. 10 éves leh",
+   "dur": 11.233,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g24",
+   "label": "A következő nap átdobott a falon egy kis gyűrűt. Diófából faragta, és még a hüve",
+   "dur": 8.516,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g25",
+   "label": "Kidobtam.",
+   "dur": 1.228,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g26",
+   "label": "Jó, a fiókom alján van. Aztán teltek az évek, és már nem voltunk gyerekek. A han",
+   "dur": 31.321,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g27",
+   "label": "Egy éjjel nem tudtam aludni. Kiszöktem a falhoz, pedig tudtam, hogy úgysem lesz ",
+   "dur": 10.371,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g28",
+   "label": "Visszakoppantott.",
+   "dur": 1.881,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g29",
+   "label": "Ki tudja, hány éjszakát ült ott hiába.",
+   "dur": 3.004,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g30",
+   "label": "Ő persze utánam jött. Hajnalig ott állt a pipacsok szélén, és egy szót sem szólt",
+   "dur": 20.271,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g31",
+   "label": "Az nem tartozik rád.",
+   "dur": 3.239,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g32",
+   "label": "Igen, szerintem még most is ott van. Egy este megkérdezte, hogy ha egyszer leoml",
+   "dur": 19.487,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g33",
+   "label": "15 éves voltam. Mit tudhattam én akkor a szerelemről?",
+   "dur": 4.362,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g34",
+   "label": "Egy este elköszöntünk, és utána már nem szólt többet aznap. Én még ott maradtam ",
+   "dur": 9.639,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g35",
+   "label": "Na vajon mit. Másnap nem szólt róla semmit. Sőt, hónapokig nem. Úgyhogy biztos v",
+   "dur": 22.047,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g36",
+   "label": "Aztán még utoljára elénekelte az altató első sorát. Minden délután kimentem. Hár",
+   "dur": 12.748,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g37",
+   "label": "Akkor megértettem. Valószínűleg rajtakapták, hogy egy mákvölgyivel beszélget, cs",
+   "dur": 14.602,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g38",
+   "label": "Nem. Pont ez benne a legrosszabb. Utána már nem mentem ki a falhoz. Elfogadtam, ",
+   "dur": 14.367,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g39",
+   "label": "Elég nevetségesen nézne ki a naaagy, hatalmas mákvölgyi császárnő, ha egy ilyen ",
+   "dur": 18.442,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g40",
+   "label": "Nagyon. Remélem, hogy még él, és nincs baja. És remélem, hogy boldog.",
+   "dur": 7.079,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n16_g41",
+   "label": "Ha ezt bárkinek elmondod, kidoblak az ablakon.",
+   "dur": 4.989,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_01",
+   "label": "Hé, így nem tudok olvasni! Ez amúgy is az én helyem!",
+   "dur": 4.127,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_02",
+   "label": "Nem, én olvasni szeretnék. Nálunk nem törnek diót. Nincs is dió, és nem is szere",
+   "dur": 7.157,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_03",
+   "label": "Nem, mert ez Mákvölgy. A fal pont azért van itt, hogy elválassza a kettőt. Ezt n",
+   "dur": 7.079,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_04",
+   "label": "Semmi közöd hozzá. Minek akarod egyáltalán tudni?",
+   "dur": 3.631,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_05",
+   "label": "Hagyjál, szeretnék olvasni. Nem beszélgetni jöttem ide.",
+   "dur": 4.127,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_06",
+   "label": "Nem megmondtam, hogy hagyd abba?",
+   "dur": 2.691,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_07",
+   "label": "Akkor törd a saját fejeden.",
+   "dur": 2.116,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_08",
+   "label": "Jól vagyok. És te?",
+   "dur": 2.769,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_09",
+   "label": "Nyugodj meg. Itt vagyok.",
+   "dur": 2.691,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_10",
+   "label": "Nem! Nem sírok.",
+   "dur": 3.082,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_11",
+   "label": "Diódombihoz én soha nem megyek feleségül. Még a nevedet sem tudom.",
+   "dur": 4.911,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_12",
+   "label": "De nem lesz semmilyen esküvő.",
+   "dur": 2.586,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_13",
+   "label": "Inkább te mit keresel itt?",
+   "dur": 2.348,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kisgwibi_n16_14",
+   "label": "Itt leszek. Kérlek, tényleg gyere vissza.",
+   "dur": 3.963,
+   "who": "Kis Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_01",
+   "label": "Hoppá, bocsi! Azt hittem, egyedül vagyok. Te is diót törsz odaát?",
+   "dur": 5.913,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_02",
+   "label": "Tessék? Bocsi, nem hallottam jól, egy kicsit messze vagy. Tényleg nem törtök dió",
+   "dur": 6.644,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_03",
+   "label": "De, tudtam. Csak elfelejtettem. Amúgy hogy hívnak?",
+   "dur": 5.677,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_04",
+   "label": "Jó, akkor majd máskor elmondod.",
+   "dur": 3.274,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_05",
+   "label": "Jaj, megint itt vagy? Ne haragudj, de muszáj feltörnöm ezeket a diókat. És erre ",
+   "dur": 7.506,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_06",
+   "label": "Azt már kipróbáltam, a fal jobb.",
+   "dur": 4.162,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_07",
+   "label": "Itt vagy, Pipacs?",
+   "dur": 1.341,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_08",
+   "label": "Én ugyan senkivel, uram. Csak diót török.",
+   "dur": 3.431,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_09",
+   "label": "Ez közel volt, de elmentek. Jól vagy?",
+   "dur": 3.823,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_10",
+   "label": "Én is. Csak még remeg egy kicsit a kezem.",
+   "dur": 5.181,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_11",
+   "label": "Te sírsz?",
+   "dur": 1.184,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_12",
+   "label": "Itt nyugodtan sírhatsz. Ez a fal arra is jó, hogy itt senki nem lát. Úgyhogy ann",
+   "dur": 8.081,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_13",
+   "label": "Itt vagyok még. Vigyázok rád.",
+   "dur": 3.274,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_14",
+   "label": "Ne aggódj, még mindig itt vagyok.",
+   "dur": 2.726,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_15",
+   "label": "Figyelj, Pipacs! Ha bármikor sírni akarsz, gyere ide. Én itt leszek, és vigyázok",
+   "dur": 7.036,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_16",
+   "label": "Ha egyszer leomlik a fal, feleségül veszlek.",
+   "dur": 3.588,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_17",
+   "label": "Majd az esküvőn megmondom.",
+   "dur": 2.308,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_18",
+   "label": "Majd meglátod.",
+   "dur": 2.726,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_19",
+   "label": "Hm? Mit keresel itt éjjel?",
+   "dur": 2.619,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_20",
+   "label": "Minden este kijövök egy kicsit. Hátha egyszer te is kijössz.",
+   "dur": 4.47,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_21",
+   "label": "Figyelj csak, Pipacs. Emlékszel arra az estére, amikor azt hitted, hogy már haza",
+   "dur": 8.156,
+   "who": "Fiú a fal mögül",
+   "start": 0
+  },
+  {
+   "id": "fiu_n16_22",
+   "label": "Várj meg, ígérem, hogy visszajövök.",
+   "dur": 2.875,
+   "who": "Fiú a fal mögül",
+   "start": 0
   }
  ],
  "klipek": [
@@ -8618,6 +9620,32 @@
     [
      "klip/ramyeon/index.html",
      15516
+    ]
+   ]
+  },
+  {
+   "id": "vege16",
+   "label": "16. nap vége: éjszakai út, piros hullócsillag (1:16)",
+   "crash": false,
+   "audio": "klip/vege16/hang.mp3",
+   "files": [
+    [
+     "klip/vege16/hang.mp3",
+     1530922
+    ],
+    [
+     "klip/vege16/index.html",
+     4011
+    ],
+    [
+     "klip/vege16/video.mp4",
+     10820696,
+     "asztal"
+    ],
+    [
+     "klip/vege16/video_telefon.mp4",
+     5302201,
+     "telefon"
     ]
    ]
   }

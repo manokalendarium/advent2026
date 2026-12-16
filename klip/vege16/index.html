@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="hu">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>16. nap vége: a piros hullócsillag</title>
+<style>
+/* End of day 16 (user, 2026-12-16): the night drive in Do-yun's steampunk Bentley, the red shooting star, Nightmare shot
+   down over Diódomb. A rendered video (_titkos/n16/vege/animatik.py): video.mp4 has no sound; the game plays hang.mp3
+   with its own unlocked audio and the video follows its clock. It starts by itself: no play button, no controls at all
+   (user 2026-12-16: "AUTOMATIKUSAN induljon el, ne legyen SEMMILYEN lejátszás gomb"). A muted video may always autoplay;
+   if a browser still holds it back, it simply tries again (and on any touch), without showing anything. */
+:root { color-scheme: dark; }
+html, body { margin: 0; background: #000; }
+body { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+.stage { position: relative; width: min(100vw, 100vh * 16 / 9); width: min(100vw, 100dvh * 16 / 9); aspect-ratio: 16 / 9; background: #000; }
+video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: #000; pointer-events: none; }
+video::-webkit-media-controls, video::-webkit-media-controls-start-playback-button, video::-webkit-media-controls-overlay-play-button { display: none !important; -webkit-appearance: none; }
+body.jatek { height: 100vh; height: 100dvh; overflow: hidden; }
+</style>
+<div class="stage">
+  <video id="v" muted playsinline webkit-playsinline autoplay preload="auto" disablepictureinpicture disableremoteplayback></video>
+</div>
+<script>
+const v = document.getElementById('v');
+v.controls = false;
+let pre = null;
+try { pre = parent !== window && parent.klipVideoUrl ? parent.klipVideoUrl('vege16') : null; } catch (e) {}
+const phone = matchMedia('(pointer: coarse)').matches || Math.min(screen.width, screen.height) < 600;
+v.src = pre || (phone ? 'video_telefon.mp4' : 'video.mp4');
+const JATEK = new URLSearchParams(location.search).has('jatek');
+if (JATEK) document.body.classList.add('jatek');
+let t0 = null, over = false, ownSound = false;
+function finish() {
+  if (over) return;
+  over = true;
+  if (JATEK) { try { parent.postMessage({ klip: 'vege' }, '*'); } catch (e) {} }
+}
+v.addEventListener('ended', finish);
+function clock() { return (performance.now() - t0) / 1000; }
+// The game's sound is the clock: a stalled or drifting video is put back on it.
+function keepInSync() {
+  if (over || t0 === null) return;
+  const t = clock();
+  if (v.paused) tryPlay();
+  else if (!ownSound && Math.abs(v.currentTime - t) > .25 && t < v.duration - .3) v.currentTime = t;
+  if (isFinite(v.duration) && t > v.duration + 1.5) finish();   // ends even if the video stalls
+  setTimeout(keepInSync, 400);
+}
+function tryPlay() {
+  if (over) return;
+  v.play().catch(() => {
+    if (!v.muted) { v.muted = true; ownSound = false; }   // a sound start that was refused: go silent, the picture must run
+    setTimeout(tryPlay, 300);
+  });
+}
+addEventListener('pointerdown', () => { if (t0 !== null && v.paused) { if (!ownSound) v.currentTime = clock(); tryPlay(); } });
+function begin(withOwnSound) {
+  if (t0 !== null) return;
+  t0 = performance.now();
+  ownSound = withOwnSound;
+  v.muted = !withOwnSound;     // no sound from the game: the video page plays the clip's own sound file
+  if (withOwnSound && !JATEK) { const a = new Audio('hang.mp3'); a.play().catch(() => {}); v.muted = true; }
+  tryPlay();
+  keepInSync();
+}
+let told = false;
+function ready() {
+  if (told) return; told = true;
+  if (!JATEK) { begin(true); return; }
+  addEventListener('message', e => { if (e.data && e.data.klip === 'indul') begin(!e.data.hang); });
+  try { parent.postMessage({ klip: 'kesz' }, '*'); } catch (e) {}
+  setTimeout(() => begin(true), 6000);   // no answer: start anyway
+}
+v.addEventListener('canplaythrough', ready);
+setTimeout(ready, 8000);                    // a slow line: go with what has loaded
+</script>
