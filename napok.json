@@ -59009,32 +59009,10 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "meglepodik",
+    "e": "biztato",
     "vo": "gwibi_n16_t03",
     "voTerv": "gwibi_n16_t03",
     "text": "Valóban. Ez nem rossz. Sőt, ez jobb. Nagyon ügyes vagy. Tudtam, hogy jó ötlet volt felajánlani, hogy maradj, és tanítsd meg a fiúkat.",
-    "feliratIdok": [
-     [
-      0,
-      "Valóban."
-     ],
-     [
-      1.38,
-      "Ez nem rossz."
-     ],
-     [
-      2.9,
-      "Sőt, ez jobb."
-     ],
-     [
-      4.7,
-      "Nagyon ügyes vagy."
-     ],
-     [
-      6.22,
-      "Tudtam, hogy jó ötlet volt felajánlani, hogy maradj, és tanítsd meg a fiúkat."
-     ]
-    ],
     "hely": "terasz",
     "ter": "szabad",
     "kamera": {
@@ -59189,7 +59167,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gondolkodik",
+    "e": "unott",
     "vo": "gwibi_n16_t06",
     "voTerv": "gwibi_n16_t06",
     "text": "Jó, igen. Kívülről talán tényleg így néz ki. És talán belülről is egy kicsit. De mással nem vagyok ennyire kedves. Nightmare sem kedves mindenkivel. Veled azért vagyunk ilyenek, mert jó embernek tartunk. És megérdemled a tiszteletet.",
@@ -59314,7 +59292,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "duhos",
+    "e": "szomoru",
     "vo": "gwibi_n16_t07",
     "voTerv": "gwibi_n16_t07",
     "text": "Igen, eléggé zavar, hogy a császár nem válaszol. Biztosan titkol valamit. Eddig sem voltunk nagy beszélgetőtársak. De ha gond volt, a diplomatákon keresztül legalább 3 mondatban mindig válaszoltunk egymásnak. Most még ennyi sincs. Ráadásul mióta én vagyok a császárnő, egyszer sem volt fizikai összetűzés. Tésztát sem loptak. Megvolt a szokásos kis rutinunk. Mákvölgyből kiutasítottuk a lázadókat, ők átmentek Diódombra, és Diódomb befogadta őket. Aztán mindenki ráfeküdt a saját bejglijére, és vártuk, ki hogyan teljesít. Egymást nem piszkáltuk. Általában a mákos teljesített jobban. Diódomb mégsem csinált ebből soha ügyet. Legalábbis hozzám semmi ilyesmi nem jutott el.",
@@ -59441,7 +59419,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gondolkodik",
+    "e": "lenezo",
     "vo": "gwibi_n16_t08",
     "voTerv": "gwibi_n16_t08",
     "text": "Ebből korábban egy háború is lett. Rengeteg áldozattal járt. Az elődeink úgy érezték, jobb lezárni, mert egyszerűen nincs értelme. Mi nem tudjuk megállítani a diódombi bejglit, ők pedig a mákvölgyit. Legalábbis remélem. Annyit tehetünk, hogy védekezünk a tésztalopás ellen. És ebben te vagy az egyik pillérünk, Dóri. A tésztád.",
@@ -59789,7 +59767,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gondolkodik",
+    "e": "unott",
     "vo": "gwibi_n16_t12",
     "voTerv": "gwibi_n16_t12",
     "text": "Ma délelőtt elindult. Már úton van. Valószínűleg pár nap múlva ér vissza. Emiatt is aggódom egy kicsit. Tudom, hogy Nightmare megoldja, hiszen megvannak rá az eszközei, hogy ne essen bántódása. De ettől még aggódom.",
