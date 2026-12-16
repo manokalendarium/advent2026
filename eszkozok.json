@@ -1563,6 +1563,10 @@
   {
    "id": "hatter/diodomb_konyha",
    "label": "Diódomb: a kastély konyhája (reggel)"
+  },
+  {
+   "id": "hatter/makvolgy_terasz_naplemente",
+   "label": "Mákvölgy: a terasz naplementekor (vörös ég)"
   }
  ],
  "music": [
@@ -10406,6 +10410,22 @@
     0.84,
     0.9
    ]
+  },
+  {
+   "id": "terasz_naplemente",
+   "label": "a terasz a 10. emeleten (naplemente, vörös ég)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szabad",
+   "fenyBal": "#ffb070",
+   "fenyJobb": "#ff6a4a",
+   "arnyalat": [
+    1.05,
+    0.9,
+    0.84
+   ],
+   "img": "anim/hely/terasz_naplemente.png",
+   "kep": "anim/hely/terasz_naplemente_kep.png"
   }
  ]
 }

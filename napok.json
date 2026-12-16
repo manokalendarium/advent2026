@@ -58776,7 +58776,7 @@
     "wait": 4
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58789,7 +58789,7 @@
     "text": "Szia, mi újság?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58802,7 +58802,7 @@
     "text": "Tegnap nem is beszéltünk."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58827,7 +58827,7 @@
       "Igen, minden oké."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -58838,7 +58838,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58851,7 +58851,7 @@
     "text": "Na, ezt biztosan nem hiszem el."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58864,7 +58864,7 @@
     "text": "Mi a baj?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58877,7 +58877,7 @@
     "text": "Nyugodtan elmondhatod, meghallgatlak."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58890,7 +58890,7 @@
     "text": "Szeretnék segíteni."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58923,7 +58923,7 @@
       "Milyen volt a mai sütés?"
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -58934,7 +58934,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58947,7 +58947,7 @@
     "text": "Jól sikerült."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58960,7 +58960,7 @@
     "text": "A fiúk haladnak, egyre ügyesebbek."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58981,7 +58981,7 @@
     "wait": 3.5
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -58994,7 +58994,7 @@
     "text": "Megkóstolod?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59035,7 +59035,7 @@
       "Tudtam, hogy jó ötlet volt felajánlani, hogy maradj, és tanítsd meg a fiúkat."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59046,7 +59046,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59075,7 +59075,7 @@
       "És továbbra is nyugodtan elmehetsz."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59086,7 +59086,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59099,7 +59099,7 @@
     "text": "Á, most már úgysem megyek el."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59112,7 +59112,7 @@
     "text": "Egészen megszoktam itt."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59137,7 +59137,7 @@
       "Miért gondoltad, hogy kegyetlen leszek?"
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59148,7 +59148,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59161,7 +59161,7 @@
     "text": "Hát, egy sötét császárnő egy sötét völgyben, egy sötét kastélyban."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59174,7 +59174,7 @@
     "text": "Akinek a jobbkeze egy vörös szemű árnyalak."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59223,7 +59223,7 @@
       "És megérdemled a tiszteletet."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59234,7 +59234,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59247,7 +59247,7 @@
     "text": "Ez nagyon kedves tőletek."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59260,7 +59260,7 @@
     "text": "De jó lenne, ha elmondanád, mi bánt."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59273,7 +59273,7 @@
     "text": "Tényleg szeretnék segíteni, és látom, hogy valami nincs rendben."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59286,7 +59286,7 @@
     "text": "A konfliktus miatt vagy ilyen?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59299,7 +59299,7 @@
     "text": "A tésztalopás miatt?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59376,7 +59376,7 @@
       "Legalábbis hozzám semmi ilyesmi nem jutott el."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59387,7 +59387,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59400,7 +59400,7 @@
     "text": "Gwi-bi, nem érzed úgy, hogy…"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59413,7 +59413,7 @@
     "text": "Á, nem, hülyeség."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59426,7 +59426,7 @@
     "text": "Szóval egészséges verseny van köztetek?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59479,7 +59479,7 @@
       "A tésztád."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59490,7 +59490,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59503,7 +59503,7 @@
     "text": "Nagyon örülök, hogy segíthetek."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59516,7 +59516,7 @@
     "text": "Csak egyet nem értek."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59529,7 +59529,7 @@
     "text": "Ha Diódomb eddig nem foglalkozott ezzel, akkor most hirtelen miért kezdték el?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59542,7 +59542,7 @@
     "text": "Egyébként találkoztál már valaha személyesen Do-yun császárral?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59591,7 +59591,7 @@
       "Miért kérdezed?"
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59602,7 +59602,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59615,7 +59615,7 @@
     "text": "Csak azt akartam megkérdezni, hogy azóta átgondoltad-e a közös bejgli ötletét."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59628,7 +59628,7 @@
     "text": "Nem baj, ha nem."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59673,7 +59673,7 @@
       "Erre nem fogok igent mondani."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59684,7 +59684,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59697,7 +59697,7 @@
     "text": "Értem."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59710,7 +59710,7 @@
     "text": "És Do-yun azóta válaszolt?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59763,7 +59763,7 @@
       "Úgyhogy ő megy át, személyesen találkozik a császárral, és megkérdezi, mi a baj."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59774,7 +59774,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59819,7 +59819,7 @@
       "De ettől még aggódom."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -59830,7 +59830,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59843,7 +59843,7 @@
     "text": "Gwi-bi, hallod, amit mondasz?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59856,7 +59856,7 @@
     "text": "Mióta itt vagyok, ezt az oldaladat még sosem mutattad."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59869,7 +59869,7 @@
     "text": "És ez nagyon kellemes meglepetés."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59882,7 +59882,7 @@
     "text": "Egyébként nem bántam meg, hogy maradtam."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59898,7 +59898,7 @@
     "type": "anim",
     "who": "gwibi",
     "e": "biztato",
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "vo": "",
     "voTerv": "gwibi_n16_t13",
     "text": "Gondoltam, hogy nem lesz könnyű döntés. De örülök, hogy itt maradtál. Úgy érzem, egészen jó barátnők lettünk.",
@@ -59912,7 +59912,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59925,7 +59925,7 @@
     "text": "Szerintem is."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59938,7 +59938,7 @@
     "text": "Annak viszont nagyon örülnék, ha a barátaimnak is adnál még egy esélyt."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59951,7 +59951,7 @@
     "text": "Megérdemlik."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59964,7 +59964,7 @@
     "text": "Nem véletlenül vagyok velük jóban."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -59977,7 +59977,7 @@
     "text": "Nem olyanok, amilyennek gondolod őket."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60006,7 +60006,7 @@
       "De ezen még elgondolkodom."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -60017,7 +60017,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60030,7 +60030,7 @@
     "text": "Na jó, ez már egy fokkal jobb válasz, mint amit eddig kaptam."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60043,7 +60043,7 @@
     "text": "Köszönöm szépen."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60065,7 +60065,7 @@
     "vagas": true
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60078,7 +60078,7 @@
     "text": "Ezt a fiút nem értem."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60091,7 +60091,7 @@
     "text": "Ha ennyire ellenséges vagy Diódombbal, és ennyire fontos neked a büszkeség, akkor vele hogy kerültetek ilyen közel egymáshoz?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60104,7 +60104,7 @@
     "text": "Ha jól emlékszem, azt mondtad, sokáig minden délután kiszöktél hozzá."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60117,7 +60117,7 @@
     "text": "Valahogy nem tudom összerakni a fejemben."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -60130,7 +60130,7 @@
     "text": "Van kedved mesélni róla egy kicsit?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64342,7 +64342,7 @@
     "animFelirat": true
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64355,7 +64355,7 @@
     "text": "Nem akarod megtalálni?"
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64396,7 +64396,7 @@
       "És nem is gondoltam rá, amíg eszembe nem juttattad."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -64407,7 +64407,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64420,7 +64420,7 @@
     "text": "Sajnálom."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64433,7 +64433,7 @@
     "text": "És köszönöm, hogy elmondtad."
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64466,7 +64466,7 @@
       "És remélem, hogy boldog."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -64477,7 +64477,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
@@ -64510,7 +64510,7 @@
       "Ha ezt bárkinek elmondod, kidoblak az ablakon."
      ]
     ],
-    "hely": "terasz",
+    "hely": "terasz_naplemente",
     "ter": "szabad",
     "kamera": {
      "z0": 1.45,
@@ -64521,7 +64521,7 @@
     }
    },
    {
-    "bg": "hatter/makvolgy_terasz",
+    "bg": "hatter/makvolgy_terasz_naplemente",
     "music": "",
     "left": {
      "c": "cornelia-estelyi",
