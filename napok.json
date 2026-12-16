@@ -60462,10 +60462,12 @@
     "wait": 1.7,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 13,
-     "fps": 2.8403,
-     "k0": 0
+     "kep": "anim/n16/m04pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m04pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_01",
     "voTovabb": true,
@@ -60482,10 +60484,12 @@
     "wait": 1.74,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 7,
-     "fps": 2.8403,
-     "k0": 6
+     "kep": "anim/n16/m04pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m04pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60581,10 +60585,12 @@
     "wait": 2.08,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 13,
-     "fps": 1.709,
-     "k0": 0
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_02",
     "voTovabb": true,
@@ -60601,10 +60607,12 @@
     "wait": 1.43,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 9,
-     "fps": 1.709,
-     "k0": 4
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60618,10 +60626,12 @@
     "wait": 2.25,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 6,
-     "fps": 1.709,
-     "k0": 7
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60671,10 +60681,12 @@
     "wait": 2.21,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 13,
-     "fps": 1.7267,
-     "k0": 0
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_03",
     "voTovabb": true,
@@ -60691,10 +60703,12 @@
     "wait": 1.97,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 9,
-     "fps": 1.7267,
-     "k0": 4
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60708,10 +60722,12 @@
     "wait": 1.4,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 3,
-     "fps": 1.7267,
-     "k0": 10
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60761,10 +60777,12 @@
     "wait": 1.36,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 13,
-     "fps": 3.1855,
-     "k0": 0
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_04",
     "voTovabb": true,
@@ -60781,10 +60799,12 @@
     "wait": 1.65,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m05",
-     "n": 8,
-     "fps": 3.1855,
-     "k0": 5
+     "kep": "anim/n16/m05pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m05pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60825,10 +60845,12 @@
     "music": "",
     "wait": 1.8,
     "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 13,
-     "fps": 2.8403,
-     "k0": 0
+     "kep": "anim/n16/m06pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m06pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_05",
     "voTovabb": true,
@@ -60845,10 +60867,12 @@
     "wait": 1.58,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m06",
-     "n": 7,
-     "fps": 2.8403,
-     "k0": 6
+     "kep": "anim/n16/m06pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m06pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -60946,10 +60970,12 @@
     "music": "",
     "wait": 2.43,
     "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 13,
-     "fps": 4.1388,
-     "k0": 0
+     "kep": "anim/n16/m04pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m04pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_06",
     "voTovabb": true,
@@ -61002,10 +61028,12 @@
     "wait": 1.97,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m04",
-     "n": 13,
-     "fps": 5.0663,
-     "k0": 0
+     "kep": "anim/n16/m04pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m04pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_07",
     "voTovabb": true,
@@ -61950,10 +61978,12 @@
     "wait": 1.2,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 13,
-     "fps": 4.0385,
-     "k0": 0
+     "kep": "anim/n16/m20pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m20pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_08",
     "voTovabb": true,
@@ -61970,10 +62000,12 @@
     "wait": 1.65,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 8,
-     "fps": 4.0385,
-     "k0": 5
+     "kep": "anim/n16/m20pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m20pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -62012,10 +62044,12 @@
     "wait": 1.43,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 13,
-     "fps": 4.1388,
-     "k0": 0
+     "kep": "anim/n16/m20pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m20pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_09",
     "voTovabb": true,
@@ -62032,10 +62066,12 @@
     "wait": 1.2,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m20",
-     "n": 6,
-     "fps": 4.1388,
-     "k0": 7
+     "kep": "anim/n16/m20pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m20pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
@@ -63711,10 +63747,12 @@
     "wait": 1.02,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 13,
-     "fps": 2.9458,
-     "k0": 0
+     "kep": "anim/n16/m34pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m34pp",
+     "un": 24,
+     "ufps": 8
     },
     "vo": "kisgwibi_n16_14",
     "voTovabb": true,
@@ -63731,10 +63769,12 @@
     "wait": 2.51,
     "vagas": true,
     "kockak": {
-     "kep": "anim/n16/m34",
-     "n": 10,
-     "fps": 2.9458,
-     "k0": 3
+     "kep": "anim/n16/m34pp",
+     "n": 0,
+     "fps": 8,
+     "utana": "anim/n16/m34pp",
+     "un": 24,
+     "ufps": 8
     },
     "ki": "Kis Gwi-bi",
     "nema": true
