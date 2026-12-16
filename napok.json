@@ -60374,11 +60374,17 @@
    },
    {
     "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "in",
+    "img": "anim/n16/c565_00",
+    "move": "none",
     "text": "Arról ismertem meg, hogy volt ott egy apró repedés a falon.",
     "music": "",
     "wait": 2.57,
+    "kockak": {
+     "kep": "anim/n16/c565",
+     "n": 13,
+     "fps": 0.6129,
+     "k0": 0
+    },
     "ki": "Gwi-bi",
     "nema": true,
     "animFelirat": true
@@ -60390,11 +60396,12 @@
     "text": "Az alá ültem le minden alkalommal, és ott olvastam.",
     "music": "",
     "wait": 2.88,
+    "vagas": true,
     "kockak": {
      "kep": "anim/n16/c565",
-     "n": 13,
-     "fps": 0.7501,
-     "k0": 0
+     "n": 11,
+     "fps": 0.6129,
+     "k0": 2
     },
     "ki": "Gwi-bi",
     "nema": true,
@@ -60410,9 +60417,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/c565",
-     "n": 10,
-     "fps": 0.7501,
-     "k0": 3
+     "n": 9,
+     "fps": 0.6129,
+     "k0": 4
     },
     "vo": "gwibi_n16_g03",
     "voTovabb": true,
@@ -60431,9 +60438,9 @@
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/c565",
-     "n": 7,
-     "fps": 0.7501,
-     "k0": 6
+     "n": 6,
+     "fps": 0.6129,
+     "k0": 7
     },
     "ki": "Gwi-bi",
     "nema": true,
@@ -60450,7 +60457,7 @@
     "kockak": {
      "kep": "anim/n16/c565",
      "n": 2,
-     "fps": 0.7501,
+     "fps": 0.6129,
      "k0": 11
     },
     "ki": "Gwi-bi",
@@ -61464,7 +61471,7 @@
     "kockak": {
      "kep": "anim/n16/c662",
      "n": 13,
-     "fps": 7.2585,
+     "fps": 0.7453,
      "k0": 0
     },
     "vo": "fiu_n16_07",
@@ -61476,11 +61483,18 @@
    },
    {
     "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "in",
+    "img": "anim/n16/c662_00",
+    "move": "none",
     "text": "Az a repedés nem volt szélesebb, mint a kisujjam, és a fal rettentő vastag volt.",
     "music": "",
     "wait": 4.34,
+    "vagas": true,
+    "kockak": {
+     "kep": "anim/n16/c662",
+     "n": 12,
+     "fps": 0.7453,
+     "k0": 1
+    },
     "vo": "gwibi_n16_g11",
     "voTovabb": true,
     "voAt": 0.05,
@@ -61490,36 +61504,54 @@
    },
    {
     "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "in",
+    "img": "anim/n16/c662_00",
+    "move": "none",
     "text": "Nem láttuk egymást, és egymás kezét sem foghattuk meg.",
     "music": "",
     "wait": 2.78,
     "vagas": true,
+    "kockak": {
+     "kep": "anim/n16/c662",
+     "n": 8,
+     "fps": 0.7453,
+     "k0": 5
+    },
     "ki": "Gwi-bi",
     "nema": true,
     "animFelirat": true
    },
    {
     "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "in",
+    "img": "anim/n16/c662_00",
+    "move": "none",
     "text": "Csak beszélgettünk, évekig.",
     "music": "",
     "wait": 2.42,
     "vagas": true,
+    "kockak": {
+     "kep": "anim/n16/c662",
+     "n": 5,
+     "fps": 0.7453,
+     "k0": 8
+    },
     "ki": "Gwi-bi",
     "nema": true,
     "animFelirat": true
    },
    {
     "type": "narr",
-    "img": "cut/n13e_repedes_feny",
-    "move": "in",
+    "img": "anim/n16/c662_00",
+    "move": "none",
     "text": "Várj. Ennyi év alatt sem mondtátok el egymásnak a neveteket?",
     "music": "",
     "wait": 1.2,
     "vagas": true,
+    "kockak": {
+     "kep": "anim/n16/c662",
+     "n": 2,
+     "fps": 0.7453,
+     "k0": 11
+    },
     "voice": "cornelia"
    },
    {
