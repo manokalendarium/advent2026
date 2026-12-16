@@ -60125,7 +60125,7 @@
     "img": "cut/n16_c543_sohaj",
     "move": "none",
     "text": "Tudod, ezt még nem mondtam el senkinek.",
-    "music": "zene_n16_fal",
+    "music": "csend",
     "wait": 3.67,
     "vo": "gwibi_n16_g01",
     "voTovabb": true,
@@ -60245,7 +60245,7 @@
     "img": "anim/n16/m01_00",
     "move": "none",
     "text": "Kislány voltam még, amikor elkezdtem kijárni a fal tövébe olvasni.",
-    "music": "",
+    "music": "zene_n16_fal",
     "wait": 3.59,
     "kockak": {
      "kep": "anim/n16/m01",
