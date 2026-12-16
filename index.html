@@ -361,6 +361,8 @@ body.intromode #snow { display: none; }
 .subpanel { position: absolute; left: 50%; transform: translateX(-50%); width: min(78vw, 1500px); max-width: calc(100% - 32px); padding: .5em 1em .55em; border-radius: 6px; background: var(--wood); color: var(--cream); font-family: var(--f-sub); font-size: var(--sub-size, 18px); line-height: 1.35; text-align: center; opacity: 0; pointer-events: none; }
 .subpanel .who { color: var(--speaker); }
 .subpanel .rest { visibility: hidden; }
+.subpanel.as-style { width: max-content; max-width: min(86vw, 900px); background: rgba(10, 4, 6, .62); }
+.subpanel.as-style .who { color: #ff9a8a; font-weight: 700; margin-right: .4em; }
 .skip { position: absolute; top: calc(env(safe-area-inset-top, 0px) + 12px); right: max(12px, env(safe-area-inset-right, 0px)); border: 0; border-radius: 999px; padding: 8px 14px; background: rgba(246, 231, 207, .14); color: var(--cream); font: 600 13px/1 var(--f-body); cursor: pointer; }
 .skip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .mvol { position: absolute; z-index: 40; top: calc(env(safe-area-inset-top, 0px) + 12px); left: max(12px, env(safe-area-inset-left, 0px)); display: flex; align-items: center; gap: 8px; }
@@ -2528,7 +2530,7 @@ const intro = (() => {
     const s = shots[i];
     if (!s.frames) return s.image;
     const t = Math.max(0, prog) * durs[i], k = Math.floor(t * s.kfps);
-    let n = k < s.n1 ? s.frames[k] : s.frames.length > s.n1 ? s.frames[s.n1 + Math.floor((t - s.n1 / s.kfps) * s.ufps) % (s.frames.length - s.n1)] : s.frames[s.n1 - 1];
+    let n = k < s.n1 ? s.frames[k] : s.frames.length > s.n1 ? s.frames[s.n1 + Math.floor((t - s.n1 / s.kfps) * s.ufps + (s.u0 || 0)) % (s.frames.length - s.n1)] : s.frames[s.n1 - 1];
     return ready[n] ? n : s.image;
   }
   function drawOne(i, prog, alpha) {
@@ -2780,7 +2782,8 @@ const intro = (() => {
       if (shownLine >= 0) {
         text = shots[shownShot].lines[shownLine].split('{name}').join(PLAYER_NAME);
         const sh = shots[shownShot];
-        whoEl.textContent = ((sh.who && sh.who[shownLine]) || sh.speaker || INTRO.speaker) + ':';
+        panel.classList.toggle('as-style', !!sh.animSub);
+        whoEl.textContent = ((sh.who && sh.who[shownLine]) || sh.speaker || INTRO.speaker) + (sh.animSub ? '' : ':');
         lineVoice = (sh.voices && sh.voices[shownLine]) || 'barkley';
         if (lineVoice !== 'barkley') voice(lineVoice);
         typedEl.textContent = '';
@@ -2790,7 +2793,7 @@ const intro = (() => {
     }
     const since = clock - lineAt;
     if (shownLine >= 0) {
-      const n = Math.min(text.length, Math.floor(since * C.cps));
+      const n = shots[shownShot].animSub ? text.length : Math.min(text.length, Math.floor(since * C.cps));
       if (n > typed) {
         let play = false;
         for (let i = typed; i < n; i++) {
@@ -4059,11 +4062,12 @@ const vn = (() => {
     if (st.kockak && st.kockak.kep) {   // {kep, n, fps, utana, un, ufps}: frames <kep>_00.. played once, then <utana>_00.. looped
       const K = st.kockak, nm = (b, k) => b + '_' + String(k).padStart(2, '0');
       s.frames = Array.from({ length: +K.n || 0 }, (_, k) => nm(K.kep, k + (+K.k0 || 0))).concat(K.utana ? Array.from({ length: +K.un || 0 }, (_, k) => nm(K.utana, k)) : []);
-      s.n1 = +K.n || 0; s.kfps = +K.fps || 12; s.ufps = +K.ufps || 8;
+      s.n1 = +K.n || 0; s.kfps = +K.fps || 12; s.ufps = +K.ufps || 8; s.u0 = +K.u0 || 0;   // u0: start the loop that many frames in (day 16: a talk/pause loop carried over several pictures)
       if (!s.frames.length) delete s.frames;
     }   // seconds of dissolve into this picture (default .8)
     if (st.ki) s.who = s.who.map(() => st.ki);   // the speaker's name over the subtitle (day 16: Gwi-bi's wall story, her take runs on)
-    if (st.nema) s.nema = true;                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
+    if (st.nema) s.nema = true;
+    if (st.animFelirat) s.animSub = true;      // the subtitle looks like the animated speakers' (Gwi-bi): red name, dark see-through box, whole sentence                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); if (st.voAt != null) s.voAt = +st.voAt;
