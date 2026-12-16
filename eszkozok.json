@@ -8577,7 +8577,7 @@
   },
   {
    "id": "fiu_n16_02",
-   "label": "Tessék? Bocsi, nem hallottam jól, egy kicsit messze vagy. Tényleg nem törtök dió",
+   "label": "Tessék? Bocsi, nem hallottam jól, egy kicsit messze vagy. Ti tényleg nem törtök ",
    "dur": 6.644,
    "who": "Diótörő",
    "start": 0
@@ -9639,12 +9639,12 @@
     ],
     [
      "klip/vege16/video.mp4",
-     10832223,
+     10833822,
      "asztal"
     ],
     [
      "klip/vege16/video_telefon.mp4",
-     5307275,
+     5308684,
      "telefon"
     ]
    ]
