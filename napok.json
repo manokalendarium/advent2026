@@ -60123,7 +60123,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Tudod, ezt még nem mondtam el senkinek.",
     "music": "zene_n16_fal",
     "wait": 3.67,
@@ -60137,7 +60137,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Egyedül Nightmare tud róla.",
     "music": "",
     "wait": 1.5,
@@ -60149,7 +60149,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Kellemetlen beszélni róla.",
     "music": "",
     "wait": 1.6,
@@ -60161,7 +60161,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Az egész életem, az összes elvem porba hullana, ha ez kiderülne.",
     "music": "",
     "wait": 3.44,
@@ -60173,7 +60173,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Akkor hibáztam, nem kellett volna belemennem.",
     "music": "",
     "wait": 2.42,
@@ -60185,7 +60185,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "De gyerekkoromban nem volt senkim.",
     "music": "",
     "wait": 1.78,
@@ -60197,7 +60197,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Csak Nightmare és a könyveim.",
     "music": "",
     "wait": 2.64,
@@ -60209,7 +60209,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Tudod mit, elmesélem az elejétől.",
     "music": "",
     "wait": 2.15,
@@ -60221,7 +60221,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Rendben?",
     "music": "",
     "wait": 1.07,
@@ -60233,7 +60233,7 @@
    {
     "type": "narr",
     "img": "cut/n16_c543_sohaj",
-    "move": "in",
+    "move": "none",
     "text": "Persze, nagyon kíváncsi vagyok.",
     "music": "",
     "wait": 1.71,
