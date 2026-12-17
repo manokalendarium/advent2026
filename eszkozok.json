@@ -1635,7 +1635,8 @@
   "zene_n14_alom",
   "zene_n15_basszus",
   "zene_n15_zongora",
-  "zene_n16_fal"
+  "zene_n16_fal",
+  "zene_n17_lift"
  ],
  "voices": [
   "agnes",
@@ -1675,7 +1676,8 @@
   "frank",
   "herbert",
   "manager",
-  "ugyintezo"
+  "ugyintezo",
+  "roller"
  ],
  "cuts": [
   {
@@ -3925,6 +3927,178 @@
   {
    "id": "n16_t02_doyun_koteny",
    "label": "16. nap: t02 doyun koteny"
+  },
+  {
+   "id": "cut/n17_allomas_kijelzo",
+   "label": "17. nap: allomas kijelzo"
+  },
+  {
+   "id": "cut/n17_bentley",
+   "label": "17. nap: bentley"
+  },
+  {
+   "id": "cut/n17_doboz_nyitva",
+   "label": "17. nap: doboz nyitva"
+  },
+  {
+   "id": "cut/n17_gomb_2",
+   "label": "17. nap: gomb 2"
+  },
+  {
+   "id": "cut/n17_gomb_segitseg",
+   "label": "17. nap: gomb segitseg"
+  },
+  {
+   "id": "cut/n17_seb_3",
+   "label": "17. nap: seb 3"
+  },
+  {
+   "id": "cut/n17_telefon_app",
+   "label": "17. nap: telefon app"
+  },
+  {
+   "id": "cut/n17_telefon_elo",
+   "label": "17. nap: telefon elo"
+  },
+  {
+   "id": "cut/n17_telefon_nyom",
+   "label": "17. nap: telefon nyom"
+  },
+  {
+   "id": "cut/n17_uj01_doyun_oleles",
+   "label": "17. nap: uj01 doyun oleles"
+  },
+  {
+   "id": "cut/n17_uj02_rolleralomas",
+   "label": "17. nap: uj02 rolleralomas"
+  },
+  {
+   "id": "cut/n17_uj03_casimir_agnes",
+   "label": "17. nap: uj03 casimir agnes"
+  },
+  {
+   "id": "cut/n17_uj03_voros",
+   "label": "17. nap: uj03 voros"
+  },
+  {
+   "id": "cut/n17_uj04_kozep",
+   "label": "17. nap: uj04 kozep"
+  },
+  {
+   "id": "cut/n17_uj06_ko_gurul",
+   "label": "17. nap: uj06 ko gurul"
+  },
+  {
+   "id": "cut/n17_uj07_teddy_szem",
+   "label": "17. nap: uj07 teddy szem"
+  },
+  {
+   "id": "cut/n17_uj08_ko_kozeli",
+   "label": "17. nap: uj08 ko kozeli"
+  },
+  {
+   "id": "cut/n17_uj09_dobbenet",
+   "label": "17. nap: uj09 dobbenet"
+  },
+  {
+   "id": "cut/n17_uj10_teddy_halott",
+   "label": "17. nap: uj10 teddy halott"
+  },
+  {
+   "id": "cut/n17_uj12_sikitas",
+   "label": "17. nap: uj12 sikitas"
+  },
+  {
+   "id": "cut/n17_uj13_caroline_doboz",
+   "label": "17. nap: uj13 caroline doboz"
+  },
+  {
+   "id": "cut/n17_uj14_agnes_bogar",
+   "label": "17. nap: uj14 agnes bogar"
+  },
+  {
+   "id": "cut/n17_uj15_kirepulnek",
+   "label": "17. nap: uj15 kirepulnek"
+  },
+  {
+   "id": "cut/n17_uj16_kupac",
+   "label": "17. nap: uj16 kupac"
+  },
+  {
+   "id": "cut/n17_uj17_ko_teddy",
+   "label": "17. nap: uj17 ko teddy"
+  },
+  {
+   "id": "cut/n17_uj18_dori_kupac",
+   "label": "17. nap: uj18 dori kupac"
+  },
+  {
+   "id": "cut/n17_uj19_gwibi_kapu",
+   "label": "17. nap: uj19 gwibi kapu"
+  },
+  {
+   "id": "cut/n17_uj20_gwibi_harap",
+   "label": "17. nap: uj20 gwibi harap"
+  },
+  {
+   "id": "cut/n17_uj21_gwibi_eltart",
+   "label": "17. nap: uj21 gwibi eltart"
+  },
+  {
+   "id": "cut/n17_uj21b_teddy_kikapja",
+   "label": "17. nap: uj21b teddy kikapja"
+  },
+  {
+   "id": "cut/n17_uj22_teddy_bekap",
+   "label": "17. nap: uj22 teddy bekap"
+  },
+  {
+   "id": "cut/n17_uj23_mind_eszik",
+   "label": "17. nap: uj23 mind eszik"
+  },
+  {
+   "id": "cut/n17_uj24_nm_fekszik",
+   "label": "17. nap: uj24 nm fekszik"
+  },
+  {
+   "id": "cut/n17_uj25_mujin_pov",
+   "label": "17. nap: uj25 mujin pov"
+  },
+  {
+   "id": "cut/n17_uj26_nm_kotel",
+   "label": "17. nap: uj26 nm kotel"
+  },
+  {
+   "id": "cut/n17_uj28_cella_kalitka",
+   "label": "17. nap: uj28 cella kalitka"
+  },
+  {
+   "id": "cut/n17_uj28_izzik",
+   "label": "17. nap: uj28 izzik"
+  },
+  {
+   "id": "cut/n17_uj28_sotet",
+   "label": "17. nap: uj28 sotet"
+  },
+  {
+   "id": "cut/n17_uj29_ajto_mujin",
+   "label": "17. nap: uj29 ajto mujin"
+  },
+  {
+   "id": "cut/n17_uj30_mujin_nez",
+   "label": "17. nap: uj30 mujin nez"
+  },
+  {
+   "id": "cut/n17_uj31_penge_racs",
+   "label": "17. nap: uj31 penge racs"
+  },
+  {
+   "id": "cut/n17_uj32_dori_terasz",
+   "label": "17. nap: uj32 dori terasz"
+  },
+  {
+   "id": "cut/n17_uj33_kangchul_ajto",
+   "label": "17. nap: uj33 kangchul ajto"
   }
  ],
  "vo": [
@@ -10426,6 +10600,35 @@
    ],
    "img": "anim/hely/terasz_naplemente.png",
    "kep": "anim/hely/terasz_naplemente_kep.png"
+  },
+  {
+   "id": "cella",
+   "label": "Diódomb: a cella a fénykalitkával (éjjel)",
+   "img": "anim/hely/cella.png",
+   "kep": "anim/hely/cella_kep.png",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#ffc860",
+   "fenyJobb": "#ffb050",
+   "arnyalat": [
+    1.02,
+    0.94,
+    0.82
+   ],
+   "fx": {
+    "lampak": [
+     [
+      128,
+      80
+     ]
+    ],
+    "szin": [
+     255,
+     190,
+     80
+    ]
+   }
   }
  ]
 }

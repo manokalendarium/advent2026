@@ -64555,6 +64555,5045 @@
    }
   ]
  },
+ "nap17": {
+  "title": "Rollerrel a kastélyig",
+  "text": "A csapat rollerrel indul a kastély felé, Gwi-bi kelletlenül megkóstolja a csigát, Diódombon pedig Nightmare fogságba esik.",
+  "calls": [],
+  "incoming": [],
+  "pic": {
+   "c": "teddy-teli",
+   "e": "laughing"
+  },
+  "party": [
+   "caroline-teli",
+   "teddy-teli",
+   "cinnabelle-teli",
+   "casimir-teli",
+   "agnes-teli"
+  ],
+  "steps": [
+   {
+    "type": "narr",
+    "img": "cut/n17_bentley",
+    "move": "in",
+    "text": "",
+    "music": "zene_n13_ejjel_diofa",
+    "wait": 3.5,
+    "resz": "n17"
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n17_bentley",
+    "ter": "szabad",
+    "csakHang": true,
+    "move": "none",
+    "blip": "manager",
+    "vo": "",
+    "voTerv": "n17_D1",
+    "text": "Megjöttünk. Úgy látom, hogy nincs itt senki."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Do-yun…"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos, hogy nem jössz velünk?"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hátha jól alakulna a dolog."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n17_bentley",
+    "ter": "szabad",
+    "csakHang": true,
+    "move": "none",
+    "blip": "manager",
+    "vo": "",
+    "voTerv": "n17_D2",
+    "text": "Kedvesek vagytok, de ezt most tényleg kihagynám. Majd máshogy rendezzük a dolgokat. Sok sikert nektek. És ha erre jártok, Diódombon szívesen látunk titeket, bármikor."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj01_doyun_oleles",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj01_doyun_oleles",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönünk mindent."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hatalmas segítség voltál."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És nagyon jó uralkodó vagy."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Légy büszke magadra."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Remélem, hogy találkozunk még."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyszer gyere el Sütőtökmezőre."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Caroline-nal kurva nagy fesztiválokat rendezünk, meg vagy hívva!"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez így van!"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Köszönünk mindent."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tartozunk neked… sokkal."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ha bármiben tudunk segíteni, szólj."
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bármikor."
+   },
+   {
+    "type": "anim",
+    "who": "doyun",
+    "e": "kedves",
+    "hely": "cut/n17_uj01_doyun_oleles",
+    "ter": "szabad",
+    "csakHang": true,
+    "move": "none",
+    "blip": "manager",
+    "vo": "",
+    "voTerv": "n17_D3",
+    "text": "Kedvesek vagytok. Örülök, hogy megismertelek titeket. Nagyon jó csapat vagytok. Remélem, hogy látjuk még egymást. De most menjetek, mielőtt felkel a nap! Sziasztok, barátaim!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_bentley",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Oké, akkor…"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kastély?"
+   },
+   {
+    "bg": "cut/n7_kikoto",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kastély."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n7_kikoto",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_pipacsmezo",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_reggel",
+    "wait": 4
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Basszus, messze van azért."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szerintetek…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "… mi lenne ha…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…szaladnánk?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szaladjunk?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "offended"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most komolyan?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aha."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hamarabb odaérünk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "mutat"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézzétek, ott tudunk bérelni…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…rollert?"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj02_rolleralomas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_allomas_kijelzo",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj02_rolleralomas",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6,
+    "hang": "pittyen5",
+    "hangAt": 0.4
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt hogy?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Neked működik itt a telefonod?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jack otthon csinált egy appot, ami imitálja a bankkártyák működését."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kb. végtelen pénz van rajta, és bárhol működik."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye nem ezzel vetted meg a kamion karamellöntetet múlt hónapban?!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy is!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt online vettem, nem csippantottam."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És online is működik ez a szar?!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most mondjam, hogy nem?"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.2,
+    "felirat": "CSATT!",
+    "hang": "pofon",
+    "hangAt": 0.05,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó na, csak viccelek."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Azt tényleg kifizettem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na, nézzük meg, mit tudnak ezek a vadállatok."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_casimir_agnes",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Agnes, amúgy minek neked éjjel napszemüveg?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Majd meglátod."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_casimir_agnes",
+    "move": "left",
+    "text": "",
+    "music": "zene_sutotok_ut",
+    "wait": 4.5,
+    "razas": 1.6,
+    "razasT": -1
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos nem lett volna jobb ötlet szaladni?"
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kurva szar az út."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyerekek, nekem szerintem a kávékészletem kiborult a kabátomban."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ragad mindenem."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De legalább ingyen volt."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És gyorsabb, mint gyalogolni."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Carrie, egyben van még a doboz a csigákkal?"
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyben."
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Remélem."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_casimir_agnes",
+    "move": "right",
+    "text": "",
+    "music": "",
+    "wait": 3.5,
+    "razas": 1.6,
+    "razasT": -1
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj04_kozep",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6,
+    "hang": "figyelmeztet",
+    "hangAt": 0.2,
+    "gyors": true
+   },
+   {
+    "bg": "cut/n17_uj03_casimir_agnes",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R1",
+    "text": "Ön elhagyta a szolgáltatási területet. A sebesség korlátozva."
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/seb_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6,
+    "kockak": {
+     "kep": "anim/n17/seb",
+     "n": 12,
+     "fps": 6
+    },
+    "hang": "lemerul",
+    "hangAt": 0.3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mondtam, hogy szaladjunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úristen, ez még Caroline parkolásánál is lassabb."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mit mondtál?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmit."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak azt, hogy amikor tavaly beálltál a fesztivál mellé, a sütőtökök kicsíráztak, mire leállítottad a motort."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mellette közben egy ember megszületett, leérettségizett és elvált."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én ott tartottam a születésnapomat."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az autó nagyobb volt, mint amilyennek látszott!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy háromkerekű volt."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.2,
+    "felirat": "CSATT!",
+    "hang": "pofon",
+    "hangAt": 0.05,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Van egy ötletem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha mind az öten egyszerre fingunk, a sugárhajtás elve alapján legalább 10-zel mehetnénk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én már fél órája sugárhajtok."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudjuk, Teddy."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj06_ko_gurul",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3.2
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj07_teddy_szem",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.6,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Na ne."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Pont ő."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi az, hogy ő?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi együtt jártunk."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, te egy kővel jártál?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "2 hónapig."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De mindig csak hallgatott."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Aztán egyszer arra keltem, hogy elgurult."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ideális párkapcsolat."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj07_teddy_szem",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj08_ko_kozeli",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj06_ko_gurul",
+    "move": "right",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még találkozunk."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_gomb_segitseg",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.4,
+    "hang": "pittyen",
+    "hangAt": 1.2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R2",
+    "text": "Üdvözöljük a Sodroller ügyfélszolgálatán. Ha a roller lemerült, nyomja meg az 1-es gombot. Ha a roller lassabban megy, mint kellene, nyomja meg a 2-es gombot. Ha balesetet szenvedett, nyomja meg a 3-as gombot. Műszaki hiba esetén nyomja meg a 4-es gombot."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_gomb_2",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2,
+    "hang": "pittyen",
+    "hangAt": 0.3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R3",
+    "text": "Kérjük, figyelmesen hallgassa végig az alábbi tájékoztatót."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj09_dobbenet",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R4",
+    "text": "Az Általános Szerződési Feltételek 1. pontja. A roller egy kétkerekű, elektromos meghajtású jármű. Az 1.1. pont. A kerék kerek. Az 1.1.1. pont. A kerék akkor is kerek, ha ön ezt vitatja."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gyerünk már…"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R5",
+    "text": "A 3.2. pont. A roller nem házasodhat. Amennyiben a roller az ön hibájából teherbe esik, a Sodroller tartásdíjat követel."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj09_dobbenet",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Mi van?!"
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R6",
+    "text": "A 4.7.2. pont. A roller nem alkalmas emberek, állatok és sütemények szállítására."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj13_caroline_doboz",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R7",
+    "text": "Ha a roller használata közben elhunyt, kérjük, jelezze ügyfélszolgálatunkon."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjatok."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha meghalok, akkor gyorsabban kapcsolnak?"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj10_teddy_halott",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3.8
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R8",
+    "text": "Kérjük, tartsa a vonalat."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Teddy, kelj fel."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem lehet."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Halott vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nézzétek, ott a kő!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj07_teddy_szem",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.4,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R9",
+    "text": "Az 5.1. pont. Kérjük, ne ordítson a rollerrel."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még nem is ordítottam!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": null,
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R10",
+    "text": "Köszönjük, rögzítettük."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj04_kozep",
+    "move": "in",
+    "text": "",
+    "music": "zene_n17_lift",
+    "wait": 3,
+    "felirat": "♪ LIFTZENE ♪"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_casimir_agnes",
+    "move": "right",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "felirat": "TEDDY TÁNCOL",
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Elég."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most én beszélek vele."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_casimir_agnes",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tisztelt Rollerszolgálat."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Engedje meg, hogy egy diplomata higgadtságával kérjem, kapcsoljon egy élő ügyintézőt."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R11",
+    "text": "Nem értettem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Élő ügyintézőt."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R11",
+    "text": "Nem értettem."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "É-LŐ Ü-GYIN-TÉ-ZŐT."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R12",
+    "text": "Ön a 3-as menüpontot választotta. Sajnálattal hallottuk, hogy balesetet szenvedett."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj03_voros",
+    "move": "left",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te rohadt, kibaszott...!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "angry"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Megkereslek!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj09_dobbenet",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_seb_3",
+    "move": "none",
+    "text": "",
+    "music": "zene_sutotok_ut",
+    "wait": 2.6
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jó, ebből elég."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_telefon_elo",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ugye nem ugyanaz az app?"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez egy másik."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_telefon_app",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_telefon_nyom",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.6,
+    "hang": "pittyen",
+    "hangAt": 0.2
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/porog_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "kockak": {
+     "kep": "anim/n17/porog",
+     "n": 18,
+     "fps": 12
+    },
+    "hang": "figyelmeztet",
+    "hangAt": 0.1
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/kiloves_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "kockak": {
+     "kep": "anim/n17/kiloves",
+     "n": 25,
+     "fps": 12
+    },
+    "hang": "suhanas",
+    "hangAt": 0.05,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj12_sikitas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.4,
+    "gyors": true,
+    "razas": 1.2,
+    "razasT": -1
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": null,
+    "right": {
+     "c": "teddy-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Carrie, ha nem éljük túl, tudnod kell, hogy a kő nem jelentett semmit!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tudom, Teddy!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "angry"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egy kő volt!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj08_ko_kozeli",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.4,
+    "gyors": true,
+    "hang": "suhanas",
+    "hangAt": 0.05
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia, Juci!"
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Juci?!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj13_caroline_doboz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "smug"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha leesek, a csigákat mentsétek!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj12_sikitas",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "gyors": true,
+    "razas": 1.2,
+    "razasT": -1
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj14_agnes_bogar",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért."
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_pipacsmezo",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "gyors": true,
+    "razas": 1,
+    "razasT": -1
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hogy kell ezt megállítani?!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj04_kozep",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.2,
+    "hang": "pittyen5",
+    "hangAt": 0.2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "off",
+    "name": "Roller",
+    "voice": "roller",
+    "anim": "auto",
+    "loop": "auto",
+    "voTerv": "n17_R13",
+    "text": "Az akkumulátor lemerült."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj15_kirepulnek",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.6,
+    "gyors": true,
+    "hang": "suhanas",
+    "hangAt": 0.05
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_kapu",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2,
+    "gyors": true,
+    "felirat": "BUMM!",
+    "hang": "bumm",
+    "hangAt": 0.02,
+    "razas": 9,
+    "razasT": 1.4
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_kapu",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.8,
+    "razas": 1.5,
+    "razasT": 2.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj16_kupac",
+    "move": "in",
+    "text": "",
+    "music": "csend",
+    "wait": 3.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj16_kupac",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_doboz_nyitva",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_doboz_nyitva",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyben vannak."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj17_ko_teddy",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3.4,
+    "hang": "kopp",
+    "hangAt": 1.4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj07_teddy_szem",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj08_ko_kozeli",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.2
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Juci."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "El kell engedned."
+   },
+   {
+    "bg": "hatter/makvolgy_pipacsmezo",
+    "music": "",
+    "left": {
+     "c": "teddy-teli",
+     "e": "sad"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Én már megtettem."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj32_dori_terasz",
+    "move": "in",
+    "text": "",
+    "music": "zene_makvolgy_reggel",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj32_dori_terasz",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2,
+    "razas": 4,
+    "razasT": 1.2,
+    "hang": "bumm",
+    "hangAt": 0.02,
+    "hangHangero": 0.45
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_terasz_naplemente",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj16_kupac",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_terasz_naplemente",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "…"
+   },
+   {
+    "bg": "hatter/makvolgy_terasz_naplemente",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úristen."
+   },
+   {
+    "bg": "hatter/makvolgy_terasz_naplemente",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "surprised"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt nem hiszem el!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj32_dori_terasz",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_lepcso",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n8_csarnok_folyoso",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "hatter/makvolgy_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "hang": "csattanas",
+    "hangAt": 0.05,
+    "gyors": true
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "SZIASZTOK!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj16_kupac",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szia, Dóri."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bocs a kapuért."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj18_dori_kupac",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.4
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát ti?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Annyira hiányoztatok!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Te is nekünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól vagy?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem bántottak?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dehogy."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Jól vagyok."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Komolyan."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj17_ko_teddy",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "worried"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez a kő is veletek jött?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne kérdezd."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj19_gwibi_kapu",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.4
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G1",
+    "text": "Mi a franc volt ez a dörrenés?"
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G2",
+    "text": "Ti? Nem megmondtam, hogy ide többet nem jöhettek?!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi, várj."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kérlek."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "shocked"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem akarnak rosszat."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Szeretnénk bocsánatot kérni, ha tiszteletlenek voltunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem azért jöttünk, hogy veszekedjünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Csak aggódtunk Dóriért."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hoztunk egy kis ajándékot a saját sütőnkből."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hátha ízlik."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj13_caroline_doboz",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Kóstold meg."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt csináltuk ősszel."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hidd el, nem fogod megbánni."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "unott",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G3",
+    "text": "Jó. Legyen. Csak legyen már vége."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj20_gwibi_harap",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj20_gwibi_harap",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.8,
+    "gyors": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G4",
+    "text": "Ez… Ez egyszerűen hihetetlenül jó."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj20_gwibi_harap",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 1.6,
+    "gyors": true
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G5",
+    "text": "Na jó… Látom, mennyire szeretitek Dórit. És Dóri ezt meg is érdemli. Meg hát, ő is imád titeket. Be nem áll a szája rólatok. Elnézést kérek, hogy olyan ridegen bántam veletek. Nem mondom, hogy teljesen megbízom bennetek. De legyen. A 3. emeleten, Dóri mellett van pár üres szoba. Maradjatok nyugodtan, és pihenjetek egyet. Egy hete szaladgáltok ide-oda, biztos rátok fér."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem kell kétszer mondani."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Most bármire rábólintok, aminek ágya van."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És amúgy hol voltatok eddig?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Hát…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Átmentünk Diódombra."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sheepish"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gondoltuk, hátha ők tudnak segíteni."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És ott sütöttük meg a csigát is."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "meglepodik",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G6",
+    "text": "Diódombon?! Úristen. Akkor lehet, hogy meg van mérgezve. Tettetek bele valamit? Vagy láttátok, hogy valaki belerakott valamit?"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj21_gwibi_eltart",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem, dehogy!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "shocked"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezt mi csináltuk, a saját kezünkkel."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem tettünk bele semmi olyat."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A tészta Tésztaszigetről jött."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Még fel sem volt bontva, amikor Do-yun letette elénk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nincs megmérgezve, ne aggódj."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "oklendezik",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G7",
+    "text": "Nem ezt… nem hiszek nektek. Inkább kihányom."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj21b_teddy_kikapja",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 1.6,
+    "gyors": true,
+    "hang": "suhanas",
+    "hangAt": 0.02
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "duhos",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G8",
+    "text": "Hé!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj22_teddy_bekap",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Látod?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmi bajom."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyugi."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj23_mind_eszik",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj23_mind_eszik",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Látod?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Semmi bajunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nyugodj meg, nem mérgeztük meg."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Tényleg nem azért jöttünk, hogy veszekedjünk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Vagy hogy ártsunk neked."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Bízom bennük."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "pleased"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ha bennem megbíztál, bennük is megbízhatsz."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G10",
+    "text": "Jó."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj20_gwibi_harap",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G11",
+    "text": "Akkor viszont tudnotok kell valamit. A diódombiak hónapok óta lopják a tésztánkat a kikötőben. A ládáink fele meg sem érkezik. Do-yun császárnak 3 levelet írtam erről. Egyikre sem válaszolt. Ezért tegnap átküldtem hozzá Nightmare-t. Ha a leveleimre nem válaszol, majd neki fog. Megkértem, hogy keresse fel személyesen, és nézzen a szemébe. Kíváncsi vagyok, a szemébe is le meri-e tagadni. Egy közönséges követet nem küldhettem, azt lehet, hogy sosem látnám viszont. Nightmare-rel viszont senki nem mer kikezdeni."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A csuklyás…"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Diplomatának?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "deadpan"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Biztos nagyon diplomatikus lesz."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Az jó, csak Do-yun egész éjjel minket fuvarozott."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Valószínűleg még haza sem ért."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Úgyhogy lehet, hogy Nightmare-nek várnia kell egy kicsit."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várjunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Do-yun egy szóval sem említette, hogy levelet kapott volna."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A tésztáról sem mondott semmit."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Végig kedves volt, vendégszerető és barátságos."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "A csigát is ott sütöttük, mi is ettünk belőle, és semmi bajunk."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "gondolkodik",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G12",
+    "text": "Akkor valaki hazudik."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "worried"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez nagyon furcsa."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nekünk Diódombon végig csak segítettek."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Egyáltalán nem tűntek olyannak, akik lopnának."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Őszintén szólva ez most egy kicsit csalódás."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nagyon sajnáljuk, hogy ez történt veled, Gwi-bi."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De akkor miért volt Do-yun ilyen kedves velünk?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Lehet, hogy tervez valamit a háttérben."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "szomoru",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G13",
+    "text": "Nem tudom."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Dóri, és veled mi történt valójában?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Napok óta ezen kattogunk, hogy miért kellett itt maradnod."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "laughing"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ja, hogy az!"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Gwi-bi nem akart többé a behozott tésztától függeni."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ezért felajánlotta, hogy maradjak itt, és tanítsam meg a szakácsait tésztát gyúrni."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Két hétig, minden nap délben."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Cserébe Mákvölgy minden évben Tésztaszigettől rendeli a tésztát."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "cinnabelle-teli",
+     "e": "neutral"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Független attól, hogy itt is el tudják készíteni."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ez jól hangzik."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "casimir-teli",
+     "e": "surprised"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És minden bejgli után 10% részesedést kapunk."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Várj."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "pleased"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És kik ezek a szakácsok?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "deadpan"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ne kérdezd."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "left",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "És Nightmare-rel nem találkoztatok útközben?"
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Nem."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "De cserébe láttunk az éjjel egy vörös hullócsillagot."
+   },
+   {
+    "bg": "hatter/makvolgy_kapu",
+    "music": "",
+    "left": {
+     "c": "cornelia-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "sp": "right",
+    "anim": "auto",
+    "loop": "auto",
+    "text": "Ilyet még soha életemben nem láttam."
+   },
+   {
+    "type": "anim",
+    "who": "gwibi",
+    "e": "biztato",
+    "hely": "kapu",
+    "ter": "szabad",
+    "vo": "",
+    "voTerv": "n17_G14",
+    "text": "Az valószínűleg Nightmare volt. Így repül. Reméljük, épségben odaért."
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.5
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/zuhan_00",
+    "move": "none",
+    "text": "",
+    "music": "csend",
+    "wait": 1.6,
+    "kockak": {
+     "kep": "anim/n17/zuhan",
+     "n": 22,
+     "fps": 14
+    },
+    "hang": "suhanas",
+    "hangAt": 0.05
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj24_nm_fekszik",
+    "move": "none",
+    "text": "",
+    "music": "zene_n15_basszus",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj24_nm_fekszik",
+    "move": "none",
+    "text": "A büdös picsába.",
+    "music": "",
+    "wait": 1.33,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "voTerv": "n17_N1"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj24_nm_fekszik",
+    "move": "none",
+    "text": "Mi az Isten történt?",
+    "music": "",
+    "wait": 1.67,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "voTerv": "n17_N2"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj24_nm_fekszik",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj25_mujin_pov",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.6
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/szem_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.4,
+    "kockak": {
+     "kep": "anim/n17/szem",
+     "n": 4,
+     "fps": 3
+    }
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/szem_00",
+    "move": "none",
+    "text": "Teeeee…",
+    "music": "",
+    "wait": 1.2,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "voTerv": "n17_N3"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/vagas_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.2,
+    "kockak": {
+     "kep": "anim/n17/vagas",
+     "n": 14,
+     "fps": 12
+    },
+    "hang": "vagas",
+    "hangAt": 0,
+    "gyors": true
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.2
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj26_nm_kotel",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.4
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/mujin_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.4,
+    "kockak": {
+     "kep": "anim/n17/mujin",
+     "n": 13,
+     "fps": 8
+    },
+    "hang": "suhanas",
+    "hangAt": 0.4
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.5
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_cella_kalitka",
+    "move": "in",
+    "text": "",
+    "music": "zene_n14_alom",
+    "wait": 4
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/szembe_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1,
+    "kockak": {
+     "kep": "anim/n17/szembe",
+     "n": 13,
+     "fps": 6
+    }
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_izzik",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2,
+    "gyors": true,
+    "razas": 3,
+    "razasT": 0.8,
+    "hang": "csattanas",
+    "hangAt": 0.05
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj29_ajto_mujin",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj30_mujin_nez",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N4_00",
+    "move": "none",
+    "text": "Á, a kibaszott múmia.",
+    "music": "",
+    "wait": 1.28,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N4",
+     "n": 21,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N4"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N4_21",
+    "move": "none",
+    "text": "Szép kis trükk volt.",
+    "music": "",
+    "wait": 1.22,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N4",
+     "n": 20,
+     "fps": 12,
+     "k0": 21
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N4_41",
+    "move": "none",
+    "text": "Legközelebb szólj előre, hogy fel tudjak készülni.",
+    "music": "",
+    "wait": 2.89,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N4",
+     "n": 48,
+     "fps": 12,
+     "k0": 41
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj30_mujin_nez",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N5_00",
+    "move": "none",
+    "text": "Mi az, a kötés a mocskos kis szádat is befogja?",
+    "music": "",
+    "wait": 2.96,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N5",
+     "n": 48,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N5"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N5_48",
+    "move": "none",
+    "text": "Vagy csak nincs mit mondanod?",
+    "music": "",
+    "wait": 1.77,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N5",
+     "n": 29,
+     "fps": 12,
+     "k0": 48
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj31_penge_racs",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_izzik",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6,
+    "razas": 1.2,
+    "razasT": -1
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_sotet",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N6_00",
+    "move": "none",
+    "text": "Értem.",
+    "music": "",
+    "wait": 0.53,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N6",
+     "n": 8,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N6"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N6_08",
+    "move": "none",
+    "text": "Szóval nem vagy egy nagy beszélgetős típus.",
+    "music": "",
+    "wait": 3.79,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N6",
+     "n": 57,
+     "fps": 12,
+     "k0": 8
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj33_kangchul_ajto",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 3.4
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "mosolyog",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K1",
+    "text": "Elég lesz, Mu-jin. Vendégünk van, illik udvariasnak lenni vele."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_cella_kalitka",
+    "move": "out",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N7_00",
+    "move": "none",
+    "text": "Vendég?",
+    "music": "",
+    "wait": 0.51,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N7",
+     "n": 8,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N7"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N7_08",
+    "move": "none",
+    "text": "Nálatok így fogadják a vendégeket, Hardshell?",
+    "music": "",
+    "wait": 3.25,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N7",
+     "n": 51,
+     "fps": 12,
+     "k0": 8
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N7_59",
+    "move": "none",
+    "text": "Hol a császár?",
+    "music": "",
+    "wait": 1.02,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N7",
+     "n": 16,
+     "fps": 12,
+     "k0": 59
+    },
+    "vagas": true
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K2",
+    "text": "A vendég kopogni szokott. Nem éjfélkor berepülni a kastély fölé. A császár pedig most nincs itt."
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N8_00",
+    "move": "none",
+    "text": "Üzenetet hoztam.",
+    "music": "",
+    "wait": 0.98,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N8",
+     "n": 16,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N8"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N8_16",
+    "move": "none",
+    "text": "Gwi-bi tudni akarja, miért tagadjátok le a leveleit.",
+    "music": "",
+    "wait": 3.18,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N8",
+     "n": 52,
+     "fps": 12,
+     "k0": 16
+    },
+    "vagas": true
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K3",
+    "text": "Milyen leveleket?"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N9_00",
+    "move": "none",
+    "text": "Nagyon jól tudod, milyen leveleket.",
+    "music": "",
+    "wait": 2.97,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N9",
+     "n": 45,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N9"
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "mosolyog",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K4",
+    "text": "Az a mákvölgyi hisztis picsa túl sokat aggódik. Te pedig túl gyorsan repülsz. Most egy darabig itt maradsz nálunk."
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N10_00",
+    "move": "none",
+    "text": "És ha nem?",
+    "music": "",
+    "wait": 1.44,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N10",
+     "n": 20,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N10"
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "alap",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K5",
+    "text": "Mu-jin."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj30_mujin_nez",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.4,
+    "razas": 1.5,
+    "razasT": 0.8
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N11_00",
+    "move": "none",
+    "text": "Jó, jó.",
+    "music": "",
+    "wait": 0.68,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N11",
+     "n": 10,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N11"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N11_10",
+    "move": "none",
+    "text": "Maradok.",
+    "music": "",
+    "wait": 0.82,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N11",
+     "n": 12,
+     "fps": 12,
+     "k0": 10
+    },
+    "vagas": true
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N11_22",
+    "move": "none",
+    "text": "De a kávéról nem mondok le.",
+    "music": "",
+    "wait": 2.73,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N11",
+     "n": 40,
+     "fps": 12,
+     "k0": 22
+    },
+    "vagas": true
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "mosolyog",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K6",
+    "text": "Ahogy kívánod."
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N12_00",
+    "move": "none",
+    "text": "Ó, Mr. Hardshell!",
+    "music": "",
+    "wait": 2.04,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N12",
+     "n": 29,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N12"
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N12_29",
+    "move": "none",
+    "text": "Egy dolog.",
+    "music": "",
+    "wait": 1.19,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N12",
+     "n": 17,
+     "fps": 12,
+     "k0": 29
+    },
+    "vagas": true
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K7",
+    "text": "Mondd csak."
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N13_00",
+    "move": "none",
+    "text": "Ugye tisztában vagytok vele, hogy ha én innen kiszabadulok… akkor kereken 3 perc és 41 másodpercetek van hátra?",
+    "music": "",
+    "wait": 6.45,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N13",
+     "n": 107,
+     "fps": 12,
+     "k0": 0
+    },
+    "voTerv": "n17_N13"
+   },
+   {
+    "type": "anim",
+    "who": "kangchul",
+    "e": "gunyos",
+    "hely": "cella",
+    "ter": "csarnok",
+    "vo": "",
+    "voTerv": "n17_K8",
+    "text": "Hah, köszönöm, hogy szóltál. Majd számoljuk az időt. Na, jó éjszakát!"
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj28_sotet",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 3.6
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/parazs_00",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 1.4,
+    "kockak": {
+     "kep": "anim/n17/parazs",
+     "n": 14,
+     "fps": 5
+    }
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 4
+   }
+  ]
+ },
  "utvonal": {
   "routes": {
    "1": [

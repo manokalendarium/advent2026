@@ -2730,14 +2730,15 @@ const intro = (() => {
     if (!voBufs[id]) voBufs[id] = fetch('hang/vo/' + id + '.mp3').then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(buf => new Promise((res, rej) => a.decodeAudioData(buf, res, rej))).catch(e => { delete voBufs[id]; throw e; });
     return voBufs[id];
   }
-  function voPlay(buf, delay, offset) {
+  function voPlay(buf, delay, offset, ter) {
     voStop();
     if (!ac) return;
     const src = ac.createBufferSource();
     src.buffer = buf;
     const g = ac.createGain();
     g.gain.value = 1;
-    src.connect(g).connect(ac.destination);
+    // day 17: a voice space on a picture's voice too (narr 'ter', e.g. 'csarnok' in the Diódomb cell)
+    src.connect(g).connect(ter && ter !== 'nincs' && typeof ANIMSHOT !== 'undefined' ? ANIMSHOT.space(ac, ter) : ac.destination);
     src.start(ac.currentTime + Math.max(0, delay || 0), Math.max(0, offset || 0));   // offset: silence at the file's start, skipped
     voSrc = src;
   }
@@ -2837,12 +2838,13 @@ const intro = (() => {
     if (s.hang && !p.finished && p.shot !== hangShot && p.shotTime >= (s.hangAt != null ? +s.hangAt : 1.2)) {
       hangShot = p.shot;
       if (s.hang === 'kopogas') knock(); else if (s.hang === 'csattanas') sfxFile('audio/sfx_csattanas.mp3'); else if (s.hang === 'pisztoly') sfxFile('audio/sfx_pisztoly.mp3', 1.6);   // loud (user 2026-12-15)
+      else sfxFile('audio/sfx_' + s.hang + '.mp3', s.hangHangero || 1);   // day 17: any effect file (pittyenes, bumm, kopp...)
     }
     // a voice line on the picture (narr step 'vo', user 2026-12-15): the recorded take plays as the picture comes in
     if (s.vo && !p.finished && p.shot !== voShot && p.shotTime >= (s.voAt != null ? s.voAt : .35)) {
       voShot = p.shot;
       const mine = p.shot;
-      voLoad(s.vo).then(buf => { if (running && voShot === mine) voPlay(buf, 0, s.voStart || 0); }).catch(() => {});
+      voLoad(s.vo).then(buf => { if (running && voShot === mine) voPlay(buf, 0, s.voStart || 0, s.ter); }).catch(() => {});
     }
     // 'uveg' (user 2026-12-13, Gwi-bi's eye): the picture cracks like glass at uvegAt, with a sharp ringing crack
     if (s.fx === 'uveg' && !p.finished && p.shot !== uvegShot && p.shotTime >= (s.uvegAt != null ? s.uvegAt : .6)) { uvegShot = p.shot; glassCrack(); }
@@ -2850,6 +2852,9 @@ const intro = (() => {
     punchShot = fastHere && !plain ? p.shot : -1;
     punchZ = fastHere && !p.finished && !plain ? 1 + .16 * Math.pow(Math.max(0, 1 - p.shotTime / .32), 2) : 1;
     let snowAlpha = s.snow ? 1 : 0;
+    // day 17 'razas': the picture shakes (a hit dying out over razasT seconds, or a bumpy road all along when razasT < 0)
+    const shk = s.razas > 0 && !p.finished ? s.razas * (s.razasT < 0 ? 1 : Math.pow(Math.max(0, 1 - p.shotTime / s.razasT), 1.5)) : 0;
+    if (shk) { ctx.save(); const u = cv.width / 256; ctx.translate(Math.round((Math.random() * 2 - 1) * shk * u * (s.razasT < 0 ? .35 : 1)), Math.round((Math.random() * 2 - 1) * shk * u)); }
     if (cross) {
       const k = p.shotTime / xfK;
       // Into a black shot the old picture fades out (instead of staying and then popping to black).
@@ -2859,6 +2864,7 @@ const intro = (() => {
     } else {
       drawOne(p.shot, prog, 1);
     }
+    if (shk) ctx.restore();
     drawSnow(snowAlpha, dt);
     let black;
     if (p.finished) {
@@ -3090,6 +3096,7 @@ const intro = (() => {
     seqFast = !!fast; seqCut = !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
     list.forEach(sh => { if (sh.vo) voLoad(sh.vo).catch(() => {}); });
     if (list.some(sh => sh.hang === 'csattanas')) sfxLoad('audio/sfx_csattanas.mp3'); if (list.some(sh => sh.hang === 'pisztoly')) sfxLoad('audio/sfx_pisztoly.mp3');
+    list.forEach(sh => { if (sh.hang && sh.hang !== 'kopogas') sfxLoad('audio/sfx_' + sh.hang + '.mp3'); });
     prepare(list);
     list.forEach(sh => (sh.voices || []).forEach(v => { if (v !== 'barkley') voice(v); }));   // every speaker's voice, ready in time
     seqDone = done || (() => {});
@@ -3228,7 +3235,7 @@ const ANIMSHOT = (() => {
     return lit[key];
   }
   async function cutStrip(src, fw, light) {
-    const im = await loadImg(src), n = Math.max(1, Math.round(im.width / fw)), out = [];
+    const im = await loadImg(src); fw = fw || im.width; const n = Math.max(1, Math.round(im.width / fw)), out = [];
     for (let k = 0; k < n; k++) {
       const c = document.createElement('canvas'); c.width = fw; c.height = im.height;
       const x = c.getContext('2d');
@@ -3254,7 +3261,7 @@ const ANIMSHOT = (() => {
   async function prepare(c, h) {
     let bg;
     if (h.fekete) { const k = document.createElement('canvas'); k.width = W; k.height = H; k.getContext('2d').fillRect(0, 0, W, H); bg = [k]; }
-    else bg = await strip(h.img, h.w || W, null);
+    else bg = await strip(h.img, h.kepre ? 0 : (h.w || W), null);   // a picture place: its own width (day 17 pictures are 344×192)
     const P = { place: h, char: c, bg, s: {}, full: new Set(), fx: makeFx(h) };
     const names = new Map();
     // over a picture the character is never seen: only its neutral strips, so the frame clock still has something to run on
@@ -3631,7 +3638,7 @@ const ANIMSHOT = (() => {
     el.style.transition = 'opacity ' + ms + 'ms ease'; el.style.opacity = '0';
     setTimeout(() => { hide(); el.style.transition = ''; el.style.opacity = ''; }, ms + 30);
   }
-  return { line, hide, fadeOut, preload, ahead, active, who, place, places, sentences, voStart: id => +(voDef(id).start || 0), voDur: id => +(voDef(id).dur || 0), voWho: id => voDef(id).who || '' };
+  return { line, hide, fadeOut, preload, ahead, active, who, place, places, sentences, space: (a, n) => spaceIn(a, n), voStart: id => +(voDef(id).start || 0), voDur: id => +(voDef(id).dur || 0), voWho: id => voDef(id).who || '' };
 })();
 // Portraits are one strip per character (por/<id>.png), emotions side by side in eszkozok.json order.
 // The strip's URL carries its frame count, so a strip that gained emotions is never shown from an old cached copy.
@@ -4070,6 +4077,9 @@ const vn = (() => {
     if (st.animFelirat) s.animSub = true;      // the subtitle looks like the animated speakers' (Gwi-bi): red name, dark see-through box, whole sentence                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
+    if (st.hangHangero) s.hangHangero = +st.hangHangero;
+    if (st.ter) s.ter = st.ter;   // the voice space of the picture's voice (day 17: the cell)
+    if (st.razas) { s.razas = +st.razas; s.razasT = st.razasT != null ? +st.razasT : 1.2; }   // day 17: shake (BUMM: a hit dying out; razasT < 0: a bumpy road all along)
     if (st.vo) { s.vo = st.vo; s.voStart = ANIMSHOT.voStart(st.vo); if (st.voAt != null) s.voAt = +st.voAt;
       // 'voTovabb': the voice runs on over the next pictures instead of holding this one (Gwi-bi's breathing, day 15)
       s.voNeed = st.voTovabb ? 0 : Math.max(0, ANIMSHOT.voDur(st.vo) - s.voStart) + (s.voAt != null ? s.voAt : .35) + .6;
