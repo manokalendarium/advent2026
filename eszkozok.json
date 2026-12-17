@@ -3969,6 +3969,10 @@
    "label": "17. nap: uj01 doyun oleles"
   },
   {
+   "id": "cut/n17_uj01b_doyun_mosoly",
+   "label": "17. nap: uj01b doyun mosoly"
+  },
+  {
    "id": "cut/n17_uj02_rolleralomas",
    "label": "17. nap: uj02 rolleralomas"
   },
@@ -4099,6 +4103,10 @@
   {
    "id": "cut/n17_uj33_kangchul_ajto",
    "label": "17. nap: uj33 kangchul ajto"
+  },
+  {
+   "id": "cut/n17_uj34_pofon",
+   "label": "17. nap: uj34 pofon"
   }
  ],
  "vo": [
@@ -8898,6 +8906,356 @@
    "label": "Várj meg, ígérem, hogy visszajövök.",
    "dur": 2.875,
    "who": "Diótörő",
+   "start": 0
+  },
+  {
+   "id": "doyun_n17_d1",
+   "label": "Megjöttünk. Úgy látom, hogy nincs itt senki.",
+   "dur": 3.68,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n17_d2",
+   "label": "Kedvesek vagytok, de ezt most tényleg kihagynám. Majd máshogy rendezzük a dolgok",
+   "dur": 11.44,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n17_d3",
+   "label": "Kedvesek vagytok. Örülök, hogy megismertelek titeket. Nagyon jó csapat vagytok. ",
+   "dur": 12.16,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r1",
+   "label": "Ön elhagyta a szolgáltatási területet. A sebesség korlátozva.",
+   "dur": 4.886,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r2",
+   "label": "Üdvözöljük a Sodroller ügyfélszolgálatán. Ha a roller lemerült, nyomja meg az 1-",
+   "dur": 16.806,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r3",
+   "label": "Kérjük, figyelmesen hallgassa végig az alábbi tájékoztatót.",
+   "dur": 4.166,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r4",
+   "label": "Az Általános Szerződési Feltételek 1. pontja. A roller egy kétkerekű, elektromos",
+   "dur": 17.446,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r5",
+   "label": "A 3.2. pont. A roller nem házasodhat. Amennyiben a roller az ön hibájából teherb",
+   "dur": 10.086,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r6",
+   "label": "A 4.7.2. pont. A roller nem alkalmas emberek, állatok és sütemények szállítására",
+   "dur": 8.326,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r7",
+   "label": "Ha a roller használata közben elhunyt, kérjük, jelezze ügyfélszolgálatunkon.",
+   "dur": 5.686,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r8",
+   "label": "Kérjük, tartsa a vonalat.",
+   "dur": 2.006,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r9",
+   "label": "Az 5.1. pont. Kérjük, ne ordítson a rollerrel.",
+   "dur": 4.406,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r10",
+   "label": "Köszönjük, rögzítettük.",
+   "dur": 2.246,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r11",
+   "label": "Nem értettem.",
+   "dur": 1.526,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r12",
+   "label": "Ön a 3-as menüpontot választotta. Sajnálattal hallottuk, hogy balesetet szenvede",
+   "dur": 5.846,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "roller_n17_r13",
+   "label": "Az akkumulátor lemerült.",
+   "dur": 2.525,
+   "who": "Roller",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g1",
+   "label": "Mi a franc volt ez a dörrenés?",
+   "dur": 2.88,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g2",
+   "label": "Ti? Nem megmondtam, hogy ide többet nem jöhettek?!",
+   "dur": 3.84,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g3",
+   "label": "Jó. Legyen. Csak legyen már vége.",
+   "dur": 4.8,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g4",
+   "label": "Ez… Ez egyszerűen hihetetlenül jó.",
+   "dur": 4.56,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g5",
+   "label": "Na jó… Látom, mennyire szeretitek Dórit. És Dóri ezt meg is érdemli. Meg hát, ő ",
+   "dur": 29.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g6",
+   "label": "Diódombon?! Úristen. Akkor lehet, hogy meg van mérgezve. Tettetek bele valamit? ",
+   "dur": 8.72,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g7",
+   "label": "Nem ezt… nem hiszek nektek. Inkább kihányom.",
+   "dur": 4.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g8",
+   "label": "Hé!",
+   "dur": 0.94,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g10",
+   "label": "Jó.",
+   "dur": 1.2,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g11",
+   "label": "Akkor viszont tudnotok kell valamit. A diódombiak hónapok óta lopják a tésztánka",
+   "dur": 34.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g12",
+   "label": "Akkor valaki hazudik.",
+   "dur": 2.32,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g13",
+   "label": "Nem tudom.",
+   "dur": 1.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n17_g14",
+   "label": "Az valószínűleg Nightmare volt. Így repül. Reméljük, épségben odaért.",
+   "dur": 6.4,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n1",
+   "label": "A büdös picsába.",
+   "dur": 3.76,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n2",
+   "label": "Mi az Isten történt?",
+   "dur": 2.24,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n3",
+   "label": "Teeeee…",
+   "dur": 2.035,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n4",
+   "label": "Á, a kibaszott múmia. Szép kis trükk volt. Legközelebb szólj előre, hogy fel tud",
+   "dur": 7.075,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n5",
+   "label": "Mi az, a kötés a mocskos kis szádat is befogja? Vagy csak nincs mit mondanod?",
+   "dur": 6.115,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n6",
+   "label": "Értem. Szóval nem vagy egy nagy beszélgetős típus.",
+   "dur": 5.075,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k1",
+   "label": "Elég lesz, Mu-jin. Vendégünk van, illik udvariasnak lenni vele.",
+   "dur": 5.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n7",
+   "label": "Vendég? Nálatok így fogadják a vendégeket, Hardshell? Hol a császár?",
+   "dur": 5.875,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k2",
+   "label": "A vendég kopogni szokott. Nem éjfélkor berepülni a kastély fölé. A császár pedig",
+   "dur": 7.2,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n8",
+   "label": "Üzenetet hoztam. Gwi-bi tudni akarja, miért tagadjátok le a leveleit.",
+   "dur": 5.315,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k3",
+   "label": "Milyen leveleket?",
+   "dur": 1.6,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n9",
+   "label": "Nagyon jól tudod, milyen leveleket.",
+   "dur": 3.395,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k4",
+   "label": "Az a mákvölgyi hisztis picsa túl sokat aggódik. Te pedig túl gyorsan repülsz. Mo",
+   "dur": 8.08,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n10",
+   "label": "És ha nem?",
+   "dur": 1.315,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k5",
+   "label": "Mu-jin.",
+   "dur": 1.12,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n11",
+   "label": "Jó, jó. Maradok. De a kávéról nem mondok le.",
+   "dur": 4.835,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k6",
+   "label": "Ahogy kívánod.",
+   "dur": 1.6,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n12",
+   "label": "Ó, Mr. Hardshell! Egy dolog.",
+   "dur": 3.475,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k7",
+   "label": "Mondd csak.",
+   "dur": 1.76,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n17_n13",
+   "label": "Ugye tisztában vagytok vele, hogy ha én innen kiszabadulok… akkor kereken 3 perc",
+   "dur": 8.595,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n17_k8",
+   "label": "Hah, köszönöm, hogy szóltál. Majd számoljuk az időt. Na, jó éjszakát!",
+   "dur": 6.4,
+   "who": "Kang-chul",
    "start": 0
   }
  ],
