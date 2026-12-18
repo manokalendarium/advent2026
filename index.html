@@ -434,6 +434,9 @@ body.intromode #snow { display: none; }
 .vn-split { position: absolute; inset: 0; z-index: 1; display: none; }
 .vn.calling .vn-split { display: block; }
 .vn.calling .vn-bg { opacity: 0 !important; }
+/* a thought (card 'gondolat', user 2026-12-18: Dóri thinking): the scene goes pale and bright, as in a head */
+.vn-bg { transition: opacity .6s ease, filter .6s ease; }
+.vn.gondolat .vn-bg { filter: brightness(1.45) saturate(.55) contrast(.8); }
 .sp-l, .sp-r { position: absolute; inset: 0; background: #141d35 center / cover no-repeat; image-rendering: pixelated; }
 .sp-l { clip-path: polygon(0 0, 50% 0, 44% 14%, 55% 30%, 45% 48%, 56% 64%, 46% 82%, 52% 100%, 0 100%); }
 .sp-r { clip-path: polygon(50% 0, 100% 0, 100% 100%, 52% 100%, 46% 82%, 56% 64%, 45% 48%, 55% 30%, 44% 14%); background-color: #000; filter: brightness(0); transition: filter .9s ease; }
@@ -2368,7 +2371,7 @@ const intro = (() => {
   const SEQ_CUT = { blackBefore: 0, startFade: .06, endFade: .8, blackAfter: .15 };
   // 'kemeny' narrations (user 2026-12-18: Nightmare and Hardshell talking): a hard cut in and a hard cut out, no fades
   const SEQ_HARD = { blackBefore: 0, startFade: .06, endFade: .06, blackAfter: 0 };
-  let seqFast = false, seqCut = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
+  let capShot = -1, seqFast = false, seqCut = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
   const T = () => seqDone ? (seqFast ? SEQ_FAST : seqCut === 2 ? SEQ_HARD : seqCut ? SEQ_CUT : SEQ) : C;
   const XF = () => seqFast ? .14 : C.crossfade;
   const titleEl = document.getElementById('title');
@@ -2486,7 +2489,8 @@ const intro = (() => {
   function poseAt(s, w, h, p) {
     const mv = !s.from && s.move && MOVES[s.move] ? MOVES[s.move](w, h) : null;
     const a = mv ? mv[0] : s.from || [1, w / 2, h / 2], b = mv ? mv[1] : s.to || a, e = Math.max(0, p);
-    return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e];
+    const fy = s.fokuszY != null ? h * s.fokuszY : null;   // the camera's move aims at the same height
+    return [a[0] + (b[0] - a[0]) * e, a[1] + (b[1] - a[1]) * e, fy != null ? fy : a[2] + (b[2] - a[2]) * e];
   }
 
   let dpr = 1, W = 0, H = 0, area = { x: 0, y: 0, w: 0, h: 0 };
@@ -2548,7 +2552,9 @@ const intro = (() => {
     const v = viewRect(w, h, pose);
     const aa = area.w / area.h, va = v.w / v.h;
     let sx = v.x, sy = v.y, sw = v.w, sh = v.h;
-    if (aa > va) { sh = v.w / aa; sy = v.y + (v.h - sh) / 2; }
+    // 'fokuszY' (user 2026-12-18: the letter at the bottom of the picture was cut off on a wide screen): where the
+    // crop sits, 0 = the top of the picture, 1 = the bottom (default the middle)
+    if (aa > va) { sh = v.w / aa; sy = v.y + (v.h - sh) * (s.fokuszY != null ? s.fokuszY : .5); }
     else { sw = v.h * aa; sx = v.x + (v.w - sw) / 2; }
     drawnAt[i] = { sx, sy, sw, sh, w, h };   // where the picture went: effects on a point of the picture follow it ('uveg')
     ctx.globalAlpha = Math.min(1, alpha);
@@ -2833,6 +2839,7 @@ const intro = (() => {
     const cross = p.shot > 0 && s.transition !== 'cut' && p.shotTime < xfK && !p.finished;
     // a pörgős picture inside a calmer narration (user 2026-12-14): it cuts in hard too, with the swish, flash and caption
     const fastHere = seqFast || !!s.gyors;
+    if (!fastHere && !p.finished && p.shot !== fastShot && capShot !== p.shot) { capShot = p.shot; showCap('', p.shot); }
     if (fastHere && !p.finished && p.shot !== fastShot) {
       fastShot = p.shot;
       if (s.fx === 'csattanas') bang(); else if (s.fx === 'karc') scratch(); else swish();
@@ -3097,7 +3104,7 @@ const intro = (() => {
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
   function playSeq(list, done, fast, cut) {
-    seqFast = !!fast; seqCut = cut === 2 ? 2 : !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
+    capShot = -1; seqFast = !!fast; seqCut = cut === 2 ? 2 : !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
     list.forEach(sh => { if (sh.vo) voLoad(sh.vo).catch(() => {}); });
     if (list.some(sh => sh.hang === 'csattanas')) sfxLoad('audio/sfx_csattanas.mp3'); if (list.some(sh => sh.hang === 'pisztoly')) sfxLoad('audio/sfx_pisztoly.mp3');
     list.forEach(sh => { if (sh.hang && sh.hang !== 'kopogas') sfxLoad('audio/sfx_' + sh.hang + '.mp3'); });
@@ -3214,6 +3221,7 @@ const VOICE_SPACES = {
   barlang: { label: 'barlang', decay: 4.2, wet: .45, pre: .06, lp: 3200, echo: .21 },
   szabad:  { label: 'szabadtér', decay: .9, wet: .08, pre: .03, lp: 5000 },
   telefon: { label: 'telefon', band: [450, 3000] },
+  kiabal:  { label: 'kiabálás a tér fölött', decay: 2.8, wet: .4, pre: .06, lp: 4800, echo: .26 },   // user 2026-12-18: Kang-chul's speech to the people
 };
 const ANIMSHOT = (() => {
   const W = 256, H = 144, UP = 4;
@@ -3602,7 +3610,8 @@ const ANIMSHOT = (() => {
     // a subtitle line of someone without a recorded voice (st.nev) still types out in their blip voice (st.blip, e.g. 'cornelia')
     if (!buf && st.blip) blipLine(kit, st.blip, text, my, !!st.gondolat);
     duckKit = kit;
-    endTimer = setTimeout(() => { if (kit.duck) kit.duck(1, .8); done(); }, (dur + .02 + .45) * 1000);   // ...and returns after it
+    // 'vegeAt' (user 2026-12-18): the line is cut off at that second of the take, the next speaker cuts in at once
+    endTimer = setTimeout(() => { if (kit.duck) kit.duck(1, .8); done(); }, (st.vegeAt > 0 ? +st.vegeAt : dur + .02 + .45) * 1000);   // ...and returns after it
   }
   let blipTimer = null;
   function blipLine(kit, key, text, my, echo) {
@@ -4078,6 +4087,7 @@ const vn = (() => {
     }   // seconds of dissolve into this picture (default .8)
     if (st.ki) s.who = s.who.map(() => st.ki);   // the speaker's name over the subtitle (day 16: Gwi-bi's wall story, her take runs on)
     if (st.nema) s.nema = true;
+    if (st.fokuszY != null) s.fokuszY = +st.fokuszY;
     if (st.animFelirat) s.animSub = true;      // the subtitle looks like the animated speakers' (Gwi-bi): red name, dark see-through box, whole sentence                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
     if (st.kemeny) { s.transition = 'cut'; s.kemeny = true; }   // a hard cut both ways (user 2026-12-18: the cell dialogue)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
@@ -4224,6 +4234,8 @@ const vn = (() => {
     box.classList.toggle('plain', !frame);
     box.classList.toggle('framed', !!frame);
     kit.voice(voiceKey);
+    if (Array.isArray(st.hangok)) st.hangok.forEach(v => kit.voice(v));
+    root.classList.toggle('gondolat', !!st.gondolat);
     text = (st.text || '').split('{name}').join(PLAYER_NAME);
     typed = 0; blipCount = 0; pitch = 1; typing = true;
     lineAt = performance.now() / 1000 + lineDelay;
@@ -4262,7 +4274,12 @@ const vn = (() => {
       typed = n;
       typedEl.textContent = text.slice(0, n);
       restEl.textContent = text.slice(n);
-      if (play && !voCps) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch, false, !!(steps[i] && steps[i].tompa));
+      if (play && !voCps) {
+        const st = steps[i] || {};
+        // 'hangok' (user 2026-12-18: everyone shouting the MÁKBOYZ refrain): every listed voice blips at once
+        if (Array.isArray(st.hangok) && st.hangok.length) st.hangok.forEach((v, q) => kit.voiceBlip(v, n / Math.max(1, text.length), pitch * (1 + (q % 3 - 1) * .04), !!st.gondolat, !!st.tompa));
+        else kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch, !!st.gondolat, !!st.tompa);
+      }
     }
     if (typed >= text.length) { typing = false; arrow.classList.add('on'); if (typedEl === narrTyped) narrDone(); else autoNext(); }
   }

@@ -64585,7 +64585,7 @@
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n7_kikoto",
+    "hely": "cut/n17_bentley",
     "ter": "szabad",
     "csakHang": true,
     "move": "none",
@@ -64607,44 +64607,47 @@
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
     "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Do-yun…"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
     "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Biztos, hogy nem jössz velünk?"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "caroline-teli",
+     "e": "sad"
+    },
     "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Hátha jól alakulna a dolog."
    },
    {
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n7_kikoto",
+    "hely": "cut/n17_bentley",
     "ter": "szabad",
     "csakHang": true,
     "move": "none",
@@ -64691,152 +64694,188 @@
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
     "right": null,
-    "sp": "off",
-    "c": "cinnabelle-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Köszönünk mindent."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
     "right": null,
-    "sp": "off",
-    "c": "cinnabelle-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Hatalmas segítség voltál."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
     "right": null,
-    "sp": "off",
-    "c": "cinnabelle-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "És nagyon jó uralkodó vagy."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
     "right": null,
-    "sp": "off",
-    "c": "cinnabelle-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Légy büszke magadra."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "agnes-teli",
+    "left": {
+     "c": "cinnabelle-teli",
+     "e": "moved"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Remélem, hogy találkozunk még."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "teddy-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Egyszer gyere el Sütőtökmezőre."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "teddy-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "highfive"
+    },
+    "right": {
+     "c": "agnes-teli",
+     "e": "moved"
+    },
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Caroline-nal baromi nagy fesztiválokat rendezünk, meg vagy hívva!"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "laughing"
+    },
+    "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Ez így van!"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Köszönünk mindent."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "neutral"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Tartozunk neked… sokkal."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "casimir-teli",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "És ha bármiben tudunk segíteni, szólj."
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "casimir-teli",
+    "left": {
+     "c": "casimir-teli",
+     "e": "determined"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "moved"
+    },
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Bármikor."
    },
    {
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n7_kikoto",
+    "hely": "cut/n17_uj01b_doyun_mosoly",
     "ter": "szabad",
     "csakHang": true,
     "move": "none",
@@ -64882,37 +64921,43 @@
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "right": null,
-    "sp": "off",
-    "c": "teddy-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Oké, akkor…"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
     "right": null,
-    "sp": "off",
-    "c": "teddy-teli",
+    "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Kastély?"
    },
    {
     "bg": "cut/n7_kikoto",
     "music": "",
-    "left": null,
-    "right": null,
-    "sp": "off",
-    "c": "caroline-teli",
+    "left": {
+     "c": "teddy-teli",
+     "e": "thinking"
+    },
+    "right": {
+     "c": "caroline-teli",
+     "e": "determined"
+    },
+    "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "auto": true,
     "text": "Kastély."
    },
    {
@@ -65413,7 +65458,9 @@
      "n": 232,
      "fps": 24,
      "k0": 20
-    }
+    },
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -65565,7 +65612,9 @@
      "n": 232,
      "fps": 24,
      "k0": 20
-    }
+    },
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -65576,7 +65625,9 @@
     "wait": 2.6,
     "hang": "figyelmeztet",
     "hangAt": 0.2,
-    "gyors": true
+    "gyors": true,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -65615,7 +65666,9 @@
      "fps": 6
     },
     "hang": "lemerul",
-    "hangAt": 0.3
+    "hangAt": 0.3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -65770,7 +65823,9 @@
     "hangAt": 0.05,
     "gyors": true,
     "razas": 4,
-    "razasT": 0.5
+    "razasT": 0.5,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -65833,7 +65888,9 @@
     "move": "left",
     "text": "",
     "music": "",
-    "wait": 3.2
+    "wait": 3.2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -65842,7 +65899,9 @@
     "text": "",
     "music": "",
     "wait": 1.6,
-    "gyors": true
+    "gyors": true,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -65988,7 +66047,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.4
+    "wait": 2.4,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -65996,7 +66057,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.4
+    "wait": 2.4,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66004,7 +66067,9 @@
     "move": "right",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66012,7 +66077,9 @@
     "move": "right",
     "text": "Teddy: Még találkozunk.",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66020,7 +66087,9 @@
     "move": "right",
     "text": "Teddy: Még találkozunk.",
     "music": "",
-    "wait": 1
+    "wait": 1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66030,7 +66099,9 @@
     "music": "",
     "wait": 2.4,
     "hang": "pittyen",
-    "hangAt": 1.2
+    "hangAt": 1.2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66144,7 +66215,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 2
+    "wait": 2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66180,7 +66253,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.8
+    "wait": 2.8,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66201,7 +66276,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 2
+    "wait": 2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66233,7 +66310,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.8
+    "wait": 2.8,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66281,7 +66360,9 @@
     "move": "left",
     "text": "",
     "music": "",
-    "wait": 3.8
+    "wait": 3.8,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66384,7 +66465,9 @@
     "text": "",
     "music": "",
     "wait": 1.4,
-    "gyors": true
+    "gyors": true,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66392,7 +66475,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 1
+    "wait": 1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66451,7 +66536,9 @@
     "move": "in",
     "text": "",
     "music": "zene_n17_lift",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66460,7 +66547,9 @@
     "text": "",
     "music": "",
     "wait": 2.4,
-    "gyors": true
+    "gyors": true,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66494,7 +66583,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66606,7 +66697,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66640,7 +66733,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.6
+    "wait": 2.6,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66661,7 +66756,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 2.2
+    "wait": 2.2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66714,7 +66811,9 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 4
+    "wait": 4,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66724,7 +66823,9 @@
     "music": "",
     "wait": 1.6,
     "hang": "pittyen",
-    "hangAt": 0.2
+    "hangAt": 0.2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66739,7 +66840,9 @@
      "fps": 12
     },
     "hang": "figyelmeztet",
-    "hangAt": 0.1
+    "hangAt": 0.1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66755,7 +66858,9 @@
     },
     "hang": "suhanas",
     "hangAt": 0.05,
-    "gyors": true
+    "gyors": true,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66766,7 +66871,9 @@
     "wait": 2.4,
     "gyors": true,
     "razas": 1.2,
-    "razasT": -1
+    "razasT": -1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66822,7 +66929,9 @@
     "wait": 1.6,
     "gyors": true,
     "hang": "suhanas",
-    "hangAt": 0.05
+    "hangAt": 0.05,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66859,7 +66968,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.8
+    "wait": 2.8,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66883,7 +66994,9 @@
     "wait": 1.8,
     "gyors": true,
     "razas": 1.2,
-    "razasT": -1
+    "razasT": -1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66891,7 +67004,9 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66915,7 +67030,9 @@
     "wait": 2.2,
     "gyors": true,
     "razas": 1,
-    "razasT": -1
+    "razasT": -1,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -66938,7 +67055,9 @@
     "music": "",
     "wait": 2.2,
     "hang": "pittyen5",
-    "hangAt": 0.2
+    "hangAt": 0.2,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "anim",
@@ -66963,7 +67082,9 @@
     "wait": 1.6,
     "gyors": true,
     "hang": "suhanas",
-    "hangAt": 0.05
+    "hangAt": 0.05,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -66975,7 +67096,9 @@
     "gyors": true,
     "felirat": "BUMM!",
     "hang": "csattanas",
-    "hangAt": 0.02
+    "hangAt": 0.02,
+    "vagas": true,
+    "kemeny": true
    },
    {
     "type": "narr",
@@ -68957,13 +69080,13 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 1.2,
+    "wait": 0.2,
     "kockak": {
      "kep": "anim/n17/vagas",
      "n": 14,
-     "fps": 12
+     "fps": 84
     },
-    "hang": "vagas",
+    "hang": "fenycsik",
     "hangAt": 0,
     "gyors": true
    },
@@ -69630,15 +69753,15 @@
     "type": "narr",
     "img": "anim/n17/nmsz_N13_00",
     "move": "none",
-    "text": "Ugye tisztában vagytok vele, hogy ha én innen kiszabadulok… akkor kereken 3 perc és 41 másodpercetek van hátra?",
+    "text": "Ugye tisztában vagytok vele, hogy ha én innen kiszabadulok…",
     "music": "",
-    "wait": 6.45,
+    "wait": 2.44,
     "ki": "Nightmare",
     "animFelirat": true,
     "ter": "csarnok",
     "kockak": {
      "kep": "anim/n17/nmsz_N13",
-     "n": 107,
+     "n": 45,
      "fps": 12,
      "k0": 0
     },
@@ -69648,6 +69771,26 @@
     "voAt": 0.05,
     "nema": true,
     "kemeny": true
+   },
+   {
+    "type": "narr",
+    "img": "anim/n17/nmsz_N13_45",
+    "move": "none",
+    "text": "…akkor kereken 3 perc és 41 másodpercetek van hátra?",
+    "music": "",
+    "wait": 4.01,
+    "ki": "Nightmare",
+    "animFelirat": true,
+    "ter": "csarnok",
+    "kockak": {
+     "kep": "anim/n17/nmsz_N13",
+     "n": 62,
+     "fps": 12,
+     "k0": 45
+    },
+    "nema": true,
+    "kemeny": true,
+    "vagas": true
    },
    {
     "type": "anim",
@@ -71614,7 +71757,15 @@
     "voice": "teddy",
     "anim": "auto",
     "loop": "auto",
-    "text": "Victor, Sunny, Jimmy, Danny, MÁKBOYZ!"
+    "text": "Victor, Sunny, Jimmy, Danny, MÁKBOYZ!",
+    "hangok": [
+     "teddy",
+     "caroline",
+     "cinnabelle",
+     "casimir",
+     "agnes",
+     "cornelia"
+    ]
    },
    {
     "type": "narr",
@@ -72155,10 +72306,11 @@
    {
     "type": "narr",
     "img": "cut/n18_u10_gwibi_level",
-    "move": "in",
+    "move": "none",
     "text": "",
     "music": "",
-    "wait": 2.8
+    "wait": 2.8,
+    "fokuszY": 0.9
    },
    {
     "type": "narr",
@@ -72359,7 +72511,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "eleg",
+    "e": "biztato",
     "hely": "ebedlo",
     "ter": "szoba",
     "vo": "gwibi_n18_g12",
@@ -72843,7 +72995,8 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Ha az a fiú még él, akkor valahol Diódombon kell lennie."
+    "text": "Ha az a fiú még él, akkor valahol Diódombon kell lennie.",
+    "gondolat": true
    },
    {
     "bg": "hatter/makvolgy_ebedlo",
@@ -72856,7 +73009,8 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "És ha él, akkor meg is találhatom."
+    "text": "És ha él, akkor meg is találhatom.",
+    "gondolat": true
    },
    {
     "type": "narr",
@@ -72871,7 +73025,7 @@
     "img": "cut/n17_uj28_cella_kalitka",
     "move": "in",
     "text": "",
-    "music": "zene_n14_alom",
+    "music": "zene_n15_basszus",
     "wait": 3.4
    },
    {
@@ -73483,7 +73637,8 @@
       1.86,
       "Mu-jin egyetlen szavamra…"
      ]
-    ]
+    ],
+    "vegeAt": 3.5
    },
    {
     "type": "narr",
@@ -73801,7 +73956,7 @@
     "who": "kangchul",
     "e": "mosolyog",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k21",
     "voTerv": "n18_K21",
     "text": "Diódomb népe. Köszönöm, hogy ilyen sokan eljöttetek.",
@@ -73845,7 +74000,7 @@
     "who": "kangchul",
     "e": "mosolyog",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k22",
     "voTerv": "n18_K22",
     "text": "Igen, pontosan erről szeretnék beszélni."
@@ -73855,7 +74010,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k23",
     "voTerv": "n18_K23",
     "text": "Ma reggel mindannyian láttátok, mit tartott a kezében a császárunk. Egy levelet a mákvölgyi császárnőnek. És posztereket, amelyekkel Mákvölgyben akart keresni valakit.",
@@ -73879,7 +74034,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k24",
     "voTerv": "n18_K24",
     "text": "Évek óta titokban levelezett velük. Évek óta azon dolgozott, hogy Diódombot Mákvölgyhöz kösse.",
@@ -73913,7 +74068,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k25",
     "voTerv": "n18_K25",
     "text": "Mákvölgy száműzte az őseinket. Mákvölgy építette fel előttünk a falat. Mákvölgy lopja el a tésztát a kikötőnkből, és Mákvölgy nevet rajtunk minden karácsonykor.",
@@ -73937,7 +74092,7 @@
     "who": "kangchul",
     "e": "gunyos",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k26",
     "voTerv": "n18_K26",
     "text": "A császárunk pedig nekik írt leveleket."
@@ -73947,7 +74102,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k27",
     "voTerv": "n18_K27",
     "text": "Ezt egyetlen igaz diódombi sem fogadhatja el."
@@ -73971,7 +74126,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k28",
     "voTerv": "n18_K28",
     "text": "Egész idáig hamis királyunk volt, aki a mosolyával elvakított minket. Én is elhittem neki. Mindannyian elhittük.",
@@ -73995,7 +74150,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k29",
     "voTerv": "n18_K29",
     "text": "De mostantól a tanács veszi át az irányítást. Rendet teszünk a kastélyban, rendet teszünk a kikötőben, és rendet teszünk a falnál is.",
@@ -74015,7 +74170,7 @@
     "who": "kangchul",
     "e": "alap",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k30",
     "voTerv": "n18_K30",
     "text": "És ígérem nektek, hogy Mákvölgy megfizet mindenért. Minden évért, amit a fal árnyékában kellett leélnünk. Minden ládáért, amit elvettek tőlünk.",
@@ -74039,7 +74194,7 @@
     "who": "kangchul",
     "e": "mosolyog",
     "hely": "palota",
-    "ter": "szabad",
+    "ter": "kiabal",
     "vo": "kangchul_n18_k31",
     "voTerv": "n18_K31",
     "text": "Ma este Diódomb végre válaszol."
@@ -74089,11 +74244,7 @@
      "fps": 12
     },
     "hangAt": 0,
-    "ki": "Gwi-bi",
-    "animFelirat": true,
-    "voAt": 5.2,
-    "nema": true,
-    "voTerv": "n18_G18"
+    "hang": "n18_zaras"
    },
    {
     "type": "narr",
