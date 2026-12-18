@@ -3937,10 +3937,6 @@
    "label": "17. nap: bentley"
   },
   {
-   "id": "cut/n17_doboz_nyitva",
-   "label": "17. nap: doboz nyitva"
-  },
-  {
    "id": "cut/n17_gomb_2",
    "label": "17. nap: gomb 2"
   },
@@ -3979,10 +3975,6 @@
   {
    "id": "cut/n17_uj03_casimir_agnes",
    "label": "17. nap: uj03 casimir agnes"
-  },
-  {
-   "id": "cut/n17_uj03_voros",
-   "label": "17. nap: uj03 voros"
   },
   {
    "id": "cut/n17_uj04_kozep",
@@ -4057,8 +4049,8 @@
    "label": "17. nap: uj22 teddy bekap"
   },
   {
-   "id": "cut/n17_uj23_mind_eszik",
-   "label": "17. nap: uj23 mind eszik"
+   "id": "cut/n17_uj23b_mind_eszik",
+   "label": "17. nap: uj23b mind eszik"
   },
   {
    "id": "cut/n17_uj24_nm_fekszik",
@@ -4105,8 +4097,96 @@
    "label": "17. nap: uj33 kangchul ajto"
   },
   {
-   "id": "cut/n17_uj34_pofon",
-   "label": "17. nap: uj34 pofon"
+   "id": "cut/n17_uj34b_pofon",
+   "label": "17. nap: uj34b pofon"
+  },
+  {
+   "id": "cut/n17_uj35_telefon_oszlop",
+   "label": "17. nap: uj35 telefon oszlop"
+  },
+  {
+   "id": "cut/n17_uj36_teddy_fele_fordulnak",
+   "label": "17. nap: uj36 teddy fele fordulnak"
+  },
+  {
+   "id": "cut/n17_uj37_caroline_oleli_doboz",
+   "label": "17. nap: uj37 caroline oleli doboz"
+  },
+  {
+   "id": "cut/n17_uj38_teddy_bologat",
+   "label": "17. nap: uj38 teddy bologat"
+  },
+  {
+   "id": "cut/n17_uj39_teddy_tancol",
+   "label": "17. nap: uj39 teddy tancol"
+  },
+  {
+   "id": "cut/n17_uj40_casimir_diplomata",
+   "label": "17. nap: uj40 casimir diplomata"
+  },
+  {
+   "id": "cut/n17_uj41_casimir_voros",
+   "label": "17. nap: uj41 casimir voros"
+  },
+  {
+   "id": "cut/n17_uj42_casimirt_nezik",
+   "label": "17. nap: uj42 casimirt nezik"
+  },
+  {
+   "id": "cut/n17_uj43_ko_porog",
+   "label": "17. nap: uj43 ko porog"
+  },
+  {
+   "id": "cut/n17_uj44_caroline_felnyitja",
+   "label": "17. nap: uj44 caroline felnyitja"
+  },
+  {
+   "id": "cut/n17_uj45_csigak_rendben",
+   "label": "17. nap: uj45 csigak rendben"
+  },
+  {
+   "id": "cut/n17_uj46_dori_osszerezzen",
+   "label": "17. nap: uj46 dori osszerezzen"
+  },
+  {
+   "id": "cut/n17_uj47_dori_lenez",
+   "label": "17. nap: uj47 dori lenez"
+  },
+  {
+   "id": "cut/n17_uj48_dori_rohan",
+   "label": "17. nap: uj48 dori rohan"
+  },
+  {
+   "id": "cut/n17_uj49_dori_lepcso",
+   "label": "17. nap: uj49 dori lepcso"
+  },
+  {
+   "id": "cut/n17_uj50_gwibi_elsotetul",
+   "label": "17. nap: uj50 gwibi elsotetul"
+  },
+  {
+   "id": "cut/n17_uj51_gwibi_dorira_nez",
+   "label": "17. nap: uj51 gwibi dorira nez"
+  },
+  {
+   "id": "cut/n17_uj52_gwibi_megdermed",
+   "label": "17. nap: uj52 gwibi megdermed"
+  },
+  {
+   "id": "cut/n17_uj53_gwibi_ures_kez",
+   "label": "17. nap: uj53 gwibi ures kez"
+  },
+  {
+   "id": "cut/n17_uj54_gwibi_panik",
+   "label": "17. nap: uj54 gwibi panik"
+  },
+  {
+   "id": "cut/n17_uj55_nm_szemet_nyitja",
+   "label": "17. nap: uj55 nm szemet nyitja"
+  },
+  {
+   "id": "cut/n17_uj56_nm_racs_visszalok",
+   "label": "17. nap: uj56 nm racs visszalok"
   }
  ],
  "vo": [

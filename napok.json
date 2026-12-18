@@ -65114,11 +65114,11 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj02_rolleralomas",
-    "move": "none",
+    "img": "cut/n17_uj35_telefon_oszlop",
+    "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.6,
+    "wait": 2.8,
     "hang": "pittyen5",
     "hangAt": 0.4
    },
@@ -65294,7 +65294,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj34_pofon",
+    "img": "cut/n17_uj34b_pofon",
     "move": "none",
     "text": "",
     "music": "",
@@ -65392,13 +65392,17 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj03_casimir_agnes",
-    "move": "left",
+    "img": "anim/n17/menet_20",
+    "move": "none",
     "text": "",
     "music": "zene_sutotok_ut",
-    "wait": 4.5,
-    "razas": 1.6,
-    "razasT": -1
+    "wait": 9.7,
+    "kockak": {
+     "kep": "anim/n17/menet",
+     "n": 232,
+     "fps": 24,
+     "k0": 20
+    }
    },
    {
     "bg": "cut/n17_uj03_casimir_agnes",
@@ -65540,13 +65544,17 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj03_casimir_agnes",
-    "move": "right",
+    "img": "anim/n17/menet_20",
+    "move": "none",
     "text": "",
     "music": "",
-    "wait": 3.5,
-    "razas": 1.6,
-    "razasT": -1
+    "wait": 9.7,
+    "kockak": {
+     "kep": "anim/n17/menet",
+     "n": 232,
+     "fps": 24,
+     "k0": 20
+    }
    },
    {
     "type": "narr",
@@ -65731,7 +65739,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj34_pofon",
+    "img": "cut/n17_uj34b_pofon",
     "move": "none",
     "text": "",
     "music": "",
@@ -66100,8 +66108,8 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj09_dobbenet",
-    "move": "out",
+    "img": "cut/n17_uj36_teddy_fele_fordulnak",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 2.8
@@ -66131,7 +66139,7 @@
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n17_uj09_dobbenet",
+    "hely": "cut/n17_uj36_teddy_fele_fordulnak",
     "ter": "szabad",
     "csakHang": true,
     "nev": "Roller",
@@ -66143,17 +66151,17 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj13_caroline_doboz",
-    "move": "none",
+    "img": "cut/n17_uj37_caroline_oleli_doboz",
+    "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.6
+    "wait": 2.8
    },
    {
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n17_uj13_caroline_doboz",
+    "hely": "cut/n17_uj37_caroline_oleli_doboz",
     "ter": "szabad",
     "csakHang": true,
     "nev": "Roller",
@@ -66351,21 +66359,19 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj04_kozep",
+    "img": "cut/n17_uj38_teddy_bologat",
     "move": "in",
     "text": "",
     "music": "zene_n17_lift",
-    "wait": 3,
-    "felirat": "♪ LIFTZENE ♪"
+    "wait": 3
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj03_casimir_agnes",
-    "move": "right",
+    "img": "cut/n17_uj39_teddy_tancol",
+    "move": "none",
     "text": "",
     "music": "",
-    "wait": 2.2,
-    "felirat": "TEDDY TÁNCOL",
+    "wait": 2.4,
     "gyors": true
    },
    {
@@ -66396,8 +66402,8 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj03_casimir_agnes",
-    "move": "left",
+    "img": "cut/n17_uj40_casimir_diplomata",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 3
@@ -66432,7 +66438,7 @@
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n17_uj03_casimir_agnes",
+    "hely": "cut/n17_uj40_casimir_diplomata",
     "ter": "szabad",
     "csakHang": true,
     "nev": "Roller",
@@ -66459,7 +66465,7 @@
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n17_uj03_casimir_agnes",
+    "hely": "cut/n17_uj40_casimir_diplomata",
     "ter": "szabad",
     "csakHang": true,
     "nev": "Roller",
@@ -66486,7 +66492,7 @@
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
-    "hely": "cut/n17_uj03_casimir_agnes",
+    "hely": "cut/n17_uj40_casimir_diplomata",
     "ter": "szabad",
     "csakHang": true,
     "nev": "Roller",
@@ -66498,8 +66504,8 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj03_voros",
-    "move": "left",
+    "img": "cut/n17_uj41_casimir_voros",
+    "move": "in",
     "text": "",
     "music": "",
     "wait": 3
@@ -66532,7 +66538,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj09_dobbenet",
+    "img": "cut/n17_uj42_casimirt_nezik",
     "move": "in",
     "text": "",
     "music": "",
@@ -66719,11 +66725,11 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj08_ko_kozeli",
+    "img": "cut/n17_uj43_ko_porog",
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 1.4,
+    "wait": 1.6,
     "gyors": true,
     "hang": "suhanas",
     "hangAt": 0.05
@@ -66871,17 +66877,15 @@
    },
    {
     "type": "narr",
-    "img": "hatter/makvolgy_kapu",
+    "img": "",
     "move": "none",
     "text": "",
     "music": "",
     "wait": 2,
     "gyors": true,
     "felirat": "BUMM!",
-    "hang": "bumm",
-    "hangAt": 0.02,
-    "razas": 9,
-    "razasT": 1.4
+    "hang": "csattanas",
+    "hangAt": 0.02
    },
    {
     "type": "narr",
@@ -66911,19 +66915,19 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_doboz_nyitva",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 2.4
-   },
-   {
-    "type": "narr",
-    "img": "cut/n17_doboz_nyitva",
+    "img": "cut/n17_uj44_caroline_felnyitja",
     "move": "in",
     "text": "",
     "music": "",
     "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj45_csigak_rendben",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -67013,7 +67017,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj32_dori_terasz",
+    "img": "cut/n17_uj46_dori_osszerezzen",
     "move": "none",
     "text": "",
     "music": "",
@@ -67026,11 +67030,11 @@
    },
    {
     "type": "narr",
-    "img": "hatter/makvolgy_terasz_naplemente",
+    "img": "cut/n17_uj47_dori_lenez",
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.6
+    "wait": 2.8
    },
    {
     "type": "narr",
@@ -67081,7 +67085,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj32_dori_terasz",
+    "img": "cut/n17_uj48_dori_rohan",
     "move": "in",
     "text": "",
     "music": "",
@@ -67090,7 +67094,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n8_lepcso",
+    "img": "cut/n17_uj49_dori_lepcso",
     "move": "in",
     "text": "",
     "music": "",
@@ -67350,6 +67354,14 @@
     "text": "Mi a franc volt ez a dörrenés?"
    },
    {
+    "type": "narr",
+    "img": "cut/n17_uj50_gwibi_elsotetul",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
+   },
+   {
     "type": "anim",
     "who": "gwibi",
     "e": "duhos",
@@ -67494,6 +67506,14 @@
     "text": "",
     "music": "",
     "wait": 2.6
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj51_gwibi_dorira_nez",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.8
    },
    {
     "bg": "hatter/makvolgy_kapu",
@@ -67703,6 +67723,14 @@
     "text": "És ott sütöttük meg a csigát is."
    },
    {
+    "type": "narr",
+    "img": "cut/n17_uj52_gwibi_megdermed",
+    "move": "none",
+    "text": "",
+    "music": "",
+    "wait": 2.4
+   },
+   {
     "type": "anim",
     "who": "gwibi",
     "e": "meglepodik",
@@ -67820,6 +67848,14 @@
     "hangAt": 0.02
    },
    {
+    "type": "narr",
+    "img": "cut/n17_uj53_gwibi_ures_kez",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
+   },
+   {
     "type": "anim",
     "who": "gwibi",
     "e": "duhos",
@@ -67878,7 +67914,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj23_mind_eszik",
+    "img": "cut/n17_uj23b_mind_eszik",
     "move": "out",
     "text": "",
     "music": "",
@@ -67886,7 +67922,7 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj23_mind_eszik",
+    "img": "cut/n17_uj23b_mind_eszik",
     "move": "in",
     "text": "",
     "music": "",
@@ -67991,6 +68027,14 @@
     "anim": "auto",
     "loop": "auto",
     "text": "Ha bennem megbíztál, bennük is megbízhatsz."
+   },
+   {
+    "type": "narr",
+    "img": "cut/n17_uj54_gwibi_panik",
+    "move": "in",
+    "text": "",
+    "music": "",
+    "wait": 2.6
    },
    {
     "type": "anim",
@@ -68782,20 +68826,15 @@
    },
    {
     "type": "narr",
-    "img": "anim/n17/szembe_00",
-    "move": "none",
+    "img": "cut/n17_uj55_nm_szemet_nyitja",
+    "move": "in",
     "text": "",
     "music": "",
-    "wait": 1,
-    "kockak": {
-     "kep": "anim/n17/szembe",
-     "n": 13,
-     "fps": 6
-    }
+    "wait": 3
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj28_izzik",
+    "img": "cut/n17_uj56_nm_racs_visszalok",
     "move": "none",
     "text": "",
     "music": "",
