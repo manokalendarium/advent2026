@@ -55758,7 +55758,7 @@
     "text": "Sziasztok! Jó reggelt! Elküldtem a szakácsokat egy szabadnapra, úgyhogy ma csak mi leszünk itt. Gondoltam, így nyugodtabban tudunk dolgozni.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Sziasztok!"
      ],
      [
@@ -55847,7 +55847,7 @@
     "text": "Kötényt mindenki kaphat, a fogason vannak.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Kötényt mindenki kaphat, a fogason vannak."
      ]
     ],
@@ -55945,7 +55945,7 @@
     "text": "A tésztát pedig én adom. Tegnap érkezett a kikötőből egy egész szállítmány.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "A tésztát pedig én adom."
      ],
      [
@@ -56002,7 +56002,7 @@
     "text": "Igen, onnan hozzák nekünk. Ennél jobb tésztát sehol nem találni.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Igen, onnan hozzák nekünk."
      ],
      [
@@ -56132,7 +56132,7 @@
     "text": "Majd megkóstolja, amit sütünk.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Majd megkóstolja, amit sütünk."
      ]
     ],
@@ -56307,7 +56307,7 @@
     "text": "Itt, ebben a konyhában. Gyerekként sokat voltam egyedül a palotában. A szakácsok mellett mindig volt egy hely a pultnál, ahol odaállhattam. A főszakácsnő azt mondta, a tésztán mindig érezni, ha valaki dühös vagy szomorú. Ezért gyúrni csak nyugodt kézzel szabad.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Itt, ebben a konyhában."
      ],
      [
@@ -56389,7 +56389,7 @@
     "text": "Na. Mutassátok, hogyan csináltátok ősszel.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Na."
      ],
      [
@@ -56615,7 +56615,7 @@
     "text": "És most várunk?",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "És most várunk?"
      ]
     ],
@@ -56686,7 +56686,7 @@
     "text": "Nem, még soha. Csak politikai leveleket váltottunk. Semmi személyes nem volt bennük, egyszerűen munka. Egyikünk sem enged meg magának egy kedves szót sem.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nem, még soha."
      ],
      [
@@ -56756,7 +56756,7 @@
     "text": "Teljesen komolyan. Nem szeretném tovább folytatni ezt a feszültséget, és ezt az egész elszigetelődést sem. Szerintem Bejglibérc egy közös földrész. Ha már mindketten bejglit sütünk, akár együtt is dolgozhatnánk. Úgy érzem, ez jót tenne a diódombiaknak és a mákvölgyieknek is. Lehet, hogy tévedek, de én nyitott vagyok rá. Az őseim egyáltalán nem voltak azok, és ezen hosszú távon szeretnék változtatni. Bár nem sok esélyt látok rá, hogy ez valaha megvalósul.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Teljesen komolyan."
      ],
      [
@@ -56881,7 +56881,7 @@
     "text": "Diódomb erről szól. Segítünk egymásnak, egy nép vagyunk, és összetartunk. És azoknak is segítünk, akik nem Bejglibércről jöttek. Ezt igazán nem kell megköszönni. Örülök, hogy segíthetek.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Diódomb erről szól."
      ],
      [
@@ -56968,7 +56968,7 @@
     "text": "Nem, nem, nem. Annak valószínűleg nem lenne jó vége. Jó esetben szóba sem állnának velem, rossz esetben ennél sokkal rosszabb is történhetne. Köszönöm a meghívást, de ezt most kihagynám. Egyébként meg sem kérdeztem. Minden rendben volt éjszaka? Tudtatok rendesen aludni? Kényelmes volt az ágy, megvolt minden a szobában?",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nem, nem, nem."
      ],
      [
@@ -57179,7 +57179,7 @@
     "text": "Persze, nyugodtan. Bár biztos vagyok benne, hogy nagyon finom lett.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Persze, nyugodtan."
      ],
      [
@@ -57220,7 +57220,7 @@
     "text": "Ez a legjobb dolog, amit valaha kóstoltam. Ha valami meggyőz egy közös süteményről, az ez a csiga lesz. Gratulálok, ez elképesztő. Hogy nem jöttetek rá évekig, hogy ilyet is lehet csinálni? Gwi-bivel ugyan még sosem találkoztam, nem ismerem. De szinte biztos vagyok benne, hogy neki is nagyon ízleni fog. Lehet, hogy ez egy hatalmas előrelépés lesz. Csak arra figyeljetek, hogy ajándékként vigyétek. És kérjetek tőle bocsánatot. Akkor is, ha nem gondoljátok komolyan, vagy igazságtalannak érzitek. Valószínűleg máshogy nem lehet hozzá közel kerülni. Ezt ne felejtsétek el. Próbáljatok meg nyugodtak maradni. Feszült helyzet lesz, de sikerülni fog.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ez a legjobb dolog, amit valaha kóstoltam."
      ],
      [
@@ -57399,7 +57399,7 @@
     "text": "Annyit fel tudok ajánlani, hogy a kocsimmal elviszlek titeket a falig. Mákvölgybe értelemszerűen nem mehetek át, onnan gyalog kell mennetek. De a faltól már nincs olyan messze a kastély. Az talán nem lesz vészes.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Annyit fel tudok ajánlani, hogy a kocsimmal elviszlek titeket a falig."
      ],
      [
@@ -57462,7 +57462,7 @@
     "text": "Ez most vicces lesz. Van egy kicsit furcsa hobbim, a steampunk. A garázsomban áll egy Bentley Continental GT, amit steampunkosra építettem át. Tele van fúvókákkal és hajtóművekkel, úgyhogy sokkal gyorsabb bármelyik kocsinál.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ez most vicces lesz."
      ],
      [
@@ -57541,7 +57541,7 @@
     "text": "Ugyan, semmiség. Ha nektek is jó, ma éjjel indulunk. Éjszaka üresek az utak, így hajnalra a falnál lehetünk. Addig pihenjetek egy kicsit.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ugyan, semmiség."
      ],
      [
@@ -58823,7 +58823,7 @@
     "text": "Igen, minden oké.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Igen, minden oké."
      ]
     ],
@@ -58911,7 +58911,7 @@
     "text": "Nincs semmi, hagyjuk. Tényleg minden oké. Milyen volt a mai sütés?",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nincs semmi, hagyjuk."
      ],
      [
@@ -59015,7 +59015,7 @@
     "text": "Valóban. Ez nem rossz. Sőt, ez jobb. Nagyon ügyes vagy. Tudtam, hogy jó ötlet volt felajánlani, hogy maradj, és tanítsd meg a fiúkat.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Valóban."
      ],
      [
@@ -59067,7 +59067,7 @@
     "text": "Az nem zsarolás volt. És továbbra is nyugodtan elmehetsz.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Az nem zsarolás volt."
      ],
      [
@@ -59133,7 +59133,7 @@
     "text": "Miért gondoltad, hogy kegyetlen leszek?",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Miért gondoltad, hogy kegyetlen leszek?"
      ]
     ],
@@ -59195,7 +59195,7 @@
     "text": "Jó, igen. Kívülről talán tényleg így néz ki. És talán belülről is egy kicsit. De mással nem vagyok ennyire kedves. Nightmare sem kedves mindenkivel. Veled azért vagyunk ilyenek, mert jó embernek tartunk. És megérdemled a tiszteletet.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Jó, igen."
      ],
      [
@@ -59320,7 +59320,7 @@
     "text": "Igen, eléggé zavar, hogy a császár nem válaszol. Biztosan titkol valamit. Eddig sem voltunk nagy beszélgetőtársak. De ha gond volt, a diplomatákon keresztül legalább 3 mondatban mindig válaszoltunk egymásnak. Most még ennyi sincs. Ráadásul mióta én vagyok a császárnő, egyszer sem volt fizikai összetűzés. Tésztát sem loptak. Megvolt a szokásos kis rutinunk. Mákvölgyből kiutasítottuk a lázadókat, ők átmentek Diódombra, és Diódomb befogadta őket. Aztán mindenki ráfeküdt a saját bejglijére, és vártuk, ki hogyan teljesít. Egymást nem piszkáltuk. Általában a mákos teljesített jobban. Diódomb mégsem csinált ebből soha ügyet. Legalábbis hozzám semmi ilyesmi nem jutott el.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Igen, eléggé zavar, hogy a császár nem válaszol."
      ],
      [
@@ -59447,7 +59447,7 @@
     "text": "Ebből korábban egy háború is lett. Rengeteg áldozattal járt. Az elődeink úgy érezték, jobb lezárni, mert egyszerűen nincs értelme. Mi nem tudjuk megállítani a diódombi bejglit, ők pedig a mákvölgyit. Legalábbis remélem. Annyit tehetünk, hogy védekezünk a tésztalopás ellen. És ebben te vagy az egyik pillérünk, Dóri. A tésztád.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ebből korábban egy háború is lett."
      ],
      [
@@ -59563,7 +59563,7 @@
     "text": "Nem. Még nem. Csak politikai leveleket váltottunk. Azokban sem volt soha túl kedves, de gonosz sem. Személyesen sosem találkoztunk. És nem is terveztem, hogy találkozom vele. Miért kérdezed?",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nem."
      ],
      [
@@ -59649,7 +59649,7 @@
     "text": "Nem gondoltam át. A véleményem sem változott, nem szeretnék közösködni. Úgy érzem, gyengének mutatkoznék vele. Szégyent hoznék a Seedwell családra. Az egész családom évtizedeken át küzdött az igazságért. Erre nem fogok igent mondani.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nem gondoltam át."
      ],
      [
@@ -59731,7 +59731,7 @@
     "text": "Nem. Azóta sem jött semmi. Úgyhogy arra jutottunk, hogy személyesen megyünk el hozzá. Vagyis nem én, hanem Nightmare. Diplomatának adja ki magát. Egy sima diplomatát nem küldhetünk, mert ilyen feszült helyzetben nem biztos, hogy épségben visszatérne. Nightmare viszont tud pár dolgot, ami miatt nem nagyon eshet bántódása. Úgyhogy ő megy át, személyesen találkozik a császárral, és megkérdezi, mi a baj.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nem."
      ],
      [
@@ -59795,7 +59795,7 @@
     "text": "Ma délelőtt elindult. Már úton van. Valószínűleg pár nap múlva ér vissza. Emiatt is aggódom egy kicsit. Tudom, hogy Nightmare megoldja, hiszen megvannak rá az eszközei, hogy ne essen bántódása. De ettől még aggódom.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ma délelőtt elindult."
      ],
      [
@@ -59998,7 +59998,7 @@
     "text": "A segítségedért cserébe már megkaptad a szerződést. De ezen még elgondolkodom.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "A segítségedért cserébe már megkaptad a szerződést."
      ],
      [
@@ -61417,7 +61417,7 @@
     "move": "none",
     "text": "A nevünket sosem mondtuk el.",
     "music": "",
-    "wait": 2.0,
+    "wait": 2,
     "vo": "gwibi_n16_g10",
     "voTovabb": true,
     "voAt": 0.05,
@@ -61902,7 +61902,7 @@
     "move": "none",
     "text": "Ez nagyon aranyos.",
     "music": "",
-    "wait": 2.0,
+    "wait": 2,
     "vagas": true,
     "kockak": {
      "kep": "anim/n16/c694",
@@ -64376,7 +64376,7 @@
     "text": "Elég nevetségesen nézne ki a naaagy, hatalmas mákvölgyi császárnő, ha egy ilyen levelet küldene. Valószínűleg már nem él. De ha él is, valószínűleg már soha nem fogom látni. Elfogadtam. És nem is gondoltam rá, amíg eszembe nem juttattad.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Elég nevetségesen nézne ki a naaagy, hatalmas mákvölgyi császárnő, ha egy ilyen levelet küldene."
      ],
      [
@@ -64454,7 +64454,7 @@
     "text": "Nagyon. Remélem, hogy még él, és nincs baja. És remélem, hogy boldog.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Nagyon."
      ],
      [
@@ -64506,7 +64506,7 @@
     "text": "Ha ezt bárkinek elmondod, kidoblak az ablakon.",
     "feliratIdok": [
      [
-      0.0,
+      0,
       "Ha ezt bárkinek elmondod, kidoblak az ablakon."
      ]
     ],
@@ -64761,7 +64761,7 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Caroline-nal kurva nagy fesztiválokat rendezünk, meg vagy hívva!"
+    "text": "Caroline-nal baromi nagy fesztiválokat rendezünk, meg vagy hívva!"
    },
    {
     "bg": "cut/n7_kikoto",
@@ -65119,8 +65119,10 @@
     "text": "",
     "music": "",
     "wait": 2.8,
-    "hang": "pittyen5",
-    "hangAt": 0.4
+    "hangAt": 0.4,
+    "gyors": true,
+    "felirat": "KIFIZETVE",
+    "fx": "csattanas"
    },
    {
     "bg": "hatter/makvolgy_pipacsmezo",
@@ -65405,7 +65407,7 @@
     }
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65418,7 +65420,7 @@
     "text": "Biztos nem lett volna jobb ötlet szaladni?"
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65431,7 +65433,7 @@
     "text": "Kurva szar az út."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65439,7 +65441,7 @@
     },
     "right": {
      "c": "teddy-teli",
-     "e": "neutral"
+     "e": "offended"
     },
     "sp": "right",
     "anim": "auto",
@@ -65447,7 +65449,7 @@
     "text": "Gyerekek, nekem szerintem a kávékészletem kiborult a kabátomban."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65455,7 +65457,7 @@
     },
     "right": {
      "c": "teddy-teli",
-     "e": "neutral"
+     "e": "shocked"
     },
     "sp": "right",
     "anim": "auto",
@@ -65463,7 +65465,7 @@
     "text": "Ragad mindenem."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65479,7 +65481,7 @@
     "text": "De legalább ingyen volt."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65495,7 +65497,7 @@
     "text": "És gyorsabb, mint gyalogolni."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65511,7 +65513,7 @@
     "text": "Carrie, egyben van még a doboz a csigákkal?"
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65527,7 +65529,7 @@
     "text": "Egyben."
    },
    {
-    "bg": "cut/n17_uj03_casimir_agnes",
+    "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
      "c": "cinnabelle-teli",
@@ -65986,17 +65988,20 @@
     "wait": 3
    },
    {
-    "bg": "hatter/makvolgy_pipacsmezo",
+    "type": "narr",
+    "img": "cut/n17_uj07_teddy_szem",
+    "move": "right",
+    "text": "Teddy: Még találkozunk.",
     "music": "",
-    "left": {
-     "c": "teddy-teli",
-     "e": "neutral"
-    },
-    "right": null,
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
-    "text": "Még találkozunk."
+    "wait": 3
+   },
+   {
+    "type": "narr",
+    "img": "",
+    "move": "right",
+    "text": "Teddy: Még találkozunk.",
+    "music": "",
+    "wait": 1
    },
    {
     "type": "narr",
@@ -66023,16 +66028,6 @@
     "text": "Üdvözöljük a Sodroller ügyfélszolgálatán. Ha a roller lemerült, nyomja meg az 1-es gombot. Ha a roller lassabban megy, mint kellene, nyomja meg a 2-es gombot. Ha balesetet szenvedett, nyomja meg a 3-as gombot. Műszaki hiba esetén nyomja meg a 4-es gombot."
    },
    {
-    "type": "narr",
-    "img": "cut/n17_gomb_2",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 2,
-    "hang": "pittyen",
-    "hangAt": 0.3
-   },
-   {
     "type": "anim",
     "who": "doyun",
     "e": "kedves",
@@ -66045,14 +66040,6 @@
     "vo": "roller_n17_r3",
     "voTerv": "n17_R3",
     "text": "Kérjük, figyelmesen hallgassa végig az alábbi tájékoztatót."
-   },
-   {
-    "type": "narr",
-    "img": "cut/n17_uj09_dobbenet",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 2.8
    },
    {
     "type": "anim",
@@ -66545,14 +66532,6 @@
     "wait": 2.6
    },
    {
-    "type": "narr",
-    "img": "cut/n17_seb_3",
-    "move": "none",
-    "text": "",
-    "music": "zene_sutotok_ut",
-    "wait": 2.6
-   },
-   {
     "bg": "hatter/makvolgy_pipacsmezo",
     "music": "",
     "left": {
@@ -66776,7 +66755,7 @@
     "music": "",
     "left": {
      "c": "caroline-teli",
-     "e": "determined"
+     "e": "worried"
     },
     "right": null,
     "sp": "left",
@@ -67085,15 +67064,6 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj48_dori_rohan",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 1.8,
-    "gyors": true
-   },
-   {
-    "type": "narr",
     "img": "cut/n17_uj49_dori_lepcso",
     "move": "in",
     "text": "",
@@ -67135,14 +67105,6 @@
     "text": "SZIASZTOK!"
    },
    {
-    "type": "narr",
-    "img": "cut/n17_uj16_kupac",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 2.8
-   },
-   {
     "bg": "hatter/makvolgy_kapu",
     "music": "",
     "left": null,
@@ -67166,7 +67128,7 @@
     "sp": "right",
     "anim": "auto",
     "loop": "auto",
-    "text": "Bocs a kapuért."
+    "text": "Bocs a hangzavarért."
    },
    {
     "type": "narr",
@@ -67346,7 +67308,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "unott",
+    "e": "meglepodik",
     "hely": "kapu",
     "ter": "szabad",
     "vo": "gwibi_n17_g1",
@@ -67501,14 +67463,6 @@
    },
    {
     "type": "narr",
-    "img": "cut/n17_uj13_caroline_doboz",
-    "move": "none",
-    "text": "",
-    "music": "",
-    "wait": 2.6
-   },
-   {
-    "type": "narr",
     "img": "cut/n17_uj51_gwibi_dorira_nez",
     "move": "in",
     "text": "",
@@ -67570,15 +67524,7 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
-   },
-   {
-    "type": "narr",
-    "img": "cut/n17_uj20_gwibi_harap",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 1.8,
+    "wait": 3,
     "gyors": true
    },
    {
@@ -67603,7 +67549,7 @@
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "biztato",
+    "e": "unott",
     "hely": "kapu",
     "ter": "szabad",
     "vo": "gwibi_n17_g5",
@@ -67728,7 +67674,8 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 2.4
+    "wait": 2.4,
+    "vagas": true
    },
    {
     "type": "anim",
@@ -67853,17 +67800,8 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 2.6
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "duhos",
-    "hely": "kapu",
-    "ter": "szabad",
-    "vo": "gwibi_n17_g8",
-    "voTerv": "n17_G8",
-    "text": "Hé!"
+    "wait": 2.6,
+    "gyors": true
    },
    {
     "type": "narr",
@@ -67871,7 +67809,8 @@
     "move": "in",
     "text": "",
     "music": "",
-    "wait": 3
+    "wait": 3,
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_kapu",
@@ -67892,7 +67831,7 @@
     "left": null,
     "right": {
      "c": "teddy-teli",
-     "e": "neutral"
+     "e": "highfive"
     },
     "sp": "right",
     "anim": "auto",
@@ -67905,7 +67844,7 @@
     "left": null,
     "right": {
      "c": "teddy-teli",
-     "e": "neutral"
+     "e": "smug"
     },
     "sp": "right",
     "anim": "auto",
@@ -67918,15 +67857,8 @@
     "move": "out",
     "text": "",
     "music": "",
-    "wait": 2.6
-   },
-   {
-    "type": "narr",
-    "img": "cut/n17_uj23b_mind_eszik",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 2.8
+    "wait": 2.6,
+    "gyors": true
    },
    {
     "bg": "hatter/makvolgy_kapu",
@@ -67994,22 +67926,6 @@
     "sp": "left",
     "anim": "auto",
     "loop": "auto",
-    "text": "Vagy hogy ártsunk neked."
-   },
-   {
-    "bg": "hatter/makvolgy_kapu",
-    "music": "",
-    "left": {
-     "c": "cornelia-teli",
-     "e": "pleased"
-    },
-    "right": {
-     "c": "casimir-teli",
-     "e": "pleased"
-    },
-    "sp": "left",
-    "anim": "auto",
-    "loop": "auto",
     "text": "Bízom bennük."
    },
    {
@@ -68052,12 +67968,13 @@
     "move": "none",
     "text": "",
     "music": "",
-    "wait": 2.6
+    "wait": 2.6,
+    "gyors": true
    },
    {
     "type": "anim",
     "who": "gwibi",
-    "e": "gondolkodik",
+    "e": "lenezo",
     "hely": "kapu",
     "ter": "szabad",
     "vo": "gwibi_n17_g11",
@@ -68239,16 +68156,6 @@
     "anim": "auto",
     "loop": "auto",
     "text": "A csigát is ott sütöttük, mi is ettünk belőle, és semmi bajunk."
-   },
-   {
-    "type": "anim",
-    "who": "gwibi",
-    "e": "gondolkodik",
-    "hely": "kapu",
-    "ter": "szabad",
-    "vo": "gwibi_n17_g12",
-    "voTerv": "n17_G12",
-    "text": "Akkor valaki hazudik."
    },
    {
     "bg": "hatter/makvolgy_kapu",
@@ -69504,7 +69411,7 @@
     "move": "none",
     "text": "",
     "music": "zene_narr_emlek",
-    "wait": 1.0
+    "wait": 1
    },
    {
     "type": "anim",
@@ -69948,7 +69855,7 @@
     "move": "none",
     "text": "",
     "music": "csend",
-    "wait": 3.0,
+    "wait": 3,
     "hang": "futas",
     "hangAt": 0.1
    },
@@ -73226,29 +73133,17 @@
    },
    {
     "type": "narr",
-    "img": "cut/n18_tablak_fel",
-    "move": "in",
-    "text": "",
-    "music": "",
-    "wait": 3,
-    "razas": 1.5,
-    "razasT": -1,
-    "hang": "moraj",
-    "hangAt": 0
-   },
-   {
-    "type": "narr",
     "img": "",
     "move": "none",
     "text": "",
     "music": "csend",
-    "wait": 1.6
+    "wait": 4
    },
    {
     "type": "narr",
     "img": "anim/n18/zaras_00",
     "move": "none",
-    "text": "Mi a…",
+    "text": "",
     "music": "csend",
     "wait": 11.67,
     "kockak": {
@@ -73256,11 +73151,9 @@
      "n": 140,
      "fps": 12
     },
-    "hang": "n18_zaras",
     "hangAt": 0,
     "ki": "Gwi-bi",
     "animFelirat": true,
-    "vo": "gwibi_n18_g18",
     "voAt": 5.2,
     "nema": true,
     "voTerv": "n18_G18"
@@ -73272,10 +73165,10 @@
     "text": "",
     "music": "",
     "wait": 3.4,
-    "hang": "bumm",
     "hangAt": 0.05,
     "razas": 7,
-    "razasT": 1.6
+    "razasT": 1.6,
+    "vagas": true
    }
   ]
  },
