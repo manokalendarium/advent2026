@@ -4187,6 +4187,54 @@
   {
    "id": "cut/n17_uj56_nm_racs_visszalok",
    "label": "17. nap: uj56 nm racs visszalok"
+  },
+  {
+   "id": "cut/n18_fenyrudak_asztal",
+   "label": "18. nap: fenyrudak asztal"
+  },
+  {
+   "id": "cut/n18_level",
+   "label": "18. nap: level"
+  },
+  {
+   "id": "cut/n18_poszter_kozel",
+   "label": "18. nap: poszter kozel"
+  },
+  {
+   "id": "cut/n18_reflektor",
+   "label": "18. nap: reflektor"
+  },
+  {
+   "id": "cut/n18_tablak",
+   "label": "18. nap: tablak"
+  },
+  {
+   "id": "cut/n18_tablak_fel",
+   "label": "18. nap: tablak fel"
+  },
+  {
+   "id": "cut/n18_u1_tanacs_ejjel",
+   "label": "18. nap: u1 tanacs ejjel"
+  },
+  {
+   "id": "cut/n18_u2_poszter",
+   "label": "18. nap: u2 poszter"
+  },
+  {
+   "id": "cut/n18_u3_orok",
+   "label": "18. nap: u3 orok"
+  },
+  {
+   "id": "cut/n18_u4_tomeg",
+   "label": "18. nap: u4 tomeg"
+  },
+  {
+   "id": "cut/n18_u6_makboyz",
+   "label": "18. nap: u6 makboyz"
+  },
+  {
+   "id": "cut/n18_u7_fenyrudak",
+   "label": "18. nap: u7 fenyrudak"
   }
  ],
  "vo": [
@@ -9337,6 +9385,622 @@
    "dur": 6.4,
    "who": "Kang-chul",
    "start": 0
+  },
+  {
+   "id": "kangchul_n18_k1",
+   "label": "És most te következel.",
+   "dur": 2.48,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d1",
+   "label": "Kang-chul, kérhetek tőled egy szívességet?",
+   "dur": 3.44,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k2",
+   "label": "Bármit, felség.",
+   "dur": 1.68,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d2",
+   "label": "Szeretnék posztereket kirakatni Mákvölgyben. Keresek valakit.",
+   "dur": 4.56,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k3",
+   "label": "Mákvölgyben? Ahhoz a császárnő engedélye kell.",
+   "dur": 4.0,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d3",
+   "label": "Tudom. Ezért írtam neki egy levelet. Itt van a levél, és itt vannak a poszterek ",
+   "dur": 9.28,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k4",
+   "label": "Természetesen, felség. Még ma elküldöm.",
+   "dur": 3.2,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d4",
+   "label": "Kang-chul, megkapta a császárnő a levelet?",
+   "dur": 3.2,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k5",
+   "label": "Természetesen, felség. A posztereket is kirakták Mákvölgyben.",
+   "dur": 4.48,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d5",
+   "label": "És jelentkezett valaki?",
+   "dur": 2.4,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k6",
+   "label": "Sajnos senki, felség.",
+   "dur": 3.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d6",
+   "label": "Értem. Köszönöm, Kang-chul.",
+   "dur": 3.2,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k7",
+   "label": "Nagyon szívesen, felség.",
+   "dur": 2.4,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d7",
+   "label": "Mi a probléma?",
+   "dur": 1.52,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "or_n18_o1",
+   "label": "Nagyon sajnáljuk, felség. De nem léphet be a kastélyba.",
+   "dur": 4.24,
+   "who": "Őr",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d8",
+   "label": "Miről beszéltek? Én vagyok a császár. Ez az én kastélyom.",
+   "dur": 4.48,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "tomeg_n18_t1_tomeg",
+   "label": "Áruló! Áruló!",
+   "dur": 2.915,
+   "who": "Tömeg",
+   "start": 0
+  },
+  {
+   "id": "or_n18_o2",
+   "label": "Ezt önnek hagyták itt, felség.",
+   "dur": 2.32,
+   "who": "Őr",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d9",
+   "label": "Ezek… Ezek honnan vannak? Honnan szereztétek ezeket?",
+   "dur": 4.48,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d10",
+   "label": "Kérlek, hallgassatok meg! Ez az egész egy nagy félreértés.",
+   "dur": 4.56,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "tomeg_n18_t1_fele_tomeg",
+   "label": "Áruló!",
+   "dur": 1.625,
+   "who": "Tömeg",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d11",
+   "label": "Igen, ezt a levelet én írtam a mákvölgyi császárnőnek. De nem szövetséget kértem",
+   "dur": 10.0,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "tomeghang_n18_h1",
+   "label": "Kit? Egy mákvölgyi lányt?",
+   "dur": 2.4,
+   "who": "Hang a tömegből",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d12",
+   "label": "Valakit, aki régen nagyon fontos volt nekem, ennyi az egész. Ennek semmi köze Di",
+   "dur": 6.0,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "tomeghang_n18_h2",
+   "label": "A császárnak mindenhez köze van, ami Diódombot érinti!",
+   "dur": 3.6,
+   "who": "Hang a tömegből",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d13",
+   "label": "Évek óta minden nap azon dolgozom, hogy jobb legyen nektek. Ismertek engem. Tudj",
+   "dur": 7.68,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "doyun_n18_d14",
+   "label": "Kérlek…",
+   "dur": 1.36,
+   "who": "Do-yun",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g1",
+   "label": "Ezen nincs mit csodálkozni. A diódombiak már csak ilyenek. Mosolyognak, kedvesek",
+   "dur": 10.32,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g2",
+   "label": "Mákvölgy évszázadok óta Diódomb szomszédja, Casimir. Azt hiszem, ennyi idő alatt",
+   "dur": 7.92,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g3",
+   "label": "És látjátok, hogy jártatok.",
+   "dur": 2.48,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g4",
+   "label": "Pontosan ez a gyanús.",
+   "dur": 2.0,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g5",
+   "label": "Nem is kell. Inkább mutatok valamit.",
+   "dur": 3.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g6",
+   "label": "Ez az a levél, amit Nightmare-nek kellett volna átadnia Do-yunnak. Ma reggel tal",
+   "dur": 8.48,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g7",
+   "label": "Természetesen itt felejtette. Nightmare mindent megjegyez, de egy levelet még so",
+   "dur": 9.04,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g8",
+   "label": "Valószínűleg. De ismerve őt, ettől még ugyanolyan meggyőző lesz.",
+   "dur": 5.68,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g9",
+   "label": "Az, hogy ha nem hagyják abba a tésztánk lopását, akkor annak nagyon rossz vége l",
+   "dur": 8.16,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g10",
+   "label": "Udvariasan.",
+   "dur": 1.52,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g11",
+   "label": "És most kérnék tőletek valamit. Tudom, hogy nem fog tetszeni.",
+   "dur": 4.8,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g12",
+   "label": "Azt akarom, hogy vigyétek vissza Diódombba ezt a levelet, és adjátok át Do-yunna",
+   "dur": 5.36,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g13",
+   "label": "Titeket ismer és kedvel. Nektek talán a szemetekbe mondja azt is, amit nekem 3 l",
+   "dur": 7.76,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g14",
+   "label": "Tudom. Ezért mondtam, hogy nem fog tetszeni.",
+   "dur": 3.44,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g15",
+   "label": "Te? Neked itt a helyed, Dóri. Megígérted, hogy megtanítod a fiúkat dagasztani.",
+   "dur": 5.76,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g16",
+   "label": "És miért akarsz ennyire menni?",
+   "dur": 2.48,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g17",
+   "label": "Ebben igazad van. Jól van. Holnap reggel indultok, mindannyian. De vigyázz magad",
+   "dur": 7.68,
+   "who": "Gwi-bi",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k8",
+   "label": "Jó napot, Nightmare. Remélem, kényelmes volt az éjszakai szállás.",
+   "dur": 4.96,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n1",
+   "label": "Ó, te vagy az. Azt hittem, végre hozzák a kávémat.",
+   "dur": 4.835,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k9",
+   "label": "Gondoltam, lejövök, és válaszolok a kérdésedre, amit tegnap éjjel feltettél.",
+   "dur": 5.84,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n2",
+   "label": "Ez igazán kedves tőled. Leülsz, vagy állva mondod el, ahogy a nagyok szokták?",
+   "dur": 5.875,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k10",
+   "label": "A levelekre. Megkaptuk őket. Mind a 3-at.",
+   "dur": 4.88,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n3",
+   "label": "Tudom.",
+   "dur": 1.235,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k11",
+   "label": "Tudod?",
+   "dur": 1.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n4",
+   "label": "Persze, hogy tudom. Tegnap éjjel olyan büszkén kérdezted, hogy milyen leveleket,",
+   "dur": 7.315,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k12",
+   "label": "Akkor most őszinte leszek. Nagyon sajnáljuk a tésztalopást. Kérlek, add át a csá",
+   "dur": 10.08,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n5",
+   "label": "Nahát. Ezt egészen egyedül találtad ki? Ügyes vagy.",
+   "dur": 5.075,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k13",
+   "label": "Engem nem fogsz kizökkenteni.",
+   "dur": 2.48,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n6",
+   "label": "Majd átadom neki személyesen, ha végeztem itt veled.",
+   "dur": 3.715,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k14",
+   "label": "Egy fénykalitkából? Nézz magadra, Nightmare, még felállni is alig bírsz.",
+   "dur": 6.72,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n7",
+   "label": "Nem kell felállnom, Hardshell. Ülve is pont a szemed magasságában vagyok.",
+   "dur": 5.635,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n8",
+   "label": "Tudod, mit hallottam az éjjel? Hajnali 3-kor felkeltél, utána 3 órán át járkáltá",
+   "dur": 10.355,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k15",
+   "label": "Én egész éjjel aludtam.",
+   "dur": 2.24,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n9",
+   "label": "Persze. Biztos csak egy másik ideges, szakállas ember volt odafent, akinek remeg",
+   "dur": 5.875,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n10",
+   "label": "És a császár tudja, hogy az ő nevében loptok?",
+   "dur": 3.395,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k16",
+   "label": "A császár sok mindenről nem tud.",
+   "dur": 3.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n11",
+   "label": "Értem. Szóval amíg a gazda nincs otthon, a kutya felmászik az asztalra.",
+   "dur": 5.715,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k17",
+   "label": "Vigyázz a szádra. Mu-jin egyetlen szavamra…",
+   "dur": 3.92,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n12",
+   "label": "Mu-jin. Az a kedves, bekötözött fiú, aki helyetted verekszik. Most nincs itt, ug",
+   "dur": 8.035,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n13",
+   "label": "Bátor dolog volt tőled, komolyan mondom, hogy lejöttél egymagad. Büszke vagyok r",
+   "dur": 5.635,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k18",
+   "label": "Annyi időd lesz itt gondolkodni, amennyit csak akarsz.",
+   "dur": 4.24,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n14",
+   "label": "Köszönöm. Te is gondolkodj sokat, neked nagyobb szükséged van rá.",
+   "dur": 4.915,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k19",
+   "label": "Elég!",
+   "dur": 0.96,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n15",
+   "label": "Hardshell.",
+   "dur": 1.315,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k20",
+   "label": "Mi van?",
+   "dur": 1.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "nightmare_n18_n16",
+   "label": "Még mindig 3 perc 41 másodperc. Ha nehezen megy a számolás, szólj nyugodtan, és ",
+   "dur": 7.475,
+   "who": "Nightmare",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k21",
+   "label": "Diódomb népe. Köszönöm, hogy ilyen sokan eljöttetek.",
+   "dur": 4.24,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k22",
+   "label": "Igen, pontosan erről szeretnék beszélni.",
+   "dur": 3.36,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k23",
+   "label": "Ma reggel mindannyian láttátok, mit tartott a kezében a császárunk. Egy levelet ",
+   "dur": 11.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k24",
+   "label": "Évek óta titokban levelezett velük. Évek óta azon dolgozott, hogy Diódombot Mákv",
+   "dur": 6.88,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "tomeg_n18_t2_tomeg",
+   "label": "Soha!",
+   "dur": 1.795,
+   "who": "Tömeg",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k25",
+   "label": "Mákvölgy száműzte az őseinket. Mákvölgy építette fel előttünk a falat. Mákvölgy ",
+   "dur": 11.84,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k26",
+   "label": "A császárunk pedig nekik írt leveleket.",
+   "dur": 3.04,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k27",
+   "label": "Ezt egyetlen igaz diódombi sem fogadhatja el.",
+   "dur": 3.52,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "tomeg_n18_t3_tomeg",
+   "label": "Nem!",
+   "dur": 1.795,
+   "who": "Tömeg",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k28",
+   "label": "Hamis királyunk volt, aki a mosolyával elvakított minket. Én is elhittem neki. M",
+   "dur": 8.16,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k29",
+   "label": "De mostantól a tanács veszi át az irányítást. Rendet teszünk a kastélyban, rende",
+   "dur": 9.52,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k30",
+   "label": "És ígérem nektek, hogy Mákvölgy megfizet mindenért. Minden évért, amit a fal árn",
+   "dur": 10.64,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "kangchul_n18_k31",
+   "label": "Ma este Diódomb végre válaszol.",
+   "dur": 3.92,
+   "who": "Kang-chul",
+   "start": 0
+  },
+  {
+   "id": "tomeg_n18_t4_tomeg",
+   "label": "Diódomb! Diódomb!",
+   "dur": 3.315,
+   "who": "Tömeg",
+   "start": 0
+  },
+  {
+   "id": "gwibi_n18_g18",
+   "label": "Mi a…",
+   "dur": 1.12,
+   "who": "Gwi-bi",
+   "start": 0
   }
  ],
  "klipek": [
@@ -11067,6 +11731,67 @@
      80
     ]
    }
+  },
+  {
+   "id": "tanacs_emlek",
+   "label": "Diódomb: a tanácsterem (emlék, fakó)",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#fff0d0",
+   "fenyJobb": "#fff0d0",
+   "arnyalat": [
+    1.0,
+    0.97,
+    0.9
+   ],
+   "img": "anim/hely/tanacs_emlek.png",
+   "kep": "anim/hely/tanacs_emlek_kep.png"
+  },
+  {
+   "id": "tanacs_ej",
+   "label": "Diódomb: a tanácsterem (éjjel, egy gyertya)",
+   "w": 256,
+   "fps": 8,
+   "ter": "csarnok",
+   "fenyBal": "#ffb060",
+   "fenyJobb": "#5060a0",
+   "arnyalat": [
+    0.8,
+    0.78,
+    0.9
+   ],
+   "fx": {
+    "lampak": [
+     [
+      128,
+      108
+     ]
+    ],
+    "szin": [
+     255,
+     170,
+     80
+    ]
+   },
+   "img": "anim/hely/tanacs_ej.png",
+   "kep": "anim/hely/tanacs_ej_kep.png"
+  },
+  {
+   "id": "palota",
+   "label": "Diódomb: a palota bejárata a lépcső tetején (nappal)",
+   "w": 256,
+   "fps": 8,
+   "ter": "szabad",
+   "fenyBal": "#ffe0a0",
+   "fenyJobb": "#ffd080",
+   "arnyalat": [
+    1.03,
+    1.0,
+    0.94
+   ],
+   "img": "anim/hely/palota.png",
+   "kep": "anim/hely/palota_kep.png"
   }
  ]
 }
