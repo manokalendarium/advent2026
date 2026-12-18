@@ -1636,7 +1636,9 @@
   "zene_n15_basszus",
   "zene_n15_zongora",
   "zene_n16_fal",
-  "zene_n17_lift"
+  "zene_n17_lift",
+  "zene_n17_goofy",
+  "zene_n17_sebesseg"
  ],
  "voices": [
   "agnes",
@@ -4235,6 +4237,22 @@
   {
    "id": "cut/n18_u7_fenyrudak",
    "label": "18. nap: u7 fenyrudak"
+  },
+  {
+   "id": "cut/n17_uj25_mujin_pov_homaly",
+   "label": "17. nap: Mu-jin homályosan (Nightmare beverte a fejét)"
+  },
+  {
+   "id": "cut/n18_u8_lapok_dobas",
+   "label": "18. nap: u8 lapok dobása"
+  },
+  {
+   "id": "cut/n18_u9_doyun_panik",
+   "label": "18. nap: u9 Do-yun pánik"
+  },
+  {
+   "id": "cut/n18_u10_gwibi_level",
+   "label": "18. nap: u10 Gwi-bi leteszi a levelet"
   }
  ],
  "vo": [
@@ -9402,8 +9420,8 @@
   },
   {
    "id": "kangchul_n18_k2",
-   "label": "Bármit, felség.",
-   "dur": 1.68,
+   "label": "Felségednek bármit.",
+   "dur": 1.92,
    "who": "Kang-chul",
    "start": 0
   },
@@ -9458,8 +9476,8 @@
   },
   {
    "id": "kangchul_n18_k6",
-   "label": "Sajnos senki, felség.",
-   "dur": 3.04,
+   "label": "Attól tartok, senki, felség.",
+   "dur": 3.28,
    "who": "Kang-chul",
    "start": 0
   },
@@ -9479,8 +9497,8 @@
   },
   {
    "id": "doyun_n18_d7",
-   "label": "Mi a probléma?",
-   "dur": 1.52,
+   "label": "Miért nem mehetek be?",
+   "dur": 1.68,
    "who": "Do-yun",
    "start": 0
   },
@@ -9501,7 +9519,7 @@
   {
    "id": "tomeg_n18_t1_tomeg",
    "label": "Áruló! Áruló!",
-   "dur": 2.915,
+   "dur": 4.661,
    "who": "Tömeg",
    "start": 0
   },
@@ -9514,8 +9532,8 @@
   },
   {
    "id": "doyun_n18_d9",
-   "label": "Ezek… Ezek honnan vannak? Honnan szereztétek ezeket?",
-   "dur": 4.48,
+   "label": "Várjatok… Ezek honnan vannak? Honnan szereztétek ezeket?",
+   "dur": 4.56,
    "who": "Do-yun",
    "start": 0
   },
@@ -9529,7 +9547,7 @@
   {
    "id": "tomeg_n18_t1_fele_tomeg",
    "label": "Áruló!",
-   "dur": 1.625,
+   "dur": 3.368,
    "who": "Tömeg",
    "start": 0
   },
@@ -9570,7 +9588,7 @@
   },
   {
    "id": "doyun_n18_d14",
-   "label": "Kérlek…",
+   "label": "Könyörgöm…",
    "dur": 1.36,
    "who": "Do-yun",
    "start": 0
@@ -9633,8 +9651,8 @@
   },
   {
    "id": "gwibi_n18_g9",
-   "label": "Az, hogy ha nem hagyják abba a tésztánk lopását, akkor annak nagyon rossz vége l",
-   "dur": 8.16,
+   "label": "Annyit, hogy ha nem hagyják abba a tésztánk lopását, akkor annak nagyon rossz vé",
+   "dur": 7.92,
    "who": "Gwi-bi",
    "start": 0
   },
@@ -9885,8 +9903,8 @@
   },
   {
    "id": "kangchul_n18_k20",
-   "label": "Mi van?",
-   "dur": 1.04,
+   "label": "Micsoda?",
+   "dur": 1.12,
    "who": "Kang-chul",
    "start": 0
   },
@@ -9928,7 +9946,7 @@
   {
    "id": "tomeg_n18_t2_tomeg",
    "label": "Soha!",
-   "dur": 1.795,
+   "dur": 3.544,
    "who": "Tömeg",
    "start": 0
   },
@@ -9956,14 +9974,14 @@
   {
    "id": "tomeg_n18_t3_tomeg",
    "label": "Nem!",
-   "dur": 1.795,
+   "dur": 3.541,
    "who": "Tömeg",
    "start": 0
   },
   {
    "id": "kangchul_n18_k28",
-   "label": "Hamis királyunk volt, aki a mosolyával elvakított minket. Én is elhittem neki. M",
-   "dur": 8.16,
+   "label": "Egész idáig hamis királyunk volt, aki a mosolyával elvakított minket. Én is elhi",
+   "dur": 8.72,
    "who": "Kang-chul",
    "start": 0
   },
@@ -9991,7 +10009,7 @@
   {
    "id": "tomeg_n18_t4_tomeg",
    "label": "Diódomb! Diódomb!",
-   "dur": 3.315,
+   "dur": 5.064,
    "who": "Tömeg",
    "start": 0
   },

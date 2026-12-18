@@ -2366,8 +2366,10 @@ const intro = (() => {
   // A narration whose first picture is a hard cut (narr step 'vagas', user 2026-12-13: Gwi-bi's eye): no lead-in from
   // black, the picture is there at once; the rest plays as usual.
   const SEQ_CUT = { blackBefore: 0, startFade: .06, endFade: .8, blackAfter: .15 };
+  // 'kemeny' narrations (user 2026-12-18: Nightmare and Hardshell talking): a hard cut in and a hard cut out, no fades
+  const SEQ_HARD = { blackBefore: 0, startFade: .06, endFade: .06, blackAfter: 0 };
   let seqFast = false, seqCut = false, fastShot = -1, punchShot = -1, punchZ = 1, hangShot = -1;
-  const T = () => seqDone ? (seqFast ? SEQ_FAST : seqCut ? SEQ_CUT : SEQ) : C;
+  const T = () => seqDone ? (seqFast ? SEQ_FAST : seqCut === 2 ? SEQ_HARD : seqCut ? SEQ_CUT : SEQ) : C;
   const XF = () => seqFast ? .14 : C.crossfade;
   const titleEl = document.getElementById('title');
   const root = document.getElementById('intro');
@@ -2395,6 +2397,8 @@ const intro = (() => {
       // the intro's minimum shot length is for its default timing only.
       durs[i] = (s.wait > 0 ? Math.max(sum || s.wait, (s.xf || XF()) + .2) : Math.max(sum, C.minShot)) + (s.hold || 0);
       if (s.voNeed) durs[i] = Math.max(durs[i], s.voNeed);   // a voiced picture (narr 'vo') stays until its line has been said
+      // ...and so does its subtitle (user 2026-12-18: Nightmare's first words flashed up and were gone while he still spoke)
+      if (s.voNeed && ld.length && sum < s.voNeed) ld[ld.length - 1] += s.voNeed - sum;
       starts[i] = total;
       total += durs[i];
     });
@@ -3093,7 +3097,7 @@ const intro = (() => {
   // A narration from the editor (a run of narration steps), played exactly like the intro, above the dialogue.
   // done() runs once it has faded back to black.
   function playSeq(list, done, fast, cut) {
-    seqFast = !!fast; seqCut = !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
+    seqFast = !!fast; seqCut = cut === 2 ? 2 : !!cut; fastShot = -1; hangShot = -1; uvegShot = -1; voShot = -1; showCap('', 0);
     list.forEach(sh => { if (sh.vo) voLoad(sh.vo).catch(() => {}); });
     if (list.some(sh => sh.hang === 'csattanas')) sfxLoad('audio/sfx_csattanas.mp3'); if (list.some(sh => sh.hang === 'pisztoly')) sfxLoad('audio/sfx_pisztoly.mp3');
     list.forEach(sh => { if (sh.hang && sh.hang !== 'kopogas') sfxLoad('audio/sfx_' + sh.hang + '.mp3'); });
@@ -4075,6 +4079,7 @@ const vn = (() => {
     if (st.ki) s.who = s.who.map(() => st.ki);   // the speaker's name over the subtitle (day 16: Gwi-bi's wall story, her take runs on)
     if (st.nema) s.nema = true;
     if (st.animFelirat) s.animSub = true;      // the subtitle looks like the animated speakers' (Gwi-bi): red name, dark see-through box, whole sentence                  // no typing blips: a recorded voice is speaking under this picture (voTovabb)
+    if (st.kemeny) { s.transition = 'cut'; s.kemeny = true; }   // a hard cut both ways (user 2026-12-18: the cell dialogue)
     if (st.vagas) s.transition = 'cut';   // a hard cut in, no cross-fade (user 2026-12-09: the door slammed open)
     if (st.hang) { s.hang = st.hang; if (st.hangAt != null) s.hangAt = +st.hangAt; }   // a sound on the picture: 'kopogas'
     if (st.hangHangero) s.hangHangero = +st.hangHangero;
@@ -4115,7 +4120,7 @@ const vn = (() => {
     // the first picture is a hard cut ('vagas'): it comes in at once over the dialogue, no fade to black first
     if (list.length && list[0].transition === 'cut') {
       vnCard.classList.remove('text');
-      intro.playSeq(list, back, false, true);
+      intro.playSeq(list, back, false, list[list.length - 1].kemeny ? 2 : true);
       return;
     }
     const wasBlack = vnCard.classList.contains('black'), hadText = vnCard.classList.contains('text');
@@ -4138,7 +4143,7 @@ const vn = (() => {
     clearTimeout(cardTimer);
     kit.voStop();
     // the pictures of the next pörgős narrations load now, so they can cut in at once
-    { const ahead = []; for (let k = idx; k < Math.min(steps.length, idx + 12); k++) if (steps[k] && steps[k].type === 'narr' && (steps[k].gyors || steps[k].vagas) && steps[k].img) ahead.push(steps[k].img); if (ahead.length) intro.preload(ahead); }
+    { const ahead = []; for (let k = idx; k < Math.min(steps.length, idx + 12); k++) if (steps[k] && steps[k].type === 'narr' && (steps[k].gyors || steps[k].vagas || steps[k].kemeny) && steps[k].img) ahead.push(steps[k].img); if (ahead.length) intro.preload(ahead); }
     // A Bejglibérc character speaking: cut to their animated, voiced shot; it moves on by itself.
     if (st.type === 'anim') {
       setRing(false);
@@ -4157,7 +4162,7 @@ const vn = (() => {
         // towards black: the card goes black at once under the shot, and the shot fades into it
         vnCard.classList.add('cut', 'black'); vnCard.classList.remove('text'); box.style.visibility = 'hidden';
         void vnCard.offsetWidth; vnCard.classList.remove('cut');
-        ANIMSHOT.fadeOut(450);
+        if (st.kemeny) ANIMSHOT.hide(); else ANIMSHOT.fadeOut(450);   // 'kemeny': a hard cut from the speaker to the picture
       } else ANIMSHOT.hide();   // back to a dialogue: a hard cut to the old screen
     }
     if (st.type === 'narr') { setRing(false); playNarration(idx); return; }
@@ -4259,7 +4264,7 @@ const vn = (() => {
       restEl.textContent = text.slice(n);
       if (play && !voCps) kit.voiceBlip(voiceKey, n / Math.max(1, text.length), pitch, false, !!(steps[i] && steps[i].tompa));
     }
-    if (typed >= text.length) { typing = false; arrow.classList.add('on'); if (typedEl === narrTyped) narrDone(); }
+    if (typed >= text.length) { typing = false; arrow.classList.add('on'); if (typedEl === narrTyped) narrDone(); else autoNext(); }
   }
 
   function tick(now) {
@@ -4286,6 +4291,16 @@ const vn = (() => {
     raf = requestAnimationFrame(tick);
   }
 
+  // A dialogue card with 'auto' (user 2026-12-18: the farewell at the harbour, voices without faces) moves on by itself
+  // once its line is written out and has had a moment to be read ('autoWait' seconds, or by its length).
+  let autoTimer = 0;
+  function autoNext() {
+    const st = steps[i];
+    clearTimeout(autoTimer);
+    if (!st || !st.auto || st.type) return;
+    const w = st.autoWait > 0 ? +st.autoWait : Math.min(3.4, .9 + text.length * .035);
+    autoTimer = setTimeout(() => { if (steps[i] === st && !typing && !fading && !root.hidden) advance(true); }, w * 1000);
+  }
   function advance(auto) {
     // A title card can't be tapped away: it moves on by itself when its time is up (or the editor's skip button).
     if (auto !== true && fading) return;
@@ -4294,7 +4309,7 @@ const vn = (() => {
       typed = text.length; typing = false;
       typedEl.textContent = text; restEl.textContent = '';
       arrow.classList.add('on');
-      if (typedEl === narrTyped) narrDone();
+      if (typedEl === narrTyped) narrDone(); else autoNext();
       return;
     }
     // A narration with several lines: the next line comes on the same picture.
